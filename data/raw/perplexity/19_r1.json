@@ -1,0 +1,183 @@
+{
+  "background": false,
+  "completed_at": 1796163088,
+  "created_at": 1796163088,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_a446e092-77a1-48ee-a5df-c961d57d2b61",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Easiest hosted ClickHouse for real-time analytics"
+      ],
+      "results": [
+        {
+          "date": "2026-11-24",
+          "id": 1,
+          "last_updated": "2026-11-30",
+          "snippet": "Deploy & Host ClickHouse 26.8 LTS | Railway\n1. ClickHouse 26.8 LTS\n# Deploy ClickHouse 26.8 LTS\nReal-time analytics database with HTTPS, TLS native port and backups.\nDeploy ClickHouse 26.8 LTS\n...\n## Deploy and Host ClickHouse with Railway\nClickHouse is an open-source column-oriented database for real-time analytics: it scans billions of rows per second and compresses data heavily.\nThis community template runs ClickHouse 26.8 LTS with a password-protected HTTPS endpoint, the native protocol over TLS through a TCP proxy, bounded system logs, and daily backups to a Railway Bucket with ClickHouse's own `BACKUP` command.\n...\nA single ClickHouse server is simple to start but needs care in production: the default user has no password, system log tables grow until the disk is full, caches assume a large machine, the native protocol is unencrypted, and backups need a place to go.\nThis template replaces the default user with a generated admin login, puts TTLs on every system log table, sizes the caches from the service's memory limit, enables the native protocol on port 9440 with a self-signed certificate for outside clients, logs to Railway's log viewer, and runs a nightly `BACKUP ...\nTO S3` into a Bucket with retention and a tested restore path.\n...\n- Real-time dashboards on top of Kafka, HTTP or batch inserts\n...\n- ClickHouse server 26.8 LTS (included: `clickhouse/clickhouse-server:26.8.45.6`)\n- A Railway Bucket for backups (included, created by the template)\n#### Deployment Dependencies\n...\n- Docker image and its variables: https://hub.docker.com/r/clickhouse/clickhouse-server\n...\n|Service|Source|Purpose|\n|--|--|--|\n|ClickHouse|built from this repo (`services/clickhouse`, `FROM clickhouse/clickhouse-server:26.8.45.6`)|Server, volume at `/var/lib/clickhouse`, public HTTPS on 8123, TCP proxy to the TLS native port 9440, healthcheck `/ping`|\n|ClickHouse Backup|built from this repo (`services/backup`)|Daily cron (04:00 UTC): `BACKUP ALL EXCEPT DATABASES system ... TO S3(...)`, checked, 14-day retention (at least 3 runs kept)|\n|Bucket|Railway Bucket|Private S3 storage for the backups|\n...\n1. Open `https://{your-domain}/play`, log in with `CLICKHOUSE_USER` / `CLICKHOUSE_PASSWORD` and run `SELECT version()`.\n...\n3. Insert and query it; `https://{your-domain}/dashboard` shows server metrics.\n...\nRailway gives ClickHouse a persistent volume, an HTTPS endpoint, a TCP proxy and a managed bucket in one project, so a secured analytics database with backups is running in minutes.",
+          "source": "web",
+          "title": "Deploy & Host ClickHouse 26.8 LTS | Railway",
+          "url": "https://railway.com/deploy/clickhouse-268-lts"
+        },
+        {
+          "id": 2,
+          "last_updated": "2026-12-01",
+          "snippet": "ClickHouse Cloud - Fast, Efficient, Effortless | ClickHouse\n...\n# Fast. Efficient. Effortless.\nClickHouse Cloud: the fastest, most cost-efficient way to build real-time analytics, observability, and AI-powered data applications.\nFully managed, with sub-second query performance at any scale.\nAvailable on all three major cloud marketplaces.\n...\nWith cloud-native architecture, your infrastructure costs are lower than self-managed ClickHouse at scale.\n...\nClickHouse Cloud removes the operational complexity of managing shards, replicas, and infrastructure.\nYour team focuses on queries, not clusters.\n...\nClickHouse Cloud streamlines data loading with ClickPipes, a fully managed ingestion layer that makes it easy to ingest large volumes of data from a wide range of sources without operating your own infrastructure.\n...\nWith ClickHouse Cloud, you create a service, load data, and start querying in minutes.\nThe same speed and flexibility of ClickHouse open source, without the operational overhead.\n...\n### Easy start\nAll the speed and power that you expect from ClickHouse available in a cloud offering.\n- Start with $300 credits\n- No upfront sizing\n- Automatic replication\n- No manual data sharding\n...\nThe fastest and easiest way to connect, explore, and visualize your ClickHouse Cloud databases.\nSeamlessly load your data and start querying in just a few clicks.\n- Easy-to-use table explorer\n- Supercharged query interface\n...\nUse our Terraform provider and infrastructure APIs to effortlessly automate your setup and configuration.",
+          "source": "web",
+          "title": "ClickHouse Cloud",
+          "url": "https://clickhouse.com/cloud"
+        },
+        {
+          "date": "2026-04-15",
+          "id": 3,
+          "last_updated": "2026-10-03",
+          "snippet": "Managed ClickHouse as a Service | Instaclustr\n# Managed ClickHouse ® Real-Time Analytics, Radically Simplified\nPower your most demanding analytical workloads with Instaclustr’s fully managed ClickHouse service.\nGet production-ready clusters that deliver unparalleled query performance, ready to transform your data into actionable insights in milliseconds.\n...\nOur platform is engineered to handle the complexities of managing ClickHouse at scale.\n...\nDeploy quickly\nSpin up production-ready ClickHouse clusters in minutes.\nOur console, API, and Terraform provider make setup effortless, with no advanced technical skills required.\n...\nIts exceptional speed makes it ideal for generating real-time analytical reports and dashboards from massive datasets.\nFocus on building your applications knowing that Instaclustr Managed ClickHouse comes optimized for your analytical needs.\n...\n## Why Instaclustr Is the smarter choice for ClickHouse\nInstaclustr for ClickHouse delivers a production-ready and fully supported cluster, whether you choose to run it in the cloud or on-prem.\n- Fully managed and hosted, 100% open source +\n- Fully managed and hosted, 100% open source\n- Bring your own cloud or ours\n...\n- Provision via Console, API, or Terraform Provider\n...\nManaged ClickHouse makes it easy to horizontally scale your clusters by adding or removing nodes to match your workload, all without interrupting service.\nLearn more about the fully managed and hosted ClickHouse offering on the Instaclustr Managed Platform.\n## Real-time analytics at any scale\nConcentrate on your core business while we manage your ClickHouse infrastructure.\n...\nWith Instaclustr, you can skip the complex cluster configurations.\nWe’ve done the hard work so you can spin up a production-ready cluster in minutes via our console, API, or Terraform provider.",
+          "source": "web",
+          "title": "Managed ClickHouse as a Service",
+          "url": "https://www.instaclustr.com/platform/managed-clickhouse/"
+        },
+        {
+          "date": "2026-08-20",
+          "id": 4,
+          "last_updated": "2026-11-21",
+          "snippet": "Run ClickHouse for analytics - Ploi Cloud\n...\n## Run ClickHouse for analytics\nClickHouse is a fast column-oriented database built for analytics and big data.\nWhere a row-oriented database pulls whole rows to answer a query, ClickHouse stores each column separately, so analytical queries only read the columns they need.\nThat makes it very fast at aggregations over large volumes of data, and a good fit for workloads like real-time analytics, log analysis, time-series and data warehousing.\nThis article covers adding a fully managed ClickHouse service to your application.\nOnce it runs, ClickHouse exposes two protocols: HTTP on port `8123` and the native protocol on port `9000`.\nThe HTTP interface is the easiest way to interact with it, and the native protocol is what any of the official client libraries use.\n### Adding it\n1. Open your application and go to the **Custom services** card.\n2. Click **Create service**.\n3. Pick **ClickHouse**.\n4. Choose a version.\nAvailable versions are `23.8` (the default), `23.3` and `22.8`.\n5. Choose how much CPU and memory it gets, then click **Create service**.\nThe service runs the `clickhouse/clickhouse-server` image.\n...\nOnce the service is running, Ploi Cloud injects these environment variables into your application:\n- **CLICKHOUSE_URL** is the HTTP endpoint, in the form `http://HOST:8123`.\n- **CLICKHOUSE_HOST** is the service hostname.\n...\nUse **CLICKHOUSE_URL** for anything that talks HTTP, and point official client libraries at the host with **CLICKHOUSE_NATIVE_PORT** when they expect the native protocol.\n...\nThe HTTP interface accepts a query as a GET request with the query passed as a `query` parameter.\n...\n### Use cases\n- **Real-time analytics.** Query live event and session data with sub-second latency over the HTTP interface.",
+          "source": "web",
+          "title": "Run ClickHouse for analytics",
+          "url": "https://ploi.cloud/documentation/services/clickhouse"
+        },
+        {
+          "date": "2026-04-19",
+          "id": 5,
+          "last_updated": "2026-11-29",
+          "snippet": "Deploy & Host ClickHouse | Open Source OLAP Database | Railway\n...\n# Deploy ClickHouse | Open Source OLAP Database\nSelf-host ClickHouse on Railway for real-time fast analytics\n...\n## Deploy and Host ClickHouse on Railway\nDeploy ClickHouse on Railway to get a production-ready, open-source columnar OLAP database that answers sub-second analytical queries across billions of rows.\nSelf-host ClickHouse without running your own hardware — the `clickhouse/clickhouse-server` image ships with a tuned engine, SQL interface, and HTTP/native protocols out of the box.\nThis Railway template provisions a single `clickhouse/clickhouse-server:24` service with a persistent volume mounted at `/var/lib/clickhouse`, an HTTPS domain on port 8123 for the REST/JDBC interface, and a TCP proxy on port 9000 so `clickhouse-client` and other native-protocol drivers can connect from anywhere.\n...\nHit `/play` for ClickHouse's built-in query playground, or connect from your terminal with `clickhouse-client --host --port --secure --user admin --password `.\n...\nOne-click provisioning of the official ClickHouse Docker image, with zero infrastructure glue.\n...\n- **Real-time product analytics**: ingest clickstream/event data and power funnels, retention, and cohort dashboards\n...\nMinimal `docker run` equivalent to what this Railway template deploys:\n```\ndocker run -d --name clickhouse \\\n-p 8123:8123 -p 9000:9000 \\\n-v clickhouse-data:/var/lib/clickhouse \\\n-e CLICKHOUSE_USER=admin \\\n-e CLICKHOUSE_PASSWORD= \\\n-e CLICKHOUSE_DB=default \\\n-e CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT=1 \\\nclickhouse/clickhouse-server:24\n...\n**What is ClickHouse and why self-host it?** ClickHouse is a free, open-source columnar database for real-time analytics.\nSelf-hosting lets you keep raw event data on your own infrastructure, avoid SaaS ingestion fees, and fine-tune storage and retention to your exact needs.\n...\nUse ClickHouse for analytical (OLAP) workloads: aggregations, scans across billions of rows, time-series, event data.",
+          "source": "web",
+          "title": "Deploy ClickHouse | Open Source OLAP Database - Railway",
+          "url": "https://railway.com/deploy/clickhouse-server"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-11-21",
+          "snippet": "Then I cover self-hosted open-source options, the difference between real-time analytics and streaming analytics, and finally the narrower SaaS tools that can still be the right answer for specific jobs.\n...\n## Managed platforms for real-time analytics\nFor most teams, managed should be the default.\nUnless you have hard requirements around sovereignty, cost structure, or deep infrastructure control, there is rarely much glory in self-hosting your first real-time analytics stack.\nManaged is usually the better choice; the more useful question is which managed platform breaks first for your workload.\n### ClickHouse Cloud\nClickHouse Cloud is the cleanest managed answer when the job is genuinely real-time analytics, not \"warehouse analytics, but a little faster than before.\"\n...\nClickHouse was built to query large, fast-moving datasets with low latency, and ClickHouse Cloud wraps that engine with managed ingestion, scaling, backups, and operational tooling.\n...\nWhen ClickHouse Cloud is the right fit, the appeal is that one system can handle ingestion, storage, transformation, and query serving without forcing you to compose a four-service architecture just to keep a dashboard fresh.\n...\nSelf-hosting only makes sense when you actually mean it.\n...\nSelf-hosting becomes reasonable when you have one of the hard reasons: sovereignty requirements, existing infrastructure expertise, platform-standardization goals, or economics at a scale where managed pricing is no longer attractive.\nIf you are in that camp, the most common open-source choices for real-time analytics are ClickHouse, Apache Pinot, and Apache Druid.\n**ClickHouse** is the broadest single-engine option of the three.\n...\nIt is also the same core engine family used by ClickHouse Cloud, which gives teams a cleaner path between self-hosted and managed than many open-source projects can offer.\n...\nThe same engine runs as chDB inside a Python or Jupyter notebook, as clickhouse-local for one-off queries against files or tables from the command line, as a simple server on a laptop, as a single-node production deployment, or as a clustered multi-node deployment with ClickHouse Keeper for coordination.\n...\nIf you want the shortest path to fast ingestion, fast queries on fresh data, and high concurrency without assembling a multi-service architecture, ClickHouse Cloud remains the cleanest answer in this comparison.\n...\nIf you want to self-host, ClickHouse is the broadest single-engine option.",
+          "source": "web",
+          "title": "clickhouse.com",
+          "url": "https://clickhouse.com/resources/engineering/real-time-analytics-platforms-a-practical-comparison.md"
+        },
+        {
+          "date": "2026-08-24",
+          "id": 7,
+          "last_updated": "2026-11-29",
+          "snippet": "Deploy & Host ClickHouse | Railway\n1. ClickHouse\n# Deploy ClickHouse\nReal-time analytics at scale: column-store for billions of rows.\n...\n## Deploy and Host ClickHouse on Railway\nClickHouse is a high-performance, column-oriented SQL database designed for real-time analytics, OLAP workloads, event data, observability, and large-scale analytical queries.\n...\n### About Hosting ClickHouse\nHosting ClickHouse on Railway provides a managed deployment environment for running a persistent analytical database without maintaining the underlying server infrastructure yourself.\nThis template uses the official ClickHouse Docker image, exposes the HTTP interface on port `8123`, and stores database data in a persistent Railway volume mounted at `/var/lib/clickhouse`.\n...\nOnce deployed, applications can connect to ClickHouse over its HTTP interface or use Railway private networking for internal service-to-service communication.\n...\n- Real-time analytics and dashboards\n...\n1. Deploy this template to Railway.\n2. Attach a persistent volume to `/var/lib/clickhouse`.\n3. Generate a Railway public domain for port `8123` if external access is required.\n...\n### Railway vs Local Deployment vs ClickHouse-Compatible Platforms\nThe best deployment option depends on whether you prioritize simplicity, control, scalability, or managed database features.\n|Option|Best for|Advantages|Trade-offs|\n|--|--|--|--|\n|**ClickHouse on Railway using this template**|Developers and teams that want a fast, flexible deployment|Simple Docker-based deployment, persistent volumes, private networking, easy integration with other Railway services, and straightforward scaling of the service|You are still responsible for database operations such as backups, upgrades, monitoring, and capacity planning|\n|**Local ClickHouse with Docker or a native installation**|Development, testing, and experimentation|Full control, no hosting cost, fast local access, and easy access to local files and tools|Not suitable by itself for production availability, remote access, backups, failover, or team-wide access|\n|**ClickHouse Cloud**|Production analytics with managed ClickHouse operations|Managed backups, upgrades, monitoring, scaling options, and ClickHouse-focused operational tooling|Usually more expensive than self-hosting and offers less infrastructure-level control|\n|**Aiven for ClickHouse**|Teams that want managed ClickHouse with cloud and operational integrations|Managed service experience, support for multiple cloud regions, security features, backups, and integration with other data services|Pricing is generally higher than running a basic self-hosted instance, and available features depend on the selected plan|\n|**Altinity.Cloud**|Organizations that need managed ClickHouse with enterprise support|ClickHouse-focused operations, support, observability, and deployment options for production workloads|More operationally and financially oriented toward teams with production or enterprise requirements|\n|**Self-managed ClickHouse on a VPS or Kubernetes**|Teams that need maximum infrastructure control|Full control over networking, storage, topology, versions, and deployment architecture|Requires significant work for backups, upgrades, monitoring, security, replication, and incident response|\n...\n- Keep ClickHouse close to application services hosted on Railway\n...\nRailway provides a simple way to deploy ClickHouse alongside application services, APIs, workers, and other infrastructure.\nThe template removes much of the initial server configuration while preserving the flexibility of a Docker-based ClickHouse deployment.\n...\nFor development and experimentation, a local deployment is often the fastest and least expensive option.",
+          "source": "web",
+          "title": "Deploy & Host ClickHouse | Railway",
+          "url": "https://railway.com/deploy/clickhouse-railway-template"
+        },
+        {
+          "date": "2023-07-18",
+          "id": 8,
+          "last_updated": "2026-11-29",
+          "snippet": "Deploy & Host ClickHouse | Railway\n1. ClickHouse\n# Deploy ClickHouse\nA single-node ClickHouse database\nClickHouse\nclickhouse/clickhouse-server:25.8\n...\n## Deploy and Host ClickHouse on Railway\nClickHouse is the fastest and most resource efficient open-source database for real-time apps and analytics.\n...\n- **Real-time Applications**: Build applications requiring fast data processing and low-latency query responses\n- **Analytics Platforms**: Process large volumes of analytical data with high performance and efficiency\n...\n### Dependencies for ClickHouse Hosting\nThe Railway template includes the required ClickHouse database engine with pre-configured columnar storage and performance optimizations.\n...\nClickHouse runs as a Docker container based on the official clickhouse/clickhouse-server image.\nThe container exposes port 8123 for the HTTP interface and port 9000 for the native client.\n...\nConnect using the native client or HTTP interface with curl commands.\nThe HTTP interface allows SQL queries via REST API, while the native client provides full ClickHouse functionality.\n...\nThe easiest way is to deploy this template into a scratch project and copy the values from there.\n...\nRailway will host your infrastructure so you don't have to deal with configuration, while allowing you to vertically and horizontally scale it.",
+          "source": "web",
+          "title": "Deploy & Host ClickHouse",
+          "url": "https://railway.com/deploy/clickhouse"
+        },
+        {
+          "id": 9,
+          "last_updated": "2026-10-05",
+          "snippet": "ClickHouse Cloud | ClickHouse\n...\nClickHouse Cloud: the fastest, most cost-efficient way to build real-time analytics, observability, and AI-powered data applications.\nFully managed, with sub-second query performance at any scale.\nAvailable on all three major cloud marketplaces.\n...\n## Easy start\nAll the speed and power that you expect from ClickHouse available in a cloud offering.\n- Start with $300 credits\n- No upfront sizing\n- Automatic replication\n- No manual data sharding\n## Interactive SQL console\nThe fastest and easiest way to connect, explore, and visualize your ClickHouse Cloud databases.\nSeamlessly load your data and start querying in just a few clicks.\n- Easy-to-use table explorer\n- Supercharged query interface\n- Data ingestion and import wizard\n- Visualization and collaboration features",
+          "source": "web",
+          "title": "ClickHouse | Create A Free Account",
+          "url": "https://clickhouse.com/campaigns/clickhouse-cloud"
+        },
+        {
+          "date": "2026-11-03",
+          "id": 10,
+          "last_updated": "2026-11-29",
+          "snippet": "Deploy & Host ClickHouse | Railway\n...\n# Deploy ClickHouse\nSelf-hosted ClickHouse: a fast column database for real-time analytics.\n...\n## Deploy and Host ClickHouse on Railway\nClickHouse is the open-source columnar database built for real-time analytics, with **50,000+ GitHub stars**.\n...\nThis template runs the official ClickHouse server on Railway with a persistent volume, a generated password, HTTPS on the HTTP interface and sensible logging defaults that keep disk use under control.\n...\nA dedicated instance on Railway costs about $10–20/month for small workloads, with a predictable bill and your data on your own volume.\n...\n### Deploy ClickHouse in Under 5 Minutes\n1. Click **Deploy on Railway**.\nClickHouse starts with the `railway` database and a generated password (about 1–2 minutes).\n2. Copy `PUBLIC_DATABASE_URL` (for outside access) or `DATABASE_URL` (for apps in the same project) from the Variables tab.\n3. Run a test query: open `https://your-app.up.railway.app/play` in a browser, or call the HTTP endpoint with your user and password.\n4. Create a table with the `MergeTree` engine and insert data from your app, a CSV file or a pipeline.\n5. Connect a dashboard such as Grafana, Metabase or Superset using the HTTP or JDBC connection string.\n...\n| |ClickHouse on Railway|ClickHouse Cloud|Google BigQuery|Tinybird|\n|--|--|--|--|--|\n|**Monthly cost**|~$10–20 usage, predictable|Usage-based, $300 trial|$6.25 per TiB scanned (on-demand)|Free tier, then paid plans|\n|**Self-hosted**|✅ Yes|❌ No|❌ No|❌ No|\n|**Pay per query**|✅ No|⚠️ Compute hours|❌ Per data scanned|⚠️ By plan|\n|**Full SQL and table engines**|✅ Full ClickHouse|✅ Full ClickHouse|⚠️ BigQuery SQL|⚠️ Managed subset|\n|**Real-time inserts and sub-second queries**|✅ Yes|✅ Yes|⚠️ Seconds|✅ Yes|\n|**Data on your own volume**|✅ Yes|❌ Hosted|❌ Hosted|❌ Hosted|\n|**License**|✅ Apache-2.0|✅ Apache-2.0 core, hosted|❌ Proprietary|❌ Proprietary service|",
+          "source": "web",
+          "title": "Deploy & Host ClickHouse",
+          "url": "https://railway.com/deploy/clickhouse-database"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "**ClickHouse Cloud** is the easiest choice for production real-time analytics: create a service, load data, and start querying without managing servers, replicas, or sharding. It also offers managed ingestion through ClickPipes and can be launched directly or through major cloud marketplaces.[1]\n\nIf you just want a quick, low-cost deployment alongside an app, **Railway** offers one-click ClickHouse hosting—but it’s closer to deploying a server than using a fully managed ClickHouse service, so operational tasks may remain yours.[2]\n\n**Recommendation:** Choose ClickHouse Cloud for the least operational work; choose Railway for a simple, inexpensive app-adjacent setup.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_39d4f744-0cb5-4f48-846e-669569f9f24d",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.00058,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 7e-05,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00167
+    },
+    "input_tokens": 6444,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 4661,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 137,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 6581
+  },
+  "user": null
+}

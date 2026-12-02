@@ -1,0 +1,185 @@
+{
+  "background": false,
+  "completed_at": 1796163069,
+  "created_at": 1796163069,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_0965991d-cdb1-46d6-9537-cef3795f20f5",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "What are the alternatives to our cloud provider's own managed Postgres?"
+      ],
+      "results": [
+        {
+          "date": "2026-11-24",
+          "id": 1,
+          "last_updated": "2026-11-25",
+          "snippet": "5 Aiven Alternatives for Managed PostgreSQL\n...\n# 5 Aiven Alternatives: Managed PostgreSQL Without the Platform Handcuffs\n...\nHere are five credible options, including where each one is a worse choice than Aiven.\n|Alternative|Entry price (checked Nov 24, 2026)|Best for|The catch|\n|--|--|--|--|\n|**Crunchy Bridge**|$9/mo (Hobby-0)|Focused managed Postgres, multi-cloud|Part of Snowflake since 2025; narrow catalog|\n|**Neon**|≈ $15/mo (Launch, intermittent workload)|Scale-to-zero, branching, many small databases|Bill has many moving parts; sustained load is a different story|\n|**Supabase**|$25/mo (Pro)|Application backend + Postgres in one project|Small base instance; PITR is a $100/mo add-on|\n|**Amazon RDS**|≈ $12/mo (db.t4g.micro, us-east-1, before storage)|Teams already living in AWS|AWS-only gravity; billing beyond the instance line|\n|**Solanica + OpenEverest**|Free core (OpenEverest, Apache 2.0); Solanica support at custom pricing|Your own Kubernetes, on-prem, data sovereignty|You own the platform — Kubernetes skills required|\n...\nCrunchy Bridge is a PostgreSQL-only managed service from Crunchy Data.\n...\nRDS for PostgreSQL is Amazon’s managed relational database service.\n...\nTo compare the deployment and operating models in more detail, see our detailed head-to-head with Aiven.\n## Which Aiven alternative should you pick?\n- **Pick Crunchy Bridge** for focused, multi-cloud managed PostgreSQL and Postgres-specialist support.",
+          "source": "web",
+          "title": "5 Aiven Alternatives: Managed PostgreSQL Without the Platform Handcuffs - Solanica",
+          "url": "https://solanica.io/blog/5-aiven-alternatives/"
+        },
+        {
+          "date": "2026-10-15",
+          "id": 2,
+          "last_updated": "2026-11-19",
+          "snippet": "Managed PostgreSQL Options: RDS, Aurora, Cloud SQL, Azure | AceMQ\n...\nIf you are already in one cloud and your workload is standard, that cloud's **managed PostgreSQL service** (Amazon RDS or Aurora, Google Cloud SQL or AlloyDB, Azure Database for PostgreSQL) is the fastest route: backups, failover and patching of the instance are handled for you.\nIf you need a PostgreSQL-focused provider that runs across clouds, look at **independent platforms** such as Crunchy Bridge, Aiven or Instaclustr.\n...\n| |Amazon RDS and Aurora PostgreSQL|Google Cloud SQL and AlloyDB|Azure Database for PostgreSQL|Independent platforms (Crunchy Bridge, Aiven, Instaclustr)|Self-managed with AceMQ support|\n|--|--|--|--|--|--|\n|What it is|RDS runs PostgreSQL instances with Multi-AZ, read replicas and point-in-time restore. Aurora PostgreSQL is a PostgreSQL-compatible engine on Aurora's storage.|Cloud SQL runs managed PostgreSQL. AlloyDB is a PostgreSQL-compatible service with a Google-built engine and a multi-node architecture.|Azure Database for PostgreSQL flexible server, managed PostgreSQL on Azure.|PostgreSQL-focused managed services. Crunchy Bridge is cloud agnostic; Aiven offers a large extension set; Instaclustr can run in your own cloud account.|PostgreSQL you run on VMs, Kubernetes or bare metal, with a specialist on call.|\n|Extensions and settings|Extensions are limited to what the service supports. Check the supported list for your major version.|Limited to the extensions and database flags the service supports. Check the lists for your version.|Each extension must be allowed on the server before CREATE EXTENSION works.|Varies by provider. Aiven lists extensions including PostGIS, pgvector, pg_cron and pg_repack.|Any extension and any setting, including custom builds.|\n|Version lifecycle|Past community end of life, RDS Extended Support continues a major version for an additional cost. Disabling it on a database past its end date forces an upgrade.|Cloud SQL enrols instances on end-of-life major versions in extended support automatically, and charges for it from 1 May 2025.|Follows Azure's published version policy. Check the retirement date for your major version.|Per provider policy. Check how fast new majors arrive and old ones retire.|Community support ends five years after release; PostgreSQL 14 ends on 12 November 2026. Patched builds can extend 11 to 14 through OSSeva.|\n|Who answers a database incident|AWS support runs the platform. Query plans, bloat, locks and failover behaviour stay with your team.|Google support runs the platform. The same application-level issues stay with your team.|Microsoft support runs the platform. The same application-level issues stay with your team.|The provider's PostgreSQL-focused support, depending on plan. Application design stays with you.|AceMQ: a named senior engineer, 24/7, response targets from 15 minutes, by plan, and a written root-cause analysis for every P1.|\n|Cost shape|Instance, storage, I/O and data transfer on the AWS invoice, plus extended support past end of life.|Instance, storage and network on the Google Cloud invoice, plus extended support past end of life.|Compute, storage and backup on the Azure invoice.|Plan tiers or per-node fees. Instaclustr BYOC bills your cloud provider for infrastructure plus a per-node, per-month management fee.|Your own infrastructure plus a support contract priced on the cover you need.|\n|Exit|Dump and restore or logical replication. Aurora-specific features do not travel to community PostgreSQL.|Dump and restore or logical replication. AlloyDB-specific features do not travel.|Dump and restore or logical replication.|Dump and restore or logical replication; the platform's extras do not travel.|Nothing to exit. Runbooks and topology documentation are yours.|\n|Wins when|You are on AWS with a standard workload and want the instance run for you.|You are on Google Cloud with a standard workload, or want AlloyDB's engine.|You are on Azure and want the instance run for you.|You want PostgreSQL specialists, multi-cloud, or the cluster in your own account.|You need extensions, residency, retired versions or lower cost at scale.|\n...\n**Crunchy Bridge** is a fully managed, cloud-agnostic Postgres service with automated backups, cross-zone failover and a Postgres-focused support team.",
+          "source": "web",
+          "title": "Managed PostgreSQL Options: RDS, Aurora, Cloud SQL, Azure",
+          "url": "https://acemq.com/compare/managed-postgresql-options/"
+        },
+        {
+          "date": "2026-11-24",
+          "id": 3,
+          "last_updated": "2026-12-01",
+          "snippet": "# Alternatives to Cloud SQL for PostgreSQL in 2026\n...\nTo stay on Google Cloud, move up to Cloud SQL Enterprise Plus or AlloyDB.\nOn AWS or Azure, RDS, Aurora and Flexible Server are the direct equivalents.\nFor faster storage, use a local-NVMe service such as ClickHouse Managed Postgres or PlanetScale.\nFor branching and scale to zero, use Neon, Supabase or Lakebase.\nFor full control, run CloudNativePG on GKE.\n...\n- **Lowest infrastructure cost and full control:** Postgres on Compute Engine, or on GKE with CloudNativePG, if you can own HA, backups and upgrades.\n- **Consolidating on AWS or Azure:** Amazon RDS or Aurora, or Azure Database for PostgreSQL flexible server.\n- **Disk-bound OLTP that has outgrown network-attached storage:** ClickHouse Managed Postgres on local NVMe (generally available on AWS, private preview on Google Cloud) or PlanetScale Postgres Metal.\n- **Multi-cloud, staying in Google Cloud regions with a specialist:** Aiven or Crunchy Bridge.\n- **Branching, preview environments and scale to zero:** Neon (AWS), Supabase (AWS) or Databricks Lakebase (generally available on Google Cloud) today.\n...\n|Provider|Best for|Runs on Google Cloud|Pricing model|Indicative monthly price (HA)|Main advantage over Cloud SQL|Main trade-off|\n|--|--|--|--|--|--|--|\n|Cloud SQL Enterprise (baseline)|Google Cloud apps with steady, modest I/O|Yes|vCPU and GiB-hour plus provisioned storage; HA doubles it|~~$979 (~~$559 with 3-year CUD)|n/a|About 60 s failover, maintenance blips, no superuser|\n|Cloud SQL Enterprise Plus|Same stack, less downtime|Yes|As above at ~30% higher rates, plus data cache|~$1,768 (8 vCPU/64 GB, nearest shape); ~$1,648 without cache|Sub-second maintenance, 99.99% SLA, pooling, read pools|Same control and IOPS model, higher price|\n|AlloyDB|Throughput and HTAP on Google Cloud|Yes|Per-node vCPU and GiB-hour; 2 nodes for HA; storage billed on use|~~$1,445 (~~$772 with 3-year CUD)|Disaggregated storage, columnar engine|~1.5x Cloud SQL list, Google Cloud or Omni only|\n|Spanner (PostgreSQL interface)|Global writes, 99.999% SLA|Yes|Node-hour (3 replicas included) plus storage|~$807 (1 Standard node; not like-for-like)|Horizontal write scaling|Not drop-in: no extensions, app rework|\n|Self-managed on Compute Engine|Full control, lowest infrastructure cost|Yes|VMs plus Hyperdisk|~$610 plus ops labour|Superuser, any extension, free same-region traffic|You own HA, backups, upgrades and on-call|\n|GKE with CloudNativePG|Kubernetes teams|Yes|Nodes, disks and GKE fee|~$988 (3 instances, including $73 GKE fee)|Portable, GitOps, any extension|Day-2 operations and Kubernetes skills|\n|Amazon RDS for PostgreSQL|Moving to AWS|No|Instance-hour (Multi-AZ doubles it) plus storage|~$1,099 (db.m7g.2xlarge; storage rate estimated)|Largest ecosystem|Cross-cloud move, similar control limits|\n|Amazon Aurora PostgreSQL|High throughput and fast failover on AWS|No|Instance or ACU-hour plus storage (plus I/O on Standard)|No 8 vCPU/32 GB class. Serverless v2 pinned at 16 ACU, writer plus reader: ~$2,853 plus I/O (ceiling)|Distributed storage, up to 15 replicas|I/O billing, cross-cloud move|\n|Azure flexible server|Moving to Azure|No|vCore-hour plus storage, both doubled for HA|~$1,155 (D8ds_v5)|Built-in PgBouncer, elastic clusters|Cross-cloud move|\n|ClickHouse Managed Postgres|Disk-bound OLTP on local NVMe|Private preview (generally available on AWS)|Per full VM, local NVMe and backups included|AWS: ~$1,145 (m8gd, 8 vCPU/32 GB, 474 GB NVMe, 1 standby). Google Cloud: free during private preview, pricing not published|Local NVMe I/O, full superuser, 90+ extensions, built-in CDC to ClickHouse|Not generally available on Google Cloud, standbys not readable, PITR-based branches until Xata's copy-on-write branching ships|\n|Crunchy Bridge|Postgres-expert managed service|Yes|Plan plus $0.10/GB|~$1,220 estimate (Standard-32, AWS prices, assumes standby billed as a second node)|Low storage rate, Cloud SQL migration guide|Snowflake ownership, confirm the roadmap|\n|Aiven for PostgreSQL|Multi-cloud in Google Cloud regions|Yes|All-in plan (2 nodes plus storage)|$1,600 (business-32, Google Cloud, 700 GB included)|Stays in your Google Cloud region, Cloud SQL migration tool|Fixed plan shapes, highest specialist price here|\n|PlanetScale Postgres|NVMe performance and a sharding path|Yes|Cluster SKU (3 nodes) plus storage|No 8 vCPU/32 GB SKU. M-640 (8 vCPU/64 GB, 750 GiB NVMe) $1,879 in us-central1|3-node HA by default, Metal NVMe|No 8/32 shape, Postgres 17 and 18 only|\n|DigitalOcean Managed PostgreSQL|Small, simple apps|No|Per node plus storage|No published 8/32 price; Advanced Edition starts at $130 (2 vCPU/8 GB)|Simple pricing|Edition change on 30 November 2026, no superuser migration path|\n|Neon|Branching and dev/test|No (AWS; Google Cloud via Lakebase)|CU-hour plus $0.35/GB|~$794 (Launch) to ~$1,471 (Scale), always on|Copy-on-write branching, scale to zero|No compute standby HA yet|\n|Databricks Lakebase|Databricks shops on Google Cloud|Yes (5 regions)|DBU per CU-hour plus storage|Not priced here (DBU-based)|Serverless Postgres with 99.99% HA on Google Cloud|Requires Databricks, pricing harder to compare|\n|Supabase|Full-stack backend platform|No (AWS)|Plan plus compute add-on plus disk|~$487 (no HA available)|Auth, storage and realtime bundled|No production compute HA, not on Google Cloud|\n...\nAiven, Crunchy Bridge, PlanetScale and EDB (in your own cloud account) run in Google Cloud regions, and ClickHouse Managed Postgres does too in private preview.\n...\nSeveral of our beta customers came to us from Cloud SQL.\n...\nThese options do: Cloud SQL (either edition), AlloyDB, Spanner, self-managed Postgres, Aiven, Crunchy Bridge, PlanetScale, EDB in your account, Databricks Lakebase and ClickHouse Managed Postgres (private preview).",
+          "source": "web",
+          "title": "Alternatives to Cloud SQL for PostgreSQL in 2026",
+          "url": "https://clickhouse.com/resources/engineering/cloud-sql-postgres-alternatives"
+        },
+        {
+          "date": "2026-09-10",
+          "id": 4,
+          "last_updated": "2026-12-01",
+          "snippet": "8 Neon Alternatives for Managed Postgres in 2026\n...\n# 8 Neon alternatives for managed Postgres in 2026\n...\nClickHouse Managed Postgres runs on local NVMe storage for I/O-heavy OLTP, with ClickHouse built in for analytics.\n...\nThis guide compares eight managed Postgres alternatives by those decision points, focusing on explicit workload and operating requirements rather than a universal ranking.\n...\n- **Consider RDS or Aurora** when AWS-native IAM, networking, procurement, required regions, or an established AWS operating model is the deciding factor.\n- **Consider Crunchy Bridge** when a required PostgreSQL extension or setting is unavailable elsewhere, and **Timescale** when Postgres-native time-series handling is the deciding requirement.\n- **Consider Aiven or DigitalOcean** when vendor consolidation or a smaller packaged operational surface matters more than Neon's serverless workflow.\n...\nSee our flat-pricing managed Postgres and $/1,000 TPS comparison for how always-on compute compares against scale-to-zero metering.\n...\n## 8 Neon alternatives compared at a glance #\n|Alternative|When to consider|Main gain over Neon|Primary switching requirement|Main tradeoff|\n|--|--|--|--|--|\n|ClickHouse Managed Postgres|Sustained, I/O-heavy OLTP|Local NVMe-backed managed Postgres; optional separate analytics path through ClickHouse Cloud|Disk-bound OLTP where a two-synchronous-standby topology meets durability and throughput requirements|No Neon-style branching or compute scale-to-zero|\n|Amazon RDS for PostgreSQL|AWS-native operations|AWS-native IAM, networking, Multi-AZ, and operational controls|AWS-native operations, procurement, required regions, or an established AWS operating model|No Neon-style branching or compute scale-to-zero|\n|Amazon Aurora PostgreSQL|AWS-native teams evaluating Aurora's cluster architecture|Distributed storage, replica scaling, and managed failover|AWS-native operating requirements, with Aurora's storage, replica, failover, and Serverless v2 model fitting the workload|Different PostgreSQL storage and operating model; no Neon-style branching|\n|Google AlloyDB|GCP-native teams evaluating AlloyDB-specific capabilities|Read pools and optional columnar acceleration|AlloyDB-specific capabilities such as read pools, regional HA, or columnar acceleration are relevant to the workload|Provisioned compute model and no Neon-style branching or scale-to-zero|\n|Crunchy Bridge|Required PostgreSQL extensions or settings|Broad curated extension support and PostgreSQL flexibility|A required PostgreSQL extension or setting is unavailable in ClickHouse Managed Postgres|No Neon-style branching or scale-to-zero|\n|Timescale|Postgres-native time-series workloads|Hypertables, compression, retention policies, and continuous aggregates|Postgres-native time-series handling is decisive and the workload fits Timescale's current single-writer scale boundary|Requires time-series-specific schema and workload design|\n|Aiven for PostgreSQL|Multi-service vendor consolidation|PostgreSQL and several managed open-source services under one provider|One-provider management is decisive and cross-service responsibilities are accounted for|Integration, networking, access control, recovery, and combined cost remain separate design concerns|\n|DigitalOcean Managed PostgreSQL|Packaged plans and a smaller operational surface|Packaged managed Postgres with standby and read-only nodes|Packaged plans and a smaller operational surface are decisive|No Neon-style branching or compute scale-to-zero|\n...\nClickHouse Managed Postgres is the direct managed PostgreSQL alternative available on ClickHouse Cloud.",
+          "source": "web",
+          "title": "8 Neon Alternatives for Managed Postgres in 2026",
+          "url": "https://clickhouse.com/resources/engineering/neon-alternatives-managed-postgres"
+        },
+        {
+          "date": "2026-07-05",
+          "id": 5,
+          "last_updated": "2026-10-02",
+          "snippet": "5 AWS RDS Postgres Alternatives in 2026\n- Quick comparison\n- 1.\nSliplane Managed Postgres\n- 2.\nIONOS Cloud PostgreSQL\n- 3.\nGoogle Cloud SQL for PostgreSQL\n- 4.\nAzure Database for PostgreSQL\n- 5.\nCrunchy Bridge\n...\nHere are five AWS RDS Postgres alternatives for 2026.\n...\n|Provider|Region angle|Pricing shape|Best for|Watch out for|\n|--|--|--|--|--|\n|Sliplane Managed Postgres|Germany, US, Finland, Singapore|Starts at 19 EUR/month, 10 GB included|Small teams that want boring Postgres done well|No built-in auth/realtime layer or serverless branching|\n|IONOS Cloud PostgreSQL|IONOS Cloud locations, including Germany|Usage-based by core, RAM, storage, and backup|Teams forced into IONOS by procurement|Poor UX/support fit; legacy-feeling cloud workflow|\n|Google Cloud SQL for PostgreSQL|Google Cloud regions, including Frankfurt|Usage-based across instance, storage, backups, and networking|Teams already deep in Google Cloud|Great but expensive outside the GCP ecosystem|\n|Azure Database for PostgreSQL|Azure regions, including Germany North and Germany West Central|Hourly compute, storage, backup storage, and network egress|Teams already deep in Azure|Great but expensive outside the Azure ecosystem|\n|Crunchy Bridge|Cloud-agnostic public cloud deployment|Pay-as-you-go by minute; backups and egress included|Teams that want Postgres specialist support|Specialist database product, not app platform|\n...\nGoogle Cloud SQL for PostgreSQL is Google's managed PostgreSQL service.\n...\nAzure Database for PostgreSQL is Microsoft's managed PostgreSQL service.\n...\nCrunchy Bridge is fully managed Postgres from Crunchy Data, a company with deep Postgres credibility.",
+          "source": "web",
+          "title": "5 AWS RDS Postgres Alternatives in 2026",
+          "url": "https://sliplane.io/blog/aws-rds-postgres-alternatives"
+        },
+        {
+          "date": "2026-09-18",
+          "id": 6,
+          "last_updated": "2026-12-01",
+          "snippet": "10 Heroku Postgres alternatives for production managed PostgreSQL in 2026\n...\nThis guide compares 10 Heroku Postgres alternatives for production workloads across storage architecture, PostgreSQL controls, analytics, high availability, operating model, and migration requirements.\n...\n- Choose **ClickHouse Managed Postgres** when sustained disk-bound OLTP is the main constraint and local NVMe fits the workload.\n...\n- Choose a **hyperscaler-managed option** when cloud-native identity, networking, regions, compliance, procurement, or operating standards drive the decision: RDS or Aurora on AWS, Cloud SQL or AlloyDB on GCP, and Azure Database for PostgreSQL on Azure.\n- Consider **Neon** for branching, preview environments, and idle suspension, and **Crunchy Bridge** when a required PostgreSQL extension or setting is the deciding factor.\n- Consider **Aiven** for multi-service open-source consolidation and **DigitalOcean** for packaged plans and a compact operating model.\n...\n|**Alternative**|**Best fit**|**Why consider it**|**Main tradeoff**|\n|--|--|--|--|\n|**ClickHouse Managed Postgres**|Sustained I/O-heavy OLTP|Local NVMe plus a separate ClickHouse analytical path within ClickHouse Cloud|No Neon-style scale-to-zero branching|\n|**Amazon RDS for PostgreSQL**|AWS-native PostgreSQL operations|IAM, VPC, Multi-AZ options, broad AWS integration|More infrastructure choices than Heroku's PaaS model|\n|**Amazon Aurora PostgreSQL**|AWS workloads needing distributed storage, read scaling, or elasticity|Shared distributed storage, Aurora Replicas, Serverless v2|PostgreSQL-compatible rather than standard PostgreSQL storage and engine behavior|\n|**Google AlloyDB for PostgreSQL**|GCP workloads needing analytical or vector acceleration|Columnar engine, read pools, vector capabilities, GCP integration|Higher-end GCP-specific operating model|\n|**Google Cloud SQL for PostgreSQL**|Standard managed PostgreSQL on GCP|Familiar PostgreSQL model, IAM, VPC, regional HA|Fewer specialized analytical capabilities than AlloyDB|\n|**Azure Database for PostgreSQL**|Microsoft-centered environments|Entra ID, Azure networking, governance, procurement, and HA|Azure-specific operating model|\n|**Neon**|Development workflows with branching or idle suspension|Database branching, autoscaling, scale-to-zero|Sustained I/O-heavy production workloads require workload-specific comparison|\n|**Crunchy Bridge**|Workloads with specific extension or configuration requirements|Broad extension catalog and PostgreSQL configuration access|No integrated Heroku-style application platform|\n|**Aiven for PostgreSQL**|Multi-service open-source consolidation|PostgreSQL plus several managed open-source services under one provider|Cross-service integration remains the user's responsibility|\n|**DigitalOcean Managed PostgreSQL**|Teams wanting packaged plans and a compact operating model|Simple packaged pricing and smaller operational surface|More limited PostgreSQL control surface than some alternatives|\n...\n## 10. DigitalOcean Managed PostgreSQL as a simple packaged-pricing alternative to Heroku Postgres #",
+          "source": "web",
+          "title": "10 Heroku Postgres alternatives for production managed PostgreSQL in 2026",
+          "url": "https://clickhouse.com/resources/engineering/heroku-postgres-alternatives"
+        },
+        {
+          "date": "2026-06-18",
+          "id": 7,
+          "last_updated": "2026-11-23",
+          "snippet": "Compare the best managed PostgreSQL hosting platforms: RDS, Aurora, Supabase, Neon, AlloyDB, and more.\n...\nToday’s managed Postgres landscape spans everything from hyperscaler-native services on Amazon Web Services, Microsoft Azure, and Google Cloud to cloud-agnostic and developer-focused platforms such as Supabase or Neon which provide serverless architectures, branching workflows, integrated developer tooling, and simplified deployment experiences for modern applications.\n...\nTrue PostgreSQL platforms—such as Amazon RDS for PostgreSQL, Azure Database for PostgreSQL Flexible Server, Google Cloud SQL for PostgreSQL, Supabase, and self-hosted PostgreSQL—generally preserve native extension support, replication behavior, WAL semantics, and ecosystem compatibility exactly as expected from upstream PostgreSQL.\n...\nAWS offers two managed PostgreSQL options: Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL-Compatible Edition.\n...\n### Best PostgreSQL hosting on Google Cloud: Cloud SQL versus AlloyDB",
+          "source": "web",
+          "title": "Best Managed PostgreSQL Hosting in 2026: Compared by Use Case",
+          "url": "https://estuary.dev/blog/managed-postgresql-hosting/"
+        },
+        {
+          "date": "2026-11-12",
+          "id": 8,
+          "last_updated": "2026-11-12",
+          "snippet": "Top 8 PostgreSQL Hosting Options with Real-Time Failover in 2026\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Specialized managed PostgreSQL providers|NetApp Instaclustr|Enterprises running fully managed, 100% open source PostgreSQL|24×7 support, 99.99% SLA, multi-region replication, pgvector|Focused on managed data infrastructure rather than app tooling|\n|Specialized managed PostgreSQL providers|Crunchy Bridge|Teams wanting deep PostgreSQL expertise with true multi-cloud portability|Superuser access, PgBouncer built in, Postgres-core-team-level support|No published pricing tiers; PostgreSQL-only, no adjacent data platform|\n|Specialized managed PostgreSQL providers|DigitalOcean Managed PostgreSQL|Developers wanting simple, predictably priced Postgres hosting|Daily backups, automated failover, predictable pricing, scaling|Fewer advanced controls than larger cloud providers|\n|Cloud hyperscaler PostgreSQL services|Amazon RDS for PostgreSQL|AWS-based workloads needing managed Postgres with deep AWS integration|Multi-AZ, read replicas, provisioned IOPS, VPC and KMS security|Costs and tuning complexity can grow at scale|\n|Cloud hyperscaler PostgreSQL services|Azure Database for PostgreSQL|Azure users wanting managed Postgres with built-in AI features|Up to 99.99% HA, pgvector, azure_ai extension, autonomous tuning|Setup and administration can feel complex to some users|\n|Cloud hyperscaler PostgreSQL services|Google Cloud SQL for PostgreSQL|Google Cloud workloads needing managed Postgres with AI tooling|Automated maintenance, up to 99.99% availability, vector search|Billing and cost forecasting can be hard to predict|\n|Serverless and developer-focused PostgreSQL platforms|Neon|Serverless and variable workloads needing branching and scale-to-zero|Scale-to-zero, instant branching, autoscaling, point-in-time recovery|Database-only service without built-in storage or app layers|\n|Serverless and developer-focused PostgreSQL platforms|Supabase|Teams wanting Postgres plus auth, storage, and instant APIs|Dedicated Postgres, RLS, realtime, instant APIs, portability|Storage and auth may feel less mature for complex projects|",
+          "source": "web",
+          "title": "Top 8 PostgreSQL Hosting Options with Real-Time Failover in 2026",
+          "url": "https://www.instaclustr.com/education/postgresql/best-managed-postgresql-options-top-6-solutions-in-2026/"
+        },
+        {
+          "date": "2026-11-13",
+          "id": 9,
+          "last_updated": "2026-11-13",
+          "snippet": "How to choose PostgreSQL managed services: Top 8 solutions compared\n...\nInstaclustr is best for open source and hybrid estates, Amazon RDS suits deep AWS environments, Neon suits bursty serverless workloads, and EDB suits Oracle migrations.\n...\n- **Independent and multi-cloud:**\n- - **NetApp Instaclustr for PostgreSQL:** Open source PostgreSQL across major clouds, customer accounts, and on-premises environments.\n- **EDB Postgres AI Cloud Service:** Enterprise PostgreSQL with distributed deployment, Oracle compatibility, and customer-account hosting.\n- **Crunchy Bridge:** Cloud-agnostic PostgreSQL with automated failover, simple resizing, and bundled per-minute pricing.\n- **Neon:** Serverless PostgreSQL with independent compute and storage scaling, database branching, and instant restore.\n- **Cloud provider:**\n- - **Amazon RDS for PostgreSQL:** AWS-native managed PostgreSQL with Multi-AZ availability, read replicas, backups, and configurable storage performance.\n- **Azure Database for PostgreSQL:** Azure-native PostgreSQL with zone-redundant HA, distributed cluster options, and automated tuning.\n- **Google Cloud SQL for PostgreSQL:** GCP-managed PostgreSQL with automated backups, failover, replication, and flexible resource sizing.\n- **DigitalOcean Managed Databases for PostgreSQL:** Managed PostgreSQL with straightforward monthly pricing, automated backups, VPC networking, and SSL.\n...\n**Related content: Read our article on the best managed** PostgreSQL services",
+          "source": "web",
+          "title": "How to choose PostgreSQL managed services: Top 8 solutions compared",
+          "url": "https://www.instaclustr.com/education/postgresql/best-managed-postgresql-database-services-top-13/"
+        },
+        {
+          "date": "2026-11-12",
+          "id": 10,
+          "last_updated": "2026-10-27",
+          "snippet": "Best managed PostgreSQL solutions for developers: Top 6 in 2026\n...\nBest overall for open source flexibility: NetApp Instaclustr; best all-in-one backend: Supabase; best serverless workflow: Neon; best AWS-native option: Amazon RDS.\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Developer-focused managed PostgreSQL platforms|NetApp Instaclustr for PostgreSQL|Managed open source PostgreSQL in your cloud or on-premises|24×7 support, 99.99% SLA, API and Terraform provisioning|Focused on managed open source data infrastructure|\n|Developer-focused managed PostgreSQL platforms|Supabase|Managed Postgres with an included application backend|Auto-generated APIs, dashboard tools, extension ecosystem|Some production features are paid add-ons|\n|Developer-focused managed PostgreSQL platforms|Neon|Serverless Postgres with branching for dev and test|Autoscaling, scale-to-zero, instant database branching|No filesystem or superuser access to the host|\n|Cloud provider managed PostgreSQL services|Amazon RDS for PostgreSQL|Managed PostgreSQL for teams already on AWS|Multi-AZ availability, read replicas, VPC and KMS security|No superuser or host access; costs can grow at scale|\n|Cloud provider managed PostgreSQL services|Google Cloud SQL for PostgreSQL|Managed PostgreSQL integrated with Google Cloud|Automated ops, 99.95%+ availability, GCP integrations|Billing can be hard to forecast|\n|Cloud provider managed PostgreSQL services|Microsoft Azure Database for PostgreSQL|Managed PostgreSQL for Azure and AI-ready apps|Zone-redundant HA, native AI extensions, Azure integrations|Setup and administration seen as more complex|\n...\n**Related content: Read our PostgreSQL tutorial**",
+          "source": "web",
+          "title": "Best managed PostgreSQL solutions for developers: Top 6 in 2026",
+          "url": "https://www.instaclustr.com/education/postgresql/best-managed-postgresql-solutions-for-developers-top-5-in-2026/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "The main alternatives are **another hyperscaler’s managed Postgres**, an **independent Postgres specialist**, a **developer-focused/serverless service**, or **running Postgres yourselves**. The right choice depends on whether you’re optimizing for portability, workload features, cloud integration, or control.\n\n- **Independent managed services:** Crunchy Bridge, Aiven, and Instaclustr are worth evaluating if you want PostgreSQL-focused support or more multi-cloud flexibility. Check extension availability, regions, failover design, and pricing for your workload.[2][8][9]\n- **Another cloud provider:** Amazon RDS or Aurora, Google Cloud SQL or AlloyDB, and Azure Database for PostgreSQL offer managed options tied to their respective ecosystems. This may make sense if you’re also changing cloud providers; otherwise, weigh migration effort and provider lock-in.[2][3]\n- **Serverless or app-platform Postgres:** Neon emphasizes branching and scale-to-zero; Supabase bundles Postgres with application features such as APIs, auth, and storage. Confirm that their availability and performance characteristics fit production requirements.[3][7]\n- **Self-managed Postgres:** Running on VMs or Kubernetes gives you more control over extensions and configuration, but your team takes on upgrades, backups, high availability, and on-call operations.[2][3]\n- **Specialized options:** Consider Timescale for time-series workloads or a service with local-NVMe storage if storage I/O is the bottleneck; these are more workload-specific choices.[3][4]\n\nFor a shortlist, compare your required extensions and PostgreSQL version, regions and residency, HA/RPO/RTO, support responsibilities, total cost, and migration/exit path.[2]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_697f11fc-4b1b-4c99-b99c-d553026ef5e1",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 8e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00017,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00125
+    },
+    "input_tokens": 8294,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8291,
+      "cached_tokens": 8291
+    },
+    "output_tokens": 349,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 8643
+  },
+  "user": null
+}

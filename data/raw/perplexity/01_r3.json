@@ -1,0 +1,185 @@
+{
+  "background": false,
+  "completed_at": 1796162882,
+  "created_at": 1796162882,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_83d827f1-1717-4d31-be51-b7e8ecd6dd5d",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "How do I set up managed Kafka for an event-driven app?"
+      ],
+      "results": [
+        {
+          "date": "2026-11-18",
+          "id": 1,
+          "last_updated": "2026-11-21",
+          "snippet": "Developers can spin up an entire app stack, complete with its own database and caching layers with just a single command.\n...\nJust connect directly to the PostgreSQL database server using your app’s username and password and run your scripts.\n...\nThese same primitives let you build powerful data processing pipelines for analytics and transformation use cases, with consumers reading data from a set of topics, applying functions, and writing the output to a new set of topics.\n...\nWhether you’re first exploring event-driven architecture or looking for an enterprise-grade Kafka solution, Heroku has you covered.\n...\nKafka as a service provides a powerful set of primitives for connecting your distributed application: messages, topics, partitions, producers, consumers, and log compaction.\n...\n1. Create a Heroku app\n2. Add and provision a Kafka plan\n3. Create and manage topics\n4. Deploy your code to your app\n5. See your event flows",
+          "source": "web",
+          "title": "Apache Kafka on Heroku",
+          "url": "https://www.heroku.com/kafka/"
+        },
+        {
+          "date": "2024-09-06",
+          "id": 2,
+          "last_updated": "2026-11-13",
+          "snippet": "Steps to get started:\n### AWS Cloud\n1. Sign in to the AWS console and navigate to the Amazon MSK console.\n2. Select the “**Create Cluster**” button and choose “**Quick Create**” as the creation option, which lets you create a cluster with default settings.\n3. For the **cluster name**, add a descriptive name for your cluster (this can’t be changed later.\n4. **Configure VPC, subnets, and security groups** to secure your cluster.\n5. **Create an IAM role** with permissions to create topics on the cluster and to send data to those topics.\n6. **Set up a client machine** to create a topic that produces and consumes data.\nLaunch an EC2 instance within the same VPC as the MSK cluster.\n7. **Edit the security group** associated with the MSK cluster to accept inbound traffic from the client machine you set up in the previous step.\n8. **Connect to the client machine**, install Kafka, and then create a topic.\n9. Run the commands to start a **console Producer** and send messages to the topic.\nThen run the commands to start a **console Consumer** and receive messages from the topic.\n### Azure Cloud\n8. In the next step, choose the **number of nodes** based on your availability requirements and budget.\n9. Select the “**Review + Create**” tab and create the cluster.\n10. After deployment, you can connect your producers & consumers via the cluster’s public or private endpoints.\n### Google Cloud\nGoogle Cloud's Managed Service for Apache Kafka offers tools for cluster creation and automatic scaling within the GCP ecosystem, making it easier to set up Kafka for event-driven systems and streaming pipelines.\n...\nSteps to get started:\n1. Go to your Google Cloud Console and navigate to the “Clusters” page.\n2. Select “**Create**” and enter a **cluster name**.\n3. Provide the **region** where you want the cluster to be deployed.\n4. Configure the **number of vCPUs and the amount of memory** for your Kafka setup.\n5. In **network configurations**, provide the project, network, and subnet details.\n6. Choose an **encryption method**, either Google-managed keys or customer-managed keys.\n7. Click the “**Create**” button to create the cluster.\n8. Once the cluster is deployed, you can **monitor it or set up a topic** on it to produce and consume messages.\n...\n## Best practices with managed Kafka\n### Storage\nSet up suitable data retention policies for your topics to manage storage costs.",
+          "source": "web",
+          "title": "Managed Kafka solutions—Benefits and options",
+          "url": "https://www.redpanda.com/guides/kafka-cloud-managed-kafka"
+        },
+        {
+          "date": "2024-06-27",
+          "id": 3,
+          "last_updated": "2026-10-20",
+          "snippet": "4. Node.js Walkthrough: Build a Simple Event-Driven Application With Kafka\n# Node.js Walkthrough: Build a Simple Event-Driven Application With Kafka\n### Build a real-time event-driven app with Node.js and Kafka on Heroku. Follow this step-by-step guide to set up, deploy, and manage your application efficiently.\n...\nLive sports scores, stock market tickers, or even social media notifications — all rely on event-driven architecture (EDA) to process data instantly.\n...\nIn this walkthrough, we'll guide you through building a simple event-driven application using Apache Kafka on Heroku.\nWe'll cover:\n- Setting up a Kafka cluster on Heroku\n- Building a Node.js application that produces and consumes events\n- Deploying your application to Heroku\n...\nCombining Kafka with Heroku simplifies the setup process when you want to run an event-driven application.\n...\nIn our demo EDA application, our producers will be a set of weather sensors.\n...\nNow that we’ve covered the basics, let’s set up our Kafka cluster on Heroku and start building.\n...\nLet’s get everything set up on Heroku.\n...\n### Step 1: Log in via the Heroku CLI\n...\n### Step 2: Create a Heroku App\n...\n```\n~/project$ heroku create weather-eda\n```\n(I’ve named my Heroku app `weather-eda`, but you can choose a unique name for your app.)\n### Step 3: Add the Apache Kafka on the Heroku Add-On\nShell\n```\n~/project$ heroku addons:create heroku-kafka:basic-0\n...\nRun `heroku kafka:wait` to wait until the cluster is ready.\n...\n~/project$ heroku plugins:install heroku-kafka\n...\nTo prepare for our application to use Kafka, we will need to create two things: a topic and a consumer group.\n...\n~/project$ npm init -y\n~/project$ npm install kafkajs dotenv @faker-js/faker pino pino-pretty\n...\nconst kafka = new Kafka({\nclientId: 'weather-eda-app-nodejs-client',\nbrokers: BROKER_URLS,\nssl: {\nrejectUnauthorized: false,\nca: process.env.KAFKA_TRUSTED_CERT,\nkey: process.env.KAFKA_CLIENT_CERT_KEY,\n...\nThen, from our Kafka client, we create a `producer` and a `consumer`, making sure to subscribe our consumer to the `weather-data` topic.\n...\nWe call `consumer.run`, and then we set up a handler for `eachMessage`.\n...\nNext, we create a `Procfile` which will tell Heroku how to start up the various workers we need for our Heroku app.\n...\nFor our Heroku app, we just need the two background workers.\n...\nWith that, all of our code is set.\n...\nWe run the following command to set these processes based on our needs.",
+          "source": "web",
+          "title": "Node.js Walkthrough",
+          "url": "https://dzone.com/articles/nodejs-walkthrough-build-a-simple-event-driven-app"
+        },
+        {
+          "date": "2025-10-26",
+          "id": 4,
+          "last_updated": "2025-11-04",
+          "snippet": "# Building a Scalable Event-Driven Architecture with Sealos Managed Kafka\nExplore how to architect a scalable event-driven system using Sealos managed Kafka, covering patterns, operational considerations, and best practices for reliability and performance.SealosSealosShare at:\n...\nThis article will guide you through the principles of building a scalable event-driven architecture and demonstrate how\n...\nIts managed Kafka offering, available directly from the Sealos App Store, abstracts away all the operational complexity we just discussed.\n...\nDeploying a fault-tolerant Kafka cluster on Sealos is as simple as:\n- Navigate to the \"App Store\" on your Sealos dashboard.\n- Search for \"Kafka\".\n- Click \"Deploy\" and configure a few basic parameters like the number of brokers and storage size.\nSealos handles the entire setup process in the background, including provisioning the necessary compute resources, networking, and storage, and deploying a production-ready cluster with best practices baked in.\n...\nLet's outline the steps to build a simple event-driven application using Sealos Managed Kafka.\n### Step 1: Deploy Kafka on Sealos\n...\nLog into your Sealos account, open the App Store, find Kafka, and deploy it.\nOnce deployed, Sealos will provide you with the necessary connection details (bootstrap servers) for your applications to use.\n...\nEach broker hosts a set of partitions.|\n...\nYou can create a topic using Kafka's command-line tools.\nYou would typically run these tools from a pod within your Kubernetes cluster that has access to the Kafka brokers.\n...\n### Step 4: Developing a Producer and Consumer\nNow, let's write the application logic.\n...\n#### The Consumer (\nWith these two simple services, you have the foundation of an event-driven system.",
+          "source": "web",
+          "title": "Building a Scalable Event-Driven Architecture with Sealos Managed ...",
+          "url": "https://sealos.io/blog/building-a-scalable-event-driven-architecture-with-sealos-managed-kafka"
+        },
+        {
+          "date": "2025-01-21",
+          "id": 5,
+          "last_updated": "2026-11-22",
+          "snippet": "Apache Kafka is an open-sourced distributed streaming platform that handles real-time data streams and can build event-driven apps.\n...\nAWS MSK (Managed Streaming for Kafka) is a fully managed service that handles the provisioning, configuration, scaling, and maintenance of Kafka clusters.\n...\nTo get started with AWS MSK, first, create your AWS account.\nIf it’s your first time using AWS, learn how to set up and configure your AWS account with our comprehensive tutorial.\nSign in to the AWS Management Console and open the MSK console.\nClick \"Create cluster\" to start the setup process.\n...\nSelect \"Quick create\" for default settings, then enter a descriptive cluster name.\n...\n- Cluster type: “Provisioned” or “Serverless”\n- Apache Kafka version\n- Broker type: “Standard” or “Express”\n- Broker size\n- EBS storage volume\n...\nNow, you just need to wait for your cluster to get activated, which can take 15 to 30 minutes.\n...\nOnce your MSK cluster is set up, you’ll need to create a client machine to produce and consume data across one or more topics.\n...\nWhen building an event-driven architecture with AWS MSK, you need to configure several layers, of which MSK is the main data ingestion component.\n...\n1. Data ingestion setup\n2. Processing layer\n3. Storage layer\n4. Analytics layer\nExample of an event-driven architecture with Amazon MSK and Amazon EventBridge.\n...\nAWS recommends that you set up your clusters to be highly available.\n...\n1. Set up your clusters across three availability zones (also called a three-AZ cluster).\n2. Set the replication factor to 3 or more.\n3. Set the minimum number of in-sync replicas to RF-1.\n...\nThe best way to manage disk usage and the associated storage costs is to set up a CloudWatch alarm that alerts you when disk usage exceeds a certain value, such as 85%, and to adjust your retention policies.\n...\n|Feature|AWS MSK|Apache Kafka on EC2|Kinesis|Confluent|\n|--|--|--|--|--|\n|Deployment|Fully managed|Self-managed on EC2|Fully managed|Fully managed or self-managed|\n|Ease of use|Easy to set up and manage|Requires manual setup and scaling|Simple setup; AWS-native|User-friendly UI and advanced tools|\n|Scalability|Auto-scaling with manual adjustments|Manual scaling|Seamless scaling|Auto-scaling with flexibility|\n|Latency|Low latency|Low latency|Lower latency for small payloads|Comparable to MSK|\n|Protocol support|Kafka API compatible|Kafka API compatible|Proprietary Kinesis protocol|Kafka API and additional protocols|\n|Data retention|Configurable (up to 7 days default)|Configurable|Configurable (max 365 days)|Highly configurable|\n|Monitoring and metrics|Integrated with CloudWatch|Requires custom setup|Integrated with CloudWatch|Advanced monitoring tools|\n|Cost|Pay-as-you-go|Based on EC2 instance pricing|Pay-as-you-go|Subscription-based|\n|Security|Built-in AWS security features|Must configure security manually|Integrated with AWS IAM|Comprehensive security features|\n|Use case suitability|Best for Kafka users in AWS ecosystem|Flexible, but high maintenance|Best for AWS-native apps|Advanced Kafka users and enterprises|",
+          "source": "web",
+          "title": "AWS MSK for Beginners: A Comprehensive Getting-Started Guide",
+          "url": "https://www.datacamp.com/ru/tutorial/aws-msk"
+        },
+        {
+          "date": "2026-11-02",
+          "id": 6,
+          "last_updated": "2026-11-02",
+          "snippet": "With this launch, you can build queue-style event-driven workloads on Kafka that process records with high parallelism that scales concurrency to match your backlog instead of your topic layout.\n...\nIn the Lambda console, choose your function, choose **Add trigger**, and select **Self-managed Apache Kafka**.\nEnter your bootstrap servers and topic name, set **Consumption mode** to **Queue**, and configure your virtual private cloud (VPC) subnets and security groups.\nOptionally set **Minimum event pollers** and **Maximum event pollers** to use provisioned mode.\n...\nThe following AWS CLI command creates the equivalent Queue mode ESM in on-demand mode:\n```\naws lambda create-event-source-mapping\n--function-name my-function\n--self-managed-event-source '{\"Endpoints\":{\"KAFKA_BOOTSTRAP_SERVERS\":[\"broker1.example.com:9092\",\"broker2.example.com:9092\"]}}'\n--topics my-queue-topic\n--batch-size 100\n--self-managed-kafka-event-source-config '{\"ConsumptionMode\": \"Queue\"}'\n...\nSet `MinimumPollers` from 1 –200 and `MaximumPollers` from 1 to 2,000.\n...\nSet `MaximumPollers` to 1,000 or below unless your broker supports a higher limit.\n...\nTo get started, create an event source mapping with `ConsumptionMode` set to Queue on a self-managed Apache Kafka 4.2 or later cluster.\n...\nHe is passionate about building capabilities that make it easier to create event-driven, highly scalable applications with a focus on developer experience, performance, and operational simplicity.",
+          "source": "web",
+          "title": "Introducing queue consumption mode for Apache Kafka in AWS Lambda | Amazon Web Services",
+          "url": "https://aws.amazon.com/blogs/compute/introducing-queue-consumption-mode-for-apache-kafka-in-aws-lambda/"
+        },
+        {
+          "date": "2025-12-20",
+          "id": 7,
+          "last_updated": "2026-10-27",
+          "snippet": "Quickstart | Apache Kafka\n...\n## Step 1: Get Kafka\nDownload the latest Kafka release and extract it:\n```\ntar -xzf kafka_2.13-4.4.0.tgz\ncd kafka_2.13-4.4.0\n...\n## Step 2: Start the Kafka environment\n...\n### Using downloaded files\nGenerate a Cluster UUID\n```\nKAFKA_CLUSTER_ID=\"$(bin/kafka-storage.sh random-uuid)\"\n```\nFormat Log Directories\n```\nbin/kafka-storage.sh format --standalone -t $KAFKA_CLUSTER_ID -c config/server.properties\n```\nStart the Kafka Server\n```\nbin/kafka-server-start.sh config/server.properties\n```\n...\nGet the Docker image:\n```\ndocker pull apache/kafka:4.4.0\n```\nStart the Kafka Docker container:\n```\ndocker run -p 9092:9092 apache/kafka:4.4.0\n...\n## Step 3: Create a topic to store your events\n...\nOpen another terminal session and run:\n```\nbin/kafka-topics.sh --create --topic quickstart-events --bootstrap-server localhost:9092\n```\n...\n## Step 4: Write some events into the topic\n...\nRun the console producer client to write a few events into your topic.\n...\n## Step 6: Import/export your data as streams of events with Kafka Connect\n...\nFirst, make sure to add `connect-file-4.4.0.jar` to the `plugin.path` property in the Connect worker’s configuration.\n...\nSee plugin.path for a detailed description of how to set this config.\n...\nThe Kafka Streams demo and the app development tutorial demonstrate how to code and run such a streaming application from start to finish.",
+          "source": "web",
+          "title": "Quickstart",
+          "url": "https://kafka.apache.org/quickstart/"
+        },
+        {
+          "date": "2021-04-25",
+          "id": 8,
+          "last_updated": "2026-10-14",
+          "snippet": "GitHub - miztiik/event-streams-with-managed-kafka: Event Driven Architecture with Kafka & Lambda · GitHub\n...\n|Name|Name|Name|Last commit message|Last commit date|\n|--|--|--|--|--|\n|.github|.github|.github| | |\n|images|images|images| | |\n|scrap_files|scrap_files|scrap_files| | |\n|stacks|stacks|stacks| | |\n|.gitignore|.gitignore|.gitignore| | |\n|Makefile|Makefile|Makefile| | |\n|README.md|README.md|README.md| | |\n|app.py|app.py|app.py| | |\n|cdk.json|cdk.json|cdk.json| | |\n|requirements.txt|requirements.txt|requirements.txt| | |\n|setup.py|setup.py|setup.py| | |\n...\n# Event Driven Architecture with Kafka\nThe developer at Mystique Unicorn are interested in building their application using event-driven architectural pattern to process streaming data.\n...\nThey heard that AWS offers capabilities to build event-driven architectures, Can you help them?\n...\nAmazon MSK^1^ is a fully managed service(for kafka) that makes it easy for you to build and run applications that use Apache Kafka to process streaming data.\n...\ngit clone https://github.com/miztiik/event-streams-with-managed-kafka\ncd event-streams-with-managed-kafka\n```\n...\n# If you DONT have cdk installed\nnpm install -g aws-cdk\n# Make sure you in root directory\npython3 -m venv .venv\nsource .venv/bin/activate\npip3 install -r requirements.txt\n```\nThe very first time you deploy an AWS CDK app into an environment *(account/region)*, you’ll need to install a `bootstrap stack`, Otherwise just go ahead and deploy using `cdk deploy`.\n...\ncdk bootstrap\ncdk ls\n...\n4. ## 🚀 Deploying the application\n...\nInitiate the deployment with the following command,\n```\ncdk deploy sales-events-bkt-stack\n```\n...\n- **Stack: sales-events-kafka-stack** As we are starting out a new cluster, we will use most default and choose `2` brokers for high availability.\n...\nWe need a VPC to host our kafka cluster, this dependency is resolved by using the vpc stack `event-streams-with-managed-kafka-vpc-stack`.\nThe brokers will be launched in the private subnet.\n...\nInitiate the deployment with the following command,\n```\ncdk deploy event-streams-with-managed-kafka-vpc-stack\ncdk deploy sales-events-kafka-stack\n```\n...\nInitiate the deployment with the following command,\n```\ncdk deploy event-streams-with-managed-kafka-vpc-stack\ncdk deploy sales-events-kafka-stack\n...\nWe need the kafka client libraries to ingest the payload to the kafka topic.\n...\nInitiate the deployment with the following command,\n```\ncdk deploy sales-events-producer-stack\n...\nThe function will be configured will a MSK Event trigger^3^.\n...\n**Connect To Ec2 Consumer**:\nConnect the `KafkaAdminInstance` instance using SSM Session Manager^3^.\n...\n# Set the environment variables\n...\n./bin/kafka-topics.sh --list --zookeeper ${KAFKA_ZOOKEEPER}\n...\n./bin/kafka-topics.sh --create --zookeeper ${KAFKA_ZOOKEEPER} --replication-factor 2 --partitions 2 --topic ${STORE_EVENTS_TOPIC}\n...\nAt this point, we are almost set to use our kafka cluster.\n2. **Prepare Event Stream Consumer Lambda**: The event stream consumer `msgConsumer` is configured to be triggered by our kafka cluster.\nThis is set up by cloudformation and sometime this trigger is `disabled` if the kafka cluster topic is unavailable or the cluster it not ready.\n...\n3. **Invoke Sale Order Events Producer**: Before invoking this function, let us ensure the environment variables for kafka topics and bootstrap server information is set correctly.",
+          "source": "web",
+          "title": "miztiik/event-streams-with-managed-kafka: Event Driven Architecture ...",
+          "url": "https://github.com/miztiik/event-streams-with-managed-kafka"
+        },
+        {
+          "date": "2026-11-17",
+          "id": 9,
+          "last_updated": "2026-10-27",
+          "snippet": "This means Amazon MSK provisions your servers, helps to configure your Apache Kafka clusters, replaces servers when they fail, orchestrates server patches and upgrades, architects clusters for availability, helps ensure data is durably stored and secured, sets up monitoring and alarms, and runs scaling to support load changes.\n...\nAmazon MSK provides the integration backbone for modern messaging and event-driven applications at the center of data ingest and processing services, as well as microservice application architectures.\n...\n**Fully managed** - With a few clicks in the console, you can create a managed Apache Kafka cluster that is designed to follow Apache Kafka’s deployment best practices, or you can create your own cluster using your own custom configuration.\nOnce you create your desired configuration, Amazon MSK is designed to provision, configure, and manage the operations of your Apache Kafka cluster and Apache ZooKeeper nodes.\n...\n**Cross-Account Access Control** - Use a cluster policy for your Amazon MSK cluster to define which cross-account IAM principals have permissions to set up cross-account private connectivity to your Amazon MSK cluster.",
+          "source": "web",
+          "title": "Amazon Managed Streaming for Apache Kafka Documentation",
+          "url": "https://aws.amazon.com/documentation-overview/msk/"
+        },
+        {
+          "date": "2026-08-22",
+          "id": 10,
+          "last_updated": "2026-10-26",
+          "snippet": "These capabilities make Kafka a common choice for data pipelines, event-driven applications, and streaming analytics:\n...\n### 5. Use Managed Kafka to Reduce Operational Overhead\nOperating Kafka at scale requires ongoing management of brokers, upgrades, security, monitoring, and capacity planning.\nManaged Kafka services handle much of this operational work, allowing teams to focus on building applications rather than maintaining infrastructure.\nProviders automate tasks such as patching, scaling, backups, and high-availability configuration.\n...\n- Evaluate managed Kafka services for production deployments.\n- Use built-in monitoring, security, and automated scaling features.\n- Focus internal teams on application development instead of cluster maintenance.\n...\nRunning Kafka event streaming in production means operating brokers, planning capacity, securing data, and monitoring cluster health around the clock, all of which add significant operational overhead.\nNetApp Instaclustr Managed Apache Kafka removes that burden by delivering fully managed, production-ready Kafka clusters optimized for stream processing and event-driven architectures.\nInstaclustr handles the underlying infrastructure so your teams can focus on building applications instead of maintaining clusters.\n...\n- **Rapid cluster provisioning:** Spin up production-ready Kafka clusters in minutes without advanced technical skills, using the Instaclustr console, API, or Terraform provider for an effortless setup.\n...\n- **Industry-leading SLAs:** Benefit from SLAs that set Instaclustr apart, including a 99.999% SLA for enterprise deployments running dedicated Apache ZooKeeper or KRaft nodes.",
+          "source": "web",
+          "title": "Kafka Event Streaming: How It Works, Benefits & Use Cases",
+          "url": "https://www.instaclustr.com/education/apache-kafka/kafka-event-streaming-how-it-works-benefits-use-cases/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "A straightforward setup is: choose a managed Kafka service, connect it privately to your app, create event topics, then deploy producers and consumers with explicit delivery and recovery behavior. The exact console steps vary by provider, but the design checklist is broadly the same.\n\n1. **Choose a provider and cluster type.** Use a managed service in the same cloud and region as your app where possible. Configure availability zones, capacity, and storage to suit your expected traffic and uptime needs; managed services handle much of the broker provisioning and maintenance.[9]\n2. **Set up networking and access.** Prefer private connectivity. Configure the service’s authentication and authorization, grant each app only the permissions it needs, and store credentials in a secrets manager—not in source code. For example, AWS MSK requires the client to have network access to the cluster and the appropriate permissions.[2][9]\n3. **Design topics before creating them.** Give topics clear names and define event schemas, partition keys, retention, and replication based on ordering, throughput, recovery, and cost needs. Partitions enable parallelism; events with the same key are generally kept together for ordering. Set retention deliberately to control storage.[1][2]\n4. **Build the producer.** Publish events after the relevant business operation succeeds. Use stable event IDs and keys, and decide how to handle retries and duplicate delivery so retries don’t cause duplicate business effects.\n5. **Build the consumer.** Use a consumer group per independent application or processing workload. Commit offsets only after processing succeeds; make handlers idempotent and define what happens to repeatedly failing events, such as retrying or sending them to a dead-letter topic.\n6. **Test and operate it.** Verify connectivity, authorization, event ordering, retries, restarts, and consumer lag. Monitor broker health, storage, throughput, and lag, and alert on meaningful thresholds. For production, test recovery from a broker or consumer failure before relying on the system.\n\nA minimal flow is **service A → `orders` topic → consumer group B → downstream action**. Start with one or two topics that reflect business events, then add topics and consumers as separate needs emerge. [1][2]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_2032c9dd-7dec-44c2-9aff-b70783af4ecb",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 7e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00022,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00129
+    },
+    "input_tokens": 6705,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6702,
+      "cached_tokens": 6702
+    },
+    "output_tokens": 449,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7154
+  },
+  "user": null
+}

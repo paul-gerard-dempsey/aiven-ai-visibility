@@ -1,0 +1,198 @@
+{
+  "id": "resp_04ee57eb47065950006b0f519bf34087d2863b414dbc06dd9f",
+  "access_programs": null,
+  "created_at": 1796166044.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_04ee57eb47065950006b0f519ca4e887d2885c7949f230b092",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed serverless ClickHouse Cloud AWS GCP Azure providers Altinity Aiven ClickHouse managed 2026"
+        ],
+        "query": "managed serverless ClickHouse Cloud AWS GCP Azure providers Altinity Aiven ClickHouse managed 2026",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_04ee57eb47065950006b0f519eeb3487d2b0dfe2749fd69c80",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:clickhouse.com cloud pricing idle scaling AWS Azure GCP ClickHouse Cloud",
+          "managed ClickHouse Instaclustr Tinybird serverless ClickHouse official"
+        ],
+        "query": "site:clickhouse.com cloud pricing idle scaling AWS Azure GCP ClickHouse Cloud",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_04ee57eb47065950006b0f51a2162487d2bc6c56f73360ea0e",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 828,
+              "start_index": 760,
+              "title": "Pricing | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/pricing?utm_source=openai"
+            },
+            {
+              "end_index": 1476,
+              "start_index": 1408,
+              "title": "Pricing | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/pricing?utm_source=openai"
+            },
+            {
+              "end_index": 1881,
+              "start_index": 1805,
+              "title": "Managed Service for ClickHouse® with 24x7 Support | Altinity",
+              "type": "url_citation",
+              "url": "https://altinity.com/managed-clickhouse/?utm_source=openai"
+            },
+            {
+              "end_index": 2183,
+              "start_index": 2116,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/clickhouse?utm_source=openai"
+            },
+            {
+              "end_index": 2552,
+              "start_index": 2467,
+              "title": "Managed ClickHouse for Developers | Tinybird",
+              "type": "url_citation",
+              "url": "https://www.tinybird.co/product/managed-clickhouse?utm_source=openai"
+            },
+            {
+              "end_index": 2862,
+              "start_index": 2767,
+              "title": "Managed ClickHouse as a Service | Instaclustr",
+              "type": "url_citation",
+              "url": "https://www.instaclustr.com/platform/managed-clickhouse/?utm_source=openai"
+            }
+          ],
+          "text": "You can run ClickHouse through several **fully managed or serverless cloud services** without provisioning servers, maintaining clusters, or manually installing database updates.\n\n## Managed ClickHouse providers\n\n| Provider | Hosting | Best for |\n|---|---|---|\n| **ClickHouse Cloud** | AWS, GCP, Azure | Best all-around serverless ClickHouse experience |\n| **Altinity.Cloud** | AWS, GCP, Azure, Hetzner | Open-source compatibility and infrastructure flexibility |\n| **Aiven for ClickHouse** | AWS, GCP, Azure, OVH | Managed databases and integrated data infrastructure |\n| **Tinybird** | Managed cloud | Real-time analytics and customer-facing APIs |\n| **Instaclustr** | Managed cloud or your own cloud | Enterprise workloads and dedicated support |\n\nSources: ([clickhouse.com](https://clickhouse.com/pricing?utm_source=openai))\n\n## 1. ClickHouse Cloud — my default recommendation\n\nThe official managed offering from the creators of ClickHouse.\n\n- No server or cluster management.\n- Automatic compute scaling.\n- Scale-to-zero compute during inactivity.\n- Independent compute and storage scaling.\n- Automated backups.\n- Native SQL, HTTP and database client connectivity.\n- Available through AWS, GCP and Azure marketplaces.\n\n**Pricing:** Basic starts at an advertised $53/month, with usage-based billing. New customers receive $300 in trial credits for 30 days. Storage remains billable when compute is idle. ([clickhouse.com](https://clickhouse.com/pricing?utm_source=openai))\n\n## 2. Altinity.Cloud — best for infrastructure flexibility\n\nA managed service focused on open-source ClickHouse.\n\n- Fully managed infrastructure.\n- Bring your own cloud (BYOC) support.\n- Greater control over ClickHouse versions.\n- Hetzner hosting options for potentially lower infrastructure costs.\n- 24/7 engineering support. ([altinity.com](https://altinity.com/managed-clickhouse/?utm_source=openai))\n\n## 3. Aiven — best for a managed data stack\n\nWorth considering if you also need managed PostgreSQL, Kafka or other data infrastructure. It offers managed ClickHouse with backups, monitoring, encryption and high-availability options. ([aiven.io](https://aiven.io/pricing/clickhouse?utm_source=openai))\n\n## 4. Tinybird — best for building analytics APIs\n\nA higher-level platform built around ClickHouse that provides managed data ingestion, serverless APIs, automatic schema migrations and direct SQL connectivity. Particularly useful for SaaS dashboards and customer-facing analytics. ([tinybird.co](https://www.tinybird.co/product/managed-clickhouse?utm_source=openai))\n\n## 5. Instaclustr — best for enterprise-managed deployments\n\nOffers fully managed open-source ClickHouse clusters with proactive monitoring, automated health checks, 24/7 support and bring-your-own-cloud options. ([instaclustr.com](https://www.instaclustr.com/platform/managed-clickhouse/?utm_source=openai))\n\n## Which should you choose?\n\n| Your requirement | Recommendation |\n|---|---|\n| Zero infrastructure management | ClickHouse Cloud |\n| Serverless, pay-as-you-go computing | ClickHouse Cloud |\n| Scale to zero when idle | ClickHouse Cloud |\n| Potentially cheaper dedicated infrastructure | Altinity.Cloud on Hetzner |\n| Open-source portability | Altinity.Cloud |\n| Real-time analytics REST APIs | Tinybird |\n| Managed Kafka and ClickHouse together | Aiven |\n| Enterprise operational support | Instaclustr |\n\n**I'd start with ClickHouse Cloud** unless you have a specific reason not to. It is the most straightforward option if you simply want a database endpoint, credentials, and the ability to start inserting and querying data.\n\nI'm prioritizing operational simplicity over absolute cost because you haven't specified your budget, data volume, query frequency, or preferred cloud provider. Those factors could change which provider is most economical.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166055.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17087,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 799,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 17886
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

@@ -1,0 +1,765 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:52:59 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=25818",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "To achieve a **multi-cloud managed Postgres environment with zero vendor lock-in**, you must avoid cloud-native proprietary forks (like AWS Aurora or GCP AlloyDB). Instead, focus on solutions that run **pure, open-source PostgreSQL** or **100% Postgres-compatible engines** that can be deployed across AWS, Google Cloud (GCP), Microsoft Azure, or on-premises.\n\nDepending on your team’s expertise and operational preferences, your best options fall into three distinct categories:\n\n---\n\n### Category 1: Multi-Cloud Managed DBaaS (Outsourced Operations)\nIf you want a fully managed service (patching, backups, high availability, 24/7 monitoring) without locking yourself into AWS RDS, Azure Flexible Server, or GCP Cloud SQL:\n\n1. **Aiven for PostgreSQL**\n   * **Clouds supported:** AWS, GCP, Azure, DigitalOcean, UpCloud.\n   * **Why no lock-in:** Runs 100% open-source PostgreSQL with no proprietary extensions or custom APIs. You can move a database from AWS to GCP with a few clicks or migrate off Aiven entirely using standard Postgres tooling.\n   * **Best for:** Teams looking for a unified control plane to manage Postgres across multiple clouds alongside other open-source tools (like Kafka, Redis, or OpenSearch).\n\n2. **Crunchy Bridge (by Crunchy Data)**\n   * **Clouds supported:** AWS, GCP, Azure.\n   * **Why no lock-in:** Built by core PostgreSQL contributors. It delivers un-forked, upstream PostgreSQL with superuser access enabled. You get native Postgres extensions (like `pgvector`, `PostGIS`) rather than locked-in variants.\n   * **Best for:** Deep PostgreSQL expertise, fine-tuning database parameters, and strict upstream compliance.\n\n3. **NetApp Instaclustr for PostgreSQL**\n   * **Clouds supported:** AWS, GCP, Azure, or On-Premises (in Instaclustr’s cloud or BYOC—Bring Your Own Cloud account).\n   * **Why no lock-in:** 100% open-source Postgres, zero proprietary wrappers, and full operational access.\n   * **Best for:** Enterprise compliance requirements (SOC 2, ISO 27001, PCI-DSS) and organizations wanting to run managed databases inside their own cloud accounts.\n\n---\n\n### Category 2: Kubernetes Operators (Maximum Cloud Neutrality)\nIf your team already uses Kubernetes (EKS, GKE, AKS, or bare metal), deploying a Postgres operator gives you a **private Database-as-a-Service (DBaaS)**. This guarantees 100% cloud neutrality with zero vendor lock-in.\n\n1. **CloudNativePG (CNPG)**\n   * **What it is:** A CNCF community project for managing PostgreSQL on Kubernetes.\n   * **Why no lock-in:** Completely open source, platform-agnostic, and uses standard PostgreSQL. You can run the exact same Postgres setup on EKS, GKE, AKS, or on-prem. Enterprise support is available via EnterpriseDB (EDB).\n\n2. **Crunchy Postgres for Kubernetes (PGO)**\n   * **What it is:** Enterprise-grade Kubernetes operator for production Postgres.\n   * **Key Feature:** Native support for **cross-cloud streaming replication**. You can set up a primary cluster on AWS EKS and an active standby cluster on GCP GKE out-of-the-box for disaster recovery or live cloud migration.\n\n3. **Percona Operator for PostgreSQL**\n   * **What it is:** Enterprise, open-source database management built for K8s.\n   * **Best for:** Organizations wanting enterprise features (pgVector, pgBackRest, PGBouncer) with 24/7 support without vendor lock-in.\n\n---\n\n### Category 3: Multi-Cloud Distributed SQL (Postgres-Compatible)\nIf your goal is **active-active data distribution across clouds** (e.g., writes occurring simultaneously on AWS and GCP), standard Postgres streaming replication is insufficient. Distributed SQL engines solve this while retaining Postgres SQL compatibility:\n\n1. **YugabyteDB (YugabyteDB Managed)**\n   * **Architecture:** Fully open-source core, distributed SQL engine with 100% PostgreSQL wire and feature compatibility (re-uses standard Postgres query parser and analyzer).\n   * **Multi-Cloud Capability:** Natively stretches a single database cluster across AWS, GCP, and Azure for true multi-cloud resilience and zero downtime cloud failovers.\n   * **Lock-in Risk:** Very low. Your application writes standard Postgres code; if you ever need to leave Yugabyte, your SQL schema remains fully compatible with vanilla Postgres.\n\n---\n\n### How to Guarantee \"Zero Lock-In\" in Practice\n\nRegardless of which solution you select, stick to these implementation principles:\n\n1. **Require Unrestricted Logical Replication:** Ensure your DBaaS provider allows standard Postgres **logical replication stream access**. This allows you to continuously stream your data to any other cloud or provider with virtually zero downtime migration.\n2. **Avoid Proprietary Extensions:** Stick to standard, open-source Postgres extensions (e.g., standard `pgvector`, `PostGIS`, `pg_stat_statements`) rather than hyperscaler-only features.\n3. **Use Infrastructure as Code (IaC):** Use Terraform, Pulumi, or Ansible to declare your database instances. Providers like Aiven and Crunchy Data offer robust Terraform providers, allowing you to re-point your setup from AWS to Azure simply by updating a configuration file.\n\n### Summary Recommendation\n* **For a turnkey SaaS experience across AWS/GCP/Azure:** Choose **Aiven** or **Crunchy Bridge**.\n* **For complete platform control with lower costs on Kubernetes:** Deploy **CloudNativePG** or **Crunchy Postgres for K8s**.\n* **For active-active multi-cloud writes:** Choose **YugabyteDB**.",
+            "thought": null,
+            "thought_signature": "EpgiCpUiAVjVB3u2aPdNb4riGtWeLeCstQd8knGX0Iatv2tiTJEbaRHdPt2-oA45Yxr2Oy0nyncT_yjXyMDI7R8Vbpbywm4tA22a6G3GCZwHniNjcQ0y5s-WGjn5CePqLWwajqDej7vjFFoi27sK8ttC4vq-OBytsWCb_dvjCgPJssoK_vkyi44355CJLJDkjP_DD8wjsHf9wKggVVLKN_wgQz3eICygmfkfIWhC4QhY8wO38oIJt7nX1s56Lzlt-H0JNjiEGW9jW7ITK_hNMjYDAS9sVpSJuhX_GeIvRCSvRYat6zavR0yDDioCoLsT2ODL745AtXyIaRdHJCxroJ_e-Sr_qHnRBxd2IOtaciRMNEGKWeAW4YvF1YdBfkwH3eMjzgqMXn8DGIAjpBZV07I1aIcLmZqJQ5X7JTFzIyFrusXYx9T4fbc8WrCgxoFabwvLB4nfyCo_F1CUlATwfhR7QmIJmiZhlWdnZXWLk_5k7BYj7lkRFkvucbY46NWuhaX-3xIYiODttxnh5VPWB_guZzngLVAUHsIBaxW8_4kRCDC3WTYS4lf7bEsJxHxDwWyQyUtAFc7tEVAy5C9f8DMOvSkxGWl9pbBYGmMvYjaPeQW0DAi10SH01ao5okt2-ZKVuge07Zw1_XnrMviRdyxJSy95QLYl2z_qGnHJCi2-Ou5Dxso-1ELrlgp3Kqt3JwBQ0Gzl9_iGzgVGrKRoIFgc5vMzFLQwV8f8RgyIH36I1AbBYffeTJKWp3nNJlLQpgPtbXjNlvwAdXG1bj8ewT93Ibrwc3em-ZU21l0C0Yf4f5yG867LVBybQ7DT5SHZXtjcs_D4sJVfZkAEtH04gV1CgKLCShH4t7VE5wpTgmvnfd_zdj3o3Itnnv7-71TrzZIepv0UbpypFicBiF7XYmjQz-ielVYqT94ORWEjzBgDtJg7yhjbpqfreRmHHulNF67axp5Ya-3K0YTbB3lcUlKQMzq3C0uBDuVQAIgzlpvqrYaZ-9Jft8rTC7XaZy2avKEPx4gVBI7CCAxA5pMjIExKshEhJ7sPkN9KyeMQ4rStJKhU2d2B869bASZBp8-RQuyBT37b7tsnuadP3BeN6ZUSi5fyMEbNN4pw582uLfrGryHJ0LgdHA2ee4tXYiv34nBBTh7JhTXgTZ4FkpnY6LcQjLSTnCsXMRMxETWjarFfkYUyuAlLdpvL894eJuIm9h4UpWKk_cnAkWbwE01Vb1GkgoFmNT9fWnNgyDYXC3tUHvewKDRdUvX20JyZzobe9g1xCsIOzzNM4y6_R1ywloTOtHsJ8HydiHrwlYrqOcpah6Dyho5qZrmPnth0tskdP3NoSmxHD7dNg3l-JsTjGe56FnkSnDlc46TCjeM7jYYJGXVOJnNlgBqBLdEKE2k_6hgg5p3kI9zkHFk5quz0x80ru40UT2I9gB36tCSWLyBHAE-XdEEGX2TbrDFV8RbOsA6NvPCZN71lNXAZG4mKkVHBpotk2DsqedibQd25h8saww4rsNyP9LJOV47izknXdWyYTCu-eO4VoIbNtObUjiM5CrnuVnyd6xN5Ev_g2KQheluE-EViB7tgDsuvw78zi0jGuSS34YZfdcC0yD9gE2oZYku8VUm9S-l7645jpGun7eYpOJQ3DDluflWmrIOtRbyT_QOoRLQ-mN5nQ_NsU7SVR_QorAzr3gC1LUmf7H5bgb6XAlCZPitODZbVbUtUFlmkt93oSVVGi9TqrSNmkYHHIwVNLK89goroZ3qIBw1rGIc7gepJlI6i1T3e_Ks9vvtEZtysz6fL9_ccbh6y4CFKi_rG2mIcuqrCsOnkF0pbZdH1S_sC19PrJ5vjOi1hpvrxnjX0wud8bOcTN3qHxZIje5MGCc9dS8KtRRic8gJ14I4oRGL6xtzqVDEW2SAiP_h1LtRHuDIzDHNSAbPijlqf8zKTI0aHtU94BWlXq6lpOiE-cUxb1u4oJgHUl-kTRQC3WXVMJdRoa7JmKfapssbuL0TW6SV9rkwdlK6AeD95p2x1RTT4iRgunDi-R-Fx68KzVa8Si-EQg19vF7nyipT9mvydihMgaAOR6xRjIw1aej6TjKtZQQeHSiey8ApugrEl4gGKePoAzB5_TxElbzoZMwY_XYvnCgXDb4inHv7NxOqbUQX9m_OF5RGmzamxGJPVueZ0fAYSZ74R2P-TgLe6KhPLvEK7-cVTAy502ZHBd5gTzUP7IV05ZBuxzZEOgXkmOdc7Ri9KDLS_H9X1_9xv07WD3v1r9Thyo2sF39DufXg_JYkKzD5WnBLB8V4SdK3ic3vy9iucBBZ2GK4Hdc0qYENH_I0UJuSVdBkiSV7e4_kDkXxGx7Zm4b8Kjq8gIZPphJqG4LI-HDTEpIg6ZpNk46j8e31dHuk58xvilBctW6Np7Rg5Iy9STqbTyeNP5YiZoobLLx4-DW2RgBt_ZuL6vAoyQeI8dZGyQK-6AyLQ8RGu7pORPe46oD_5iicaIqK1MYv1-oA8xC5mPiCAcqt96CXgS4Wb3up0MvG0R4i2CL1GlMMLvDcwTWTuQo5I0b8rGASEeK5-dEzu7LmPT5x2Yp0wUbLpwIVjMsCMtZAmXb_x5rHLlJFxueUkJ2QIAPqP6WqzNGszSP22J5FE9QJK2OuaigUmcx-dXnApfF9H3E62Al-AysR57Df_iD6YDaBxsf_mto4f5g82IDxvFeFtFQ5Aw4JviGT0pAx-zTvjVTvErJCmukIuF9q8jqFf1HA2ruFBrRTCjLP-QkduPh7FhzPdl483NPqlRZtX57s5mKP07StxoPNpPQQzvvoYCTvWwzlPLF2FpcmedyNTqhUury5r6pnIRHBHMY2AkDMfbM2PuL_BWXKpyIWGtZYraOnD09DHVHacNgku5PrHV0enlcjSbwlq1ihQ3uW0nNBvf9EImwm7xTrbDYvEzrKUE0uQf3qtQK3TGAxuIoqljClNpbdMETx039epDDjQDHTa7CTMAAGUDCU9BUXepn4yVW_vg4QgNIXFKbjbkU0BVzUjxjridZF9iX69mt3qct1KTv1SLC9dzn5RWMj8SctBSBAjIZK4SAJqSh1I1wwSmJvwE6MXsHhvO3oPuXRQNvWA-trnpBsd89X6a1iQIKMRoh4kqsmqS_8EUrnHHJHxu8gbqPF9psSr2xYgUFNdlzyeAynGaWcXo6ujsAow-zYrBLV2doHcBlABl6rrvUXU_dg5v8iTh30Nv_s4oOh6RvqbqrIHrTgIgeY1i22D7UgdIMzbgqVLpn_R7sjdHA2BDuwip3vWl4qoqsTMTVYRpKJfIpRd46h7u7K2NdvWAqnvKHjvG0fl72kYbu_7XLlzrzxz5N573ACrpww9SLo1BDCiS0ehhkSG6X56DfPn0t11yBI0XKjbFWhepVE-s5zKmYZ7GwjcJlgJ-mb_Bq2riojzEjMR7XD0i5eISamh_NvU6KGgCb4UN9kVkml4VN494EQxzsSm7Vrz7TOElVstQpW0ZtdUaW98rNrDhyxxZcXu3ttSXGdkEHiK-qYU_hKX1KQMeLwDGsq0np5OOTt003Fj47APZqrQt0sVRxkIKZspe2wLbmbpT2cnrkGklLH3rS0klLEFDWu_ytXUkJg0we4LrKy6BlmLt4oDhfCSZryoAaFL9Hw-1X9kNsgHnlAp-Ms8p0dO-yg31nhHkhnlqP7R4I3Z9UTM8NkfLRh47qhaQoj-ijwiS0XUtce3tBQnbuDmKcjrMtrYbbVsEKeuiWloPWZe5txk8yajsPrUonwJpZezG57449F_6D1atB5HUUY0lX1OnyqtQg7Td--LUWTJrocEaZm8tpseAp4cqnhjD39vqLG_K0PyUgcTqlu4_t3IvGBLwJuBRIzeJElVgUUIJ7WV4gvphW3K59LrkGZnLpw0c6ydFZ8Dhapr_EiFZhMmbF4VPqw7WsJcQdkTD2pPml_JZQ5csDY9YAj1gEBqi7E4CkmPYpC43x2IGUTaEFpp19NQ9dV6Ja1raJsOfbP5BpSFicAO4IvAyEnX3RBzybCWRPY6GcEN9BrAp8IbR_J8X-Qw98MN2TxMlusgYJa5UNwwwoukdf1_mbaehPrSN1RX9WbaktB0877eki1aoMN6TJa9c8oa94SbAZNg-kpjdN_Q0gkf4ope0uLVqNnLLdoTiuvu231oZd2sLdMwYp6BvqtDrHd1nHEDy6IEcyv83UZX3GPCDMBs1Y24Dpf26hgQuq9JTynMUEuphOhNIbQ5ass2aRZRDd3ltG4xlCVnarIU4PkrC4T_UVj-lltljbroX_Nv57hcX3ER_Og9VoIjD_NufD36qfZ6zx_s16C1hVqtPpK3h0m_jwQqFn5pKnGYWeI_50hrUhTFKZCJce4fqzxx0aI9Xew0PU2ldSy-P4eSjSiU1MrpAZm_aRsmZwcG2QBauGqwnc40yVt9bq3Djq-vnzORU7KK1V-oZmqpnpSXXjBQnxmGUWc-Kva7WR1ngOynNvKOXz-mgNik7nWuYF6rdXxUsgKnrqdUTjOVfNUMT7JFMVA9kGoEekc3PCT9PJ0PvPQynhb5Im3c820FJ4AfBvAJmB380Evmlm2FpmkcNuWRS_mj0mdCc4cXIQzIiHED0Ls4EwSeLGyUvmuqHEeLw4DJ3IUY4evBOGgARJTbeFkStehnenXPzB6K7tJ0-UZCnJGpDlFcrdoRWuEOCUhilFlCNZMRBa-xIpUjDXc7qnthzFOwJHRzjfZiU5-oy9MDmwWo4kNaI3BlF-kGO4u6sUdc6fre33HwY4RpDZLe5swNMkqaDbakP7FU-JTb9ZZ0W--lkPODURtBt08baqCZBUMsk7tHDaBBAd4vtshYa_AtUeXznl9bwL7qtGPNs3QhQ1RvIFhraDvOobgJUuPAlomQiZzlirVzZmLbJ8XJcd8_EHfFf9Qal40pIXZDGlJY40nZzq_vpZZJ21G8FmRiYFEiM0CQSjgSfN4gMEH8EDsDUfQjFtJunj934tlXSr4-6kVhlM9oLVMBPUE3s1UlP0CgVdkEH01UhCLrUuf9YM87Yuy3yIJhIStKwL6aiqj9NeZqLW10aBENO9D-3pUZ1LVGXRNUYsfvAuJ4BR9l36RGvb7pjUgqCbYzBIcdvg9NgLqUotD7QHMcUC6b_rrEJfBtpDCGSAqHJNe2jHnx65ygKzeS_RcuXBaWQlOgPmg2k3xwWxFTTLnFIJAhJqHKB7szNu6SqzaPlzxHlHeLTLbg_Vys17AYHj1hj9kXvFnDm3NU-NnGH7FLfCqJqXBpMCqeLLEV4pHfHxBqp7B9LaTXFJHBA5-o-nhDv0krpqgrwNVQW1QiyIdoarpyZH_cw1QlMabc922BMojNBt-xn5vufqBZRbSwjgnY_aR2QIbfjOuaXJ4IhWm8KHZpezKRk8nzAscURzBQOZGVx6L_r4J4MQwJfJAmGj44H2KNhIMc5hvNkzZPpb-wz1KVBRCU2lZ1-phxZ11R_PCjf3YkxLG52gcUy0rzG98pqr1W7u3np4vzwADZIAZEIoqeZ44CXg30VtUTnreM-UX8x9_sI_FRhO9r3Xia8y4zupaoUh0zSfB9lHFZ7fe3kRUP0aTeJAnjUJEGLKwLx2Sxv2HTbn-Yn601M9EjbzaCyzPFIuPr64Wl188YGqmdhZw7n2oJwY6LXyNstbqWMtucHZbSSEcTIahytEqVpdhc-D8aJxr1HJfe7hhXKB8DvXPU7hC8tY3Tm8g4QalK_jNZsqPwXgSQuB3CkGhJDHEybagSQFnE3tRkiIkgdHSfUmGj4P75KnH-no3Ndcc8ScZKZGjcQDflcROd7XsMuXL_useinxBl5110oEQ=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2rhuQoS8SOlBvSPJLCN-CiNhNxhxdtO5q4AtCWkI1mRtQW5yPPuq5K4vU5GBhDPZS7W_D_IrO1O93egsWGnLGTZoFpJ7pRm9RtSdV6wHVQaDjLIwS7i2rrzh2ynXVrVrBQ9tWna86vOi4j60AXb7_v8mYGCw82UxFjD2rJKpGOjkqqeg="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlNoIPnQxB7SptsCH7mpv0tlIWsnczcKd3nV-jZcEzq_Iw_09iZAuvOPmog5IiAhh9RBdlN_hRyM0OtvuCEe474Y2QsUWvyrWQnfggQUP_0qwD9Qwb8fDADVVsQ4LCwdCSKHZlklWAfpGBUSkZDzLrKSDZRznXHysD5YuZ4w=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "7wdata.be",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZl-HUVgjVXIEMlReNdiLGEx_DLPay__Wcdn1m91AwWbTEMxmCKjXuCVZqK9zDvkO-mWRHVJfSXWSsSl74d6vE8a0aZPAhoLf2A3vGU8LcXe_oy1qgLNDhuznh"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "tessell.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2HP6mJ87NGrYQQTI37y4vc7cULM8RgZQP9vI-EGG7lvpRk-9rvedr0YdaY8m_8izFFqI5ih9mYPXRtBGUHi7nC7ECT6JUQJxN1WOBAMyaMn2l7FqUnGPb103so7u4dklv1Sdfsgjned3nj5A="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "instaclustr.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHabJhauLuZ37HEi3N_3vIEYYS_nDgx_ekpeOf45hYhBG-Vxd9Q3QihvQm5WQD78dJD6q_kFqLNpX5A7ENnbRhPd6JGjPnsFsCDUzVqe3d9VDIPpBGU82mmWPr1ruBN5aVc27FXQl6E9YkQkpTBtsbn_c5WUPaSVBBxd6XYuwQAU8jnqFQVT8t_xiVzpQ8UopeC35aUaw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG3cJA6s1tSY_7eCVf5m0_DhVAY8lXzTNSTwzjl0tMiF4IdiFs4LaMwwgcqmniQUFAAtgx2psVjBSJVrLU1uk-3Xrmv8FEnvo2VDfca-PIPA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "alt-cloud.org",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWasdqJdY2ubxqZY81NmrI0Qn-sKT3iSFAe89nyZdVo5OVcGcRkZgpbWm4_Tpzxx7dhYld9-Azw7Eeg6rfxF11rPzWBH5lbP4i09lATyY4_ar9thZP"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1LaGw8XUcGBLeOihNOHQxCCwRpa4zAV0vIMWU0Rw9KDdVOvu2DTl5i5W-b67h2dY_LwmRcfCv2Rg5SYljQzKS2VppQv0FbTDRju1srGeHWQdSl2C0repDJKmeUsgLu_VCH5K_KH6tswfi"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw_eghSMfzBwLlah53oSAcWpaRiv8v_jgZCwZlNrHgsUzzWUiZEwW-oxJFCAlnM9D-T0-7pJT99f6VE8dffIRVRD0PudY9ZEBlQ3qbE8_bE3mi2nxRK5p8"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "reddit.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8jecnvJRtOCbtX4UuGEP9TPdnnS0cvcP3s33xCl1zE4bfDhUi5RkcBHs81ZaoCgEG9nJNNvxv35_j1yAEDERqqkGqZHZqmH8d9-jg8BW4Rf6m42rT5NtptDfXHtDPU_UUdbosIn7ZXi40i-eVg735299-UkcMo1l0oGoTAX_qbQ8COj3t8MZ-nofsUG_qjOKqKp80_5k="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "crunchydata.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHVTcNuaf1mn0LkUcYaQynFV4l-_6v-wqJXU5jSoNCYnpJcmNbBdMPo3cX18vow88Om2W5MCZpvCB20t_1ZD_xIEzUQHkfZ4eyIDFjuGNvX2jsy982nprtFEaIryC7VcaHEDXQkzV1UA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "enterprisedb.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGD1R5X5_cHWjFVkaEQkrRS8mdyQAYV-IUeHbA7c1x0glm_aMhdCA1HDo03Sa8LeESM1ntc4fcBdEGU6zs1b8jhcDPmIUKFDKOZjdfqFtTlA7M0mRelTJCIZfves-6lXlneo6hC3txv7Ds2AHVatxVeiqoDMn5tcDK0dlp2ymj40UY7H367Y4oq8FLVQlEMynkU-SI"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "crunchydata.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFISoy7IcACkTtoU-4LfLaujzUsHS22jal-7BGZ6_JGTBOUZeKaWnUiR23JOk3KPL4O2qrzIhAbZ4GNPuh5_HTVdr7-a2YB6MWdvfTIMZ95tNDiDV7bBh6iMIgkDRyjonSFGLHMOwCnu9FjznU-19OGVF8mn4fybAbHVXje90_tfT6IX1u6Od4s__hWERSXJgT"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "percona.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDpcw1xBAAlMQAaCPm3DYUJMUnupnietUZNjsUdT-5zv328l5BdISe4axF007TzbT6RPntFy5coKmaaWeuM0ZEvHtJ4mhwHGDPkoFqWq3qJhsC6eFmc0mPHmvQMoyBtqOMhBTd2rNCmXIyIYj7YcdEKx7X03ofyCPTJzCH_peIeiw8Nti6lvk1VuYDrpKw_hHWfR_bQe_-MaQVqoibB0n_Ew=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "rivestack.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEMtCi1ChoOR3QmVFOFr33dFk5xNYnk2l98WHi1Mf5LJspRHGZQK6PSMHwu1tc6EUlrCxbEIx9cuKaZ2jH3ICY7qna4GJfhs2NTudqzpOKNZ_FgSAtDRDyvisXVsIeOmsn9qFfgifc"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 162,
+              "part_index": null,
+              "text": "To achieve a **multi-cloud managed Postgres environment with zero vendor lock-in**, you must avoid cloud-native proprietary forks (like AWS Aurora or GCP AlloyDB)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              4
+            ],
+            "segment": {
+              "start_index": 164,
+              "end_index": 358,
+              "part_index": null,
+              "text": "Instead, focus on solutions that run **pure, open-source PostgreSQL** or **100% Postgres-compatible engines** that can be deployed across AWS, Google Cloud (GCP), Microsoft Azure, or on-premises"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              0
+            ],
+            "segment": {
+              "start_index": 554,
+              "end_index": 724,
+              "part_index": null,
+              "text": "If you want a fully managed service (patching, backups, high availability, 24/7 monitoring) without locking yourself into AWS RDS, Azure Flexible Server, or GCP Cloud SQL"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              5
+            ],
+            "segment": {
+              "start_index": 730,
+              "end_index": 754,
+              "part_index": null,
+              "text": "**Aiven for PostgreSQL**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 760,
+              "end_index": 820,
+              "part_index": null,
+              "text": "**Clouds supported:** AWS, GCP, Azure, DigitalOcean, UpCloud"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              6
+            ],
+            "segment": {
+              "start_index": 827,
+              "end_index": 925,
+              "part_index": null,
+              "text": "**Why no lock-in:** Runs 100% open-source PostgreSQL with no proprietary extensions or custom APIs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              6
+            ],
+            "segment": {
+              "start_index": 927,
+              "end_index": 1046,
+              "part_index": null,
+              "text": "You can move a database from AWS to GCP with a few clicks or migrate off Aiven entirely using standard Postgres tooling"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              8
+            ],
+            "segment": {
+              "start_index": 1053,
+              "end_index": 1219,
+              "part_index": null,
+              "text": "**Best for:** Teams looking for a unified control plane to manage Postgres across multiple clouds alongside other open-source tools (like Kafka, Redis, or OpenSearch)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              10
+            ],
+            "segment": {
+              "start_index": 1225,
+              "end_index": 1261,
+              "part_index": null,
+              "text": "**Crunchy Bridge (by Crunchy Data)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10
+            ],
+            "segment": {
+              "start_index": 1267,
+              "end_index": 1304,
+              "part_index": null,
+              "text": "**Clouds supported:** AWS, GCP, Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1311,
+              "end_index": 1368,
+              "part_index": null,
+              "text": "**Why no lock-in:** Built by core PostgreSQL contributors"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 1370,
+              "end_index": 1442,
+              "part_index": null,
+              "text": "It delivers un-forked, upstream PostgreSQL with superuser access enabled"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 1444,
+              "end_index": 1538,
+              "part_index": null,
+              "text": "You get native Postgres extensions (like `pgvector`, `PostGIS`) rather than locked-in variants"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 1545,
+              "end_index": 1649,
+              "part_index": null,
+              "text": "**Best for:** Deep PostgreSQL expertise, fine-tuning database parameters, and strict upstream compliance"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 1655,
+              "end_index": 1692,
+              "part_index": null,
+              "text": "**NetApp Instaclustr for PostgreSQL**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 1698,
+              "end_index": 1817,
+              "part_index": null,
+              "text": "**Clouds supported:** AWS, GCP, Azure, or On-Premises (in Instaclustr’s cloud or BYOC—Bring Your Own Cloud account)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 1824,
+              "end_index": 1925,
+              "part_index": null,
+              "text": "**Why no lock-in:** 100% open-source Postgres, zero proprietary wrappers, and full operational access"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 1932,
+              "end_index": 2091,
+              "part_index": null,
+              "text": "**Best for:** Enterprise compliance requirements (SOC 2, ISO 27001, PCI-DSS) and organizations wanting to run managed databases inside their own cloud accounts"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 2163,
+              "end_index": 2315,
+              "part_index": null,
+              "text": "If your team already uses Kubernetes (EKS, GKE, AKS, or bare metal), deploying a Postgres operator gives you a **private Database-as-a-Service (DBaaS)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 2317,
+              "end_index": 2379,
+              "part_index": null,
+              "text": "This guarantees 100% cloud neutrality with zero vendor lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 2385,
+              "end_index": 2409,
+              "part_index": null,
+              "text": "**CloudNativePG (CNPG)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 2415,
+              "end_index": 2493,
+              "part_index": null,
+              "text": "**What it is:** A CNCF community project for managing PostgreSQL on Kubernetes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 2665,
+              "end_index": 2719,
+              "part_index": null,
+              "text": "Enterprise support is available via EnterpriseDB (EDB)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 2725,
+              "end_index": 2766,
+              "part_index": null,
+              "text": "**Crunchy Postgres for Kubernetes (PGO)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 2772,
+              "end_index": 2848,
+              "part_index": null,
+              "text": "**What it is:** Enterprise-grade Kubernetes operator for production Postgres"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 2855,
+              "end_index": 2928,
+              "part_index": null,
+              "text": "**Key Feature:** Native support for **cross-cloud streaming replication**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 2930,
+              "end_index": 3075,
+              "part_index": null,
+              "text": "You can set up a primary cluster on AWS EKS and an active standby cluster on GCP GKE out-of-the-box for disaster recovery or live cloud migration"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              13
+            ],
+            "segment": {
+              "start_index": 3081,
+              "end_index": 3116,
+              "part_index": null,
+              "text": "**Percona Operator for PostgreSQL**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              13
+            ],
+            "segment": {
+              "start_index": 3122,
+              "end_index": 3195,
+              "part_index": null,
+              "text": "**What it is:** Enterprise, open-source database management built for K8s"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 3202,
+              "end_index": 3332,
+              "part_index": null,
+              "text": "**Best for:** Organizations wanting enterprise features (pgVector, pgBackRest, PGBouncer) with 24/7 support without vendor lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 3406,
+              "end_index": 3583,
+              "part_index": null,
+              "text": "If your goal is **active-active data distribution across clouds** (e.g., writes occurring simultaneously on AWS and GCP), standard Postgres streaming replication is insufficient"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 4376,
+              "end_index": 4511,
+              "part_index": null,
+              "text": "**Require Unrestricted Logical Replication:** Ensure your DBaaS provider allows standard Postgres **logical replication stream access**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 4513,
+              "end_index": 4631,
+              "part_index": null,
+              "text": "This allows you to continuously stream your data to any other cloud or provider with virtually zero downtime migration"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              14
+            ],
+            "segment": {
+              "start_index": 4636,
+              "end_index": 4819,
+              "part_index": null,
+              "text": "**Avoid Proprietary Extensions:** Stick to standard, open-source Postgres extensions (e.g., standard `pgvector`, `PostGIS`, `pg_stat_statements`) rather than hyperscaler-only features"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 5129,
+              "end_index": 5201,
+              "part_index": null,
+              "text": "**For a turnkey SaaS experience across AWS/GCP/Azure:** Choose **Aiven**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              10
+            ],
+            "segment": {
+              "start_index": 5129,
+              "end_index": 5223,
+              "part_index": null,
+              "text": "**For a turnkey SaaS experience across AWS/GCP/Azure:** Choose **Aiven** or **Crunchy Bridge**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 5227,
+              "end_index": 5317,
+              "part_index": null,
+              "text": "**For complete platform control with lower costs on Kubernetes:** Deploy **CloudNativePG**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 5227,
+              "end_index": 5349,
+              "part_index": null,
+              "text": "**For complete platform control with lower costs on Kubernetes:** Deploy **CloudNativePG** or **Crunchy Postgres for K8s**"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Crunchy+Bridge+multi+cloud&client=app-vertex-grounding&safesearch=active\">Crunchy Bridge multi cloud</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=multi+cloud+managed+postgres+no+vendor+lock+in&client=app-vertex-grounding&safesearch=active\">multi cloud managed postgres no vendor lock in</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+Postgres+multi+cloud&client=app-vertex-grounding&safesearch=active\">Aiven Postgres multi cloud</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Crunchy Bridge multi cloud",
+          "multi cloud managed postgres no vendor lock in",
+          "Aiven Postgres multi cloud"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "oUEPa7TkHdaxkdUPp9Xs0Qg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1608,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1137,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1137
+      }
+    ],
+    "thoughts_token_count": 2131,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4876,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

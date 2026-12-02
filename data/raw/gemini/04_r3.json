@@ -1,0 +1,272 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:43:29 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=21522",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Choosing the right Kafka-as-a-Service (KaaS) for Node.js microservices depends heavily on **how your services are deployed** (containerized vs. serverless) and your **scale/latency requirements**.\n\nHere is a breakdown of the top managed Kafka platforms, how they pair with Node.js, and a recommended choice for your architecture.\n\n---\n\n### TL;DR Recommendations\n\n| Use Case | Recommended Service | Why? |\n| :--- | :--- | :--- |\n| **Best Overall / Enterprise** | **Confluent Cloud** | Full feature set (Schema Registry, Flink/ksqlDB), multi-cloud, official Node.js SDK support. |\n| **Best for High Throughput & Low Latency** | **Redpanda Cloud** | 100% Kafka-wire compatible, ultra-fast C++ engine, lower TCO at scale. |\n| **Best for AWS-centric Stack** | **Amazon MSK** | Deep AWS IAM integration, low data egress fees within AWS VPC. |\n| **Best for Serverless / Edge Node.js** | **Upstash Kafka** | HTTP REST API, pay-per-request, ideal for AWS Lambda, Vercel, or Cloudflare Workers. |\n| **Best Multi-Cloud Open Source** | **Aiven for Apache Kafka** | Pure open-source Kafka, clean UI, no vendor lock-in. |\n\n---\n\n### 1. Confluent Cloud (Best Overall & Complete Ecosystem)\nBuilt by the original creators of Apache Kafka, Confluent Cloud is the industry standard.\n\n* **Node.js Integration:** Excellent. Confluent actively maintains the official `@confluentinc/kafka-javascript` client, which provides native `librdkafka` performance with a clean, developer-friendly API.\n* **Key Features:** Built-in Schema Registry (Protobuf, Avro, JSON Schema), 120+ managed connectors, KSQLDB/Flink stream processing, and multi-cloud serverless clusters.\n* **Best For:** Microservices requiring enterprise governance, schema evolution, and heavy streaming analytics.\n\n### 2. Redpanda Cloud (Best for Low Latency & High Throughput)\nRedpanda is a C++ drop-in replacement for Apache Kafka that uses the exact same wire protocol. \n\n* **Node.js Integration:** Compatible with standard Kafka Node.js drivers (such as `@confluentinc/kafka-javascript` or `node-rdkafka`) without needing special adapters.\n* **Key Features:** Zero JVM overhead, sub-millisecond tail latencies, and up to 10x lower memory footprint. It simplifies ops by eliminating Zookeeper/KRaft complexity under the hood.\n* **Best For:** Performance-critical Node.js microservices (e.g., financial transactions, gaming telemetry, real-time bidding) where low latency and cost efficiency matter.\n\n### 3. Amazon MSK (Managed Streaming for Apache Kafka)\nIf your Node.js microservices run on AWS (EKS, ECS, or EC2), MSK is often the path of least friction.\n\n* **Node.js Integration:** Works with standard Node.js Kafka clients. Supports IAM SASL authentication (`@confluentinc/kafka-javascript` or `kafkajs` with IAM plugins).\n* **Key Features:** Deep AWS ecosystem integration (Kinesis Data Analytics, IAM roles for service accounts), VPC security, and Amazon MSK Serverless options.\n* **Best For:** Workloads completely contained in AWS where data stays within your private VPCs and you want unified AWS billing.\n\n### 4. Upstash Kafka (Best for Serverless Node.js)\nStandard Kafka uses long-lived TCP connections, which struggle in serverless Node.js environments (like AWS Lambda, Vercel, or Cloudflare Workers) due to connection overhead and cold starts.\n\n* **Node.js Integration:** Provides a dedicated HTTP-based client (`@upstash/kafka`), making connection pooling unnecessary in serverless functions.\n* **Key Features:** True per-request pay-as-you-go pricing, zero connection state management, REST API fallback.\n* **Best For:** Serverless microservices, edge functions, or light/variable workloads.\n\n---\n\n### ⚠️ Important Note on Node.js Kafka Client Libraries\n\nWhen building Node.js microservices with Kafka, choosing the right client library is as important as choosing the hosting provider:\n\n1. **`@confluentinc/kafka-javascript` (Recommended):** The official JavaScript client maintained by Confluent. It wraps `librdkafka` (C library) for high performance while maintaining an easy-to-use API. Works with Confluent, MSK, Redpanda, and Aiven.\n2. **`kafkajs`:** Historically popular, but **maintenance has significantly slowed**. For new microservices, migrate or start with `@confluentinc/kafka-javascript` or Platformatic Kafka instead.\n3. **`@upstash/kafka`:** Use exclusively if you choose Upstash and deploy on Serverless/Edge functions.\n\n---\n\n### Decision Matrix: Which one should you pick?\n\n1. **Are your services containerized (Kubernetes/Docker/ECS) and running standard, long-lived Node.js processes?**\n   → Choose **Confluent Cloud** (for features/ecosystem) or **Redpanda Cloud** (for speed/cost).\n2. **Are your services deployed as AWS Lambdas or Vercel functions?**\n   → Choose **Upstash Kafka**.\n3. **Are you strict about staying inside AWS with private networking?**\n   → Choose **Amazon MSK**.",
+            "thought": null,
+            "thought_signature": "EowcCokcAVjVB3uIjHjgReW2DNny8dtrZyhMIyL8oiNvFwmwEdBjoa6cIGp9Jf2HNqbuO0kG-tpDOZ6ilbF0YF8NOwZGJLmR4t7fu_r2Jf-UCT3a6ROKKrpIhcoB0SS4NJm8fafdPBmmmwIBOa8JLVK0uip8pF3cM5capNhQgpmrNcM1bupyVutcpGj3czp9rayKv9ncAD3Q2sPMJR5JGMa7ZefCcz4Dx4bZPGGmdR2SRu6uz_KZWRree78SfxKCorcylHW8muZVT5yc3RO9Io2LC1HDyFWoBarFs2IxzsyxtDvES1h8Nl8R3flmPQn7yoij5A3NOaiwQdy_u_JK1TRxD3Cf_nKeFrSQtYQd54Cu3sCfvrU8CqAIvmZu5uWJpyhq1wgO94wA-gx8IwHx2S2EWnf6sdFCaO_nlp0U-_YZQ8e9ucAEoWe1Un0zzbkBbD4ALkJ8CQ-UH6EWpgE5KJAJEBV7C-w-Vc-htIE3_tMu88WVm8CQLsoYsHXR7DSUQBFtsqynusc-4AtNVRREYpR6dZ-VybhpRkwkXLlYkvQ_gZbtCToEB_WWUID3oeC72OqYEOCO8JgeK2wK2EQq0FZj5Q9QCJTeoVg1F80eUklx382glvwRg6EE5iDRJOF1__KYBM8JwhdncQKw0cxNcFBWX6b_rcBfz1OsvUr9QGbJiQvPOYer00MDeedjI92ZUvXbJUnjgZzxs05CaVMwbWmEBElNUJ7rGrF-BmmVWetGRKRy11bfO1KZCHT3c7rK0KwApT5lnMVuUhVI4U4HLsh_2AOBdqcciIic9_kF5NGjUmOZnz6zOzv0WUz2_vRgXstPweNn_XDOBUFKBAweYqP-oZ9RoUhxiTnPV7kCeGzWV2Fay3fnzNxGQvmCotq3Ljrv0ZmyDgZ9XBQjVwEzWu0EP43cHn8NF91IVpgEZ0junDe-5AoTKbgPRUU_D2tM1eQrF7yxBvRdPtVgp6DHc7nDQ2hu9PoO9tWvRuTlXQL5vPdpkKka7AHsTPauaXZT6NW243PWidoSsQtPgT0uXqZUb1jlSeFDemfWkJUYYx-E-7u5M91NES142b4rzypO2w5Hc7V-Ql1dSoTl5qStdTKSzCjJ1aC8Av8TQKynlc6Ztae-WDu7VkwLUuAP-Hqr_kf5HRvQ5ofowi1XCn6FOJYxN87mnaEd-tLreawq66wWGatyAvTFVdey5FVy8gYQpgjrLP-0Z-VhlG19pNmCbJ8n0AlE2ny8701dk4NGMqBbZ63eZC2C2aKZumVbCb7YZ3uXPZ3c4OLaU1ma2ZlwZoReYgdsPKHEFwpymsPC6thwYjfRo-pUPbXSJcYfG2Xk7acmPx9jIj3KX1RWqRcZIeUI-BuN8Cd4_vnYVhowW06Zl2Qr7Uc2POjE7PJJFDbHAP_N_1qE6VhphtM0k7iSS7EZgqWd2nNAsc9wjwZFdXWFrDgOzphO5khLJXGXzPLhRRhBlgitYwg_5fb3H5JIr2cxjKxlsDBbEV6BmHsNUUTgYlGMCBLn6H6kLC5KunXZ_8IhQQezfbR_KKznjEUdYTtxchEkNqRtRNzCFYn89RM2Pv0_-kyM2vqDyvptcDrtHJ5dbFG0k3E2HGtcB96FE_trqse-XBCk0FGbWwCL1GcfJIFVXO3c87xSBSPGxMTB1or469c1_XW283vqLCkd-K2B4AlOcScJ4Ep5cUpGtYMfMAG-mCnL4q2IeXckPYVtZ2kKYQGbZwmV261ZehgT-A1vLQvpchqWY9A2Hj1zjivSbbmVhkl7CZKf3uXQccZZm5KxRTfLTQk20DSarL1jh-_h0aOdm5Ee3--U8wvvoRjq5_Xn0a4DcS6Rp9tcESR5-NssKI9qllIt7nv4Y1Ufw2AkMVUKe9_mH2hMaFaDUU6IXzGh-sbLVGC1dOlTIMbtKkYzodvpEJlT8Jz0I_DLqxC3h3rY4-Hg4tDSZAESG40IqRDahKzy6Iau7KYzWWWW5a1I_pyUpzAyZMNefBoX5y6gZESLw81j06Sl0dbB4HoLrwV3vZLhVQ48PyXGMq9wwV8QoYFxd2lUqs-KyT5oKvxlY1hBXT7Sw-uKPZxmuP1YhfDja5LgO8Dfpj30XWSuy40jI_dCCyixSyDuQDIOFM4tDWto0qLdSJ3-YuNA_uy-VYvOr9fTKMDZGY-o0bXNSKJbsVhfe78Hc31Ynb6zXMw77n43IwD9v7u_5-qtp8-32V2yzoQbadqp53S4d_sy6kFFpxqXGInK0xqdBTaeyd9fljmy1xklRAWUYJdY4B7YIfzRiRRQvPosDudUMzcdHFqu6PISA-5uoBVoB8_IE34aUp1FWaUe7CMMezEpQrCrdzXcVRTWInORPqmOHwX37Ff6IPrpAPZ2gpqZIxOOynkduowv7MeFDafOcc8HDvtxW_GmwcKSnwTXC4YU6YboE1EW3y6SEFJYnF4JuiVvktP3453o7tHwItdO3xkguYuGP7iijHKe3ubSJk_QYlpny7HnfrDlmL9toPIDVQggcnMty409GC2-bj_zqWdyuzhvMid-HRKCZ8WGKUN4yzKtGaJB0f4h20mEdgXWkSVut5CZH0dcSQU8hl6EFOi-Z1XqonD3QXYIaU1-tckeEcOJoafYUZqxC3uqaybYb01PXNpyapEv-_O7djLUtXgZnqBeOcGvSRf1Sy-A7GFzYiNCj1tnnNbnpdENTa5U_1O2JIaeLfGAWMpzXM0bRRXRdMTcyzDq-lv0cbzT1Nr2Oa0x1MXnZthrk3S6aiJ7TWKXUHnd9L-SMI3pwqpQkP71pbSUjetX8aoWOrJCqDS1C6Htz9SkAwAQt4Y09a6DXE-r4aj8E7I-UBPtcpMFmFdIbWvmPG36wiY0-TSvxh9JOFjJ3JtVq6wNasU5bUnRXSLfFMQrr_I26Fls6UgaouQIE1wGbsnHkTZcjvruQ0hK4ioxiHD9rcI2sGRPCTZKsVTqQrnbbPnh2x0bV06gGzs6bxj7ANlOSCOMnjQPWU77aWz5g6mwuIpLHU8sBZXqoA3gtpmAsbNi6E7k7T-oAMnA03sSRoSZufOd-v1Am-lrCPC82E0VEpNl58sMDmKlMOB-3cGT-TnmZWEAkzehuASUfyPncrCTxw3fdMrZndazoW8A8CLjh-nrxQdzRJqvEv9tE0gx4037AXds0eviZ64CvnckPi2yux_pg-NB4no9gvoEoA61PJ054EN-W0TrCRLyUpCA4jRw50wubwjwmbDYwwe6tRItu0X3E9ekqjnxuH1ABGtNn_y7RDM3VF63pPQjkUzMP-EIwXFleWaT17jmzosH4ybbam0i78i2UuNH30pfJYQMU1Eo_03OBjaV2ML7U4cKIqEXQ9Pto3nDEzqgW5JwM1hzthYANmP1ixilJxQmxuYoBKg3D7Sh-ngq6TeUGM1ox1ppfZoWkqfWDTEaYgtz9Z0ohSm1aaTc6tqIY02ZwFnvSiZ0NeXNxo1mlaXhTVwnUkKd_N_l8TUtSsMAPuRZn4H2H4DaHd2WLzC7ohikaZx1sNeTzAKQihIgaPwjn-XO3OyMfWSOeIEyiysF8RmWkneFfGWNnnqcwTMOP1fId4EDF6XF2hkrNzj4dBYrCI8nVduaoRkJs-XNpV8Fihs_eo9TZkU720AwVWOkI0rOlP4gXvYmpn3IXinrkFE8VwoqOkdMOzL0q07Gmt2sEbj0QtbBOm5UBYpCf9iZU6PBdHuHfcJlnp0ul0HaWgvdL7X9FOs1zeNYwSofktz88uKqw3mQz6YvrqaCybLj34WAPKJe5-Ewzf6KQHZaqur1V8jOFwaW7OvJzzrhooXJuQ_C276DGaVer7kIDQeMlyMNtZCEa8Kbvj79Pq6wZhmTdZJORv7lRJ2RTKfDKnGMQ6VdTN1__SJYXp1wN0xMJ_q0hjl1Qs626urEQzzgGQHwnsFOKs5NdyzycBplD2xXp2bTcLvfj-uhWxSV_KmJxQQf_MqxAMFXROPeMgH34ZdUF8NSBTUPFqkyfMReR6nbZ9VbuZGJqI1cpLFWfbbzcrMPqThsvHVfbDGK-IZrGMdvfqZGykgFHoxlhH6mfGZK_4qnfpNbLrZ451M447XoQ_mU8oybfUvXtEwSwsLkg6dGyVSrhTNaFVp3cWhe-dMzZhG25l2YczKvpD1DrEXbZ4mzXym2hehZ43lqyUuJX17CIDzVFgtxzY49ZZx4dYb5CT2x05DSjqwa738jS0JcUX0Xp5sgo52sTlzUQtmx_mStATjRX6nAQVzG3faMpo8yvUDtv7KozYTYVG4gg2tp05Pog8rXszwNlCKG5GvqjuI9hStDlDRLc6tbVNkU62NgvrBXJUReMgzrLlmmmIrlLOHRPXOWapikv0EKKDSTcV3mKC-OLEFOJklvo4C968TIE4CeXNLWmV-h-8GB7WLlnmALFRfnOIYTGPpxf1JcTCgb36sS6pVV5Dmz3ZBwOS05zbv2gAmdGoM3b2i5slzEjm5uZ9B77tAHGWoQqkvHwi7hHys9ldf4GM9yEpj_tD9B22zrCa7pmghtSOupBiiFwVRODGY6deFdQrXscBuNoFkZ5oW7uan2inAY0SiWiT8CuBNq-jI69orJrTxtEDpEny5wqJlwqnfrznTb2qtse_ZblSiuguL07jOuY0tmQN4f5LCdxp54OD4V4h7jzl8HroLmvgbdHjvxzLLytSciH4Kr6B9o9K2s2RAFi2ErOKlzouKpf1c3BLIEGVQgTFjZ94IZfRLIOHR3i3HIxRy6OTMOJhU5uwYt6R1f9u__LhgM4OVVQ9vzT3zjrHS2fvrV4Wo=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "confluent.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR36UdkxRg-Rc83qS-o5OnxzbdvmZ23Lpd6eUF7Amq3LEvWx0AcGMBlnMJzWWGy8SHYo-XFeIaSdVxrannQ3HC2oSvzRXeALqlfS1enV0VKeke2OvQ6th89fhcZ-NLAYjWKgwlmpoHWr05uRiz6NM7mfYwOeKeasJjFggRK5o="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "github.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxGbG3MTH0yHVx01l9gWUJlY-i21DSIuIudejr1ACB546N_dhe7UTDRfmpbGxhnOWSyO7JIUQghCxyTNu4uPbDxpZiLvqL5a3-SZyeLAfZaYrt6rAYqh9gcmC_eGlHbptV8aITTABLLj3RlJEuNu4j"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "medium.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXXuLcdnxBapH8HURFRpXViq9ehUHJhilYzUv55ajoyKMWq4nKv8AkFPZ3eh5QuGN-RuJ8bJPtsUpHc_SaphzBbYPXmH7TgQZXpcWLivWKuIZBQ43BKLNzo0ZDl57Q-zjdNVyRLPPqv0KDy_GEMBzxxTbqj3HRpiN4Mx_D7JcUeIblMQnbHVtISaVIodDbsZyrJWuzF4ttRS5Uf0gxRazbc3HKluEWn3raKJE="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "github.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4UQF0x_G27fbzgIFGvET7L-nUunw79NpcNRT-lSMvIxpfYpYZA8v_rk49IUTWxSJHED9O1UH0DMZCEYx3Mf2iWgQYo8HSrIcCm1C9-jO9wBpEtz7ig03AJW8zF8Kd41YsUw8="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "github.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1m_d3hOYT3gPAPvLAau1TJrOMjisPPtO_hA088Adycsa_VW6CA1h478Z8lG82kswl-welkBv5mbbJZ8-8kepX4LoVHMTF5QruKMv8BPEJk66dLgzzwYzNWU_PTznBlNkIt4Y="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dev.to",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYJ3jKjLsJh9-mMIIZGZ1rsiA5n_nY3I_LcNsFCOIHAqgj2QA7WCNhrHfWguwQgTj-o7kwVxiQ5nsrctGI-elzltB9lQ-3pGp-6YH-5p-gz-X9mgOcEmrklECU25pO0jE2nnaA0hZCQ4g_GY7pbR5I4Uk9yxewDN3QRgc9Fi3MjgurbfI="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dev.to",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYJ3jKjLsJh9-mMIIZGZ1rsiA5n_nY3I_LcNsFCOIHAqgj2QA7WCNhrHfWguwQgTj-o7kwVxiQ5nsrctGI-elzltB9lQ-3pGp-6YH-5p-gz-X9mgOcEmrklECU25pO0jE2nnaA0hZCQ4g_GY7pbR5I4Uk9yxewDN3QRgc9Fi3MjgurbfI="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 428,
+              "end_index": 575,
+              "part_index": null,
+              "text": "| **Best Overall / Enterprise** | **Confluent Cloud** | Full feature set (Schema Registry, Flink/ksqlDB), multi-cloud, official Node.js SDK support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 1302,
+              "end_index": 1468,
+              "part_index": null,
+              "text": "Confluent actively maintains the official `@confluentinc/kafka-javascript` client, which provides native `librdkafka` performance with a clean, developer-friendly API"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 1915,
+              "end_index": 2080,
+              "part_index": null,
+              "text": "**Node.js Integration:** Compatible with standard Kafka Node.js drivers (such as `@confluentinc/kafka-javascript` or `node-rdkafka`) without needing special adapters"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 3852,
+              "end_index": 3958,
+              "part_index": null,
+              "text": "**`@confluentinc/kafka-javascript` (Recommended):** The official JavaScript client maintained by Confluent"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 3960,
+              "end_index": 4051,
+              "part_index": null,
+              "text": "It wraps `librdkafka` (C library) for high performance while maintaining an easy-to-use API"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3,
+              4
+            ],
+            "segment": {
+              "start_index": 4104,
+              "end_index": 4185,
+              "part_index": null,
+              "text": "**`kafkajs`:** Historically popular, but **maintenance has significantly slowed**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              6
+            ],
+            "segment": {
+              "start_index": 4187,
+              "end_index": 4294,
+              "part_index": null,
+              "text": "For new microservices, migrate or start with `@confluentinc/kafka-javascript` or Platformatic Kafka instead"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=kafkajs+maintenance+state+2025+2026&client=app-vertex-grounding&safesearch=active\">kafkajs maintenance state 2025 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=confluent+node+js+kafka+client+kafka+javascript&client=app-vertex-grounding&safesearch=active\">confluent node js kafka client kafka javascript</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "kafkajs maintenance state 2025 2026",
+          "confluent node js kafka client kafka javascript"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "bD8Pa8jdAoTDvdIPwumUgAY",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1290,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 929,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 929
+      }
+    ],
+    "thoughts_token_count": 1754,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3973,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

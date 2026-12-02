@@ -1,0 +1,878 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:07:16 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=25459",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Both **Confluent** and **Aiven** offer high-quality managed Apache Kafka solutions, but they target different priorities, operational philosophies, and pricing models. \n\n* **Confluent Cloud** is a specialized **Data Streaming Platform** built by the original creators of Apache Kafka. It enhances standard Kafka with proprietary engines, deep streaming governance, rich connector ecosystems, and native stream processing (Flink, ksqlDB).\n* **Aiven for Apache Kafka** is an **Open-Source Infrastructure Platform**. It provides pure, 100% open-source Apache Kafka with predictable fixed-tier pricing alongside a suite of adjacent managed open-source databases (PostgreSQL, ClickHouse, Valkey/Redis, OpenSearch).\n\n---\n\n### Core Differences at a Glance\n\n| Feature / Dimension | **Confluent (Cloud / Platform)** | **Aiven for Apache Kafka** |\n| :--- | :--- | :--- |\n| **Core Architecture** | Proprietary-enhanced Kafka engine (Kora engine) | Pure open-source Apache Kafka |\n| **Pricing Model** | **Usage / Consumption-based** (billed per throughput GB, storage GB-mo, and compute units) | **Tiered / Hourly-based** (fixed node/resource sizing per hour) |\n| **Open-Source Stance** | Mix of Apache 2.0 and BSL / Confluent Community Licenses | Strict 100% Open-Source focus (no proprietary lock-in) |\n| **Schema Registry** | Confluent Schema Registry (Enterprise features, data rules) | Karapace (Apache 2.0 open-source compatible registry) |\n| **Managed Connectors** | Extensive catalog (120+ managed connectors) | Standard open-source Kafka Connect ecosystem |\n| **Stream Processing** | Integrated Confluent Cloud for Flink & ksqlDB | Dedicated Aiven for Apache Flink service |\n| **Adjacent Services** | Dedicated purely to data streaming and event streams | Wide range (Kafka + Postgres, ClickHouse, OpenSearch, Valkey) |\n| **Deployment Options** | Multi-cloud (AWS, GCP, Azure), Dedicated, Hybrid/On-Prem (Confluent Platform) | Multi-cloud (AWS, GCP, Azure), Bring Your Own Cloud (BYOC) |\n\n---\n\n### Deep Dive: Key Comparison Points\n\n#### 1. Pricing Predictability & TCO\n* **Confluent Cloud** uses a granular, **metered usage pricing model**. You are charged for compute units (eCKUs/CKUs), data ingress/egress (per GB), and storage (per GB/mo).\n  * *Pros:* Great for fluctuating workloads or starting small, as costs scale down when traffic drops.\n  * *Cons:* Costs can become unpredictable or unexpectedly high for continuous high-throughput payloads due to network data movement fees.\n* **Aiven** uses a **flat hourly plan model** based on instance sizes (CPU, RAM, Storage).\n  * *Pros:* Costs are highly predictable month-over-month regardless of read/write bandwidth within your cluster's capacity.\n  * *Cons:* You pay for provisioned capacity even if traffic drops to zero.\n\n#### 2. Open Source vs. Enterprise Ecosystem\n* **Confluent** offers a rich enterprise wrapper around Kafka. Features like **Stream Governance** (lineage, data catalog, field-level encryption), advanced schema validation, and **Cluster Linking** (seamless cross-region/cloud replication) are native to their platform. However, these rely on proprietary software or Confluent-specific licensing.\n* **Aiven** prioritizes **open-source parity**. They created **Karapace** (an open-source alternative to Confluent’s Schema Registry) and rely on open-source Apache Kafka, Kafka Connect, and MirrorMaker 2. If you decide to migrate away from Aiven, your migration path to self-hosted Kafka or another cloud provider is seamless.\n\n#### 3. Connectors & Integration Depth\n* **Confluent** shines in its connector ecosystem. They offer over 120+ pre-built, fully managed enterprise connectors (Snowflake, Salesforce, Oracle CDC, S3, Debezium, etc.). Setting up CDC (Change Data Capture) or data lake integrations is very fast.\n* **Aiven** supports standard open-source Kafka Connect sinks and sources. While most common integrations (S3, OpenSearch, Postgres CDC via Debezium) are supported, the managed connector catalog is smaller compared to Confluent's enterprise offering.\n\n#### 4. Multi-Service Data Platform vs. Streaming Specialist\n* **Aiven** is a **broad infrastructure platform**. If your architecture requires Kafka alongside a managed PostgreSQL database, a ClickHouse analytics store, and OpenSearch, Aiven lets you manage and bill all of these technologies under one unified control plane and cloud environment.\n* **Confluent** is a **streaming specialist platform**. They focus exclusively on real-time data streaming, stateful processing with Apache Flink, and enterprise event-driven architectures.\n\n---\n\n### Which Should You Choose?\n\n#### Choose **Confluent** if:\n1. **You need advanced enterprise streaming governance:** You require built-in data lineage, data cataloging, business metadata, or strict field-level security features.\n2. **You want out-of-the-box enterprise connectors:** You rely heavily on pre-configured, enterprise-grade CDC (e.g., Oracle, SAP, Salesforce) connectors without maintaining custom Kafka Connect plugins.\n3. **You want deep Flink / Stream Processing integration:** You plan to do heavy real-time data transformations directly within your streaming ecosystem.\n4. **Variable / Elastic traffic:** Your data traffic spikes and dips unpredictably, making consumption-based billing more cost-effective than continuous node provisioning.\n\n#### Choose **Aiven** if:\n1. **Budget predictability is critical:** You have steady high-volume data streams and want transparent, fixed monthly infrastructure billing without surprise data-egress charges.\n2. **Zero Vendor Lock-in is a strict requirement:** You want standard open-source binaries (Kafka, Karapace, Flink) to ensure full data and architecture portability.\n3. **You need a unified multi-database stack:** You want to manage Kafka alongside PostgreSQL, Redis/Valkey, ClickHouse, and OpenSearch using a single cloud provider and CLI/Terraform interface.\n4. **Bring Your Own Cloud (BYOC):** You need high-performance managed Kafka deployed directly within your company's existing AWS/GCP/Azure accounts with strict data residency requirements.",
+            "thought": null,
+            "thought_signature": "EqsXCqgXAVjVB3sFkP3q8Pk8ANFJNr_YZ1RzIipLEx92lvim-nHBXphykYaiOBn7rF51nJ5Knu3tABOnU1W0nsjnZWy7K-bR6cTcu0HXDcC0LnHKlO9sWoYG9O17SH3saXiqCl0u0jk8Gxbnk_nkKI-yMDZlggK8dorKg_L3Jd14QU3vbUlc0cxA3FLpIovsWiYi3BzmSdRvhe3Gm2mx_KyvltqspaPPHlG7ADPRzw4Uoik4nHOhZHPG7AtVFUMbZ3T-4EWsr3k71O95AmYlbQ6FiCXFv2RKoa6-GeQ_nWam26BpXU4mb-4YJr-EMKh6H3BiNP_hst0MIWXCfKfOSoba_cgJPpITSsMQX765zQh9B7c_K7ioOL8VumGjTAOPGUvzaXOWj71lohCxWgviHQpyQJWBaTe-owtxr4hwejZp5dsGO6O8OBqncH183NslsLk1xjNgdk1DPmsV3WpOJd_hA26e-andWrAn-2mhOAJjr5Gn6neVI0ekQXH9YgPSlK8Ysyn9-9KjumvkAanikwKefYYFYqT0CXGmYhS5v3_r9sKHB4M-42JcVPhLtHew6srbc5nB7Ap0AFXVM0JNJmDriR32LFkxeq21TKql1L9qwQVva2t5KpTmODnIqvHs-jiaron1X0QXMUt2NjBK78loyeZpsEG29zIDKVG9Xh48wONkylKyuxLWXvcQxGX5APO_vVb-kq1KeN9SYD2oz5U3U5o_04iWYmwa7sBcNvw-QXA8PJcmKBKhFQdVdMKvFn1NABwDMjBR71osHdw4hH6CUTTyswU0bFb95rgpHG5MqQMRJUF2dMoK7y8FKdkZ4Cn2G01NZDqH5xAxZTTULAOJ3jtDGMxRWa-9skxyW9aQLa2FdnIr88hd74UCgpVt8U7YYxYzjn05dvZDmrnBh1C6C5ofgwzcjRyWA-t5XqqtkkeRCfx_RK_f3Z_0JSKpoIIwCXr4xYyZBQh0vcSKYhWysHOWv8mPhOcSW9AQhTl4bCpbG-htIobfOAfeUwT_TzKMoZV2kb3Hw4TWfzeKiktYSewJnvdmgpTqFDnl4OOlJ3W_c4y3dQn5WfHLZdrCLWGmYbHWNZQ1KCuvbLgQXC85eZG9IcsHjmy6g6W0ima_4lV-afNAiUVkYiNqPkaQzk9YeAa9qu-VxlwIZL6idnhmy7tjgkaA6s9pQouXhncY_a-0UnDFUnlPCMjmriOPQl21RZO-GNQOe3DIQ5t0J2sgOMEEjaeuXOUsGhVE70fIjemWxFM35NAHYa61RhVh9YpmUx0bmWH1XcqqYxUSUZhuZ5LBqhWbK_gjZNSCR87QDk2dwXOBtIrghQb8HtFB56Xe8uBpTLiKrWWaizISsmKU-8vCGOccyw46VXsx7hEXcEqgqBwvfZwjG_rnbkMA6B2AZ7q3CWgEg55eBCaR_kG77CjNj2OZgPZrMApUgUicpw5_oh4y6e6a3gAbDUUPY1uctT9qzYkyhaPyxcyUlUxvWE0CQa9U5LyG_Rmb-WLLd_JlOEEZ33EnkOlOBQwQ6VpZRROM42egHOMswsfaSJlWcyMDh050fkuq53Ur1f5q2YxfC3dt0jx1xFBM8yHeE83zZeIavu7P7c3krP7WxogPikSHudkoNGFN5rG33VRqx6fAiLYW5nLSKydHF7vCGNwJ5oFPGgV9v_HNT5PGc6iMLjwGJdxxVrL1swI38Zqxbh5TVSkUN2way6_7e0p2P2scD4g0dr8oRt6hDNlXBzFdidAF5ZOiptGeKkpcdImFY-Pb-pEPD5muEquUUkbEIFwSxHlkKnCA4ScS7pFCMQvOIy80cMOvcPtVZ7fcojVXCI0aGmrFjZCihEFDqcUK7DSpTdZIZzHPnen59tOy2qG3vZGQQVytiG1IgASyt7kCwP_q9YUj838HUB555aUKk0qn0EYiiHMoXOTEUJlcO4TJWRc3oXYff5iUk4j-ycF3B077pKIE3piJwQJAjrgqWgXvpWLN6nDyhOf47ESEkyZPSFcrtkUYfSFZYLcIG6J7bhuQtmf1dT_OqH9xq2ech6d9j5TMFxMP-15SLe_wJOWljPGShylOTD8TAQwGoHFLunLskP74qlXmJZB0Rk8V_sVJWWkrc-cg-yxSxiwLREuBgS1cYRK6ADE34Endfhf86Gfdw7XpxkBBoY8AjL4wUVnc_DM21qcoA8tdEdIcRM0x5nro5AC9PKLC4mm3Gcz4-mTfDndDt3YFlbaJJmxel9hcDFFgFoj59e51cffPFqo2Na7Vi9zFfueqIlR8jZnoGe21S72vQ4iMfCdRySn47SZyFdXUTBkEJx6eYvJ1ZGRO1HdMJAq3Y0p-bi0734CQ5rfZufl03aSTH9zmMQn-jmdr_d6juZ-M639J2-LFkywFxvUTVGCn3naEbWDQ7JyCdC3fMK2cprbuiJP2krtAbNzgSGG6CGH1oLj__jdFn7t9F7IxTLFous-WlrUu5fmHlJz8gmlCfDxcwumMDvyA0ecl0m8U5dLqCj3GGEAAZMh57Tbc7fTvenHE_Q6_W-waU434z_wP17MCL0xITq06lzoz7uDTA9HXg-QTueH4JygyNto3epLtXmglPQ7h03bOtN1rDc7f1N7yO342JO3NwXnFJs3IDQFr9JahR6_9ACRoojEMutOcj_z0ntF-kS9JztDNHB-8DyGGch8vhTGUA3N3iOkt-9SVuNAa70sOT7eyqeY3uxSdMoumM8oA1bWP9cS_aE9GMufISBqmxTTe8moOuoPPxibVvDafm2Isx_c7DcfnPiGRf6YJrq-5EWwooeSHYMo65l9DEiOpA0isd7O7_DZw7fDmcz154STSQUMUe9eBEokojMBTce_4PhNM17FSnJWDcZdxetuUkcIwXIFFDbnN8o6M5_CxYjf_CIlYGKHdAF2KIgb4px4gnkUIGWebV-4G88NdA7Elw4AvQBc16fxrsCKdO1B0dIZ3ebo28YgmXJe5E8i-hXZhAXkMwZ9BWjUJFe1JbsvAGGtoLG0T8OZ_H_A5PlFyGl0bTvAhhEk_0CrkStR0WjL3VKBtSjzAkDMZTfTT0sq4V2EOKDgKotOX3IRglD9PxxmD8uTU3vyQLhQo1hMM7G5nqx7Dxq4W3Gkwi8RSFe3yjobsepvnSti8UBtCVkDfm1J_8KouElSWOhKUQWCk2A0Ag0mUjz7hSYJk1XGIbIzoFGK277zkmDznzH6MycH0dePkc4i1Fa_jifTq_BlwKfl_fzYE7cZwKGoTdAKeQwwPIpVg-BtrybmL2QXGVCxRDpO3TxxDqorbo7YfZlH8aHKhDLZrHarPEBE1Q0b1uvJWqyA0I9b0AFcAiZGTGKkQGfcFx6nXH6HEBnKZ-BGP_rrSf-KEhAVZG3IVQfg-98OECC4aZUFYEyDnGSjwEIirwm_5oNH8aY8n0HA6Kzex_18H50GDxFNoKWQvuuEnrQ4jTUBMkjLr7xFgenUkgCeFtCF2Hjfeowt20SdVZC5Emd9JtJ8_ML2slnKx8shWof4_Jaya6-AmY3ktX8TZsq8QtT1iWH8M_R7-1lzQN_R-tiozBDPojZlxD99dw95lOjiO9krFrMy7kIhj6c8q6mpXbqYg4chZ27PzAOZt9IzAXgLnZDB5E2ToaDKWqLwt2czbTJVAgLon2OivEyXD8PfakTbBBK4dmun2LN9To9wbFmlMyEraD2EQkpae6y7WnQ1Zo5IEFc7Zm8vel5LgNSovd_u_Mq05leTTHW_gtqcl5K3Wl2xARr7OIAJ0NqIjad3Cb8tJOwMeaDT-dWPMsR00JeXxB3waVOyt8n1VHHYZLua4hxRxoZHYfFRZH2O3jV0w_jKsipT2rOMwIFhSGHLBP-zPU3DcMTcs2OhD0fwPHxpe2LDveJZfw24_vTOaJrdzNHL_uavKacdVPhmnFUKyaE2QkF7F3A-lHj1IjGulGisxa96gETzkNuemPkB2GFABwl8FjN4ppWRYrX_06a6W-LE=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven-agent-blog.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERLYQU7zJp75STI8n7rOkMtHAD7vs3MNA9mHGs_O8QFQxxcSXx6YyaZvDhzzj2dehpKSV_pS_c4Y963jF2lfMC4iP6dFGP3QSnhL4Aga7KQrajvZr47nA8FO7tHL1Lh8VdX4Z3mBaqWITjiYijwQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "stackshare.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwgHNtTPys_I19gNcIOlW4IxKUM8ZR869jFEBkRB7gwKnRk2LINH1PfMuqHH-EUMZ9zmE99ody6d5jPkb5LIkBQw-bwwX9JoI01JNzFWhVhilfT0G9WL-k5Gm1UTqRJkdNHxXbNnJkYqnq8HluYSYa6G9hgLeOQ7g="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoaQ_phkE-ufBdVV9aZsJZh5i9U6c5maNZm4f8qromekoy6hM8QSVhjOagABhrk0W3Da_4ieJKMALbqGt_feDoTV4PZkUtnxSEsQHfE2yL2QoxyiIzMDtmvg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "confluent.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCrspt57aaHrD3j5tWEVVJk3l2AL36E1Ua1S15ZebmAC9fgH74pVsf8lOu1entFkHHJvz1GnaO7FKdxvrZhoVJH69hh2pmGGJR5H9e_J-TJwq4-3a9kjknlyV7Xi72YZBn3UILjCXNvA4-sTrQ_rI0Bg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "trustradius.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMLlq7gnaXNC9qKU6hMjaRIAQz2caBvNdCS6la28jtDPe-X4x63AyJPB5XcAekFozhPnznvrWM5jutfmajTIUSJa-ju9AzZrGdFSt0G2VgvKKjy90Zizn0yPr8793TCrbFIhT4qkg9kSoP4ofwOq3sJoKrfqAIyCYA"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aitoolbox.hk",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe-eXRsBDHbTStB67nMvZmIAiC7smsNgaziIg1EUnDf6_vBC0FVCQI91RJfWLd0dPQmlBYClEGEZvv6ZPumJYRLND14NfMvoveej8Ws4wg3npdLMjZRdi4f9KrB4DigIvMjiYm0GCbfCRAxY-rrD0LqWEZoW-5Qbl6n4PtyhqBztE9tHvsymg-hAWhJy7vT2CYR8gXPLxDYY_i_hqr3lv2RSOHiOxl000C-cWtorIP"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "airbyte.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAyz-UzrOQt5XyO4ANhMIRgXD1i5EH_SfHKgjJQPeiL3taw74PbxM5-Scqu6KWXIM6AFmEq9k8BFKynoOgfmmOxw-d89X1RKzdIjneKnLZ8HUspxupuGlRnDP1f_W93th5HaOANgFCR_hNm4HHa6P279itr__1YRd2"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "reddit.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbr1_X5f0b-RwUsmf35GFIJfwqavN0rFU3dnpzRxkDDpwPD0TZBJXp1J4RFinO7x7h9auJ48MGAuNcmcCt2nB2Iz22x9ZHY8p4TgNNahZijsySKYRNAucv3weTQ-teLU21VjkWYiVX5xOYJj22OZsc3m2aBUFwQv9K4668OAqYmWPFrizNpkGZPsTfC2m16S4E-4UIutqoQNXuips9Tw=="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 166,
+              "part_index": null,
+              "text": "Both **Confluent** and **Aiven** offer high-quality managed Apache Kafka solutions, but they target different priorities, operational philosophies, and pricing models"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 172,
+              "end_index": 283,
+              "part_index": null,
+              "text": "**Confluent Cloud** is a specialized **Data Streaming Platform** built by the original creators of Apache Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 285,
+              "end_index": 436,
+              "part_index": null,
+              "text": "It enhances standard Kafka with proprietary engines, deep streaming governance, rich connector ecosystems, and native stream processing (Flink, ksqlDB)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 440,
+              "end_index": 512,
+              "part_index": null,
+              "text": "**Aiven for Apache Kafka** is an **Open-Source Infrastructure Platform**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 514,
+              "end_index": 708,
+              "part_index": null,
+              "text": "It provides pure, 100% open-source Apache Kafka with predictable fixed-tier pricing alongside a suite of adjacent managed open-source databases (PostgreSQL, ClickHouse, Valkey/Redis, OpenSearch)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              3
+            ],
+            "segment": {
+              "start_index": 861,
+              "end_index": 934,
+              "part_index": null,
+              "text": "| **Core Architecture** | Proprietary-enhanced Kafka engine (Kora engine)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 861,
+              "end_index": 966,
+              "part_index": null,
+              "text": "| **Core Architecture** | Proprietary-enhanced Kafka engine (Kora engine) | Pure open-source Apache Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 969,
+              "end_index": 1081,
+              "part_index": null,
+              "text": "| **Pricing Model** | **Usage / Consumption-based** (billed per throughput GB, storage GB-mo, and compute units)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0,
+              5
+            ],
+            "segment": {
+              "start_index": 969,
+              "end_index": 1147,
+              "part_index": null,
+              "text": "| **Pricing Model** | **Usage / Consumption-based** (billed per throughput GB, storage GB-mo, and compute units) | **Tiered / Hourly-based** (fixed node/resource sizing per hour)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1150,
+              "end_index": 1233,
+              "part_index": null,
+              "text": "| **Open-Source Stance** | Mix of Apache 2.0 and BSL / Confluent Community Licenses"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 1150,
+              "end_index": 1290,
+              "part_index": null,
+              "text": "| **Open-Source Stance** | Mix of Apache 2.0 and BSL / Confluent Community Licenses | Strict 100% Open-Source focus (no proprietary lock-in)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1293,
+              "end_index": 1376,
+              "part_index": null,
+              "text": "| **Schema Registry** | Confluent Schema Registry (Enterprise features, data rules)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 1293,
+              "end_index": 1432,
+              "part_index": null,
+              "text": "| **Schema Registry** | Confluent Schema Registry (Enterprise features, data rules) | Karapace (Apache 2.0 open-source compatible registry)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1435,
+              "end_index": 1505,
+              "part_index": null,
+              "text": "| **Managed Connectors** | Extensive catalog (120+ managed connectors)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 1435,
+              "end_index": 1552,
+              "part_index": null,
+              "text": "| **Managed Connectors** | Extensive catalog (120+ managed connectors) | Standard open-source Kafka Connect ecosystem"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 1555,
+              "end_index": 1626,
+              "part_index": null,
+              "text": "| **Stream Processing** | Integrated Confluent Cloud for Flink & ksqlDB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1555,
+              "end_index": 1669,
+              "part_index": null,
+              "text": "| **Stream Processing** | Integrated Confluent Cloud for Flink & ksqlDB | Dedicated Aiven for Apache Flink service"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 1672,
+              "end_index": 1750,
+              "part_index": null,
+              "text": "| **Adjacent Services** | Dedicated purely to data streaming and event streams"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1672,
+              "end_index": 1814,
+              "part_index": null,
+              "text": "| **Adjacent Services** | Dedicated purely to data streaming and event streams | Wide range (Kafka + Postgres, ClickHouse, OpenSearch, Valkey)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1817,
+              "end_index": 1921,
+              "part_index": null,
+              "text": "| **Deployment Options** | Multi-cloud (AWS, GCP, Azure), Dedicated, Hybrid/On-Prem (Confluent Platform)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 1817,
+              "end_index": 1982,
+              "part_index": null,
+              "text": "| **Deployment Options** | Multi-cloud (AWS, GCP, Azure), Dedicated, Hybrid/On-Prem (Confluent Platform) | Multi-cloud (AWS, GCP, Azure), Bring Your Own Cloud (BYOC)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 2068,
+              "end_index": 2136,
+              "part_index": null,
+              "text": "**Confluent Cloud** uses a granular, **metered usage pricing model**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 2138,
+              "end_index": 2239,
+              "part_index": null,
+              "text": "You are charged for compute units (eCKUs/CKUs), data ingress/egress (per GB), and storage (per GB/mo)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              6
+            ],
+            "segment": {
+              "start_index": 2245,
+              "end_index": 2342,
+              "part_index": null,
+              "text": "*Pros:* Great for fluctuating workloads or starting small, as costs scale down when traffic drops"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              7
+            ],
+            "segment": {
+              "start_index": 2348,
+              "end_index": 2481,
+              "part_index": null,
+              "text": "*Cons:* Costs can become unpredictable or unexpectedly high for continuous high-throughput payloads due to network data movement fees"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0,
+              5
+            ],
+            "segment": {
+              "start_index": 2485,
+              "end_index": 2572,
+              "part_index": null,
+              "text": "**Aiven** uses a **flat hourly plan model** based on instance sizes (CPU, RAM, Storage)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              5
+            ],
+            "segment": {
+              "start_index": 2578,
+              "end_index": 2697,
+              "part_index": null,
+              "text": "*Pros:* Costs are highly predictable month-over-month regardless of read/write bandwidth within your cluster's capacity"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 2703,
+              "end_index": 2773,
+              "part_index": null,
+              "text": "*Cons:* You pay for provisioned capacity even if traffic drops to zero"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 2823,
+              "end_index": 2882,
+              "part_index": null,
+              "text": "**Confluent** offers a rich enterprise wrapper around Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 2884,
+              "end_index": 3091,
+              "part_index": null,
+              "text": "Features like **Stream Governance** (lineage, data catalog, field-level encryption), advanced schema validation, and **Cluster Linking** (seamless cross-region/cloud replication) are native to their platform"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3093,
+              "end_index": 3168,
+              "part_index": null,
+              "text": "However, these rely on proprietary software or Confluent-specific licensing"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 3172,
+              "end_index": 3216,
+              "part_index": null,
+              "text": "**Aiven** prioritizes **open-source parity**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 3218,
+              "end_index": 3376,
+              "part_index": null,
+              "text": "They created **Karapace** (an open-source alternative to Confluent’s Schema Registry) and rely on open-source Apache Kafka, Kafka Connect, and MirrorMaker 2"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 3378,
+              "end_index": 3498,
+              "part_index": null,
+              "text": "If you decide to migrate away from Aiven, your migration path to self-hosted Kafka or another cloud provider is seamless"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3542,
+              "end_index": 3589,
+              "part_index": null,
+              "text": "**Confluent** shines in its connector ecosystem"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3591,
+              "end_index": 3714,
+              "part_index": null,
+              "text": "They offer over 120+ pre-built, fully managed enterprise connectors (Snowflake, Salesforce, Oracle CDC, S3, Debezium, etc.)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 3716,
+              "end_index": 3791,
+              "part_index": null,
+              "text": "Setting up CDC (Change Data Capture) or data lake integrations is very fast"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 3795,
+              "end_index": 3866,
+              "part_index": null,
+              "text": "**Aiven** supports standard open-source Kafka Connect sinks and sources"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3868,
+              "end_index": 4042,
+              "part_index": null,
+              "text": "While most common integrations (S3, OpenSearch, Postgres CDC via Debezium) are supported, the managed connector catalog is smaller compared to Confluent's enterprise offering"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4108,
+              "end_index": 4156,
+              "part_index": null,
+              "text": "**Aiven** is a **broad infrastructure platform**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4158,
+              "end_index": 4391,
+              "part_index": null,
+              "text": "If your architecture requires Kafka alongside a managed PostgreSQL database, a ClickHouse analytics store, and OpenSearch, Aiven lets you manage and bill all of these technologies under one unified control plane and cloud environment"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 4395,
+              "end_index": 4447,
+              "part_index": null,
+              "text": "**Confluent** is a **streaming specialist platform**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 4449,
+              "end_index": 4581,
+              "part_index": null,
+              "text": "They focus exclusively on real-time data streaming, stateful processing with Apache Flink, and enterprise event-driven architectures"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 4652,
+              "end_index": 4817,
+              "part_index": null,
+              "text": "**You need advanced enterprise streaming governance:** You require built-in data lineage, data cataloging, business metadata, or strict field-level security features"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4822,
+              "end_index": 5021,
+              "part_index": null,
+              "text": "**You want out-of-the-box enterprise connectors:** You rely heavily on pre-configured, enterprise-grade CDC (e.g., Oracle, SAP, Salesforce) connectors without maintaining custom Kafka Connect plugins"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 5026,
+              "end_index": 5175,
+              "part_index": null,
+              "text": "**You want deep Flink / Stream Processing integration:** You plan to do heavy real-time data transformations directly within your streaming ecosystem"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              6
+            ],
+            "segment": {
+              "start_index": 5180,
+              "end_index": 5347,
+              "part_index": null,
+              "text": "**Variable / Elastic traffic:** Your data traffic spikes and dips unpredictably, making consumption-based billing more cost-effective than continuous node provisioning"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              5
+            ],
+            "segment": {
+              "start_index": 5379,
+              "end_index": 5554,
+              "part_index": null,
+              "text": "**Budget predictability is critical:** You have steady high-volume data streams and want transparent, fixed monthly infrastructure billing without surprise data-egress charges"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 5559,
+              "end_index": 5720,
+              "part_index": null,
+              "text": "**Zero Vendor Lock-in is a strict requirement:** You want standard open-source binaries (Kafka, Karapace, Flink) to ensure full data and architecture portability"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 5725,
+              "end_index": 5915,
+              "part_index": null,
+              "text": "**You need a unified multi-database stack:** You want to manage Kafka alongside PostgreSQL, Redis/Valkey, ClickHouse, and OpenSearch using a single cloud provider and CLI/Terraform interface"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 5920,
+              "end_index": 6104,
+              "part_index": null,
+              "text": "**Bring Your Own Cloud (BYOC):** You need high-performance managed Kafka deployed directly within your company's existing AWS/GCP/Azure accounts with strict data residency requirements"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+vs+Confluent+Kafka+comparison&client=app-vertex-grounding&safesearch=active\">Aiven vs Confluent Kafka comparison</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Confluent+Cloud+vs+Aiven+for+Apache+Kafka+pricing+model&client=app-vertex-grounding&safesearch=active\">Confluent Cloud vs Aiven for Apache Kafka pricing model</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Aiven vs Confluent Kafka comparison",
+          "Confluent Cloud vs Aiven for Apache Kafka pricing model"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "-kQPa4KdKITDvdIPwumUgAY",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1933,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1090,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1090
+      }
+    ],
+    "thoughts_token_count": 1734,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4757,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

@@ -1,0 +1,185 @@
+{
+  "id": "resp_01bc9d39a31bfa01006b0f323db30487d2a4fa03b9ce56976a",
+  "access_programs": null,
+  "created_at": 1796158013.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_01bc9d39a31bfa01006b0f323e517487d2b84db48bc3e2e82a",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed Kafka cost optimization Confluent Cloud AWS MSK pricing partitions retention compression tiered storage Azure Event Hubs Kafka pricing official",
+          "managed Kafka pricing Redpanda Cloud WarpStream Kafka cost object storage official"
+        ],
+        "query": "managed Kafka cost optimization Confluent Cloud AWS MSK pricing partitions retention compression tiered storage Azure Event Hubs Kafka pricing official",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_01bc9d39a31bfa01006b0f3241ab9887d2b3684f5763512775",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1344,
+              "start_index": 1271,
+              "title": "Managed Apache Kafka – Amazon MSK pricing – AWS",
+              "type": "url_citation",
+              "url": "https://aws.amazon.com/msk/pricing/?utm_source=openai"
+            },
+            {
+              "end_index": 2069,
+              "start_index": 1976,
+              "title": "Managed Kafka Connector Pricing | Confluent",
+              "type": "url_citation",
+              "url": "https://www.confluent.io/confluent-cloud/connect-pricing/?utm_source=openai"
+            },
+            {
+              "end_index": 3021,
+              "start_index": 2895,
+              "title": "Amazon Managed Streaming for Apache Kafka - Developer Guide",
+              "type": "url_citation",
+              "url": "https://docs.aws.amazon.com/pdfs/msk/latest/developerguide/MSKDevGuide.pdf?utm_source=openai#page=148"
+            },
+            {
+              "end_index": 4390,
+              "start_index": 4317,
+              "title": "Managed Apache Kafka – Amazon MSK pricing – AWS",
+              "type": "url_citation",
+              "url": "https://aws.amazon.com/msk/pricing/?utm_source=openai"
+            },
+            {
+              "end_index": 5281,
+              "start_index": 5208,
+              "title": "Managed Apache Kafka – Amazon MSK pricing – AWS",
+              "type": "url_citation",
+              "url": "https://aws.amazon.com/msk/pricing/?utm_source=openai"
+            },
+            {
+              "end_index": 6001,
+              "start_index": 5929,
+              "title": "WarpStream Pricing: 80% Less Than Traditional Kafka | BYOC Streaming",
+              "type": "url_citation",
+              "url": "https://www.warpstream.com/pricing?utm_source=openai"
+            }
+          ],
+          "text": "You can cut managed Kafka costs substantially without taking on broker management, infrastructure maintenance, patching, or on-call responsibilities.\n\nI'd approach it in three stages: **optimize your existing deployment, change your pricing model, and then evaluate cheaper managed Kafka providers.** A migration may not be necessary.\n\n## 1. Optimize your existing Kafka deployment\n\nThese are generally the lowest-risk opportunities. The savings depend on which billing dimensions dominate your current invoice.\n\n| Optimization | Potential savings | Effort | Risk |\n|---|---|---|---|\n| Enable producer compression | High | Low | Low |\n| Reduce unnecessary retention | High | Low | Low–Medium |\n| Right-size cluster capacity | High | Medium | Medium |\n| Enable tiered storage | High | Medium | Low |\n| Remove unused topics and partitions | Medium | Low | Low |\n| Reduce cross-AZ and cross-region traffic | High | Medium | Medium |\n| Consolidate underutilized clusters | Medium–High | Medium | Medium |\n| Optimize managed connectors | Medium–High | Low–Medium | Low |\n| Negotiate committed-use discounts | Medium | Low | Financial commitment |\n\nThese are qualitative estimates, not guaranteed savings. AWS, Confluent and Google Cloud all have different billing dimensions. ([aws.amazon.com](https://aws.amazon.com/msk/pricing/?utm_source=openai))\n\n### Enable producer compression\n\nIf your producers are sending uncompressed messages, this is one of the first things I'd investigate.\n\nFor example, test the following producer configuration:\n\n```properties\ncompression.type=zstd\nlinger.ms=10\nbatch.size=65536\n```\n\nAlternatively, benchmark `lz4` if CPU utilization or latency is particularly important.\n\nCompression can reduce storage consumption, replication traffic, network bandwidth and volume-based charges where the provider meters compressed bytes. Some services, such as Confluent managed connectors, meter throughput before compression, so not every charge will decrease. ([confluent.io](https://www.confluent.io/confluent-cloud/connect-pricing/?utm_source=openai))\n\n### Reduce retention and use cheaper storage\n\nAvoid applying the same retention policy to every topic. Define retention according to actual business and replay requirements.\n\nFor example:\n\n| Topic category | Illustrative retention |\n|---|---:|\n| Debug events | 24 hours |\n| Application events | 3–7 days |\n| Business events | 14–30 days |\n| Long-term analytics | Object storage |\n| Compliance data | Policy-dependent archival |\n\nReducing retention from 30 days to 7 days cuts steady-state retained data volume by approximately **77%**, assuming constant ingestion. That does not necessarily translate into a 77% reduction in your overall bill.\n\nIf you need extended Kafka-native replay capabilities, consider managed tiered storage instead of keeping everything on expensive broker disks. Amazon MSK supports this approach. ([docs.aws.amazon.com](https://docs.aws.amazon.com/pdfs/msk/latest/developerguide/MSKDevGuide.pdf?utm_source=openai#page=148))\n\n### Eliminate overprovisioning\n\nReview the last 30 days of broker CPU, peak throughput, partition utilization, consumer lag, disk utilization, and latency.\n\nLook for idle development clusters, capacity provisioned for peaks that rarely occur, abandoned topics, unnecessary partitions, oversized brokers, and redundant consumers.\n\nAvoid reducing production replication factors or availability guarantees solely to save money. Preserve enough capacity to handle traffic spikes and broker failures.\n\n## 2. Choose a better pricing model\n\nYour current provider may already offer a more economical deployment model.\n\n| Workload profile | Pricing model worth evaluating |\n|---|---|\n| Small, intermittent workloads | Serverless or consumption-based |\n| Large, predictable workloads | Provisioned capacity |\n| High throughput and long retention | Object-storage-backed streaming |\n| Many small environments | Shared managed clusters |\n| Stable long-term demand | Committed-use contracts |\n| Heavy consumer fan-out | Low-cost data transfer model |\n\nFor example, Amazon MSK Serverless charges for several dimensions, including cluster hours, partitions, data transfer and storage. Serverless doesn't automatically mean cheaper. Confluent also offers consumption-based and committed-use purchasing models. ([aws.amazon.com](https://aws.amazon.com/msk/pricing/?utm_source=openai))\n\nRun the numbers against your actual workload rather than just comparing advertised entry-level prices.\n\n## 3. Consider cheaper managed Kafka alternatives\n\nYou don't have to self-host Kafka to move away from your existing vendor.\n\n| Provider | Best candidate for |\n|---|---|\n| Amazon MSK Provisioned | AWS-native, predictable workloads |\n| Amazon MSK Serverless | Variable workloads where capacity management is undesirable |\n| Confluent Cloud | Teams requiring a broader managed streaming ecosystem |\n| Google Cloud Managed Kafka | GCP-native applications |\n| WarpStream | High-throughput workloads and expensive storage or networking |\n\nAmazon MSK, Confluent and Google Cloud offer managed Apache Kafka services. WarpStream takes a different approach using a Kafka-compatible architecture backed by object storage. ([aws.amazon.com](https://aws.amazon.com/msk/pricing/?utm_source=openai))\n\n### Consider managed BYOC\n\nBring Your Own Cloud (BYOC) is particularly interesting if you want infrastructure cost savings without operating Kafka yourself.\n\nIn this model, infrastructure runs inside your cloud account while a vendor manages the streaming platform. You typically pay both the underlying cloud infrastructure bill and a vendor service fee.\n\nWarpStream is one option worth benchmarking, particularly when storage and cross-availability-zone traffic dominate your bill. Its object-storage architecture has different latency characteristics from conventional Kafka, so you should validate it against your application's requirements. ([warpstream.com](https://www.warpstream.com/pricing?utm_source=openai))\n\nBYOC does not necessarily mean zero operational responsibility. Check who owns upgrades, incident response, infrastructure permissions, scaling and availability.\n\n## 4. Reduce the amount of data going through Kafka\n\nSometimes the most effective Kafka optimization isn't at the infrastructure layer at all.\n\nReview whether you're unnecessarily:\n\n- Publishing entire database records when only a few fields changed.\n- Sending verbose JSON payloads instead of Avro or Protobuf.\n- Broadcasting events that no application consumes.\n- Duplicating events across multiple topics.\n- Keeping historical analytical data in Kafka indefinitely.\n- Using Kafka to transport large files instead of object-storage references.\n- Running redundant consumer groups that repeatedly read the same data.\n- Mirroring non-critical topics across regions.\n\nThese changes can reduce costs without changing your managed provider or sacrificing reliability.\n\n## 5. Set a measurable cost-reduction target\n\nAs an illustrative example, suppose you're currently spending $10,000 per month.\n\n| Cost category | Current | Optimized target |\n|---|---:|---:|\n| Compute and cluster capacity | $4,000 | $2,800 |\n| Storage | $2,000 | $800 |\n| Networking | $2,500 | $1,500 |\n| Connectors and other services | $1,500 | $1,000 |\n| **Total** | **$10,000** | **$6,100** |\n\nThat's a hypothetical saving of **39%, or $46,800 annually**, without self-hosting. These figures illustrate a cost model, not a forecast based on your deployment.\n\n## What I would do first\n\n**Week 1:** Break down the Kafka invoice into compute, storage, ingress, egress, partitions, connectors, networking and support.\n\n**Week 2:** Implement compression, retention optimization and unused-resource cleanup.\n\n**Week 3:** Evaluate capacity reductions, tiered storage and cluster consolidation.\n\n**Week 4:** Benchmark competing managed providers and use their quotes to negotiate with your existing vendor.\n\nI would prioritize these changes before committing to a migration, since switching providers introduces engineering costs, compatibility risks and potentially duplicate infrastructure charges during the transition.\n\n## What I'd need to give you a more precise recommendation\n\nIf you share the following details, I can build a more specific cost comparison:\n\n- Current managed Kafka provider and cloud region\n- Approximate monthly Kafka bill\n- Daily data ingestion volume\n- Daily consumer read volume\n- Number of topics, partitions and clusters\n- Average retention period\n- Peak throughput and latency requirements\n- Usage of managed connectors, Schema Registry or stream processing\n- Whether managed BYOC is acceptable\n\nWithout that information, I've assumed you want to preserve Kafka client compatibility, production reliability and outsourced operations. I haven't assumed that migrating providers or relaxing latency and durability requirements is acceptable.\n\n**My recommendation is to exhaust compression, retention, right-sizing and network optimization first, then evaluate object-storage-backed managed Kafka if the remaining bill is still too high.**",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158028.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10877,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1835,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 12712
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

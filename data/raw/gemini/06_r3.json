@@ -1,0 +1,930 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:45:15 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=17385",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Choosing the best enterprise managed Kafka platform depends on your cloud strategy, data governance needs, security/compliance requirements, and budget. The market features several distinct categories of providers:\n\n---\n\n### 1. Confluent Cloud *(Industry Standard & Category Leader)*\nFounded by the original creators of Apache Kafka, Confluent Cloud is widely considered the gold standard for enterprise data streaming.\n\n* **Best For:** Enterprises requiring comprehensive data governance, multi-cloud portability, and deep ecosystem integration.\n* **Key Strengths:**\n  * **Stream Governance:** Integrated Schema Registry, data quality rules, and automated data lineage tracking.\n  * **Kora Engine:** Proprietary cloud-native engine that makes Kafka serverless with instant elasticity and multi-tenancy.\n  * **Ecosystem & Connectors:** Over 120+ pre-built, fully managed source and sink connectors (Snowflake, MongoDB, Salesforce, S3, etc.).\n  * **Stream Processing:** Built-in, fully managed Apache Flink integration for real-time SQL transformations.\n  * **Multi-Cloud & Hybrid:** Available across AWS, Azure, and GCP, with BYOC (Bring Your Own Cloud) and on-premises options via Confluent Platform.\n\n---\n\n### 2. Amazon MSK (Managed Streaming for Apache Kafka)\nAWS’s native managed Kafka service offers both provisioned cluster and serverless deployment models.\n\n* **Best For:** Organizations heavily standardized on AWS infrastructure, IAM security, and AWS procurement.\n* **Key Strengths:**\n  * **Deep AWS Integration:** Seamless integration with AWS IAM for access control, CloudWatch for metrics, Glue Schema Registry, and MSK Connect.\n  * **MSK Express Brokers:** Provides up to 3x higher throughput per broker and up to 20x faster scaling compared to standard MSK clusters.\n  * **Tiered Storage:** Decouples compute from storage by offloading historical data to Amazon S3, lowering retention costs.\n  * **Consolidated Billing:** Simplifies enterprise purchasing under existing AWS commits (EDPs).\n\n---\n\n### 3. Aiven for Apache Kafka\nAiven delivers fully managed open-source data infrastructure across all major cloud hyperscalers.\n\n* **Best For:** Enterprises prioritizing multi-cloud freedom, open-source purity, and predictable pricing models.\n* **Key Strengths:**\n  * **Multi-Cloud Simplicity:** Runs natively across AWS, Azure, GCP, and DigitalOcean with identical management tools.\n  * **Pure Open Source:** Based on upstream Apache Kafka with no proprietary vendor lock-in.\n  * **Integrated Data Stack:** Easily connects with other Aiven-managed open-source technologies (PostgreSQL, OpenSearch, ClickHouse, Apache Flink).\n  * **Predictable Pricing:** Clear hourly/monthly rates with no hidden per-GB egress or partition surcharges.\n\n---\n\n### 4. NetApp Instaclustr\nInstaclustr provides managed open-source Apache Kafka backed by enterprise-grade SLAs and 24/7 human operations support.\n\n* **Best For:** Regulated industries needing strict uptime SLAs, dedicated expert support, and non-proprietary setups.\n* **Key Strengths:**\n  * **High Availability & SLAs:** Offers up to 99.99% uptime guarantees backed by 24/7 Kafka-certified engineers.\n  * **Multi-Cloud & On-Premises/BYOC:** Deploys in your cloud account (AWS, Azure, GCP) or managed infrastructure.\n  * **Compliance Ready:** Certified SOC 2 Type II, ISO27001, PCI-DSS, and HIPAA compliant.\n\n---\n\n### 5. Redpanda Cloud *(Kafka-Compatible High-Performance Alternative)*\nWhile not built on the Java-based Apache Kafka codebase, Redpanda is a C++-rebuilt, 100% Kafka API-compatible streaming platform.\n\n* **Best For:** Workloads with strict ultra-low latency demands, high throughput, and a desire to reduce infrastructure footprints.\n* **Key Strengths:**\n  * **Performance & Efficiency:** Up to 10x lower tail latency and significantly higher throughput per core due to its thread-per-core C++ architecture.\n  * **Simpler Ops:** No JVM garbage collection, no external consensus state complexity (built-in Raft engine).\n  * **BYOC & SaaS:** Offers hosted cloud or Bring-Your-Own-Cloud deployment options to keep data inside your VPC.\n\n---\n\n### 6. Cloud-Native Storage Decoupled Platforms (AutoMQ / WarpStream)\nEmerging enterprise platforms re-architect Kafka directly on top of cloud object storage (AWS S3, Azure Blob, Google Cloud Storage).\n\n* **AutoMQ:** Brings Apache Kafka compute/storage separation natively to your own cloud account (BYOC), slashing cross-AZ traffic fees and storage costs.\n* **WarpStream:** A serverless Kafka-compatible engine that writes directly to object storage, virtually eliminating partition rebalancing and broker management overhead.\n\n---\n\n### Key Comparison Summary\n\n| Feature / Criteria | Confluent Cloud | Amazon MSK | Aiven | Instaclustr | Redpanda Cloud |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Deployment Models** | SaaS, BYOC, On-Prem | Cloud Native (AWS) | SaaS / Multi-Cloud | SaaS / BYOC | SaaS / BYOC |\n| **Core Engine** | Confluent Kora | Apache Kafka | Apache Kafka | Apache Kafka | C++ (Kafka API) |\n| **Governance Features**| Best-in-class | Basic (Glue/IAM) | Moderate | Moderate | Built-in |\n| **Stream Processing** | Native Flink | Kinesis Data Analytics | Aiven Flink integration | Apache Flink add-on | WebAssembly |\n| **Best Egress Cost Ops**| Elastic (Serverless) | Tiered S3 | Flat rates | Flat rates | S3 Object Tiering |\n\n---\n\n### How to Choose for Your Enterprise:\n\n1. **Go with Confluent Cloud if:** You treat real-time data streaming as a primary nervous system, need end-to-end data governance, use stream processing (Flink), or run workloads across multiple public clouds.\n2. **Go with Amazon MSK if:** Your entire tech stack is already in AWS, and you want to leverage AWS IAM, S3, and existing enterprise cloud credits (EDPs).\n3. **Go with Aiven or Instaclustr if:** You want standard open-source Apache Kafka managed across clouds without proprietary extensions or vendor lock-in.\n4. **Go with Redpanda / AutoMQ if:** Your primary goals are slashing infrastructure and cross-AZ networking costs while dramatically lowering message latencies.",
+            "thought": null,
+            "thought_signature": "EtUjCtIjAVjVB3tZwICxFxo7_h6Iw9I20YSyGfP7ZPFEm_bRZWtWjEh28c-D10v9kTXI-us0tBr3pjzlAvmNMx3Y9XR24frxT5LM0mVtt9n9Q-uOACem5EUkfSmztfy1RU786OLjQnADUJCioYHye_wzsImZvc45sZx2VJusvPkYVWNXN8wn3DQtEyJB56XM_sJl8t1wuFm4oy872KC3Kwec9fEuGtEYacRyjBpf8cuGpzC5zCCUtXdN8trsw5rh8fbsNy_WZ2dxjiraeP83-gRTzNNsd0h1HToMWgIMtjofh45dUNXWoNJu3yu_UVlzzg9QYY9tOme80Nl_Shzs5hWCFZUnwgwdc_Xqj8KqmIS_1XCdB296NFrlT_xKkOiujTvraYi_11EHGdAi7UZIkZfNwnGixrbBcC8r8-sKe21wIcKf2nnvCitn_3ntjuyb9WFvt7613UkPVVEE3gWadUoQCZuyAqO0nDaSJxWarUjyphqRDpxyd2eJ9wVPDARlPK1-6ndnNPEXqoPiBx1xEeBkO6Fsa5Rfis9AG-jpPktJ6UY6SSimnzxAYCSz2mjQMjFCaMs3pzivqDwH5dzhe9wu505Y22KMqpz1ApXBa8iRwbnVTEejAM983a0vpNLCFZZQ7a7Erx4bBl3KbFuikaxzTfavuSWPoPC68qZGJ3yft_ZYsdu6RkQnUNtq1xrFq-mEkRvvsBZwfyItp0Ryu7AoWrlkf51tLps9gTKEbGYGmO6vcZRz81_TVLfRwY0XhhN0dj4tjVApuy3aWd1nAbuT0-urUoxKF7FDqlCiydpAZX-u2Jze8mQGHmUuylV7EipSQa4A4f9vvHK4z0-IwbSymjpfQYpxbu4vWLtu-NSljJNAPi6zPfT7Y2t2nxdS0zCH2uYPO9vzs2h6MOC2h6sWFDGFS3979kl7xgxqTWcwMfUC-YYwN9WjOYuerlIOr-wxYh74O9T0MYpIv-9pmqKy3ejvHq5nj8i7b5y0OG97-so6skh-wAjisYDVXgRo2pQ9_Iu73R2EqNnFpzpvI_k5CP3C7YEkEmfASDlDasKNS38bjabRYrrwgVAV44nNd_zS5oEWPXN9dYZ6IDOaH4vIT-8rqmHqYaP5KXlXeC0VZyUt8eql-aHMHV__ROa0zTRtFhcLXeis2VAu83BUPb50Mr1b-fL-4YgkWtWbDSnuShy-Q2ndL6xRri6i123aw4rOZ1wZDupsxySdH_aWgbbsGuZrnRT5l6GdXOjoTzc1swxdnAsBV7lJKN3J82XTUGhhGq4f9PLzfCp9Wyg2I8HWAZQelAnJNBzjeijVcn9ie3qyjzl_5bhr7VJrpHgqqIGfhjT24EbHk3wdLU2f3LiDQuZfeTCO90F7UOTFgifiBo4hMhqXCGPbC38qW8pupuhyGc_C8MP31fd4nXY-myYRDO4YfMnHT835UUEMV6dXm4eog2E0-i0WPfV7xcjLmWKfjjBYtoRTYcM-G9t52c07qkIeDMPVfYnstAmV72z0vbtXYh-I7x0nnizmBQTZXvactEog65nHE2Y51xFJjFqw0C3LM_NgqRsAkLqjCE_ABzZeLZzdWnB7ReCe9Avb69GBGlZ6ThXkLAdzKTDQ7jz_ucIenHgH87ldQ9_XIhekCR-uNKg3iNf9CwA-jyTQ6M6JO_AKkbujaWWQADt46xROoxYzQ4U_eyxvyZIUU4bzBq1pr0L6TORBOg-Ppv-I9kT8dI1sZ4vZdVTbmErGqi4ZwJf54-cPsRWsihdZ7gZ5nBOjgaORcgwrRgoGnleFCnid0DVdSARyqoP-Lc2ClWcV6pwrzaKl0JVtHUxMHmvlirbsFvaFIGmT9n7UnmYeFgAVd1J3dlRzViL2JBCCbPKAfHyGLamxMAXRMCJm0-05rNS7d8vJpDDiRYIwK-4zAnB9liSJs-YOdJkQehBxrtlBImW1TSsq5UQ6nkFnShIBgaWsaJ0HSVwVoaeuqueSahaKHSK9mZAY3xvTT9ST3vT5WdGDQ8-Fd-ewZI3I1MlaYA6l1oAdK3TFWmL8k-GeT0Ulb5q_EdNXENt5E_zrqNGc7Hpu16Jm6sR_XqlvrPAhlfT3KQPYZIGkyoJjdVh_tAn-SXk1EcGi4a0Lgv-Y-PnrmmV3vPprBOtwnMi_PuOfRP31Dvo2lRhABGwosagQeXdKVjxHnttBky2bT5wFSF8a6Lhk-NkhwOyiBcjx9Gc2WZXbBuNzutvvDez-exzmECdRnIW1n5FvH1m1oKQc312elrRVzGf5DLyhzJm_GLDtRmcChxbb5-_fLQuxjHnG5rT-oGFFWSonj2pDw8i4lWUnQy3OCdRZaLmNJxKQLk_nMcd8dKsTekqNaHCpRvCWxTZVCIxQa-1OmN4QE7CxvfCvTIpY0LPWVUELZM0cLYupOJpLuw9sNO_dDUuBdksDm9n4E7baqD9UOfOCSxnfrXv5NnfrzMaMpzsZKzCE3deMpoImIxE6JJ1kwX6GskXQlfHK5bTyNxqt17GqN_dCmf9v8PtfSBDX7hH4oeKsErhLJmGNJ49ty_95Qkpt_APcz3rrHvUsDVlNr6qkuGBH90Pl8CBXeNxatCHXLbUtRLnr6RxfIidC-8mU8cokiazHof-o0gDHVhyagIFSvuC29AgHLUvfIuikQVAQkUvNyrPZppzGyx8E04tAyqRFeD7F6oC00ltHJwMh65VPMatUkfdqI5h2iC4T_A-9SMSurDoJCbmYkDXxLSf13W_3sKTzOSN-d7UYApJwagfoFq7vEFLclsgPzl2fHEcpJ6gvenaaQby5Uvlq6HhkRdxUj-hWKySUCz-VVFAVPir9ODr9HTigkmec7AOoQJEIPxfBzUt0hre5sdJs3VKVD90JKkE7xzKG9xupXmY5nhv3CQJwuW1Nm0xk-bU0TfZGkWFGSw1MGRPAZQYTHTthm3Z55lCt5MpFc0YPcH03-xNWiyfHXs5d0akJlnXh8AGY0J57mjGKWS3WKfuefggAYvdPlqu3t7t-jtWBarsbpIALG0aMhJvCi1DSOckF_ruMwGR-hJrVAJdsCxapnwEzRZnGzhnMQXN2vV9Xv1oQFhPCnstl40OWb7A9aSpkbburSugg-1f5bBYWptWYZsMAhu1QJbWbWteDMqMo5iEnckzKkVo-mlZD5H5xKBYvkIkuOcW7D8aFMn4qFmdusWkpsj4BmHKtl6pmI_jukd2tLrWPToKc3iDTUjrYfE7mOlPkLPfRZNTx6_ZK49D9lomWHGMllfpJGZhPIfZZjNl7GlsXopK_lXTbwQMTUkpxcD8lkuYG44G8QQrReG0XGvYfaCfyxJMkRhodB0X-2gqcIaobV3HdMpvQaykSf1VeOnl6HZyCaIze1VslcOeRarSFNk94r6oz1o2fZYfzNcy6ly7K-IwNZw0vszXhitZ2L1peoF1N44PzL4bMR33Ene7JXFXZR3K3sKfwGlFnttVz_h1-UWhMKBiJ8Se8mKUUDC_rtQfV46vzQieFfLnvq-syMioy4zgswHUXVPvDTvN8ToKJzFzhqFjseGtsfcsrCj5q9NQeipZsnJ_2Pa4FclGWhC4g4ir89oqgkbrwuFjYTQsuuKVk7FinuCtRqCCasDWLDDtQIOsFNcPHXFnSVzwUVv3yUAwtA0p6bkpnV9_V1W1lV_vOVyE-xp4NbqBbC81RG0GCBeqoeeeBtgBQBxFNu-O60U4jPEYLrF1CUx3teh82vu8L9ILa1RKyzP6Q74zcE2_DHf0kmva2M3tskXe9LcwwvhWXGUOCmmYwezIlXGBnf2U55V0aGyyMzAg1Ky9atWjTs2t3IezA8LaJNb0XhdRb09UaeJ-uIiXEUv2BvuGJydezGrUIjbcMtG7MNmiQwA_5CXuUseF6ERqkf1LAUbHVXUn02dNzGFjYnCL7WhB0GsXAe0qMdAnb7bc5LXNuRxihzaUTT5fa899f_tKkdjm_gau7yklVSoy7upo1qHqbE8uOTzogKTLga3GNlNwQNGlnuCZpG3H6h1UKj695rDKSB4AvPYSKc_hp9IszcbSGJ2MLuXHb9LZAd0Ws42F4w7ZxOPK-tAnRIp1sqo8s7Ax7Y8hTOy2hkxoBwefESb-9yVFJrlOZGryoe66Y7T2un_ZBIp1Xjhepet-mpEvf4SFdNHvDCEQcQ02C6BOkd2J_IfeXviRCA9VWJioy3Gl_k3B4hyCkoa-8ORuRv9NDFjOcrcGawDCm87j9f2boAnpoW-55p8hwPcayNp05XsDM-FWx-Kwslh81CqlsEZXtwswKqUFQAVD1q9S5AhH_IRrbDs2lKUBTkec975dfqIU1ynislzXnx7jyE7138nmFIoKl4MWzonMRhHfpMMBmLXWkgaWWXTz2rvxtvTw_tGIxORhGjTpXQA9wlrIhdCCp7fNRSxKnTXmlHFb8kZqwO2TWedvwD6IrqAZRGG5EKRc8rYh0J3kHm6e7GkFq83HO9_l3cTJhsW2ANYngF_qlhVdHlEa83KZp-r0IhRey-kBiL_tnSN2xh4KSULAdnIjtntyUfJlkFdIsxoMflvQRDJ5RuDNIH5Wrry3qTDxY1LlizsdLCZ0k0dv8mMlQC8H49-psWm13yvu7J1tTTTRkbD3WNWCPYg8qn3sSWKHRYwCbrbsO8UkqEO99SlSYeePBmbusTzxd2yEN4ikr8pI3OY_yTjUXt_3Fz-nq82TAyE2YTqZYVfr7j_V18BLAB3BxrFl4q2lmg7vDs1n0KIJHudExen-2oPMI4Kp07VKVUlbHfcLbCVOrkgRyqz_KnFvoprJXyvAFAVxiKc6Mlk4T0rEOG4zCxawnFv3qScgIjx3j4ljRghwpjizOoct-7Y27OhPymUCG0ggCjXcCxUHvvcTD-mvTKUJFW6ASiMK1rvNirx_x3d9xjWMSoOn6S1ywB3If5MygsLLQxSzJisR4zqILin1fpLc5X7d08LBdZ7SDfEzpxENtGTy12VDrluQbWuGnjkhEVXFNIBNPBpDDlOodxiaEZi3ZijyRYL_sIpfuFLxzHTYmH4BnjL_rdazNwB-nnew-cvmzsxKzgUivrpxr3z3oryysbZR_6sP7OHWCxfJ1PtZk7Hb9aibkOF3mN7taCQn55N5MkQbnBtUL5bhSlwUy4sarPbKTXQo6Y5fQX7fs5rUJYlZ_pKBbJd8ssZw56qu_UsJk69afmfTKnKqiIRIlRQwPi1vzDoeP7z7UQXF0dsZWrQs3ZQHxhFbrqaWQSdbgg_oSxdPkklss0-d7Z3Wp87szd-F2BVxYPs15TPJXaYRzYcJmThdij4qsLXZAimvdsxxDU881Zma9u3Sv3bFJmYiuiy5qFeGyUQim_oUdsrLVE-mhB1s1AJVnhGu_dMcf77Xlgh1DTatDctAEdWJ_hdMtfwka9P6UzkAhz_ftDmUN9XUuBMY4H7L1zNjmJIZea74KNbSlIvDU9TU0wkutizEs55-7n1j7PXiNLl_RMZovcMOjAlcA_-tAoGCqzbHYriI8i5UkK9H-5nyouAayssx78zwE0frkoh9TlNqAEV3J8iICGQzGtoV36vT_iNfbHX872VewRHkcXy2MKTtceAXm3BZqwuEy8lipQZt6mOc0f7pLbqmNEotMSglMTTJlkqvaOFooSbW4EYRY0MKj3Ie1EA2WqQb23UF-JS3MgV-xz4g95UOVP-jh-AIHyflM66etHkdMbfc2IGToFA38Jlp_Nv8iI3yXprXn5Tq4e96qN-l8VBDjahg5jEr8fy08qFXTKEhZzqvw6qI4mxKIuIV6yDcwRtJhYU10gldEWCTCP0jTkhP9v-E5xsv0_zotnpHe_d6p5tHvdEu63oFUxbj8KyUkgprMugBh3FkXWENDtANXkQ0P6RIwtDIjYW1F2gZzlQ-mohnfKBjzulkP2AHHV63xk5-x0SLEnVpxi44tLHQGRhErzulOn8JIRbWIYTLC1SXX1v-y7mfpF9bvWskqhlWbfiJ4nSRDGDHLs0RZVBMoIvY1WCkP28kcyQupXWA50ABO-_SnlkCcW__J29-nOeCPOecl5pCtFMZAsBYqkq7ni5APFV2PsQWLQwBe3Cg7ih0wKv8=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "automq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGXvvA_CcaWhmJQ1C_2EITN41Bg5aOFbMqqMBb5helhU5R8PuNcxoHWa5IQ7Boc9g70PbFchuJjOwhn-T7rC1NIZjjPUdetX9sI0S_Z1aFv9WG_nbouo26kmxF4_lz0iSD2D-71OhIV-50ZAdDxR0yURFRN0iakbdugCTunYYKlH-COXeGCMLvgXQXjh6G46gUnb0yUbyYqA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "oso.sh",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZKvikgnBVWN3CaNUntMzXpBbJIc6vEw3IyUYSno4uvlZGEN0XMXpWFqx_C4ROd8_ybIwLrhzdAz07s8l3_eyJ1l0QkXtX1qFfi0k6PB6X5NsSaL0F4VNgNlp0pFHyjoVUsgvsEYA="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "medium.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGccE4yBo0Y1rwTwxh3UHYYJSg0O56kN5qHSuTjRxrBq_dxSezXLBz-qJNZW5QMaTJDdnma4MHvUeKux-3vG6GBxcHtBF4gm2BVS1CYhTurdk8O3cvI7pHsRxFRFiz-ndYMXnYIOJdZQOBOZ3hC5ltTEYC4yHmGjChDTEJrQfaopSV2_Xir7i0jRttTokbAOQWpy7e_4p9ub2PK-6u491Odqw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "acemq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE70WFbGqKvaSfIZ56HVAWCAhCAeQFF8pvzdqeCXaWdbFHC9HKOumR0a1AUSrmpewLdMdgHnTy5T5joB4lQHiKgufTigUP919HCs3XCwiqoe_Eh3TgiSodhsZnj1X9PnZOW_tbRgy4="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "conduktor.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD1SuRmRE1Ranm1cMNv6E5OfowpJMHOCSLnFYkt_UTpaUlq7DtJFQ6f7TIDtFoL3Z8MOi_OBBEHkS6G-thyUO5hHV2pNJjIcdnIE4yGSJPNEfdWSEzraw2HL6NbaxgJscMZmOcY-S62LeqZGyhKZ8q4A-wVO8="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "inteca.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwCv9fyei4sXNtlEQUNvcPBDgXsqZcxLZXKy3MN2esIi5uXXe55fYv3lz-NoSZPN7DQGud_iPPgHdUNPFYomx-KWIR_N09K-UAj7BzXNSPvM9S-ROkWkfdioB5g101B5i7V6Pjmg14eIVB4rIWBP-ljCvrjnJ6sqcaqzx89bHk7w=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "amazon.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4ZflrL6PcnbQuklc3NWy3oQ5kC_vEiyCLxAWWmrtExDtoiNfn8ebq9ss5KLRlPoTt5zPmAizMe5D9QSWb04wg0Hk9BDBV0fAOhWCHJZgyH54="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "medium.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGccE4yBo0Y1rwTwxh3UHYYJSg0O56kN5qHSuTjRxrBq_dxSezXLBz-qJNZW5QMaTJDdnma4MHvUeKux-3vG6GBxcHtBF4gm2BVS1CYhTurdk8O3cvI7pHsRxFRFiz-ndYMXnYIOJdZQOBOZ3hC5ltTEYC4yHmGjChDTEJrQfaopSV2_Xir7i0jRttTokbAOQWpy7e_4p9ub2PK-6u491Odqw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "instaclustr.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa1MO9P8wsYRSxU4bkCnYIrFLA7FuAstF8B2L9Y2C12z7t2Wtd0w8yGX5ra_3diKcD5jqhpxf8nGG3DKqn36M_19jnZuvCslPHjXUmvsCmjBeImarrrdgK4nelO5H3-7_rDHxgQPvpsKKlkfYEV5apU8C_iAsa5QBGJLz-EnLyFvEx1HNIhXYJmqsIdSoyEO2FLBfxEZntkpB7bN_ZN3t21Ts="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "domo.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy1U428iwYpFRFXcYaZmTSExHVdgWX_UhBYndb3_L6LT7pf1bCbbBJrno5dxOdlBHBmALThR00J2oqGF7pv-GU_fpflDVbuCLV6kpEb-THc6n18wz5ERveYcLaZSMbjoWS7FVFgYtGXyvsnQ=="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 151,
+              "part_index": null,
+              "text": "Choosing the best enterprise managed Kafka platform depends on your cloud strategy, data governance needs, security/compliance requirements, and budget"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 284,
+              "end_index": 332,
+              "part_index": null,
+              "text": "Founded by the original creators of Apache Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 284,
+              "end_index": 418,
+              "part_index": null,
+              "text": "Founded by the original creators of Apache Kafka, Confluent Cloud is widely considered the gold standard for enterprise data streaming"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              1
+            ],
+            "segment": {
+              "start_index": 423,
+              "end_index": 545,
+              "part_index": null,
+              "text": "**Best For:** Enterprises requiring comprehensive data governance, multi-cloud portability, and deep ecosystem integration"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 572,
+              "end_index": 678,
+              "part_index": null,
+              "text": "**Stream Governance:** Integrated Schema Registry, data quality rules, and automated data lineage tracking"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 684,
+              "end_index": 802,
+              "part_index": null,
+              "text": "**Kora Engine:** Proprietary cloud-native engine that makes Kafka serverless with instant elasticity and multi-tenancy"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 808,
+              "end_index": 940,
+              "part_index": null,
+              "text": "**Ecosystem & Connectors:** Over 120+ pre-built, fully managed source and sink connectors (Snowflake, MongoDB, Salesforce, S3, etc.)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              4
+            ],
+            "segment": {
+              "start_index": 946,
+              "end_index": 1051,
+              "part_index": null,
+              "text": "**Stream Processing:** Built-in, fully managed Apache Flink integration for real-time SQL transformations"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1057,
+              "end_index": 1119,
+              "part_index": null,
+              "text": "**Multi-Cloud & Hybrid:** Available across AWS, Azure, and GCP"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              3
+            ],
+            "segment": {
+              "start_index": 1057,
+              "end_index": 1200,
+              "part_index": null,
+              "text": "**Multi-Cloud & Hybrid:** Available across AWS, Azure, and GCP, with BYOC (Bring Your Own Cloud) and on-premises options via Confluent Platform"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              6
+            ],
+            "segment": {
+              "start_index": 1263,
+              "end_index": 1364,
+              "part_index": null,
+              "text": "AWS’s native managed Kafka service offers both provisioned cluster and serverless deployment models"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 1369,
+              "end_index": 1474,
+              "part_index": null,
+              "text": "**Best For:** Organizations heavily standardized on AWS infrastructure, IAM security, and AWS procurement"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              4
+            ],
+            "segment": {
+              "start_index": 1501,
+              "end_index": 1642,
+              "part_index": null,
+              "text": "**Deep AWS Integration:** Seamless integration with AWS IAM for access control, CloudWatch for metrics, Glue Schema Registry, and MSK Connect"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              6
+            ],
+            "segment": {
+              "start_index": 1648,
+              "end_index": 1782,
+              "part_index": null,
+              "text": "**MSK Express Brokers:** Provides up to 3x higher throughput per broker and up to 20x faster scaling compared to standard MSK clusters"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 1788,
+              "end_index": 1907,
+              "part_index": null,
+              "text": "**Tiered Storage:** Decouples compute from storage by offloading historical data to Amazon S3, lowering retention costs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 1913,
+              "end_index": 2005,
+              "part_index": null,
+              "text": "**Consolidated Billing:** Simplifies enterprise purchasing under existing AWS commits (EDPs)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 2043,
+              "end_index": 2139,
+              "part_index": null,
+              "text": "Aiven delivers fully managed open-source data infrastructure across all major cloud hyperscalers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              1
+            ],
+            "segment": {
+              "start_index": 2144,
+              "end_index": 2254,
+              "part_index": null,
+              "text": "**Best For:** Enterprises prioritizing multi-cloud freedom, open-source purity, and predictable pricing models"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 2281,
+              "end_index": 2395,
+              "part_index": null,
+              "text": "**Multi-Cloud Simplicity:** Runs natively across AWS, Azure, GCP, and DigitalOcean with identical management tools"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 2401,
+              "end_index": 2488,
+              "part_index": null,
+              "text": "**Pure Open Source:** Based on upstream Apache Kafka with no proprietary vendor lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              1
+            ],
+            "segment": {
+              "start_index": 2781,
+              "end_index": 2900,
+              "part_index": null,
+              "text": "Instaclustr provides managed open-source Apache Kafka backed by enterprise-grade SLAs and 24/7 human operations support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              1
+            ],
+            "segment": {
+              "start_index": 2905,
+              "end_index": 3020,
+              "part_index": null,
+              "text": "**Best For:** Regulated industries needing strict uptime SLAs, dedicated expert support, and non-proprietary setups"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 3047,
+              "end_index": 3114,
+              "part_index": null,
+              "text": "**High Availability & SLAs:** Offers up to 99.99% uptime guarantees"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              1
+            ],
+            "segment": {
+              "start_index": 3047,
+              "end_index": 3155,
+              "part_index": null,
+              "text": "**High Availability & SLAs:** Offers up to 99.99% uptime guarantees backed by 24/7 Kafka-certified engineers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 3161,
+              "end_index": 3270,
+              "part_index": null,
+              "text": "**Multi-Cloud & On-Premises/BYOC:** Deploys in your cloud account (AWS, Azure, GCP) or managed infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 3441,
+              "end_index": 3569,
+              "part_index": null,
+              "text": "While not built on the Java-based Apache Kafka codebase, Redpanda is a C++-rebuilt, 100% Kafka API-compatible streaming platform"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              1
+            ],
+            "segment": {
+              "start_index": 3574,
+              "end_index": 3702,
+              "part_index": null,
+              "text": "**Best For:** Workloads with strict ultra-low latency demands, high throughput, and a desire to reduce infrastructure footprints"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 3729,
+              "end_index": 3876,
+              "part_index": null,
+              "text": "**Performance & Efficiency:** Up to 10x lower tail latency and significantly higher throughput per core due to its thread-per-core C++ architecture"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              1
+            ],
+            "segment": {
+              "start_index": 3882,
+              "end_index": 3987,
+              "part_index": null,
+              "text": "**Simpler Ops:** No JVM garbage collection, no external consensus state complexity (built-in Raft engine)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              3
+            ],
+            "segment": {
+              "start_index": 3993,
+              "end_index": 4101,
+              "part_index": null,
+              "text": "**BYOC & SaaS:** Offers hosted cloud or Bring-Your-Own-Cloud deployment options to keep data inside your VPC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4179,
+              "end_index": 4310,
+              "part_index": null,
+              "text": "Emerging enterprise platforms re-architect Kafka directly on top of cloud object storage (AWS S3, Azure Blob, Google Cloud Storage)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4315,
+              "end_index": 4465,
+              "part_index": null,
+              "text": "**AutoMQ:** Brings Apache Kafka compute/storage separation natively to your own cloud account (BYOC), slashing cross-AZ traffic fees and storage costs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4469,
+              "end_index": 4636,
+              "part_index": null,
+              "text": "**WarpStream:** A serverless Kafka-compatible engine that writes directly to object storage, virtually eliminating partition rebalancing and broker management overhead"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4809,
+              "end_index": 4854,
+              "part_index": null,
+              "text": "| **Deployment Models** | SaaS, BYOC, On-Prem"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4809,
+              "end_index": 4875,
+              "part_index": null,
+              "text": "| **Deployment Models** | SaaS, BYOC, On-Prem | Cloud Native (AWS)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 4809,
+              "end_index": 4896,
+              "part_index": null,
+              "text": "| **Deployment Models** | SaaS, BYOC, On-Prem | Cloud Native (AWS) | SaaS / Multi-Cloud"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4809,
+              "end_index": 4910,
+              "part_index": null,
+              "text": "| **Deployment Models** | SaaS, BYOC, On-Prem | Cloud Native (AWS) | SaaS / Multi-Cloud | SaaS / BYOC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4809,
+              "end_index": 4924,
+              "part_index": null,
+              "text": "| **Deployment Models** | SaaS, BYOC, On-Prem | Cloud Native (AWS) | SaaS / Multi-Cloud | SaaS / BYOC | SaaS / BYOC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 4927,
+              "end_index": 4961,
+              "part_index": null,
+              "text": "| **Core Engine** | Confluent Kora"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 4927,
+              "end_index": 4976,
+              "part_index": null,
+              "text": "| **Core Engine** | Confluent Kora | Apache Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 4927,
+              "end_index": 4991,
+              "part_index": null,
+              "text": "| **Core Engine** | Confluent Kora | Apache Kafka | Apache Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 4927,
+              "end_index": 5006,
+              "part_index": null,
+              "text": "| **Core Engine** | Confluent Kora | Apache Kafka | Apache Kafka | Apache Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 4927,
+              "end_index": 5024,
+              "part_index": null,
+              "text": "| **Core Engine** | Confluent Kora | Apache Kafka | Apache Kafka | Apache Kafka | C++ (Kafka API)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 5027,
+              "end_index": 5067,
+              "part_index": null,
+              "text": "| **Governance Features**| Best-in-class"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 5027,
+              "end_index": 5086,
+              "part_index": null,
+              "text": "| **Governance Features**| Best-in-class | Basic (Glue/IAM)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5027,
+              "end_index": 5097,
+              "part_index": null,
+              "text": "| **Governance Features**| Best-in-class | Basic (Glue/IAM) | Moderate"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5027,
+              "end_index": 5108,
+              "part_index": null,
+              "text": "| **Governance Features**| Best-in-class | Basic (Glue/IAM) | Moderate | Moderate"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              4
+            ],
+            "segment": {
+              "start_index": 5122,
+              "end_index": 5160,
+              "part_index": null,
+              "text": "| **Stream Processing** | Native Flink"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 5250,
+              "end_index": 5298,
+              "part_index": null,
+              "text": "| **Best Egress Cost Ops**| Elastic (Serverless)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 5250,
+              "end_index": 5310,
+              "part_index": null,
+              "text": "| **Best Egress Cost Ops**| Elastic (Serverless) | Tiered S3"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 5408,
+              "end_index": 5614,
+              "part_index": null,
+              "text": "**Go with Confluent Cloud if:** You treat real-time data streaming as a primary nervous system, need end-to-end data governance, use stream processing (Flink), or run workloads across multiple public clouds"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              0
+            ],
+            "segment": {
+              "start_index": 5619,
+              "end_index": 5770,
+              "part_index": null,
+              "text": "**Go with Amazon MSK if:** Your entire tech stack is already in AWS, and you want to leverage AWS IAM, S3, and existing enterprise cloud credits (EDPs)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              1
+            ],
+            "segment": {
+              "start_index": 5775,
+              "end_index": 5925,
+              "part_index": null,
+              "text": "**Go with Aiven or Instaclustr if:** You want standard open-source Apache Kafka managed across clouds without proprietary extensions or vendor lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              0
+            ],
+            "segment": {
+              "start_index": 5930,
+              "end_index": 6086,
+              "part_index": null,
+              "text": "**Go with Redpanda / AutoMQ if:** Your primary goals are slashing infrastructure and cross-AZ networking costs while dramatically lowering message latencies"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=enterprise+managed+kafka+platforms+comparison&client=app-vertex-grounding&safesearch=active\">enterprise managed kafka platforms comparison</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=best+managed+apache+kafka+cloud+providers&client=app-vertex-grounding&safesearch=active\">best managed apache kafka cloud providers</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "enterprise managed kafka platforms comparison",
+          "best managed apache kafka cloud providers"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "2T8Pa9OhOMGG28oPkvD16Qo",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1952,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 413,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 413
+      }
+    ],
+    "thoughts_token_count": 1448,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3813,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

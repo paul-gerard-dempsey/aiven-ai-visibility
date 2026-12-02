@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:40:20 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=19641",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Setting up a managed Apache Kafka cluster for an event-driven application involves several distinct phases: selecting a provider, network/security configuration, topic design, application integration, and operational setup. \n\nHere is a step-by-step guide to setting up managed Kafka end-to-end.\n\n---\n\n### Phase 1: Choose Your Managed Provider\n\nSelect a platform based on your cloud ecosystem and operational requirements:\n\n*   **Confluent Cloud:** Fully managed, serverless or provisioned, multi-cloud. Best for native Kafka features, built-in Schema Registry, stream processing (ksqlDB), and rich connector ecosystem.\n*   **AWS MSK (Managed Streaming for Apache Kafka):** Deep integration with AWS services, AWS IAM authentication, and options for Serverless or Provisioned clusters.\n*   **Aiven for Apache Kafka:** Great for multi-cloud deployments with open-source tool integrations.\n*   **Azure Event Hubs (Kafka API):** Ideal if you are deeply embedded in Azure and want a Kafka-compatible interface over Event Hubs.\n\n*Recommendation for beginners/startups:* **Serverless tiers** (e.g., Confluent Cloud Serverless or AWS MSK Serverless) eliminate cluster sizing decisions and let you pay per read/write volume.\n\n---\n\n### Phase 2: Provisioning & Networking\n\n#### 1. Cluster Sizing (if Provisioned)\n*   **Replication Factor:** Always set to `3` for production clusters.\n*   **Availability Zones:** Spread across at least 3 AZs for high availability.\n*   **Min In-Sync Replicas (min.insync.replicas):** Set to `2` to prevent data loss if one node drops offline.\n\n#### 2. Network Isolation\nAvoid public internet access for Kafka brokers.\n*   **VPC Peering / PrivateLink / Private Service Connect:** Connect your application servers (Kubernetes, AWS ECS, Lambdas, EC2) directly to Kafka brokers inside a private network subnet.\n*   **Public Access + TLS/mTLS:** If microservices are spread across multiple external environments, enforce strict TLS encryption and client certificate authentication (mTLS) or OAuth.\n\n---\n\n### Phase 3: Security & Access Control\n\n1.  **Authentication (AuthN):**\n    *   Use **SASL/PLAIN** or **SASL/SCRAM** (username/password over TLS) for standard setups.\n    *   Use **AWS IAM** (if using MSK) or **OAuth 2.0 / OAUTHBEARER** for enterprise single sign-on/identity integration.\n2.  **Authorization (AuthZ):**\n    *   Enforce **Kafka ACLs** (Access Control Lists).\n    *   Follow the **Principle of Least Privilege**:\n        *   **Producers:** `WRITE` and `DESCRIBE` access on specific topics.\n        *   **Consumers:** `READ` access on topics and `READ` on Consumer Groups.\n\n---\n\n### Phase 4: Event & Topic Design\n\nBefore writing code, establish standards for your topics and schemas:\n\n#### 1. Topic Naming Conventions\nAdopt a clear pattern, such as:  \n`<environment>.<domain>.<entity>.<event-type>`  \n*(e.g., `prod.orders.order.created` or `staging.billing.invoice.paid`)*\n\n#### 2. Partitioning Strategy\n*   **Partitions = Concurrency Limit:** You can only scale consumer instances up to the number of partitions in a topic. \n*   **Ordering:** Ordering is only guaranteed **within a single partition**.\n*   **Rule of thumb:** Start with **3–6 partitions** per topic for low-to-medium throughput, scaling up based on required consumer concurrency.\n\n#### 3. Schema Governance\nEvent-driven apps break when event payloads change without notice. Use a **Schema Registry** (Confluent Schema Registry or AWS Glue Schema Registry):\n*   Use **Avro**, **Protobuf**, or **JSON Schema**.\n*   Set compatibility mode to **BACKWARD** or **FULL** to ensure producers don't publish breaking payload changes to consumers.\n\n---\n\n### Phase 5: App Integration (Producers & Consumers)\n\nConfigure client libraries (e.g., `confluent-kafka-python`, `kafkajs`, `spring-kafka`, `sarama` in Go) with robust patterns.\n\n#### Producer Configuration (Durability & Ordering)\n```ini\n# Critical production configuration settings\nacks=all                          # Wait for full replication commitment\nenable.idempotence=true           # Prevents duplicate messages from retries\nretries=2147483647                # High retry count for transient network faults\nmax.in.flight.requests.per.connection=5 # Works with idempotence to maintain order\n```\n*   **Partition Key:** Set key fields (e.g., `order_id` or `user_id`) on records so related events land in the same partition and preserve sequence.\n\n#### Consumer Configuration (Scalability & Fault Tolerance)\n```ini\ngroup.id=order-processing-service # Unique consumer group ID per application service\nenable.auto.commit=false          # Prefer manual offset commit for at-least-once semantics\nauto.offset.reset=earliest        # Read from beginning if no offset is saved\n```\n\n#### Handling Failures (Dead Letter Queues)\nDo not let bad messages cause a \"Poison Pill\" loop that stops partition processing.\n1. Wrap processing logic in a `try/catch` block.\n2. Retry transient errors with exponential backoff.\n3. Publish unrecoverable bad payloads to a **Dead Letter Queue (DLQ)** topic (e.g., `prod.orders.order.created-dlq`) for inspection, and commit the offset to move forward.\n\n---\n\n### Phase 6: Observability & Operations\n\nTrack these critical metrics using tools like Datadog, Grafana, or CloudWatch:\n\n1.  **Consumer Group Lag (`records-lag`):** The single most important metric. Tells you if consumers are falling behind producers. Set alerts on this metric.\n2.  **Under-Replicated Partitions:** Indicates broker failures or network issues within the cluster.\n3.  **Cluster CPU / Disk Usage:** Ensure brokers do not run out of storage (set topic retention policies like `retention.ms` or `retention.bytes` appropriately).\n\n---\n\n### Architecture Example Flow\n\n```\n[ Producer App ] \n       │ (TLS + SASL)\n       ▼\n [ Schema Registry ] (Validates Avro/Protobuf Schema)\n       │\n       ▼\n [ Managed Kafka Cluster ] \n  ├── Topic: prod.orders.created (3 Partitions, 3 Replicas)\n       │\n       ├──► [ Consumer App: Inventory ] (Consumer Group A)\n       └──► [ Consumer App: Notification ] (Consumer Group B)\n               │ (Processing Failed)\n               ▼\n        [ DLQ Topic: prod.orders.created-dlq ]\n```",
+            "thought": null,
+            "thought_signature": "Ev8uCvwuAVjVB3twY42XwroTb-MuuLRT3_VeUn2TI2w-TbBVgmNoVjiAnr4D3K8HDBrDXu4yhNFhRfxqpBQTyE4isLNgdIwc_qAI_0JNJ7hPkzY7dCfI0rLjNVFFIIVoE2B94FLitKKkjdk0Wa7H_WCl86ai1OylJTVwcxD4SOev6tFrUjP4rVt4E7uxlerflbs3DesTjggJoj523gpBsHq8O9IQ5DAdWBZZGu78gJ3yg_lh8qYfXnqgbIWQ9qNsYPFwsvFrXiizDNtD9wc18OQxtLPICEy-KOHfyWplUB-XacuvrCnboA8kFDJiw6OWmnAG3Xg9vprHDv8g0-hgOmb2BrSdLZVmcot_i1JggevCAb3u4hlE3GhR0tKAeSOH5qXSAvB0Eh06q-2pCKAxZqN21GhKpK1sziG5WGAFM1GrScoBaCw5e0R2QZBaFUhx36b0SbC9InON9R2AoGZujNpdODok7OUyPlP9y1d-M4tOEg68MSRkXSUH3nKTNWDZnU0JKZ212tf4lhvtxr9CXgz_NLdexR3Dk1je9ELJyWWBzhhbaMB01i86391Zrlh638ho9F3XfpSzZ9QIjlqBepjQ_IjsKAU8VWvT5io0XRQFgrV87gUjac7KXUfKg8105a5m_TQkeZbni1vC4Hc8abVAYU9cfL3FWTb7vi54AlmktsIPKlPa5_rR_63hwFKXexJ4MB-YLHtkG_tTkuVjceP-npp4E39WzupzDHuBkaOXcLBaItnOLdsAnqNOZ0LbLENGwQ1WTgr3XEym6LYFD4KIxXcHFLlISwxed1A6fElOUsK7HCmhM31lD_2fFhHfx8B7eCif4U7pdYhxMtn2ZMvvLp_Le2gDCBELF5R-ccaGQK_P0C9G9zHtvf0jksNI5N12ENWA-nLQ_zVu-h_GpmWiqHuM28EOa5OEjUIJIiK8aHmxKacZr1kZdccNq5fyB-ekjuTD3Nei70h0vBtmkKbzOlgF9RUkOSMn33RyG3XOZpI3SvBRoIBxJuLdNEQNTpImQuNjQr7NaNYcn5t5l6hbneJR-KkN1Wge885qBXo3DSdVoTBfH5ytOgyxfBov-vWUbU-YL4wwCW8JHGHMofvl5B9pwOH7SEdCDlmqoBGxitIk3O188TNl712GLpGawPOU4aQNdRysybaTD-pX60xFf8QB3y2kgWzK0QUntVUEFO4x0uyRBiJ6zxtU8nlA8Efm4rl1Le1hr3osQjERo93pQnoe3kCXqtkBW3w5PUI1aDdHKTwtN9lzcwvwAVUUqhhsKP7dwrs48HiB9TcAxkiYP-8mUm5JfRp8IHFRPRiLewlRRSkhMngsyuXL2JpXqb6KQrBvn32fvb5blH9IzgbexIdOp2GDQlW4L5zE26WfTeEISCA5QXt8yKnIOp3_TT1n3x3bfnLubsBYGK-UiH5g_1cg_tXlfYAOUTC4eQrN2Sarkn5ErkCpIW3JPM0mRGjcF6mIoToE4nHgJV4CgoaBLQgBh4HIbk8C1eB8jG5hG_ywpys-m8G1gUBBwsMOOu7nXlQd4EpCv5iaa48suk1i2o_VIAV9NxCY_L7JuqgT7XIglQSxY5fTIG1otg4qzjlCMQw4bRWiSNaxfxZzYuJtULRUTRak5Q2Ji3GOhwHuXGMtlXUq060BuGdXEn-YP3vi44uYr58pzGsNpG6b2nyNYOGrKVXhfUrev3ih38VPcgAQStQNISmrGcvQBCEcVu92K7XEtiXBMJVvJLe3wGqETxU9GdeLqLhNC6b-XG974anMst-i7UUjnpG-L4_evcqLdTkPuB2NPU0PI5RfmvKD-smCaOgeP5A5esXHfXn-Gh3Y2BMHpF02gLMO3AORKSVtLQI1SW9HoG-SXv467RgYRJDIB2lRQQLgPtL9hTFahybwmNoGB9Lp1vcCs2H3M4kdLxVbj7m28rPRE7vypIVnGYMbm_PLTGHExVjtpmUTyDoCv8OxJr0DSCAncKvPUwoWt21xA8LeNtxe1Vu0TzJdDJHnnyldlYKv5xOJk6OP3H6elVgZVtaXDFvjqFTd8c0Qv2ufQmXiSJ7RKBLaP5ATpDBU6w85CDWq4wYyjMpZ-8JWOjsF6svn4HAEFvnc8IJzG2SHrRri8ZE5LCiMcGvioy_EIZC77nsPVhYbg8dx7NAHQwqCr5eL6DfTXQhz_Jgwja3MZcYop7bUHVXlubNRwtqn9en4Clfvc-NK0GRGvYOZonEA9qyU0oCzZ-5rflX-lvyzM8yVaPhziCoTMGjdlDOGoYZkcbxqBzLE_AJFBcgHv7PKecROHDKccT_QbuVzRLLQS6X1jf7ALQFNUmcPkmJVTJk3CfmesdyJ4VeYCySedKWwxxIgKemrSCWst46p2horeHjDLUACbJlqnxu67eY1CMTtucPgA0FAKBg3i2_MfOiBgbAFzFcB4NU7OtM3mTAHDNFSjG6iCExZtf4q_M6HLjNmeC6tL2ezC5-RfthvmlrJXB_tZII3m788MyY9Vb1dhOyyAOOduhOo_wwzp_uEYHgoKC57gpJnNcEKBwH7uJyXMdIaEZq1yfF-Mp81kGZMwVEdPhBXsmstOEeE3ccrozK_-ETb12fi0_RkrXgmqFpaccZBxfZkk6ikRBqQfhhaFh5v4aINZbZ_e7RqC-kdI5MUt_5pK0oVYjcV4H-9xaEfvgn-xBHd6lG8DRR_6O3Ci_LCP9L9k4KKMWxMu6-c1-xRgcLL_iJaPNMDP-INuDH1CqgQOCn3o6txOSN1ZWHqdIUfpNf6bwrts_rBF2XDMoVtuQOjcD177y0l1qeZFORF-v252dQX0hb_TTECgRP0nZI7QLFj1Fdi30ruBFgjcC12XXSzOt0sSkg88en9pX4MyQK9SSORtvQNqTpEs1l1VDWfJ4oyGDTWrPi7qIR6hU2cEVWjbYInl7Mc71jwsHV1DwLlp5KDb-YjyJdlnnFLevnWbJmIrnraFQN0-4Gm9_9YQFFOVEZ-bMob-hJca3fRYs1GSBn0ygh2ohnS9WujK4x5V3g5gsJuj0ktFQWw0OYveiC8hBjclbU4cTOmiBfm7uzKP6vc7dnoC62pqxAYWSAyiWtvK8pOSa50uzGacvdYmHgfMx0De8PfXrDAgGbQdT7V8yXGwVelkyam9-YsMyj9FuQ-kmt6wBBrGqA9c-2j4Rj6MGS6A8RuxrMpJAnGmbX3m10425JVB6pbvQ_03WMRLa1zDv9_UKYzC7AnZBy5XxAGPjbAvcYsrdhV2LgeWfb5r_5rH8kO7VEIw6ILCGwHV2F8Q42KRfZqBY4ARpci2hEyLIUmcGk2GNT12yLYE8wGo3TFtKZZ739Kzd92rKNw7o3_TCkh0TccjwGLzHVOxDVHKtalP53foI1-6RpzWZZysz-y75PS9EoMgXGVst_gKe5WBd_dZLwEzuKtvM1IMWAE7igzwQhYWlYePcASHf8eocigleBul0TfBT2jbybDkTThbZz7aDHruPDyjPkq37zaiRcdezszGldE-srZ945bEw4zHB2-LZhxoXQ5cOXkON8nV1N29jQmu2_t5up7btbWnY-gVQ24LRMC-ZZhcCvIptBOnCQjE2Whk7qxiFfToDd8NYhjkvgwpWKkrjFke_JX7u0WbigvXHwu1qsOINyv_-O_9CWOPi0yn42lhvBYCu2aI--59RdxeWAx_n-nm62QQd__xH_E3jIXU5nrR3yxmTLzt6Rp5Y_UiZvZWGhny38-YMBeQ_-ECNBwtuB2oggGxzRZrGmjrZoBnWpBedFE_i4rHtPyxxhU99FsGeQyIVnOmPa1wo-BIjoyJ5bxO158_knZpMAgITWDMuBQZltSZG1AIB-0zk3E8Py0VIN0neuCqTiPCNU0xunnLVFPerlnFqUJtjyhEi7DSO3QKDSqfNYqym38THB9eLTbGtL-Xet5KKh_sPJMoYQ3py7_uZ-KaLtI7zZbHtbmEI1YExh9flEXOBPrwN9dUYxgQ5pk6ZkKCBL5VtFsybTJKeGn6yL5_Nuwf1r-MrsJzafqK3hXK0c--nsoLK8t8ozqrrNjQnF0aO8yRqZY-XuwlDCrCjsWblU6yH5tRnHtMxoBVhiKNyfBZ0wk7frSuqozUfgBryLixBHipzOyT6x-8BnWT70bO9Z1gJxpXpwZUsIxbwotfaiJMpenDcLbEX5f9Vkk1vfU3bdFZ-FTufu3fG7w00x1dM7dR08h52ZcfCyR3cHQluBuu77sU100KQiaHeFw4BDkC1MvyP98cp2SUR1j9rFkEGiSf1IKHdqiVgdq0oFNEh2ugaEOtosI0J92pvMLtP9Tgtt7z9sraPv-79vS80Qq7FBIJ8sQRPRHrQETB-AafszMVLe4uRVmYblrIMuoZwq2FXn2ztFo1Dhp7XAT_nvCAslIvH2DEcOoPIGULshF8PCn1smw7mwa8nIfrlN7qXHusq2C3Wbn9oJUSKMNSuBOoeq3k1VwZ3viFmWgGr5i9BQPnoLaqWquBOe4m9IVsYhROOhGFhZ53rHxzZN0lsO_lPLKHqrPZu5N6wztKeXoUEpqyajrdKYmDxbVEvc9PbycWHy0YAv-Rkvtn2hng1tXZJm-q_2QQqier2gjDwWjxzXO7QNHIig4ITyo2gYfRrXixCXANfHMxXpyJSwJ-dAKjNlQBhBexWDsyk-E7rutEFsmg5IiuYJjz5Nk6IhhJOkD7-4bft5EE2K7ooEnGCHMccTqxXABf2_aMTQ8Hku3xVali8pEDh0oStzZcSTc0mckGr7ZdWuO5oVlrC_SQQbmZhx_1H5Lo4swopx2UUkJUhHJ1W-7j62hmbHfwah_QcI-0-rlaDChwXz927WZOnYgbMgAXDV1v_P9K3fbU8L7NCFMD0B2iMl4ERZnQiqwdegjkIxQFbMeDkBzXNWJMEoAhoiXCkAtjWyP25xcem_Hm9mCFLkREtwQkBJE5EfpJWpdQnthmALR_vI5trNX6at6DAE0p9Q0EXVB6aACGtWZ5jC3-hNZMpiYewxf9wPEJ2u-xhreppl7dgeooTmJpKIBiAsYZEks46yIARrGStHXhCsqQ2C0_4eLn8m_MmXLoO1p1U_aSraNZWs1NkuIyfUtcfLUEUgpyoZ1n0l4XlgRHe8RcDXz5DtPx8Ml_eJ01mKwAmibZIaT4b8-u2vyy5I-hZkHGfNkJxWsbVV8h8bU1CeAN20kOK_46SOkMiDg-wn2J4lLXIYT-wIhnGdTGjYn3x4Ac5mG0xaedlGaqH7iQ9mk_efljxPQJRhIGyDJe2e7HEoOmO6e0I8Ur29qDQtRxQZV_MRE1rxmln7l8TpmMcin4K2z7VTQAC_RrYHXts1LR3ABOUTRPC1FasNGq-5OY_qDd2JAttbN_M41M_kG_ZH85DIh_J11uQ5ODUvOd2NfoXm25CklXFGYj81d81eF3bz4O6f6H6GOa9MSuqMk8SNKFXXU6d0xFkW_Q1dge3NEbg0FgbX4oxRiCYxj9MCe_IcdRxu5xryhFUhDIIIw8tSR0BeE0tNikjEZZKwz2sTZQ65Uel92W--1gO2FF0tVx3GxBk_ST_G8MXt16RhJSepv2xgAUWPYftwPY1IPF0L_HCGystCLbNilA6CX07HE6FW6O2ITZMKhXMCVINxzX857gbSc43jnYojI_QjyWSvYym1FQsHCb8A-qD55OB_Z4hkVeD-j5Z2Z3f9wKWayNIMwfucsQRB1SWOT_mdq3Lp2xDQ8oeXpCRgtSwqtmQ_0TWFuoJl3ChwS0TsSwy87uHL0lLSnyp8cliSbCJCVZfi26kK6UlHRnAJLwnzpIKcM1VmMCJ11N0uWFnwTy7VSpwCIA12JgwCDiJXMHr1Cmx9VWhqUowj4t7C16oANKV4OBAf835U9I35ds1BWBnCQw2N4BvPihRPFDWyi98vJ2M3bLxUfctbtsOpyOp89r1uQjUH51wjgLKNa6CQL5pJ0-HCrpDx6zVdPizqz1BLFsHDZULLb5PDq6f1BGNl-xoL_3rXYS5siKoS9Df3TYGFZCF-HbjSuNt_i6yLQTzfUL5dqyR8vb19ng8tUbYfvl5BMBpQMuPs6E8kw_JpYJEu4wEGwU_572-7-viqGcBRWHjz_23O3bxTnEIhjdC3cjteuLvfTyx5tJA64c5kkHnj-pMURHmnkPnn0PeEsVsvyVJz7o4YJ2-1Dbtl2sU4PV66A9xTMPftxMxcs0VHt7bYbNi-Q_Y6zMoygqUGTZyf3lL7E1toTaz727hhdnBcYDvSXsDYaNuWIf9pY2EPCt8gJ0DYHL6umjw0WWzvevBXsmI68LqWU53leEViBrULBoS6RWesA2HKJYwwqY_UiWXfvKNAgxY2oQwBkBNlj3zGHGlaGnmoOHIN9rKjLMy7op73icf9R4kWgxbBtbBVzZpGY74cbuMHrivm4a0n5cFDylS2oUx2ioAJTK5O2ZEQ4R65R0FHAVIXhlO9VRgFLnGmKEVYXkC1_teVCV2EZl4Ozjp7VExPFrLUc0wZK5fJRJs1saSI6wrjagay2toQ-OrPGyur8AsViVNbmaxuutTbErTneTSPM_PlhcY4eSLkyesQmc6WpxDiWQFcITDtRO5UvqZiJeaQ7PRmLWASIBXRxrrEpMsy5kr7qS6Afxb-Cz7I459Puc1T18qQzG50Lzus9-rHrVGU4YYtxrOSslo45SHHBWBxVZO_02-cU1vXRCsEbUQJ8YXY_jTN9lsTz4b1lBlENHDjncxbSZE5ihrBqo2dwf9QGiG1IGXF4_Sqr88sz8qKF57ldf-ClJonqAtp_NLqVX-x1lm7runDR4XA5TsQWuE_PwtzrDIW_iyFgRiFvpbKYxZeh3F7RWac2Ux87-M7XoEW8kOQCnTCYBkB1B2EyKIG3eTZQxRY2d6mUgBVJEzA_6GP_0AMNXY2N8dumISVb7hkC0ApwBoVBa4e60G7-D_NkRQ5A0bi3TPzwOw1oqF2swqV5GFSeQAXWtlylLeWL21pZWXUjjZeifp_fU2LXgzl6P7LAui3fHBVfh7BMbKiD4aljzPHNli4hUBf4sAECdRvMnpxTsKfDgSz6M7W52xoPMxjS22Ls1R9j8rBCgbSmbX6HGAZk-N7qufVquWv5ExAjmvpBAab2fSWFQ98tmPENKvrC4MgmCIcV0secWVGsr-v6Ngo94kQ1-jFSlZAnpSXtf9Xmnp2LVqQi2ZuqJg_AT9i0PTYQW_EqyJ0TjyX50hqKJyTLbpInvnDNjzQskutjiq0fe6VC1U_-cQhdWtC3zpHkgrFeTFGrJlq_XzdUlt4xVcYZTqXpkf9KZHytOPlyukE3i8CK1t6bOhO_hVGJkjCtMKwo2yqMJo38PsHlSichyKT9qRtSSDpHluIJ52duTsSo-7FacMuI8V9AbE9LsqQr6OR7xdkqkQFMNPXn19_ZxDD2zXa-vNMk2VBGfYIFa9ZCwI7B9_J4vC5eBcqLdmYE11RQdnmG-L5ku7_lHrIOz6MdMrCU4-FGVikI51LbS2mvVl0GcUGHZTgO_-cHDUDeHm-hkd3Booh6EmR-wnS8W4X3jHjqPgLotf7oDFKLNipzznrKfcSZXZVN_Tz2FpGHA6TxBMd8x8JgJ81UKdgeGk4T2bqtlofXX8aB67gS2_6GgHmfz7g29st9UP-JJWbk6Ud10_-DD2KEVXP6VxVoVgHa3412XufRB7Ra8GDeJ1-gC4RbRI6r1jeWRWkfaZSVsjDnYKDTLuWJSwRy20Zg-_EPAq5OAOxjwIVd8Ldf3Ug6yu0wbth93pYqTsYI-buLFYha_LDnkPQy3b6zspyqsGmd0AO4c4tQuM5FWXRj4vssa28lMJ5AVR0p11WOe_xVv12pepBiAEZHPdt9DEaqZ_V3fDvCI-hJt6i26XkfgKnWdb4R9f7cmMP34v8hnk5SliEaqicQ4-sCVnXfRSQRyJuETpD5lXZgjiJyzaoM79Mcr4C6y1vHnFrtUr2JDL9t66BnY8CpjV4tdsqx1FAgF01rWcL2cpXKej3l6VRXZab6Hz5CAp8kzNZO1_f_AXEa",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "sD4Pa_LMMcDPvdIPiqe50Ac",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1519,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 15,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 15
+      }
+    ],
+    "thoughts_token_count": 1448,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2982,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

@@ -1,0 +1,352 @@
+{
+  "id": "msg_011ChbiHskstDhj274yddzwj",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS7QYKEAgUGAI4AUIIdGhpbmtpbmcSDEgvCVMoJMs16/7jShoMc6/8Wiy283ICDL/0IjCsc1fOVPfKgMc9XOFu+tXNXbkOm/PVF/Yk6BFjt5VmA2oU86TKn7sItixJAwMwAboqigb3QWLi28tUshuVQTPIqwybGjcXVD2XF5ZjnTdk/hnorcLhEZDaRKRVm2VEpHOOyWTYtD/bGmRxIwfL+YoPZDUUlpdK0yjg/fgnqr0PSu85AtGu6qisB8Q4WKtPQECqY/I2c0KG+WefI/mKfUUd74+xC3x15BP5hfCdJ8Qdza7UDcEwe35JYAt1IAQCL7b+ol1UM/FBSCmKHS3f5MYRFY1QZN3APyr2pVE3uxur8smaaTPtFg2PPYekMtf+p/XGtxzA5Ngg1h5a1aODfSWc9DIRdgdnsmlaWFvbp19l/e9/ZqPajQkI2IqGMhNObdi69olHQ4E7SdKy57DYXtQ8G1oB6JL+S/Ox7PCDo0JAdnehx7t4XW4CLZ320UOmYgfuh9Lz84Cl/crrhaTo77LYtT56ypLIjmxjbZ2ZbAyxcIbCvJEvMv57QcztrB5FNJ6DRBdjs2JNpg3hh9qsXwEjcQDArmrgdpF8tNsnaUoSxkrYYiBJOsAfSLHk+HBkyW+dgpCNBaQhLt1siRmc05QWdIxYzap+tEZFCKRxS6oUyryFV6pKtSg/X0RbBWoGGuYjGBNz74mxp4VLGf5HL5hZvDSucRRZX+lQ/0F7+UcC0CJsy/aee5dPyjJ/5gPMQXvTrS6MdOb5ZzKH0BgVqIA4roKwgxwaYS73paKsM/p6CTw6qiPb48YIR64cEY8ofKV7cXu4dlRNJFK0BdZiwXmiJDrZ7W53hkQvzR3C040d8Ruqz4ehG1IdmfJaKFlYQnPFLVIthrInLXxyZMCXO0TFLs5TEErdkYT1p1WdF01RXGC7Zhct+oNSUFnV4rFsQIeb5XxkJsltwxPylz5gh53XuvussxM2sOtPlq2tk1nqd/DIvlUW050F9SDWHWdDcmCVpfjbRjyEC7GwEOYkkMK0SRCZTOAi9Fx3+L47kGA8S8EBn7616AdhRAufyEU9AJYYq5UxmgKpOfLBfk0DZZj9qC0TRCqxVX5CstULKutymF2g2CPKyMGAKG9suz1GGc7Ds8Y1toZlRXV3ZFcUGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_017VTuQth63ERKKEkNZzxZZb",
+      "caller": null,
+      "input": {
+        "query": "reduce managed Kafka costs MSK Confluent Cloud 2026"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Confluent Cloud vs. Amazon MSK: Cost, Support & Features: 2026 Comparison",
+          "type": "web_search_result",
+          "url": "https://www.confluent.io/compare/confluent-cloud-vs-amazon-msk/"
+        },
+        {
+          "encrypted_content": "Eu4LCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIAqNB33uWibtn7ABxoMwVQOct8rJZlEORxTIjDqrX8lqH0QBpIYq4w/UAFMzoIQ+6piHM1A+tELtX0uqK72tETE3ULvcEYYAe7VZ+gq8QqR57nmrTq+7sMcBzIo13GF2fPYtEuYbPBNuEYf+jkwsFrLU57DB5cF9dYB8sT59PSGbTGL9Sp219TmKpFMKED5TGoMi2xxSDw7DsqeaCWu6cnv2aZJ4bjGZXSHILniIc0JTVhQLXhtv9Xz0FvrhIl4UOmUypZL8HhfZtWsIibYOQmT/QIqkqJynWsGeXhBLFf3x+iIL/YM/5VnhIaecXe3iz2px5ZZNTRFx4aWJahp0EdpcbZnnH7SZkBj/0xBHYb1KZwTehu14BN5xwBNfDfpELRstUESL/YcteWvMcm9B4hwNGPSXcQn9lcKr05w35aPkI+9faTHHfNAr1Ia6WK9KKUILs7Ifz9Qg6kDNN5G29Vn7yrK79QdO3Hc9mMfbTCl5oWcPqon5uoWFjqtM7aN0DhDUsvzHULBLaozfLmokQuM6Pv6rO3zZ+fgLbLKCH0rbS3kQxOTNSZzE2mjrGbD3TD5fv7SPDTmVp32HccK9KPQQyL4EuhdbYzU8mWA1dbdlK9pHMglc24Y3w6mj2XTgsnBo/desiX62t3W32EIGJGRxnlsSBu9ZPlXd8BdLKghEg/ocCNQ1XZCFW0wil3mNwMka+p6tzWfnzvOJ9kIaWL9axCOFV89GKSsWqwAu7OlrGCqAYTrcWea0CDOxszfmM9R1t1TB26+sbJshgyeDFc6oFozLWaEJ3uFE5MctGt+jBfRVZDhkmg5YXyXoAwvdLFDyMQljlNdyp0weEQI1yuYPpduxMs/28OpJ4XprBOOkKZHnpEvoXw/xCSn1nP0ycVuhTVB7gB52V/2rCx+lYGNyeoY7BtuFmHs9kGJfZ/i6t5vKxI+y2Gb/tB2kvZxLTu23xZVoVTOsHrvQnQOC5YoHF7CANAMz9/XrbFW7hz98KSa3Kh5IwuiCO7ztFO7yL53bSYS486ZV9nZ+g7Q5DMPGhHX/vZSZyTNn44scd0XXAmMEtp0CiS6P4zYHg9IB4Qb2ihwflJvWmnEO3XUZr5iB9NqnVO8iYkMJUBfnT/gcO60UcuyLWEJwGLO/4DGlYoZFDD7S3dyVp1Q4mwNSHY5hRMWJsYbpFUivi5XtHCkKa2GknkuSRvl/bx0tY9pkjYZBgAuEQUzLelCKxT/mJEiidjjSnyOgcEhisSJSUc42vJCjlA/Ee9CTNsN2TsUl7+u4y56RW3fd2/0jOLJJSRxXkTt5GpvWuZ9VDlQRrxnLdEGr6iJNwm+E3kyfO3VyNugjD/nw31/5Eu0PAfiP4ORg9dRyFL10jx4T//1yUQKCE8giJu3cwo3qXUq61xZfuMsHko5jTfYyOssRim7APHcuLPgNJzRLSMC0gW9XgPtOSDtWQIgV3D9bgksO8Ee/e0Y/bTa6DAoyUt4OF/tS8jlmvb2qX6yYMGbiLRnoInB/2MKDKtkuSFJtiM24aUfAHUUbr+EOAl5jMJqycXuBnsg33AHzbrdUv1CC4IKXcELwGkMAuIi5BSiOoCM64qRdn96z7x9onZdeS7R3UwVm5eZkIGWn0tjKHWhGN5FP0C1oNPI/Sat9TAgTQSlRF63uyb/7cqhVEZlbL4pJ3nim1/TdVQKxsJvBfmEDwNfvTf/6QR703ddjk+ibbbPNfb7v4h1/EK/90mJWQjBkxRiGWvWnzhjed2omZ37BLb6ol581N5X8YKJjtndt6Zihqiu1qxZoN/AHe756CSbl6TdY4bAj8fcNB+IR0NTysj0o/oVd7cAB9kQuOs4qdb4J1JfYu6MzNzRlF8d0Qa3kHuCh2dAJx66J9nT0vu0Dgi8cuihRKytjhgg4mod+B90WO7v1a3g6S8W4ahWQ+M0lMadVMUeTyDcCE/I1ZagBXskC8JXGAM=",
+          "page_age": null,
+          "title": "Building Apache Kafka for Multi-Cloud Data Streaming",
+          "type": "web_search_result",
+          "url": "https://www.confluent.io/cloud-kafka/"
+        },
+        {
+          "encrypted_content": "EukNCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDDZme73sIvZyFOe+5hoMaJZ0pT2tKT3oN2UJIjAtVtBXABzBZ4G5PoBckXJI/+rFBxqVX5jTuB8lyC6Io4Lqi+3/y1KSVVzh7CrrWQUq7Ax7J/fusnXPwv3qnrhPcdpKKrEVNdxIUs0wfVDpB5aoUy+j6nQOqFoIgSxlt/SEb/RjoRz/NDIyEI6LwV6/B+ek3el4Hzkcx36tF7kVrzBdyfFzqHPUhrvS5OUN9kQDYyOLnpDXDaLVjhiE3t5vOXg9E5gTxk2IvxCVbeUbcmpngMXpT5OD8UG7RxT1fEGrjObLWvp56m9h3Bd4n0XPkq2znczaUvM84UbTRIbVj6X/hSy0Ug9pABpR2+BlNM7eqyU1ipZVeHrq2IGM5DBkpulJgnmZIYo7uQJwIyrw3FmO+e+nZqCqp8wvgKB1RGOi3QV/7lml1jz76JC6bfGPH39vhvQUxNYnfv1pL2yUvdoqgnRMOKTkvv1vHOaRYZ0e28+oXo9GJ2k+Jo3NTDEcoUzqgarxPARAF1yWoM4iGX+L1yYLnDk4yFzv4FD0t7SfoCTHXKLiUQYIUJZzbDsGMvAc3OcMjGXXM7799P0xCniVCs6C1zPdd8SqPqqVPTQsVZNZwB3zWJA1s4VhQk4zB4vEDkB0eldriBeZGvcYn1ITu1oYKi9D+qK4eqN0Q//6edMeDh/eZs2OH5VjxaY8LwrtrFHfOJ5Bx+5++99Lo5jfwKELEuAtLkxPjwSWT7FOdSjEZiRv8S6Pa712N6GqGKFbT92CsuPomgZ7x/d5F0XGLc382zWl8BMVCCZ9c+LtkyJIPy5ILGbRPaZ5uYoVU/GUahJEJnI3QshNz7yf1TQJO5/QESi9iKM3AvgGm6WHgdFuljV31JGdkq5LA6rtjS3VzyKhD7CMu4ldyAmAT12A7jFrm8cK+uBffrKGqcpAjBQTWo964Z8BjIvYEKX2R3zBisoIrGpdjX8xuGWVBF4D9h3dPolwG4/nIfUzVJWEBiL5sFaxpSU5ko6spDldNHEbfYTjoeD5D1ts86FenrDDhbR7GpiqOZYWsFPvRG4S6PtRv84O/fzrfWhyM5irVxaXxfh5Lbsth2+0lk33TfICN3Fomj4IhmvOANkjrok84miHi5Dr4Dr0/3n0CFNnW988aXpfZr3vfVlRXqhby8XjFVQp8IvR4TUfxvuGmti70thA2Fwqo95OZqYL6ADhbWrR3ux9O50AX/WhXtfkfciEHiBUpu/sYduwEa63WZjNHVw8oQz+oIdmQ9+lkgxfEosHYsiqmBEPo6Xkc5m6ZuLwAUwgqeOuvgaIKGEaVTp7T/WsFP+Yi1TEr6/w+QmOHH+jIkot/VLPi6PvBiacFDx2+AWSMr2161m/ZtXV7AUtYjfzzen9rvkn7UVXsaUX1yAcjxcMBNC4q652WqTV+VoaEwmIeO+Lcbg+LVs+2gSOYIQeoYwycZi9usg5xTARgFgva6b+oTYupCod7i4zNqNMPD1C5+a4LMYetQMByAUPvfAUO8ntPQiZIudvEr2b+xkFjjrs3JKJr0BOcjKCYw2xB12tx8GWyJYfv71tiXy2II2mxMWoXrkveZZonP9W+jgxQQuPyQTYXmmfKo5zc3WA2o2Z22TjfjxhsAXvIf3kwlszteb4f5jObfY5kApSjEJDSEG2sS69l/vCxM2w3R9yMUBMj48e8vEm25LAa48ey1L0bZAR4LieZv6wNiuEnOBaasApXNFhyuyZl9LlJaj8Dski4n5FBUS9yGlE8qtQzQ3D4nu0LV/paR4lewMHN4Uje0xdzojEa+WT0Z++mpW5ZWKVfB9V2WtGPKPeCvf8DwMbDWcRpVdExqHOtpMzw/2UJ0SHO7XO2O8t45dF4s/OXZ3V8GtMYkU1W46gpL1LBMDH2vI7jqFPPPs56x0IKgX3atW129V0EGrTQ4ZKb8yR0CVcRS8jT6xWy2PRpRTE45VSQb36NiV7dTPGHJvlUcMBHb3mnp5RMvDkJ3pfpyscO74GMrn3Jwgiuo1x0ynKwukj13IuF9YmIHDw8Yd3zuWjhyai5UHitottAPOKuoVrRdf+wy+ZqdW5u72mRcV7RaOFVGMiN8qOFECj9DsFPXO7XkXyNxH8MOy496wtQ6DJROgxjguaw7PbJT1/uE1GQY9H1l2XngWN/m28MtPFB2Yd+vDsVeKUnqtKZxnVOtA8+g7jYUj9NDdnnooF7y3k5q86CQ3k2wP6lmpUdQW9U75Jhylshv6w2UHsEgNHwGq+h15zItB0AvT10mHrv3EWYr46nD0dh8LCsZY1s40YAw==",
+          "page_age": "146 days ago",
+          "title": "Apache Kafka Pricing 2026: Total Cost & Competitors - Apache Kafka",
+          "type": "web_search_result",
+          "url": "https://checkthat.ai/brands/apache-kafka/pricing"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "160 days ago",
+          "title": "Managed Kafka Cost Comparison: Amazon MSK vs Confluent Cloud",
+          "type": "web_search_result",
+          "url": "https://cloudatler.com/blog/managed-kafka-cost-comparison-amazon-msk-vs-confluent-cloud"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "35 days ago",
+          "title": "Confluent vs MSK vs Redpanda: 46x Kafka Price Gap [2026]",
+          "type": "web_search_result",
+          "url": "https://tech-insider.org/confluent-vs-msk-vs-redpanda-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "181 days ago",
+          "title": "How to Optimize Confluent Cloud and Managed Kafka Costs",
+          "type": "web_search_result",
+          "url": "https://cloudcostroom.com/blog/how-to-optimize-confluent-cloud-and-managed-kafka-costs"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "297 days ago",
+          "title": "Managed Kafka Cost Calculator",
+          "type": "web_search_result",
+          "url": "https://calcbee.com/calculators/tech/cloud/managed-kafka-cost-calculator/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Confluent Kafka Alternatives 2026 — Cut Streaming Costs 50–80%",
+          "type": "web_search_result",
+          "url": "https://www.getpricepulse.com/lp/confluent-kafka-alternatives.html"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "277 days ago",
+          "title": "Message Queue Pricing: Confluent Kafka vs RabbitMQ ...",
+          "type": "web_search_result",
+          "url": "https://vendorbenchmark.com/blog/message-queue-kafka-rabbitmq-pricing-benchmark"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "AWS Big Data Blog",
+          "type": "web_search_result",
+          "url": "https://aws.amazon.com/blogs/big-data/category/analytics/amazon-managed-streaming-for-apache-kafka/page/10/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_017VTuQth63ERKKEkNZzxZZb",
+      "type": "web_search_tool_result"
+    },
+    {
+      "signature": "CAQSvQYKEAgUGAI4AUIIdGhpbmtpbmcSDAtPjctFZigFgVJI2BoMaZ0o3BwWiEMsmmo6IjDk6YE2pTBNP/lnD3yOXRHEFZ1JRUPMmKje/uFqorg0dv9ZB+kWEFplJuj4up6PWz8q2gVc1+3G1BlCyDVU1xDzpWW1/9HUeRTJFNPm1YJCH1zwOpD1pmDL242UcQUYgJIkh/fNJjmMsnQzYuZZVlLZmR8JfJrU+el+rzX24rpA4Evm/S/uF0hSbx0A1sPQXlEA3h9tZaV2Wy9vZ6CIv3REgwRv969Gn6N+rmLiV4Bk7Pr6u4ijjIaGssS1SW5fFRuWSldpnjWN6d00bQp/bRqwERIMAbjFS/WszrGFy4ndPJaBKJ61kgy6hZMyu4Gd8G0m7OOzI3HVz/Pv7uavBvPPpogQ6ae2zTHBY44NJJhpxG433gQ3ASb9nJ+SZ0s7tD2tV/sGz3Oz7ZIWI7k+P0vDHxUzFDh2DuaJZEON4q6RyGe/DJPWX4UgV+NYQIvLoiuKOAZMKeZl4Va7F8BRDigrrVJ/qZwTOPRQtTRdtgNH49CdMEsFAGfR6O9hKiK7vmVR7+m61vyzRaEwntO7PyN5aoP4W0+v7QhZNo8v0MbUeXuihGv87DD14+6KSgWXVL72Gb/gGAsDM4bp/8hKFKkZ6PjffVW9/jeFM3ju1ekN5XzWvzCAVzab6nl7dFgAb8wkfcOUL+o/thGVjfY1SEesZqWWRK0XzEukvIEBKJYIP1Z5RMwVU1Q4WEo8MlmOui3WyMsD7IiuIL4N+MshbsTyoRvAJ+e2u82NJWX0g24ALN68K2LSPeBZyKYId/Oj1vhOwse1pm/x9V3gMQ4TTvAjC8tbucz2iguvqrpMKSmg/rVDKK3nu7xC4eOb6zR04mjILGI6Vfer8/fJoVGrt2uHhSqqOZnaH4qSuqpFnMczs6oxqJ/w1OZUaeqDM/Rj1TjfDu3L5PTymFhhXeSWc2UBwdOjn2laSvW5kjwWYZpo6vTfcL4vdKkx8vp+eptQ7eekX0KcGh1NZjOJZieJFt1vq7gG0aNWZFXO5K+E/ucKiGlyVgdpfvIK3bTojK+rrqKEiv+6LGl+L9ljKGXcGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "citations": null,
+      "text": "You didn't say which provider you're on, so this starts with levers that work on any managed Kafka and then covers provider-specific ones. Several of the sources below are vendor marketing, so treat their percentage claims as rough.\n\n## Highest-impact levers (any provider)\n\n1. **Compress on the producer side.** One cost guide calls ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Enabling producer-side compression (LZ4, Snappy, or Zstandard) is the single most effective cost-reduction strategy for Kafka. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDF2QWZub5DCgKO0BGhoMiBQbfE0Br0GOaw7iIjDXFAiAtD/lwC2WnrOg713a3LdZeWkKtPlKPzpZlzxbm8LVZOXQKXe2CiZJ6Ico5rwqE4OtElNnXgkD7gho/ijIYKcZ9E4YBA==",
+          "title": "Managed Kafka Cost Comparison: Amazon MSK vs Confluent Cloud",
+          "type": "web_search_result_location",
+          "url": "https://cloudatler.com/blog/managed-kafka-cost-comparison-amazon-msk-vs-confluent-cloud"
+        }
+      ],
+      "text": "producer-side compression (LZ4, Snappy, or Zstandard) the single most effective cost-reduction strategy for Kafka",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". It claims this can cut MSK storage and cross-AZ replication costs by 75%. Your actual savings depend on your payload type.\n2. **Batch more.** On serverless tiers where request rates are billed, ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Efficient batching reduces API calls, directly lowering costs.\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMu5CBzDwfsOXVS2mRoMZWJMp47OKOaTLVIyIjDBi5EMJ38XG1SAxKvxkamI3av629OVWvPkIyRWWGuurIxnAzYRZa0BSUvlF08wMvsqFCJFFLvf296s8VQaM3MU3xPIlJzKGAQ=",
+          "title": "Managed Kafka Cost Comparison: Amazon MSK vs Confluent Cloud",
+          "type": "web_search_result_location",
+          "url": "https://cloudatler.com/blog/managed-kafka-cost-comparison-amazon-msk-vs-confluent-cloud"
+        }
+      ],
+      "text": "efficient batching reduces API calls, directly lowering costs",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n3. **Shorten retention and use tiered storage.** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Storage is billed on roughly three times what you write because of replication; short retention and tiered storage cut it most.\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGEj6wLs9KmMzyECWRoM5Tx920QuGfzAJMoUIjAJMDO8IAGKYDHTQ2BQAWZDpdPJRygYoHh8Ehw3sTD4poLXYJImvT35FrfR2MY5AzgqE5ZKT7prGN1hx/+e7Lsdfl71t+cYBA==",
+          "title": "How to Optimize Confluent Cloud and Managed Kafka Costs",
+          "type": "web_search_result_location",
+          "url": "https://cloudcostroom.com/blog/how-to-optimize-confluent-cloud-and-managed-kafka-costs"
+        }
+      ],
+      "text": "Storage is billed on roughly three times what you write because of replication; short retention and tiered storage cut it most.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Audit your topics for retention set longer than anyone uses.\n4. **Cut cross-AZ and egress traffic.** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Egress is metered per GB; co-locating producers and consumers removes the largest avoidable charge.\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKhdas4Q9l8lIDQaxxoMZSJE7VFmEa6plYJfIjAsHjz84FLKNuWFi2BHtzBsxMx+VSUI3lJZSt94Hy/DIdbgwIcwj4qNKASieF6/OdQqE4kTkhhDsI7668d1tfhlX05rnnUYBA==",
+          "title": "How to Optimize Confluent Cloud and Managed Kafka Costs",
+          "type": "web_search_result_location",
+          "url": "https://cloudcostroom.com/blog/how-to-optimize-confluent-cloud-and-managed-kafka-costs"
+        }
+      ],
+      "text": "Egress is metered per GB; co-locating producers and consumers removes the largest avoidable charge.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Also remove redundant consumer fan-out.\n5. **Clean up idle add-ons.** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Connectors, Flink and ksqlDB bill separately from cluster capacity, so idle ones quietly add up.\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDO77ii9arl3LeuQpahoMzWeiBLJ3u+ur2vk4IjBOyhm8pBZmLEgp6Nl+BImrFiBxbpmEmQBgf+phTEEIcncEHGSIiD5JL6IVEL0QnuEqFOJWOJFpQ+4tMD5PXjcIX+MHe0VXGAQ=",
+          "title": "How to Optimize Confluent Cloud and Managed Kafka Costs",
+          "type": "web_search_result_location",
+          "url": "https://cloudcostroom.com/blog/how-to-optimize-confluent-cloud-and-managed-kafka-costs"
+        }
+      ],
+      "text": "Connectors, Flink and ksqlDB bill separately from cluster capacity, so idle ones quietly add up.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n## If you're on Amazon MSK\n- **Enable rack awareness.** Set it on the brokers and set `client.rack` on consumers so they read from replicas in their own AZ. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "In MSK, you must enable rack awareness on the brokers and configure your consumers with client.rack corresponding to their AZ.\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFTtsSSijxL9GttuvBoMJms+MMzbcdQCx+PWIjCtHsFeGwZ6N8N6rHSyKxj1COfCVS4PL9sC0BcAdXxGQyFgSWp9gLz/o8pP5irwzbkqFOZ5nj48iBCvKJiPbrk/UVYv81WTGAQ=",
+          "title": "Managed Kafka Cost Comparison: Amazon MSK vs Confluent Cloud",
+          "type": "web_search_result_location",
+          "url": "https://cloudatler.com/blog/managed-kafka-cost-comparison-amazon-msk-vs-confluent-cloud"
+        }
+      ],
+      "text": "In MSK, you must enable rack awareness on the brokers and configure your consumers with client.rack corresponding to their AZ.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " This is often the biggest single fix for data-transfer charges.\n- **Turn on tiered storage** for cold data.\n- **Right-size brokers.** Check CPU and throughput utilization, and consider **Express brokers**. One 2026 comparison says they're ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "If you’re already committed to AWS and building toward a data lake or lakehouse architecture, MSK Express brokers with the 2026 direct S3 delivery fea...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGFRD0cAL25Hd3V9aRoMqcs9frFksACwg6laIjBvpczEmU/KQvnZ8dq8dDSKBcxCp5KaSUPcEZ/lq09/MoSzlfUGVa8mL/QWZkSNqpgqE0V9CIXNn3u8h3AejEqcBY0vkn0YBA==",
+          "title": "Confluent vs MSK vs Redpanda: 46x Kafka Price Gap [2026]",
+          "type": "web_search_result_location",
+          "url": "https://tech-insider.org/confluent-vs-msk-vs-redpanda-2026/"
+        }
+      ],
+      "text": "the most cost-efficient path",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " if you're AWS-committed and building toward a data lake. Verify that with the AWS pricing calculator for your workload.\n- **Use MSK Serverless only for dev or low-throughput workloads**, ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Consider MSK Serverless for development or low-throughput workloads to avoid idle broker costs.\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDF2SxEz5PjmAL5eAOhoM8FrhyOzLL8wVUf0wIjA01fz+GOEKRMCyMZkVtFa9zx6eZdQxpkNymjROifgu5DV6UiUQDZiiJ6PPa44j3kUqFBC9S9yCZVZbZ6XNfxR/wf/FdxOGGAQ=",
+          "title": "Managed Kafka Cost Calculator",
+          "type": "web_search_result_location",
+          "url": "https://calcbee.com/calculators/tech/cloud/managed-kafka-cost-calculator/"
+        }
+      ],
+      "text": "to avoid idle broker costs",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n\n## If you're on Confluent Cloud\n- **Match the cluster type to your load.** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Last updated: June 2026\n\n- Dedicated CKU clusters bill for fixed capacity; elastic eCKU clusters scale to use and suit bursty or low-throughput loads....",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBEZvXsnLCu7QNl4RBoMUAItE5RFTGL4JDAQIjBQ76RpNQ8CkzE4O/8MgboGGYBZ3XAjEeaIQM7fnhfMMDdiePKPkgg4XUO3mHjCwA4qE8+Qr2d7LvVYlV9zfXMz4gT50k0YBA==",
+          "title": "How to Optimize Confluent Cloud and Managed Kafka Costs",
+          "type": "web_search_result_location",
+          "url": "https://cloudcostroom.com/blog/how-to-optimize-confluent-cloud-and-managed-kafka-costs"
+        }
+      ],
+      "text": "Dedicated CKU clusters bill for fixed capacity; elastic eCKU clusters scale to use and suit bursty or low-throughput loads.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Consider the Freight tier** for high-throughput, latency-tolerant batch workloads. One comparison puts its entry price at ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Confluent Cloud’s entry-level Freight tier for high-throughput batch workloads starts at roughly $2,300 a month, while its Basic tier costs $0 until d...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEgjLU+wOQksKTeeWRoMvDYEG5mO5K0IIpnpIjAZCzur+X2ReBfpoMohrdeza1JEBUQCAWVWvDBvtFu5gdvwHLDbR/mqrbPUOXk1ak8qE5/fO65DbviBNV3ofnVqKEFOji0YBA==",
+          "title": "Confluent vs MSK vs Redpanda: 46x Kafka Price Gap [2026]",
+          "type": "web_search_result_location",
+          "url": "https://tech-insider.org/confluent-vs-msk-vs-redpanda-2026/"
+        }
+      ],
+      "text": "roughly $2,300 a month",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", so check it against your own volumes.\n- **Use Cluster Linking only where you need replication.**\n- **Negotiate.** One benchmark claims ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Mentioning MSK migration typically triggers a 10 to 20% discount improvement from Confluent, plus crediting marketplace benefits if you're an AWS shop...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDC6PE0qjMP750CiN0xoMY2J3vZ3GrpiEPNoCIjDGxzHqbuCZdK3k+ogp/PsNluesez6VvYGcON2ZjJBZsSLcQ9D66SUJ6en5Dbf06m8qE4qbTTkGVWM7/0eU5wiGex8eNZIYBA==",
+          "title": "Message Queue Pricing: Confluent Kafka vs RabbitMQ ...",
+          "type": "web_search_result_location",
+          "url": "https://vendorbenchmark.com/blog/message-queue-kafka-rabbitmq-pricing-benchmark"
+        }
+      ],
+      "text": "mentioning MSK migration typically triggers a 10 to 20% discount improvement from Confluent",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". Also check whether you can buy through your cloud marketplace and draw down an existing commitment.\n\n## Provider switching\n- Comparisons often claim MSK is 25–50% cheaper than Confluent for similar throughput, but the numbers vary a lot by source and workload. There's a caveat: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## The Total Cost of Ownership: Managed Streaming for Apache Kafka (MSK) versus Confluent Cloud\n### Deep Dive: Cost Modeling Scenarios\n#### Scenario 2...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJHPNSj9mPtBF3MaeRoM0Bw6FgREEhj6kg1vIjAG/5zHyetmMrNZxdg++fRP4logyLJMj3E/vM+sdFAOm6PgGItNznmJOkGIVUwcJVQqE+xJ+1OHmYnTw0645kd/t0/MmzgYBA==",
+          "title": "Managed Kafka Cost Comparison: Amazon MSK vs Confluent Cloud",
+          "type": "web_search_result_location",
+          "url": "https://cloudatler.com/blog/managed-kafka-cost-comparison-amazon-msk-vs-confluent-cloud"
+        }
+      ],
+      "text": "in high fan-out scenarios, Confluent Cloud may actually be cheaper because cross-AZ replication costs are bundled into the pricing",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n- Other options that aren't self-hosting include Redpanda Cloud, which has a BYOC option, and WarpStream. Both are worth a proof of concept if your traffic is mostly cross-AZ.\n- Don't count only the Kafka bill. Switching means losing managed connectors, Schema Registry and similar features, which you'd have to replace or run yourself.\n\n## Suggested order\n1. Break your bill into compute/capacity, storage, network/egress and add-ons. The fixes above target different line items.\n2. Do the cheap fixes first: compression, retention, rack awareness and idle connectors.\n3. Then reconsider the cluster type or tier.\n4. Only then evaluate a provider switch or renegotiation.\n\nIf you tell me the provider, rough throughput, and which line item is largest, I can give more specific recommendations.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 15389,
+    "output_tokens": 1781,
+    "output_tokens_details": {
+      "thinking_tokens": 150
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "background": false,
+  "completed_at": 1796162894,
+  "created_at": 1796162894,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_87514c39-62cd-49c2-8c58-165343007fd4",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "What's the cheapest way to run hosted Kafka for a small startup?"
+      ],
+      "results": [
+        {
+          "date": "2026-09-12",
+          "id": 1,
+          "last_updated": "2026-10-27",
+          "snippet": "Top 8 Most Cost-Effective Hosted Kafka Tools for Startups\n# Top 8 Most Cost-Effective Hosted Kafka Tools for Startups\n...\nNetApp Instaclustr is best for teams wanting strong SLAs and BYOC control, Confluent Cloud fits full-platform needs, Aiven works for predictable plan-based pricing, and DigitalOcean Managed Kafka is the flat-rate option for early-stage workloads.\n...\nThe most cost-effective hosted Apache Kafka options for startups prioritize serverless billing, scale-to-zero capabilities, or object-storage architectures that minimize expensive local disk provisioning.\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Data streaming vendors|NetApp Instaclustr for Apache Kafka|Fully managed open source Kafka with high SLAs|Up to 99.999% SLA, BYOC or hosted, 24×7 Kafka support|No free sandbox tier|\n|Data streaming vendors|Confluent Cloud|Teams needing a platform beyond core Kafka|Serverless autoscaling, 120+ connectors, managed Flink|Cost climbs with volume; features gated to higher tiers|\n|Data streaming vendors|WarpStream|Startups needing Kafka-compatible streaming with usage-based pricing|Diskless BYOC architecture, no inter-AZ fees, volume-tiered unit pricing|Runs in your own cloud account; younger product with thinner review coverage|\n|Data streaming vendors|Redpanda Cloud|Kafka-compatible streaming with zero base cost|Serverless with no base cost, tiered storage, 300+ connectors|Cloud pricing not published; wide community/enterprise gap|\n|Cloud platform providers|Amazon MSK|AWS-centric teams running Kafka beside AWS services|Express brokers, serverless option, native AWS integration|Dedicated brokers cost a lot at low volume|\n|Cloud platform providers|Google Cloud Managed Service for Apache Kafka|Google Cloud teams streaming into BigQuery|Cluster-level sizing, automatic broker sizing, tiered storage|Three-zone clusters only; no zone or local storage choice|\n|Cloud platform providers|Azure Event Hubs|Azure teams ingesting events via a Kafka endpoint|Throughput-unit pricing, Kafka endpoint, Capture to storage|Kafka excluded from Basic tier; short retention windows|\n|Cloud platform providers|DigitalOcean Managed Kafka|Small teams wanting flat-rate managed Kafka|Flat monthly cluster price, schema registry, storage autoscaling|Fewer advanced features; pricing steps up sharply|\n...\nPricing models matter: serverless and usage-based services can be economical for startups because costs track actual throughput rather than continuously provisioned broker capacity.\nScale-to-zero support can reduce costs further for development environments and intermittent workloads.\n...\nThe total cost should include more than the advertised price per GB or cluster.\n...\nFor early-stage workloads, shared or serverless options can be more economical.\n...\n## Notable Kafka Cost-Effective Hosted Kafka Tools for Startup\n...\n**Best for:** Startups needing Kafka-compatible streaming with usage-based, no-base-cost pricing\n...\n### 8. DigitalOcean Managed Kafka\n**Best for:** Small teams wanting flat-rate managed Kafka with simple setup\n**Strengths:** Flat monthly cluster price, schema registry, storage autoscaling\n...\n- A three-node shared-vCPU cluster starts at about **$148.80/month**.\n- A three-node dedicated-vCPU cluster starts at about **$599.25/month**.",
+          "source": "web",
+          "title": "Top 8 Most Cost-Effective Hosted Kafka Tools for Startups",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-apache-kafka-tools-top-5-services-in-2026/"
+        },
+        {
+          "date": "2026-09-17",
+          "id": 2,
+          "last_updated": "2026-10-16",
+          "snippet": "# Managed vs self-hosted Kafka cost: when to run your own\nA managed Kafka service removes the operational burden but charges a premium; self-hosting on your own instances is cheaper per unit but demands real operational effort.\n...\nSelf-hosting Kafka on your own EC2 or VM instances is cheaper per unit but you pay for the compute, storage, and the engineering time to run it.\nThe crossover is scale and staffing: **small clusters and thin teams favor managed, large steady clusters with a platform team favor self-hosting**, because the per-unit savings only outrun the operational cost once throughput is high.\n...\nSelf-hosting the same three brokers on m5.large EC2 instances at about 0.096 dollars per hour is closer to 210 dollars a month plus EBS, so the infrastructure alone is roughly half.\n...\nFor a small cluster, the premium is a few hundred dollars a month, far less than the loaded cost of an engineer spending even a few hours a week on broker operations.\n...\nA useful rule: if the managed premium is smaller than the fully-loaded cost of the engineering time self-hosting would consume, managed wins, and it usually does below a handful of brokers.\n...\nOn raw infrastructure, self-hosting is cheaper, often close to half the cost of a managed service for the same brokers, because a managed service adds a 30 to 60 percent premium for compute, storage, and operations.\n...\nManaged is usually cheaper in total for small clusters and thin teams; self-hosting wins at large, steady scale with a platform team.",
+          "source": "web",
+          "title": "Managed vs self-hosted Kafka cost: when to run your own - C3X",
+          "url": "https://c3x.dev/blog/managed-vs-self-hosted-kafka-cost/"
+        },
+        {
+          "date": "2026-10-26",
+          "id": 3,
+          "last_updated": "2026-11-28",
+          "snippet": "| |Self-managed Apache Kafka with AceMQ support|Confluent Cloud|Amazon MSK|Aiven for Apache Kafka|Redpanda|\n|--|--|--|--|--|--|\n|What you pay for|Your own infrastructure, plus a support contract; Apache Kafka is Apache 2.0 licensed|Elastic capacity (eCKU-hours), data in and out, stored data, and add-ons billed separately|Broker-hours and storage (provisioned), or cluster-hours, partition-hours and data (Serverless)|A plan billed per hour, plus storage, extra services and networking by use|Cloud usage (hours, GB in and out, GB stored), BYOC compute units, or a self-managed Enterprise Edition licence|\n|Published list price|Support is quote only; independent Kafka support generally runs about $24,000 to $72,000 a year, roughly $2,000 to $6,000 a month|Basic $0 a month; Standard about $385; Enterprise about $895; Freight about $2,300 (starting costs at 70% utilisation)|Standard kafka.m7g.large $0.204 per broker-hour; Express express.m7g.large $0.408 per broker-hour; Serverless $0.75 per cluster-hour|Free $0; Developer $35 a month; Professional from $180 a month|No numeric rates published; Serverless is pay as you go or annual commit, BYOC is annual commitment|\n|Data in and out|Your cloud's network rates|$0.035 to $0.050 per GB on Standard; $0.020 to $0.050 on Enterprise|Provisioned: no charge for replication between brokers. Express $0.01 per GB ingested. Serverless $0.10 per GB in, $0.05 per GB out|Metered on consumption|Ingress and egress billed per GB (rates not published)|\n|Stored data|Your disks or object storage|$0.08 per GB-month (Freight $0.03)|$0.10 per GB-month|Set by plan and storage added|Billed per GB-hour (rate not published)|\n|Billed separately|Monitoring, on-call, upgrades|Connectors, Schema Registry per environment, networking, Flink; Dedicated clusters are price on request|MSK Connect $0.11 per MCU-hour; Replicator; multi-VPC connectivity; standard AWS data transfer|Support tiers, BYOC, extra services|Enterprise connectors and enterprise features need a paid plan or licence|\n|Where the bill surprises|Cross-zone traffic and the hours engineers spend on the cluster|Data charges and extra consumer groups at high throughput|Idle Serverless clusters and replicated storage on provisioned brokers|Network use above the plan's fair-use allowance|Unknown until a quote|\n...\n|Monthly cost, rounded to $100|5 MB/s|50 MB/s|250 MB/s|\n|--|--|--|--|\n|Apache Kafka with AceMQ support: support contract only|$2,000 to $6,000|$2,000 to $6,000|$2,000 to $6,000|\n|Confluent Cloud Standard (1, 2 and 10 eCKUs)|$1,700 to $2,100|$12,700 to $16,700|$63,600 to $83,300|\n|Confluent Cloud Enterprise (1, 1 and 5 eCKUs)|$2,000 to $3,200|$9,000 to $17,200|$44,800 to $86,000|\n|Amazon MSK Express (3, 4 and 17 brokers)|$1,300 to $1,900|$5,500 to $11,600|$26,800 to $57,000|\n|Amazon MSK Serverless|$2,900|$23,400|$114,300 (check the Serverless quotas first)|\n|Aiven for Apache Kafka|Between $1,391 (3 MB/s) and $4,226 (10 MB/s), Aiven's own estimates|Not published|Not published|\n|Redpanda|Not published|Not published|Not published|\n...\nCost follows from that: running Confluent Platform on Kafka clusters in a public cloud account or in your own data centre removes the metered per-GB lines, and adds the deployment and operations work that Confluent Cloud was absorbing.\nWhether you deploy on the major cloud providers or in your own data centre, the question for a team weighing a hosted service against the option to run Kafka itself is which of the two bills you would rather manage, and who will manage Kafka day to day.\n...\nThe arithmetic from the table: at 5 MB/s a managed service lists at roughly $1,300 to $3,200 a month, so a support contract alone can cost as much as the whole platform bill, and a hosted service is the sensible choice unless data residency rules it out.\n...\n## Which option fits which situation\n- **A workload near 5 MB/s with no residency rule:** a managed service.\nAt that rate the worked example lists a managed service at roughly $1,300 to $3,200 a month, so a support contract alone can cost as much as the platform.\n...\n- **A small or early workload:** Aiven's Developer plan lists at $35 a month for up to 1 MB/s with a 99% SLA, and Professional from $180 a month.\n- **Data residency or control of the cluster:** self-managed Apache Kafka, which carries no licence fee, with a support contract.\nYou pay for the cluster and the people who run it.\n...\nSelf-hosting tends to pay at steady, high throughput.",
+          "source": "web",
+          "title": "Kafka Pricing 2026: Confluent vs MSK vs Aiven vs Self-Hosted",
+          "url": "https://acemq.com/compare/kafka-pricing/"
+        },
+        {
+          "date": "2026-09-09",
+          "id": 4,
+          "last_updated": "2026-11-18",
+          "snippet": "**Beyond AWS, Google Cloud and Azure, the managed Kafka providers worth shortlisting are Confluent Cloud (Standard from about $385 a month), Aiven (Professional from $180 a month), Instaclustr (quote only), Redpanda Cloud (no published rates), OVHcloud (from about $139 per node a month) and DigitalOcean (from $147 a month for three nodes).\n...\nIf the workload is standard, already in a public cloud and not bound by data residency, a **hosted service** is the fastest route: Confluent Cloud for the fullest Kafka feature set and connectors, Amazon MSK for AWS-native billing and IAM.\n...\n…\nThe shape of the answer: managed cloud Kafka is cheapest for small or spiky workloads and when nobody on the team wants the pager, and it gets expensive on steady high throughput.\n...\nA small or spiky workload that can leave your account is usually cheaper on Confluent Cloud, Aiven or the simpler providers above, because you pay for use and run no infrastructure.\n...\nA small or spiky workload suits a usage-billed or serverless Kafka service, such as MSK Serverless or Redpanda Serverless, because you pay for use and operating Kafka is the provider's job.\nKafka at scale on steady throughput usually costs less per GB on hosted Apache Kafka with a fixed plan or per-node price (Aiven, OVHcloud, DigitalOcean), or on Kafka infrastructure you deploy and run yourself with Kafka experts behind it.",
+          "source": "web",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "date": "2026-09-21",
+          "id": 5,
+          "last_updated": "2026-11-25",
+          "snippet": "Deploy & Host Kafka | Railway\n...\n## Deploy and Host Apache Kafka on Railway\nApache Kafka is the distributed event streaming platform behind most modern data pipelines — a self-hosted alternative to Confluent Cloud and Amazon MSK.\n...\nThis template runs a single-node broker in KRaft mode on the official image, with logs on a volume and listeners wired for private and external clients — a working bootstrap server, not a broker that accepts one connection then fails.\n...\nTypical cost: **~$20–35/month** for the broker and a 10 GB volume at light traffic, on rates of $10/GB/month RAM, $20/vCPU/month CPU and $0.15/GB/month volumes.\nKafka is Apache 2.0 and free.\n...\n| |Kafka (self-hosted)|Confluent Cloud|Amazon MSK|RabbitMQ|\n|--|--|--|--|--|\n|Cost model|Flat infra|Per GB + hourly|Per broker-hour + storage|Flat infra|\n|Message model|Replayable log|Replayable log|Replayable log|Queue, consume once|\n|Replay from offset|Yes|Yes|Yes|No|\n|Self-hostable|Yes|No|No|Yes|\n...\nThe honest edge: if your workload is task dispatch — one worker takes a job, the job disappears — RabbitMQ is simpler and cheaper, and Kafka is overkill.\n...\n- **Railway account** — ~$20–35/month for the broker and a 10 GB volume at light traffic.",
+          "source": "web",
+          "title": "Deploy & Host Kafka",
+          "url": "https://railway.com/deploy/kafka-event-streaming"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-10-31",
+          "snippet": "Opting to self-manage an Apache Kafka cluster means deploying, operating, and maintaining it on your own infrastructure, whether on-premises or in the cloud.\n...\n### Key Advantages:\n...\n- **Potential for Lower Direct Costs**: For organizations that already have the necessary hardware and in-house expertise, the direct software cost is zero since Apache Kafka is open source.\nThis can be appealing if your primary goal is to minimize initial software licensing fees.\n...\nA managed Kafka platform is a fully-hosted, cloud-native service that handles all the operational burdens of running Kafka for you.\n...\n- **Direct Subscription Costs**: There is a clear, ongoing subscription cost.\nHowever, when compared to the hidden costs of a self-managed solution (salaries, hardware, downtime), a managed service often provides a lower and more predictable TCO.\n...\nA self-hosted approach is a CapEx-heavy model that involves significant upfront and ongoing hidden costs.\nThe open source software may be free, but the resources required to run it are not.\n- **Infrastructure**: You must provision, pay for, and maintain servers, storage, and networking hardware, which requires a substantial initial investment.\n...\nA managed service like Confluent Cloud shifts the entire financial model to a predictable, pay-as-you-go operational expense.\nInstead of building and maintaining the infrastructure, you pay a subscription fee that covers everything.\nThis model eliminates the high upfront CapEx and the unpredictable costs of maintenance.\n...\n|**Cost Factor**|**Self-Hosted (CapEx-Heavy)**|**Managed Service (OpEx-Heavy)**|\n|--|--|--|\n|**Engineering Team**|Dedicated SRE/DevOps team required (High Cost)|Included in service (Low/No Direct Cost)|\n|**Infrastructure**|Large upfront hardware investment (High CapEx)|Included in subscription (Zero CapEx)|\n|**Maintenance & Upgrades**|Performed by in-house team (High OpEx)|Handled by the provider|\n|**Security & Compliance**|In-house responsibility|Built-in features and certifications|\n|**Scaling Costs**|Requires new hardware provisioning|Elastic; pay only for increased usage|\n|**TCO Predictability**|Low; subject to unexpected failures and costs|High; based on predictable usage metrics|\n...\n|**Consideration**|**Build (Self-Hosted Apache Kafka)**|**Buy (Managed Service like Confluent Cloud)**|\n|--|--|--|\n|**Total Cost of Ownership (TCO)**|Low initial software cost but high hidden costs in engineering salaries, infrastructure, and downtime. (CapEx-heavy)|Predictable subscription fees with a lower overall TCO for most use cases. (OpEx-heavy)|\n|**Control & Customization**|Absolute, root-level control over infrastructure, versioning, and source code. Ideal for deep customization.|Strategic control with operational guardrails. Focuses on application and data control rather than infrastructure.|\n|**Operational Complexity**|High**.** Your team is fully responsible for upgrades, scaling, monitoring, and 24/7 incident response.|Low**.** All infrastructure management, scaling, and security patching are handled by the provider with a guaranteed uptime SLA.|\n|**Feature Velocity & Ecosystem**|Limited to the pace of community innovation. Requires manual integration of third-party tools.|Access to a rapidly evolving, integrated ecosystem with enterprise features like managed Flink, Stream Governance, and 120+ connectors.|\n|**Security & Compliance**|DIY implementation**.** Your team must build, manage, and certify every security control (RBAC, encryption, audit logs).|Built-in by default. Comes with enterprise-grade security and pre-certified compliance for standards like SOC 2, HIPAA, and PCI DSS.|\n|**Ideal Use Case**|Organizations with strict data sovereignty needs, existing expert SRE teams, and a requirement for deep, non-standard customization.|Organizations that want to accelerate time-to-market, reduce operational burden, and focus engineering talent on building applications.|\n(CapEx-heavy)|Predictable subscription fees with a lower overall TCO for most use cases.",
+          "source": "web",
+          "title": "Apache Kafka® Tradeoffs: Cost, Control, and Complexity",
+          "url": "https://www.confluent.io/learn/kafka-tradeoffs/"
+        },
+        {
+          "date": "2026-11-24",
+          "id": 7,
+          "last_updated": "2026-11-26",
+          "snippet": "At Current 2026 in San Francisco on 5 November, I gave a lightning talk on running a sovereign streaming cloud yourself, on BYOC or plain Kubernetes.^1^ Its premise was price: on-premises hardware and the long tail of cloud providers are still the cheapest tier per GB/s streamed, by an order of magnitude or more against some hyperscalers.\n...\nAt 2 GB/s of writes with a week of retention, Confluent Cloud’s list prices come to about $870,000 a month for Kafka alone.\n...\nThe question worth answering is when running your own stack wins, by how much, and when you should stop.\nMy answer is that above a modest throughput, with a platform team you already have, self-hosting wins, and it wins harder the more of the stack you count and the stricter your rules about who runs it.\n...\nThe same workload self-run on the other clouds, four hours on broker disks and fetching from followers, is $198,673 on Google Cloud, $45,768 on Azure and $44,422 on Oracle Cloud, against $872,168 for Confluent Cloud before private networking.\n...\nEven run by hand, self-hosting beats Confluent Cloud’s list price above 17 MB/s per cluster and MSK Serverless above 8.\nCapability matters most against the cheapest managed option: diskless self-run beats MSK Standard above 147 MB/s per cluster when run by hand, and above 14 with a self-service platform.\n...\n|Stack on AWS, per month|Kafka|Flink|Streams topics|ClickHouse|Total|\n|--|--|--|--|--|--|\n|Confluent Cloud, managed Flink, ClickHouse Cloud|$872,168|$18,666|$36,288|$36,276|$963,398|\n|MSK, managed Flink, ClickHouse Cloud|$183,878|$18,666|$9,890|$36,276|$248,710|\n|Self-run, replicated Kafka|$328,723|$7,358|$29,120|$9,859|$375,060|\n|Self-run, diskless Kafka|$119,693|$7,358|$8,384|$9,859|$145,294|\n...\n- **You’re on MSK Serverless or Express beyond a few tens of MB/s.** Self-hosting wins on cost alone, by half or more at scale.\n...\n- **You want the exit to stay cheap.** Against MSK Standard, BYOC or lakehouse-native Kafka, self-hosting is a modest cost hedge and a real lock-in hedge.\nDon’t, or not yet, when:\n- **You have one or two small clusters, no platform team to absorb them, and no rule about who operates the system.** Buy managed, and on AWS look hard at MSK.\n- **Your workload can’t take the latency the levers add** and replicated brokers on AWS are your only option: MSK Standard will beat you there.",
+          "source": "web",
+          "title": "The Case for Self-Hosting Kafka: TCO Against Managed Kafka",
+          "url": "https://platformatory.io/blog/sovereign-streaming-stack-tco/"
+        },
+        {
+          "date": "2026-03-18",
+          "id": 8,
+          "last_updated": "2026-10-23",
+          "snippet": "Kafka Cost Comparison 2026: Self-Hosted vs Amazon MSK vs Confluent Cloud | AxonOps Blog\n...\n# Kafka Cost Comparison 2026: Self-Hosted vs Amazon MSK vs Confluent Cloud\n...\nLet’s work through those costs for self-hosted Kafka with Strimzi and AxonOps alongside Amazon MSK and Confluent Cloud.\n...\n## Kafka Hosting Charges\n|Charge|Self-hosted Kafka|MSK Standard|MSK Express|Confluent Cloud|\n|--|--|--|--|--|\n|Compute|Brokers and KRaft controllers|Broker hours|Broker hours|eCKU or Dedicated CKU hours|\n|Storage|Provisioned disks for replicas and spare capacity|Provisioned broker storage|Used service storage|Metered service storage|\n|Writes and reads|Infrastructure and applicable network charges|Applicable client network charges|Ingestion fee and applicable client network charges|Metered ingress and egress|\n|Replication traffic|Include cross-zone network charges|In-cluster transfer included|In-cluster transfer included|Check the service billing terms|\n|Supporting services|Include Connect and Schema Registry hosting|Include required supporting services|Include required supporting services|Include the managed features you use|\n...\nAWS’s N.\nVirginia pricing examples list Standard `kafka.m7g.large` at **$0.204 per broker-hour** and Express `express.m7g.large` at **$0.408**.\n...\n## Completing the Budget\n|Deployment|Calculated components for this example|Still to include|\n|--|--|--|\n|Self-hosted on EKS|$240 data disks at the illustrative rate plus $72 EKS fee|Broker and controller compute plus network charges and other disks|\n|MSK Standard|$440.64 broker hours plus $300 provisioned storage|Applicable client traffic and any extra storage throughput|\n|MSK Express|$881.28 broker hours|Metered ingestion and storage plus applicable client traffic|\n|Confluent Standard|$1,395 to $1,530 for two continuous eCKUs and estimated record traffic|Confirmed storage billing plus other request traffic and selected services|\n**These are incomplete budgets rather than a cheapest-provider ranking.** Each option also needs an allowance for supporting services and the operational responsibilities that remain with your team.\n...\n## Choosing Where to Run Kafka\nFor teams that want to choose their infrastructure and retain control of Kafka configuration, Strimzi and AxonOps provide a practical self-hosted approach.\nThe budget should use measured demand and a deployment tested under failure conditions so the apparent saving isn’t dependent on running without spare capacity.\nMSK takes on more broker lifecycle work within AWS.\nConfluent Cloud adds a broader managed platform whose included features need to be assessed alongside its usage charges.",
+          "source": "web",
+          "title": "Kafka Cost Comparison 2026: Self-Hosted vs Amazon MSK vs Confluent ...",
+          "url": "https://axonops.com/blog/kafka-cost-comparison-2026-self-hosted-vs-amazon-msk-vs-confluent-cloud/"
+        },
+        {
+          "date": "2026-06-17",
+          "id": 9,
+          "last_updated": "2026-12-01",
+          "snippet": "However, it can increase cloud costs, storage costs, egress charges, premium support spend, and provider dependency.\n...\n|Feature|Self-Hosted Kafka|Managed Kafka Service|\n|--|--|--|\n|**Infrastructure management**|Customer owns hardware or cloud VMs, OS, storage, networking, and runtime environment|Provider manages most infrastructure operations|\n|**Kafka operations**|Customer owns setup, configuration, upgrades, scaling, disaster recovery, and incident response|Provider manages many cluster operations, but customer still owns topic design, producer/consumer behavior, schemas, connectors, retention, access policies and workload-level incidents|\n|**Initial setup time**|Usually days to weeks for production-ready setup|Usually minutes to hours, depending on provider, networking, and security setup|\n|**Control and customization**|High control over brokers, storage, networking, Kafka versions, and tuning|Limited to provider-supported configurations, tiers, quotas, and Kafka versions|\n|**Expertise required**|Requires deep Kafka, infrastructure, observability, and incident management expertise|Requires less Kafka operations expertise, but Kafka design knowledge is still needed|\n|**Cost model**|Infrastructure, tooling, engineering labor, and possible CAPEX if using owned hardware|Usage-based or subscription-based OpEx across capacity, ingress, egress, storage, support, and add-ons|\n|**Scalability**|Manual or internally automated through Kubernetes/operators like Strimzi|Often easier through provider automation, but validate scaling limits, partition limits, rebalance behavior, storage expansion, downtime impact and cost impact by service and tier|\n|**Performance**|Highly tunable if the team has strong Kafka and infrastructure expertise|Provider-optimized, but bounded by quotas, tiers, and available configuration options|\n|**Reliability and HA**|Customer designs and operates high availability, replication, failover, and recovery|Provider-backed SLA and redundancy, with shared customer responsibility|\n|**Security**|Customer implements encryption, authentication, authorization, patching, network controls, and audits|Provider offers built-in controls, but customer configures access, governance, and data policies|\n|**Monitoring**|Customer builds monitoring with tools like Prometheus, Grafana, JMX, Datadog, or OpenTelemetry|Built-in metrics and integrations are often available, but depth varies by provider|\n|**Incident ownership**|Customer owns detection, diagnosis, escalation, and resolution|Provider handles platform-level incidents, while customer owns application and workload-level issues|\n|**Upgrade responsibility**|Customer plans, tests, executes, and rolls back Kafka upgrades, including KRaft-related changes|Provider handles many platform upgrades, but customer must validate client versions, serializers, connectors, schemas, Kafka Streams/Flink jobs, monitoring and application behavior before and after upgrade|\n|**Data transfer and egress**|Customer controls architecture but still pays cloud networking or bandwidth costs|Egress, cross-zone, cross-region, and connector traffic may become significant cost drivers|\n|**Time to market**|Slower for production-grade clusters|Faster for most growing teams|\n|**Vendor lock-in**|Lower, especially with open-source Kafka on portable infrastructure|Possible, especially with provider-specific networking, governance, connectors, APIs, or pricing models|\n|**Data governance**|Bring your own Schema Registry, catalog, lineage, audit logs, and governance policies|Varies by provider. Some include Schema Registry, audit logs, catalogs, governance, and access controls|\n|**Best fit**|Mature platform teams with predictable high-volume workloads, strict control needs, or portability requirements|Growing teams that need faster deployment, lower operational burden, and provider-backed reliability|\n...\nHowever, the cheapest option on paper is not always the cheapest option in production.\nManaged Kafka often has a higher direct service bill, but lower operational labor.\nSelf-hosted Kafka may have lower infrastructure cost at predictable scale, but higher people cost, incident cost, and platform maintenance overhead.\n...\n|Cost driver|Managed Kafka|Self-hosted Kafka|\n|--|--|--|\n|Compute and broker capacity|Usage-based, instance-based, or serverless pricing.|Cloud VMs, bare metal, Kubernetes nodes, or private infrastructure.|\n|Storage and retention|Priced by retained data, storage tier, or provider model.|Disk, object storage, storage throughput, replication, and retention tuning.|\n|Data transfer|Egress, cross-region traffic, cross-zone traffic, private networking, and connector movement may add cost.|Cloud networking, cross-AZ traffic, cross-region replication, and bandwidth still apply.|\n|Engineering labor|Lower Kafka platform operations, but Kafka design expertise is still needed.|Higher platform, SRE, Kafka, security, and observability effort.|\n|Monitoring and tooling|Often includes basic metrics, with possible paid add-ons or third-party tools.|Customer builds and maintains observability stack.|\n|Support|Premium support may be needed for business-critical systems.|Internal expertise, vendor support, or consultant support may be needed.|\n|Incident cost|Shared for platform issues, but customer still owns workload-level issues.|Fully internal ownership of detection, escalation, recovery, and postmortems.|\n|Migration cost|Provider onboarding, replication, cutover, and validation.|Internal migration tooling, testing, operations, and rollback planning.|\n|Downtime risk|Reduced for platform-level failures, depending on provider SLA.|Fully owned by internal team.|\n...\n|Scenario|Better fit|Why|\n|--|--|--|\n|Small team, no dedicated platform engineer|Managed Kafka|Faster launch, less operational load|\n|Fast-growing SaaS with unpredictable traffic|Managed Kafka|Easier scaling and clearer reliability ownership|\n|High-volume predictable workloads|Self-hosted Kafka|Better cost control if ops maturity exists|\n|Strict infrastructure portability requirement|Self-hosted Kafka|Less vendor dependence at the infrastructure layer|\n|Single-cloud native stack|Cloud-provider managed Kafka or serverless managed Kafka|Native cloud integration and reduced infrastructure ownership|\n|Multi-cloud streaming platform|Multi-cloud or vendor-neutral managed Kafka|Broader deployment flexibility and ecosystem alignment|\n|Team already runs Kubernetes well|Self-hosted with Strimzi|Control with repeatable operations|\n...\nSmall teams without dedicated platform engineers should generally choose managed Kafka.\nIt reduces setup time, upgrade work, monitoring, scaling, and incident-response responsibilities.\n...\nIs self-hosted Kafka cheaper?\nSelf-hosted Kafka can be cheaper for predictable high-volume workloads, especially when you can optimize storage and compute.\nHowever, you should include people cost, monitoring, incidents, retention requirements, upgrades, downtime risk, and traffic charges in your model.",
+          "source": "web",
+          "title": "Managed Kafka vs Self-Hosted Kafka: Which Is Better for Growing Teams?",
+          "url": "https://acecloud.ai/blog/managed-kafka-vs-self-hosted-kafka/"
+        },
+        {
+          "date": "2026-04-01",
+          "id": 10,
+          "last_updated": "2026-11-24",
+          "snippet": "Confluent Cloud uses consumption-based pricing.\nThe Basic tier starts at $0.0096 per partition-hour plus data transfer fees.\nThe Dedicated tier, designed for production workloads with private networking, starts at $1.50 per hour per Confluent Kafka Unit (CKU).\nA moderate workload typically costs around $200 per month on Confluent Cloud.\nSelf-hosted Kafka on cloud VMs involves fixed infrastructure costs regardless of utilization.\nA production cluster with six EC2 instances costs approximately $1,100 per month for compute, plus around $300 per month for 3TB of EBS storage.\nTotal infrastructure costs range from $850 to $1,500 per month before accounting for the engineering time required to manage the cluster.\nThe critical cost factor for self-hosted Kafka is personnel.\nOperating a production Kafka cluster requires dedicated expertise in capacity planning, performance tuning, security configuration, and incident response.\n...\nIt can also be more cost-effective for very high-throughput workloads where fixed infrastructure costs are lower than consumption-based pricing at scale.\n...\nA self-hosted production Kafka cluster on cloud VMs typically costs between $850 and $1,500 per month for infrastructure alone (compute instances plus storage).\nThis does not include the personnel costs for managing the cluster, which often exceed the infrastructure spend.\nA moderate workload on Confluent Cloud costs approximately $200 per month with consumption-based pricing.\nHowever, at very high throughput levels, self-hosted infrastructure can become more cost-effective per gigabyte processed, since fixed costs do not scale linearly with usage the way consumption-based pricing does.",
+          "source": "web",
+          "title": "Confluent Cloud vs. Self-Hosted Kafka: Which Is Right for You?",
+          "url": "https://www.mimacom.com/learning-hub/confluent-cloud-vs-self-hosted-kafka"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "For a small startup, the cheapest **sensible** option is usually a low-cost managed plan or usage-billed Kafka—not running a production cluster yourselves. Aiven’s Developer plan is listed at about **$35/month** for workloads up to 1 MB/s; DigitalOcean’s three-node managed cluster starts around **$149/month**.[3][1]\n\nIf you only need Kafka for development or can tolerate a single point of failure, a single self-hosted broker can cost roughly **$20–35/month** on a platform such as Railway, but it isn’t equivalent to a highly available production cluster.[5]\n\n**Practical choice:**\n- **Tiny, bursty workload:** compare usage-based/serverless plans; check data-transfer, storage, and idle-cluster charges, which can outweigh the headline rate.[3][4]\n- **Production with a small team:** start with managed Kafka, then reassess once you have measured traffic and retention needs. The infrastructure savings from self-hosting can be offset by the engineering and on-call work.[2][9]\n- **Already have Kafka/SRE expertise and steady, larger traffic:** self-hosting may lower infrastructure costs, but include staff time and reliability work in the comparison.[2][6]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_e5f2cf03-5e85-4eac-8648-7b59af29b14c",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 9e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00013,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00122
+    },
+    "input_tokens": 8947,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8944,
+      "cached_tokens": 8944
+    },
+    "output_tokens": 258,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 9205
+  },
+  "user": null
+}

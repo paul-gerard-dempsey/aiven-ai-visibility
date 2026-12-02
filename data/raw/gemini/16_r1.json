@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:54:01 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=20429",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Choosing an enterprise managed PostgreSQL provider depends on your primary architectural goal—whether that is tight integration with an existing cloud vendor, maximum throughput/scalability, multi-cloud portability, or migration from legacy databases (like Oracle).\n\nHere is a comprehensive comparison of the leading enterprise-grade managed PostgreSQL providers across four main categories.\n\n---\n\n### Overview of Categories\n\n1. **Hyperscaler Cloud-Native Engines:** Re-engineered PostgreSQL storage engines built for extreme performance, high availability, and massive scale.\n   * *AWS Aurora PostgreSQL*, *GCP AlloyDB*.\n2. **Hyperscaler Standard DBaaS:** Managed instances running standard, open-source PostgreSQL on standard cloud compute and storage.\n   * *AWS RDS for PostgreSQL*, *GCP Cloud SQL*, *Azure Database for PostgreSQL (Flexible Server)*.\n3. **Enterprise Specialists & Multi-Cloud:** Independent DBaaS platforms focused on pure open-source adherence, advanced enterprise security, multi-cloud flexibility, or legacy migration.\n   * *EDB (EnterpriseDB / BigAnimal)*, *Crunchy Data (Crunchy Bridge)*, *Aiven*.\n4. **Modern Serverless & Developer-Centric:** Next-gen architectures featuring decoupled storage, database branching, and serverless auto-scaling.\n   * *Neon Enterprise*, *Supabase Enterprise*.\n\n---\n\n### Detailed Comparison Table\n\n| Provider | Architecture Type | Multi-Cloud Support | Active-Active Multi-Region | Key Enterprise Differentiator | Best Used For |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **AWS Aurora PostgreSQL** | Cloud-Native Decoupled Engine | No (AWS Only) | Global Database (Active-Passive w/ fast failover) | High throughput (up to 3x standard PG), auto-expanding storage up to 128TiB per cluster. | High-traffic AWS workloads requiring high availability and low read-latency. |\n| **GCP AlloyDB** | Cloud-Native Decoupled Engine | No (GCP Only / AlloyDB Omni on-prem) | Read replicas across regions; hybrid search | Integrated columnar engine for real-time analytics/HTAP & deep Vertex AI integration. | Hybrid transactional/analytical workloads (HTAP) & GenAI on GCP. |\n| **Azure DB for PostgreSQL** | Standard DBaaS | No (Azure Only) | High Availability across Availability Zones | Deep integration with Azure AD/Entra ID, Azure ecosystem, and Microsoft security standards. | Organizations standardized on Microsoft Azure infra & active directory. |\n| **EDB (EnterpriseDB)** | Enterprise / Multi-Cloud | Yes (AWS, Azure, GCP, On-Prem) | Yes (EDB Postgres Distributed - PGD) | Native Oracle compatibility (PL/SQL support, syntax) and 99.999% availability (Always-On). | Oracle-to-Postgres migrations and mission-critical zero-downtime requirements. |\n| **Crunchy Data** | Open-Source / Multi-Cloud | Yes (AWS, Azure, GCP) | Multi-region read replicas | Strictly pure open-source PostgreSQL with heavy security compliance focus (FedRAMP, SOC2). | Government, defense, and enterprises avoiding proprietary extensions/vendor lock-in. |\n| **Aiven for PostgreSQL** | Managed Open-Source | Yes (AWS, Azure, GCP, DigitalOcean) | Multi-region read replicas | True multi-cloud operational parity, seamless migration across cloud vendors. | Multi-cloud enterprise strategies using standard open-source tools. |\n| **Neon** | Serverless / Decoupled | Limited (AWS/GCP, multi-cloud expanding) | Read replicas across regions | Copy-on-write database branching, instant point-in-time recovery, zero-to-hero serverless scale. | Modern SaaS apps, CI/CD-heavy workflows, variable enterprise workloads. |\n\n---\n\n### Deep Dive by Provider\n\n#### 1. AWS Aurora PostgreSQL & GCP AlloyDB (Cloud-Native Engines)\nThese engines break away from standard PostgreSQL storage by decoupling compute from storage, making them significantly faster and more resilient than standard DBaaS.\n\n* **AWS Aurora PostgreSQL:**\n  * **Strengths:** Copies data 6 ways across 3 Availability Zones automatically. Includes Aurora Serverless v2, automated scaling, and cross-region Global Databases with replication latency under 1 second.\n  * **Limitations:** Vendor lock-in; higher cost baseline than standard RDS.\n* **GCP AlloyDB:**\n  * **Strengths:** Up to 4x faster than standard PostgreSQL for transactional workloads and up to 100x faster for analytical queries due to its integrated columnar engine. Excellent native support for vector search (`pgvector`) integrated with Google Vertex AI.\n  * **Limitations:** Only natively managed inside Google Cloud (though AlloyDB Omni can run containerized anywhere).\n\n#### 2. EDB (EnterpriseDB)\nEDB is the largest single corporate contributor to the PostgreSQL project and provides the most mature enterprise-grade PostgreSQL suite.\n\n* **Strengths:** \n  * **Oracle Migration:** EDB Postgres Advanced Server (EPAS) provides native Oracle compatibility, allowing enterprises to migrate off Oracle with minimal code rewriting.\n  * **Extreme Availability:** EDB Postgres Distributed (PGD) enables multi-master, active-active configurations achieving up to 99.999% (5 nines) uptime.\n* **Limitations:** Enterprise licensing models can be complex and expensive.\n\n#### 3. Crunchy Data (Crunchy Bridge)\nCrunchy Data is renowned for its focus on security, compliance, and pure open-source PostgreSQL.\n\n* **Strengths:**\n  * No proprietary code forks—your data remains 100% standard open-source Postgres.\n  * Strongest compliance posture in the industry, offering FedRAMP Ready and High compliance, making it a favorite for government and highly regulated enterprise sectors.\n  * Built-in support for GIS via PostGIS (Crunchy's team includes core PostGIS maintainers).\n* **Limitations:** Fewer out-of-the-box global deployment management features compared to hyperscalers.\n\n#### 4. Aiven\nAiven manages PostgreSQL across all three major hyperscalers using standard open-source components.\n\n* **Strengths:**\n  * High operational consistency across AWS, GCP, and Azure.\n  * Single control panel to manage Postgres alongside other open-source technologies (Kafka, Redis, OpenSearch).\n  * No vendor lock-in; easy migration between cloud providers.\n* **Limitations:** Runs on standard cloud VM infrastructure, so performance ceilings are bound by standard cloud instance capabilities (unlike Aurora/AlloyDB custom storage engines).\n\n#### 5. Neon\nNeon represents the modern approach to database infrastructure by separating storage and compute into a serverless paradigm.\n\n* **Strengths:**\n  * **Database Branching:** Allows developers to branch databases like Git branches (instant copy-on-write copies of production data for testing and preview environments).\n  * **Autoscaling:** Scales compute down to zero when idle and scales up seamlessly under load.\n* **Limitations:** Newer architecture compared to battle-tested legacy DBaaS; enterprise compliance and features are rapidly evolving but newer than RDS or EDB.\n\n---\n\n### Key Decision Matrix: Which Should You Choose?\n\n* **If you are deep in AWS and need maximum write/read performance:**  \n  👉 **AWS Aurora PostgreSQL**\n\n* **If you need HTAP (Hybrid Transactional/Analytical Processing) and AI/ML on GCP:**  \n  👉 **GCP AlloyDB**\n\n* **If you are migrating off Oracle PL/SQL or require 99.999% Active-Active uptime:**  \n  👉 **EDB (EnterpriseDB / BigAnimal)**\n\n* **If you require FedRAMP/government compliance, strict zero-vendor-lock-in, or heavy GIS workloads:**  \n  👉 **Crunchy Data**\n\n* **If your strategy is Multi-Cloud and you want unified management across AWS, Azure, and GCP:**  \n  👉 **Aiven**\n\n* **If your engineering team needs database branching for modern CI/CD and cost-effective auto-scaling:**  \n  👉 **Neon**",
+            "thought": null,
+            "thought_signature": "EqYpCqMpAVjVB3uQGxsaDNXdHV6-Fdrjb4YL7Cv3s01BOX6-LoVIsyhODZ-DNfbBqqJHiPJrHMcJhZ-GTPboK3nSAFL1LhcVzx8UK_y4VIaYuDhBqzk3D1EWjXCEXUj40MWujjm2_Gn5HaT2McHnnSQKeR8Dv38Uqg05YF8VzetAa7hIzbEgMDy30BE761VvD_BwJN86uHksyqtxeIhS0lndZdAiAuQpE873OF1UzDh_UryKiGRCoz5h-oPi6NW_61yr-pXitjo0U5vGjB_B9VE-3VJPFEsP-C-YgnnuubRA15EUTWwOACr8TMIimKDEArDfF4Vs98TF5Sibb90tFkrqyppJrCggrr88Oe77dn4P03tmEocHVqpRneJZLnRuy50dctqLS8z0Cn3VqbJ-4hFTOPiI4oe2bf3OGRGsGllFw5XlD3weAcdfG_UMEjWwNnTTKgzE20oLByIgPYnJQT1qfBg_UO3n7N6zsln6TfnjSBFUWNVE-JgHK_LwYrxL7lToQMaRiLRnVAlFn4NmDr3k6MKnot3cUixPHfyQTO5belE5og46wH_bZ1ihxnId7Fu_zLU6gDUhYFOh5YjqQY3r03iCQ3yW6T1_gILTOhFD2JJUHDC3W40wagfXfAPKk2pUFAFEMXtRrkC79DZ0kd73O3Laz2hsI1uZvtHWa-aBx7vcuQzB3ljbHsJ_PFNFepGMOuWgB9zjJirAD7rrhdL0djsFJwuC12EPQbHXCfei0WUlHKYqlYgNxqvn3q_DSRDJ_0yIwxMqf0LrbCo_LTad5TXsenfsHOOtAUQSyVENGyE-53t-uWpAhFVVWvCdJuWkucn4oSTlBI4j60-LUnuP39G0FNJ6i2I-inY425K371nRJ7Ao-VsNIOqoCA3TqTn7kRSAWRh9DPN75pX3yb7VwZ6uQv1L6Z0LOT3ZO90gVp88W8Xsjr3MsV7T_ql4axTmJqSCmLHt2lp9Ba_0O9WnsYDF-BilHjYiLet564D2ZRB7oC-3UYq5cQ9fjlmTCA22PA6GS8QFWimgWS2F-bFLc1iGgvm8ZdHTUlY0R3TNyTgyM7Xo3_0Q79ehB2gZwKczd8TxDiDNVWHA2TElWi4Bgiy0zmNxvIjG46iqcSmctVXTM9J90-zvX4LYtR0CeXdDbYCKqNxd3NZS3T6XZkLf_2pCFHmNEtZoHo6RL-km8-sdQ3nJNCOKKGOid5oTkouL4ZHEBrmh7YFOiDdxWFY0qTTchOHkShjiWTTbFcyrk74dQ_ARzeoaEcOn8ptCTcnRhNMZOpjwlvHhD4mKMW_gCrIrAJ9RK4aYW52aMGlryG4FnuLePYq6pnIrYo7sbLX4fZ0-o0vf4DNXzDA0odzn0l5HY_HQIkQWoGIWTJzUeXykH3vFimfxYtbQGc88P9K3zjaIM2iJWLDmrqfobR89Pf9NCMVwFLdQ6RmkA84U8EGfdY5hXFBcIFLlBs4pQ1z-0nHm0bjgYq6l6IsVbZf-9uc5lMyv-qhUFYPzsu62Tf4RlxpgKY2I7AJ2baSEHEtI1wU3uLqbYNfA4Ua-GC5FfHimhmntLKc6kRlNHuysmvppC2h65utRp1jeE-jiuqiU48ehZssBGBo4wR6axNDGz3rczOXvRyuLuGCnTWcmDqaEGdMqK2nXJL7pp2GZ53Ouhur-hHBmRMsf_EioDW0i7jk5L66E5fxM7VbXUNSe8cgQoouksDXwhdEy-8sg1X3d38Gb3oVmkrP1ZfkESp0qSW5sfGaggwm4b52SovBUEXVVVUUZ0wF30SZcN75I5nIwVvm79p_zC2uVshVWibDWtOX5jWtqb7NwDV13Mh4gaDU4LnXCRCi1Sp9rogJRDYjI5uRL-WYw3OcMFr5IbnWMWBBpc0pF7SibpZ4sPNrmjtcd5sJ21TbPSS8r3VsmfgerHjTWfVhM7IQXNb199ReZ8O622Ixfw1e9FlO-mvJcjg2uMjYq-3ipGXtRdNlKsn3QWGZNHDy2ZGNBS8CoV2p6Z4RjEJz9-uqYANvGKR_4J90vNmLj0qanVi4Q5lm8bBli-XBl2snXnmAPNjNjPRk13pnw-zR3CG5zU_Kx7aHAdWFg9WewqwyCgM4xlbYjwDBbmAsYgZeI342i6YQC7kO8Ir5LjanebjLf2WUgarlInJ9IuLvsT2ymF_DQ31lfzC6Yni-iI7qTDVlY6qx5rrBdhAX58IzuRmyZMcfg_rocxHnjprxJWY1EpaJpY7dfbBVPFWOCCqV40R5DVXSGyK1zsNUzRJIjeuwQBedkpNh866em8Qm_Hbf1vgqTmWe03Bhmm57m0cf6tP5rBn51bxVR1sk_C5vetVmp2s3grHiQF-XpxkslnwqYFwktzsAstWyNQ1wVL8bl_kUyBVDEKLjbwiuuBCMMZEDohUnMzbkRT0mEIeTdF68EaWxDlof_Pn8_fiSvoX8r-AW75puy5MRttbLV-JuIgmF0sO3lAgUD5NXQqBkoHl_oxCa9uQKXWnIfXjHsPBY2MRMjn-aFnjUKZSakJKLsoRgpF52P_eidHXcO3wuXWXV53V8Z691YdGmSy63zuVzpThgiOnJvbtjFcbWVhRWsaRTjYns2G1tiVdsk1M4lnsoSNwDVHCU2Y6JrUkS_XqCDgKTp1UCndps3m3b9ov7tF1NfFYh8gkaiUQicyAHwGAD19dwHZG6cilWG9vz5XWS-BJc8Brnh4Wo2ptP1QXIRdAife-WmLE6R-irMobIfvTTqhsUewZHOS2VOAvhS-IA0pyg2m6YTYMq7xz8UF3wJ5uVB1-mdDy9CA5CvEx3220J-lVXzbvBo_l9flFVxl3tpCPzfoRNVnyt5tAp5bJoav_ocebtlOIgUrVNwBH8u1We6sNlWsdtnhUng_nCjv8WYEO4h9HLM2Wo_wrW5P0dhqOJ1nOYKPql5WjK7i5T3NwxeZx33QDAjG7QH32LMuCVAg3Ihlr3QmEJsOGxWrTZufusM5NLVZp6EhDMyeRg8sHAscSfkdfiGaNj81Q0s4JFqEK1W6-uOr--QdHou7nieGhjArIsvGk_dH3ewrbTk74BoeMjy25KlPXy6L_U4LwRoGBcRk5rNjCwGD46XQ8koRD6SpgGX3vXf0M1AC6TlROIVCrX9PqY-jNs3_c2Hc2DSjjKaz3hIarC45B70Adw-FoQuUb_ABM9UCrQGMHcqORUl6sBx2E7B6xB4XTSd1M-ShSexsb_e0mBgKAuUgbhy0KoRihnXyYR0vXLfm-mSfOyzm-3qKKu6t4ki3gpC8WEEPHn1U3jhMlf49fw4_i1fhpBPW8iRQnlmI1Rf_YNV2EUTDseYp4t7L5uFx4iAHs7101yCC43TPmm2y6mBtXebEz7AEdqzn0uPKBHw8hZRKutw3Q-qPu_FMmzHD9OKQl41JncuBTBKSAvh80l2wZaR6nOPIXV4l_bSk90YDbwX3L1z3oUXM4WrcJrW5DjaM_hTzhkCIf1-zzbOsRHHs5FxD1lXeXqSajM4gaU3r4Qb0lYC1HZo8dqxubGA2JUgBMLrB-9hZWw5GovjlNdJxFnkQfeHNXVxl2PJjpcjfyGyft9VzT-Ubqbv5R86IgILs1Y-kd2RtZTuAz6xIOwg9T0Ztb8qT4EUo__SZA3BFVqyDTwDRNd3_XiLNoVzUuIYRcLFwe1iC77HJ9X4hhCkk431DtSIz31oIKjEb0lY8X-OA0leiW_XsApzGHc-zVb8M2wd9a4dFj6l11csnj0p4vGdvvzU4oaE3lzF6LbEQcHufl3dWaCp67KSV5InBVTJJMFoEIMHr8mD686L1iM-YpToS_q8ffNOFBpnkQJBuztKQyfMej9Ygh_oTmdvMRIFfboMgSse2mvmPzk97vZDZ7TAzt3BK1kwB2SaAqxDAxDhBa8EcexXy3yqdbgmcJJswotHFK0j7DqK1IR7hIGY0AFObluhzbKtLsqnHUtw_EJ7HMqNuk2a8QT35c4Dj7-JX11WP59qUKCwInxwJLy1y0080j9j7ZAc5teTKygZ5HdXE10G1Jkd3cYVL9yg6o78nqw556K3XOvzgpfm4kR0lbcGmNgg4G57ZQL1iCre5foXSOtsWNxfaqo428QK5elR26Em0TCc7mIe0PDZNxhroHkdlLVNcVzzDnDvNvb6onQSJV7ZNKgCOyrF12Z2G7YccyhPeVsH2F4CWz9naQfrYoc23Mt4AQFDAWAIDyFLYF5MPQC3a0jZYxFhKyHwiR7Ld_TsPyA-LDHXKOfbOSqLaOmLbHsehREvMWvquFFqXEA_KuUjpm5X_iQk_os26siqtbTkLZTkmaym65HExqwfGIth3VpGiPSDR_pn4l-kLXWgqdTJBqFzAXRjSZMixsKsiyy8jXuO6X9zbXML9LDxJOQVTwAPVksIbQO0fXv00TvilGa9xSzbBlnpu72gHdnGLMgQ6qmg9B-a3f3bly6tC1l3AwAHIWmHZd2rHxcM0f1E0RBwCBb4il79ElPS6aTNgxAQ236jFpJrlU5oR5sEjX-H64PZP2vBvIcZZ6RnXebSMYg0kHA1v97jk1IwJgZg5hslgf69h_JcIuNw58ly3fW9B7iWxkukNZIs7_wWqSm-WCrKhGSkk49bhNywRWbyFeIA-RUGwUpbBcObIUSkYz52S0izyYXz6DxBGsNJiYf9WQxd7BbtYk-0vxL6Q0bJd79oKM0aiSxBjBguZdABwBjusDlvUWKym9Vgq65v1Q4xtZL93i9DwQlSc-NJeOjEGr6GKbBHO7lim5oyQgtZfwrEJ1S_N90okZwEugJX5eaLa_ryQy3TK0lqNNQlbNnDOma9pvcVc8ypBug8LWGaGu8PWmo8gTL3V6-RC4mHopuNr7NVCkNneenAW2_qI51B08SphQkS38yRiZ5w_x4ZdeCgYUrvFGXP0KKcNZgyWo7kpakJmtS-TQFVYhvVRfhc7O9MWATHwPxEfEXk1jz4sKQqUzGMLDnqGVTXni5aQdG2iPKjkTAe3ZzgV7Ieno2ctzYKwRqH90--Ai0aWdRBR6zZqin4QjbgLy7riS_G5t8AbxBSzd6KSspS6LizU268E86FotIND8GUk36fEjnOX9AKGmwgFaPdCksN1JsOO6xqa0akTsSGlka9dTOv7pKH_lPiMFAR52LMBNAsIsgSUl71CJ9wl4t4nPusEbAREN6olkcpfQgFq8B5jmSGYjmuqO2CK7Hv1KV-GKjd8LolIJmnTWfYkXqZGadwyVZy1f7gzh43WN5PfjmWcCBVzcWky8TnEcwJ05pWEkeCh5tZHSg25ndcoFpOJt8P2Gq3tC0gPpg1Xy4mIdeO3sZ71HhooMelk3xlCnku-ZLt8BAy8mq3oj8mBZy9LTC_6pRjvjMTd-xS6_yOnGEd_Dg8jPlzAT50gF4R0o6LQP5es3MquBXYJRFr0j5NYjuVCqDHLeOtd_YrYzhnb6QdywTIxS1XYFJF3fj3htO2MBkzwouDL7TwkM-l0GfVR2rHIuNaiMvdot6P4miq1y8n92znZEDs0lVXuNiLLTlxng9CtuvYlzEQIFjWJxKi67CenP8EB48V2Pl89yydjUHFm8mDhkrVJdMM3m4l-jL-Nqnw9vSxI8j_iq4JHFU3hi1afPt9ZyK-oEhkMj8pmXdzxXI8MRbknBGT8fcNWAeAa-BBvnHHAVd64YHVCbNxtZsoC01ZIVXt-vmHBLCwD5EjGUjaUTIbn8glr9Jod_hC1eKqpTjNhg-pNcqANW6d0tS29Y4Q8gSDg21tOQDpInsV0LcBp0HWXG7FV_8EZqEASCSm4doVDLZjhwfQu1fdJq2R736jd821lHYuQSgCENl9kSKbsHE1O2ZahXKNQlW9O-gNw4J-AzMHEnbXReVSXgeY6OvI89yEMAnd8JOm1RQ9tg4URqMUBQ7yc0M5nH8i0wr_cbw8s5ZGLCSAK7iX6jDu5HfbtSzCV30vwLkN-XTxF8OGvwuWuGUMfAeFNi-tV0iVfUD72ybIF7WaMvRGf-BgSpL5iu2CeamSQ8yXOoDrEp6S0qDEtK-03AcF-UglQEL46OeQHj9kehCzcBbjd9vI9YYp6aXTo-zAaPZiaXP95jQeAJ_1Wyzq4g-VoAZbjtwVWdpcK3O82kvZXE45OG8b2r4eNkdgqi0OReK48xxZ3yPwAQ7i6HGgW-coRqjtcL9wGQIP6ADrfFzEbVPb-GYs78JgvEt09xm-uBZ4HyxRWkJPFw7SFQxEG9TlqNWatw3RQezs7UP5eXmmJE46z4bOl64UhHsd8g8lgWf-HgB5Lpb67AI7vw2Iw3q0iSmRD0Gc2PdI-oHWDhvmeNNrlIClFgMqzNMyCLMYf8Mr92ujPxb4KJiuYDh-qlkOhqx28vil1SfadBn0ufkvfN_3710HOqZfjOX1ALolYGZzOIzCxukPzdk0euzVuXh3b6Q3XG5IaMlGlCdwf50mgZeuB8V4si_RX0225TIjie1sjXM9AFWVGbZKrcBVp-vJmJHj6DqN_rknYDV7ldpIzaNk181lYRhSPqE44IorLIQ5MEwVBFDFR3q7wYwAke0c3MQYf48e78--5VFR54iBuJzTXbuu6pQRrIEZ7GaxwU6_q5agheRPZ5j7ecYhUe7wgXQpLD1sAgM3Iys4ZhsAhKxovitsHYwchazBYVPBj4cySOowkJd8Md7H1iS6UE8RjyrJC0rerh3n9wHwyEVPcs3bBHRCNUNcBH60c2-AQ5CabUfRgMYR0wwoxpLWXoxl0HQ7HjpJMUzT9sRMmzTHhspXv6XA62ZP3JRjm01zssPv7YG2rDq0D86j78LfwoR-tYc02cHyf2YNOdaoajjJ_jKoLUDF6URPLxbbI7XqPNi_5XveBvXGnOpoYejYd57RtMJddBJHKLSyfIzkD9klX4g6WP8-7iCOS2uLHHD3FJenTgyDhZJRvUXu5k8e1LifZms6PtI97YagLqtfOPESEmEagOn_bC0tn_MwZsAVmWSUNAnKUxpHtZaFn6NfUCJeyW-9CPKGnvex4XY5O62-wacKoJLivw8hG5ia-STAnefYkyxiSmnmFB8ztDYD",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "5UEPa7qzBf7-vdIPq4aa4AU",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1736,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 6,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 6
+      }
+    ],
+    "thoughts_token_count": 1212,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2954,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

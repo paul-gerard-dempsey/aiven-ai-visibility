@@ -1,0 +1,182 @@
+{
+  "background": false,
+  "completed_at": 1796163118,
+  "created_at": 1796163118,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_61d5bf50-f754-4aa5-9469-c28a124278a0",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Managed ClickHouse for an enterprise, deployed in our own cloud account"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "last_updated": "2026-11-29",
+          "snippet": "Managed ClickHouse service, run in your cloud | OSStend\n...\nClickHouse\n# Managed ClickHouse from OSStend, in your cloud or data center\nDedicated ClickHouse clusters with replicas, ClickHouse Keeper, backups to object storage, TTL rules and upgrades on the long-term-support line, run by engineers on call 24/7: in OSStend's cloud, inside your own cloud account or co-managed in your data center.\n...\nManaged ClickHouse from OSStend is a dedicated ClickHouse cluster designed for one workload and run for you.\nWe lay out shards and replicas, run ClickHouse Keeper, set up batching so merges keep pace with inserts, back up to object storage, set TTL and storage tiers and upgrade on the LTS line.\nIt runs in our cloud, your cloud account, AWS included, or your data center.\n...\nWhat the managed ClickHouseClickHouse replicationInsert batchingClickHouse backupsClickHouse LTS releasesManaged ClickHouse on AWSOSStend vs ClickHouse CloudWhat the 24/7 on-callFrom our on-call engineersHow it worksDeploymentIn numbersPricingEnterprise onlyFAQTrademarks and affiliationTalk to an engineer →\n**160+** Enterprise customers\n...\n## Managed ClickHouse on AWS , in your own account\nOSStend can run ClickHouse inside your own AWS account and VPC, so the data, the S3 buckets for backups and cold storage, and the infrastructure bill stay with you.\nThe same design works in Azure and Google Cloud accounts, or on your own hosts.\n...\nOne design, run in whichever account you choose; engineers work through access you grant.\n- **Your account.**\nClickHouse nodes and Keeper run on instances in your VPC, with backups and the cold storage tier in your S3 buckets under your keys.\n...\nOSStend runs a dedicated cluster designed for one workload, in your account or data center, next to the other engines it runs for you.\n...\n## Deployment and service levels\nClickHouse runs dedicated in OSStend's cloud, inside your own cloud account, or co-managed in your data center.\nThe first two are fully managed; the third is co-managed, with OSStend engineers operating ClickHouse on infrastructure you own.\n...\n- ### In your cloud account\nClickHouse inside your AWS, Azure or Google Cloud account and VPC, with backups and cold storage in your buckets.\n...\nEnterprise only\n...\nClickHouse run for you: cluster design, replication and Keeper, backups, storage tiers, upgrades and monitoring, with engineers on call 24/7.\n...\nClickHouse and Keeper run in your AWS account and VPC, with backups and the cold tier in your S3 buckets.\nAzure and Google Cloud accounts and your own data center are options too.\n...\n- RunYour cloud accountManaged ClickHouse in your own cloud account for ad-tech event dataA typical ad-tech event store: ClickHouse in your own cloud account, sized for ingest, run by OSStend engineers.Read the use case →",
+          "source": "web",
+          "title": "Managed ClickHouse service, run in your cloud",
+          "url": "https://www.osstend.com/managed-clickhouse"
+        },
+        {
+          "date": "2026-11-25",
+          "id": 2,
+          "last_updated": "2026-11-26",
+          "snippet": "Managed Service for ClickHouse® with 24x7 Support | Altinity\n# Managed service for ClickHous e®\n## A fully managed service with 24/7 support for faster queries, lower costs, and optimal performance\nRun anywhere.\n...\nAny region, any environment – use your cloud credits\n...\nTry ClickHouse on Altinity.Cloud\n### Trusted By Enterprises and Startups Worldwide\n## How Our Managed Service for ClickHouse Works\n### Choose where you run ClickHouse\n- Choose AWS, GCP, Azure, or Hetzner\n- Use any VM or block storage type\nIn ***your*** own cloud (BYOC)\n- Keep ClickHouse data in your cloud\n...\nDon’t want your data in our cloud?\nNo problem, Altinity.Cloud can deploy ClickHouse in your cloud and we still help you manage it.\n...\nAltinity customer list includes startups to Fortune 10 companies.\nWe want all companies to succeed and offer 24/7 enterprise support with aggressive SLAs to *all* our customers.",
+          "source": "web",
+          "title": "Managed Service for ClickHouse® with 24x7 Support | Altinity",
+          "url": "https://altinity.com/managed-clickhouse/"
+        },
+        {
+          "id": 3,
+          "last_updated": "2026-11-30",
+          "snippet": "Bring Your Own Cloud | ClickHouse\n...\n# Bring Your Own Cloud available on AWS, GCP, and Azure\nA fully managed ClickHouse service deployed in your own AWS, GCP or Azure account.\nDesigned for large-scale deployments, with personalized support and onboarding.\nSOC 2 and ISO 27001 aligned.\n...\nOur Bring Your Own Cloud deployment model allows you to experience the advantages of ClickHouse Cloud within your own Virtual Private Cloud (VPC).",
+          "source": "web",
+          "title": "Bring Your Own Cloud A fully managed ClickHouse Cloud service deployed in your own AWS account",
+          "url": "https://clickhouse.com/cloud/bring-your-own-cloud"
+        },
+        {
+          "date": "2026-11-04",
+          "id": 4,
+          "last_updated": "2026-11-20",
+          "snippet": "Managed ClickHouse: Your Cloud or Ours | AceMQ\n- Databases & Caching6\n...\n# Managed ClickHouse: AceMQ Runs Your Parts, Merges, Replicas and Keeper\n...\nAceMQ runs your ClickHouse servers, the open-source database many teams use for real-time analytics, for you: parts and merge health, replication and Keeper, upgrades inside the supported release lines, right-sizing and the pager.\nWe work in your cloud account, data centre or Kubernetes clusters (Tier 3), or on infrastructure AceMQ runs (Tier 4).\n...\nTier 3 keeps every part, replica and backup in your own account, data centre or Kubernetes clusters, which is what residency rules and air-gapped sites need.\nTier 4 moves the servers to AceMQ when infrastructure is the thing you want to stop owning.\n...\n- Your AWS, Azure or Google Cloud account, on virtual machines\n...\n## Managed ClickHouse from AceMQ, ClickHouse Cloud, or running it yourself\n...\nAceMQ's managed service is people, who run open-source ClickHouse on infrastructure you own or on ours.\n...\n**Managed ClickHouse from AceMQ, ClickHouse Cloud, or running it yourself**\n|Question|AceMQ managed ClickHouse (Tier 3 or 4)|ClickHouse Cloud|Run it yourself|\n|--|--|--|--|\n|Who runs it|AceMQ, with partner ClickHouse specialists, on a contract that includes response targets from 15 minutes, by plan.|ClickHouse, Inc., which also writes the software.|Your engineers, with the pager, and the open-source Altinity Kubernetes Operator if you run on Kubernetes.|\n|Where it runs|Your cloud account, data centre or Kubernetes (Tier 3), or infrastructure AceMQ runs (Tier 4).|AWS, Google Cloud and Azure, with a Bring Your Own Cloud option on its site.|Anywhere you choose.|\n|Upgrades|Planned per cluster against ClickHouse's security policy and release channels, rehearsed first.|Applied in the background, per the vendor.|Yours: ClickHouse releases a stable build roughly monthly.|\n|Which ClickHouse|The open-source Apache 2.0 server, on a release line you choose with us.|The vendor's service build.|Any release you choose, including builds from other vendors.|\n|Best when|You already run ClickHouse on virtual machines or Kubernetes, need data in your own boundary, want one contract across ClickHouse, Kafka and the databases, or have too many single-node servers.|You want the vendor to run it and your data and cloud fit its regions and options.|You have engineers who know parts, merges and Keeper and are happy to be on call for them.|\n...\n- ### Tier 3: managed on your infrastructure\nAceMQ operates ClickHouse and Keeper in your cloud account, data centre or Kubernetes clusters, with system access granted through your change process.\nThe servers, the disks, the data and the cloud invoice remain yours.\n...\nAceMQ offers ClickHouse support in four tiers, each handing more of the day-to-day work to AceMQ: 24/7 support and incident management for clusters your team runs, proactive monitoring that catches part counts, mutation debt and Keeper latency first, managed ClickHouse on your own infrastructure, and fully managed ClickHouse on AceMQ infrastructure.\n...\n### Managed ClickHouse on Your Infrastructure\nWe operate your clusters and Keeper nodes\n**Best for:** Organizations keeping ClickHouse on their own infrastructure that want shard, replica and upgrade work handled for them.\n...\n### Can AceMQ run ClickHouse in our own cloud account, on Kubernetes or on premises?\nYes, that is Tier 3: your AWS, Azure or Google Cloud account, virtual machines, Kubernetes you run (including with the Altinity operator), or on-premises and air-gapped sites.\nAccess is system and database administrative access granted through your access controls and change process, and logged.\nIf you would rather own no servers, Tier 4 runs ClickHouse on AceMQ's infrastructure.\nOn ClickHouse Cloud the vendor runs the servers, so AceMQ operates your workload there (ingestion, schemas, cost and the pager), not the servers underneath.",
+          "source": "web",
+          "title": "Managed ClickHouse: AceMQ Runs Your Parts, Merges, Replicas and Keeper",
+          "url": "https://acemq.com/clickhouse/managed-services/"
+        },
+        {
+          "date": "2026-11-23",
+          "id": 5,
+          "last_updated": "2026-11-23",
+          "snippet": "Bring Your Own Cloud for ClickHouse® | Altinity\n# Bring Your Own Cloud (BYOC) for ClickHouse®\n## Own your data. Let us manage ClickHouse in your own cloud.\nRun ClickHouse in your AWS, GCP, Azure, Hetzner, Nirvana, or Kubernetes environment.\nYou control your data and ClickHouse software in your own Virtual Private Cloud (VPC).\nAltinity handles ClickHouse operations.\n- Keep data in your account.\nControl data residency and sovereignty.\n...\n- Deploy any open-source compatible ClickHouse version (no lock-in) including Altinity Antalya builds.\n- ClickHouse experts handle ops, including scaling, upgrades, backups, and Disaster Recovery.\nPrefer a fully managed service *without hosting it yourself*?\n**Run ClickHouse in our cloud**\n...\nAltinity.Cloud BYOC for ClickHouse is designed for teams with strict requirements around **data ownership**, **compliance**, **security**, and **cost control**.\n...\n## Trusted By Enterprises and Startups Worldwide\n...\n|Function|Altinity.Cloud Manages|You Control|\n|--|--|--|\n|Provisioning & scaling of ClickHouse clusters| | |\n|Backups & disaster recovery| | |\n|Security updates & vulnerability fixes| | |\n|Version upgrades & patching| | |\n|Monitoring & alerting| | |\n|Advice on schema design & query tuning| | |\n|24×7 development, deployment, & prod support| | |\n|Data lake integration| | |\n|Cloud account & infrastructure| | |\n|Access controls & IAM policies| | |\n|Network configuration & firewalls| | |\n|Resource sizing & deployment regions| | |\n|Cloud spend & optimization| | |\n|Compliance & audit policies| | |\n...\nResponsibilities are clearly split: You keep control of cloud (account, network, keys), and we own the database lifecycle (operations, upgrades, backups, scaling, etc.).\n...\nBut, we use the same technology to run our Altinity.Cloud deployments in Altinity cloud accounts and BYOC, so you get the same features.",
+          "source": "web",
+          "title": "Bring Your Own Cloud (BYOC) for ClickHouse",
+          "url": "https://altinity.com/managed-clickhouse/bring-your-own-cloud/"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-11-30",
+          "snippet": "Overview - ClickHouse Documentation\n...\n# Overview\nDeploy ClickHouse on your own cloud infrastructure\n## Overview\nBring Your Own Cloud (BYOC) empowers you to deploy ClickHouse services and store your data directly within your own cloud accounts, rather than relying on the default ClickHouse Cloud infrastructure.\nThis approach is particularly well-suited for organizations with stringent security policies or regulatory compliance requirements that demand complete control and sovereignty over their data.\nAt a high level, BYOC separates the ClickHouse control plane, which runs in the ClickHouse VPC and is managed by ClickHouse Cloud, from the data plane, which runs entirely in your cloud account and contains your ClickHouse clusters, data, and backups.\n...\nBYOC is designed specifically for large-scale deployments, and requires customers to sign a committed contract.\n**Supported Cloud Service Providers:** - AWS (GA)\n- GCP (GA)\n- Azure (GA)\n...\n- **A ClickHouse-managed Kubernetes cluster.** The EKS/GKE/AKS cluster is created and fully operated by ClickHouse.\n...\n- **Managed backup and restore**",
+          "source": "web",
+          "title": "Overview - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/products/cloud/guides/infrastructure/deployment-options/byoc/overview"
+        },
+        {
+          "date": "2026-08-16",
+          "id": 7,
+          "last_updated": "2026-10-27",
+          "snippet": "Managed ClickHouse services are specialized, fully hosted database platforms optimized for sub-second, petabyte-scale Online Analytical Processing (OLAP).\n...\nBest for enterprises: Instaclustr; official cloud service: ClickHouse Cloud; developer-built APIs: Tinybird.\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Managed ClickHouse Platforms and Data Services|Instaclustr for ClickHouse|Enterprises running real-time analytics on fully managed ClickHouse|99.99% SLA, multi-cloud or on-prem, 24/7 ClickHouse expert support|Instaclustr for ClickHouse is a fully managed version of the Apache 2.0-licensed open source ClickHouse|\n|Managed ClickHouse Platforms and Data Services|ClickHouse Cloud|Teams wanting the official, serverless managed ClickHouse|Storage/compute separation, autoscaling, ClickPipes ingestion|Costs can climb at scale; query tuning needs expertise|\n|Managed ClickHouse Platforms and Data Services|Tinybird|Developers shipping real-time analytics APIs on ClickHouse|SQL-to-API, streaming ingestion, autoscaling, dev tooling|Managed-only; egress costs; fewer low-level controls|\n|Cloud Provider Managed ClickHouse Services|Yandex Managed Service for ClickHouse|OLAP and event or log analytics on managed ClickHouse|One-click sharding and scaling, hybrid storage, auto failover|Data-residency considerations; some settings SQL-only|\n|Cloud Provider Managed ClickHouse Services|OVHcloud Managed ClickHouse|Real-time analytics on European-based managed ClickHouse|3-AZ HA, BI connectors, data-lake formats, usage billing|ClickHouse only in 3-AZ regions; no plan downgrade|\n|Cloud Provider Managed ClickHouse Services|Alibaba Cloud ApsaraDB for ClickHouse|Real-time analytics and BI at scale across APAC|Vectorized engine, tiered storage, resource queues, lakehouse|Mainland-China focus; some open source engines disabled|\n|Cloud Provider Managed ClickHouse Services|Elestio Managed ClickHouse|Quick, low-cost managed ClickHouse on your chosen cloud|Dedicated VMs, any-cloud deploy, predictable flat pricing|Smaller provider; costs less predictable for complex setups|\n...\n### 1. Instaclustr for ClickHouse\n**Best for:** Enterprises running real-time analytics on fully managed ClickHouse\n**Strengths:** 99.99% SLA, multi-cloud or on-prem, 24/7 ClickHouse expert support\n...\nInstaclustr for ClickHouse, part of the NetApp Instaclustr Managed Platform, is a fully managed and hosted ClickHouse service for online analytical processing (OLAP) and real-time analytical workloads.\nThe service runs 100% open source ClickHouse and can be deployed in your own cloud provider account, in Instaclustr’s account, on-premises, or in hybrid environments.\n...\n- **Flexible deployment:** Run in your own cloud account, Instaclustr’s account, on-premises, or hybrid, across AWS and Azure.\n...\n### 2. ClickHouse Cloud\n**Best for:** Teams wanting the official, serverless managed ClickHouse\n...\nClickHouse Cloud is the official managed service from ClickHouse, Inc., the maintainers of the open source ClickHouse project.\nIt runs as a serverless service on AWS, GCP, and Azure, and removes the operational work of managing shards, replicas, and infrastructure.\nIts cloud-native architecture separates storage and compute, with object-backed storage and parallel replicas.\nCompute autoscales up during query spikes and down when idle, and a Bring Your Own Cloud option lets organizations deploy into their own AWS or GCP account.\n...\n### 7. Elestio Managed ClickHouse\n**Best for:** Quick, low-cost managed ClickHouse on your chosen cloud\n...\nElestio offers fully managed ClickHouse on dedicated virtual machines, starting at $11 per month.\n...\nServices can run on a range of cloud providers or your own infrastructure through a Bring Your Own VM option, with predictable all-inclusive pricing and no vendor lock-in.",
+          "source": "web",
+          "title": "Managed ClickHouse Services for Analytical Queries",
+          "url": "https://www.instaclustr.com/education/clickhouse/managed-clickhouse-services-for-analytical-queries/"
+        },
+        {
+          "id": 8,
+          "last_updated": "2026-11-14",
+          "snippet": "## ClickHouse Cloud\nClickHouse Cloud is a fully managed, cloud-native service that delivers the power and speed of ClickHouse without the operational complexities of self-management.\n...\n## Bring Your Own Cloud\nClickHouse Bring Your Own Cloud (BYOC) allows organizations to deploy and manage ClickHouse within their own cloud environment while leveraging a managed service layer.\nThis option bridges the gap between the fully managed experience of ClickHouse Cloud and the complete control of self-managed deployments.\nWith ClickHouse BYOC, users retain control over data, infrastructure, and security policies to meet specific compliance and regulatory requirements, while offloading operational tasks like patching, monitoring, and scaling to ClickHouse.\nThis model offers the flexibility of a private cloud deployment with the benefits of a managed service, making it suitable for large-scale deployments at enterprises with stringent security, governance, and data residency needs.\n...\nClickHouse Private is a self-deployed version of ClickHouse, leveraging the same proprietary technology that powers ClickHouse Cloud.\n...\nClickHouse Government is a self-deployed version of ClickHouse designed to meet the unique and rigorous demands of government agencies and public sector organizations that need isolated and accredited environments.",
+          "source": "web",
+          "title": "Deployment options - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/products/cloud/features/infrastructure/deployment-options"
+        },
+        {
+          "date": "2024-08-20",
+          "id": 9,
+          "last_updated": "2026-11-30",
+          "snippet": "## Skip the infra work. Deploy your first ClickHouse ®\n...\nBest managed ClickHouse® services compared in 2026 | Tinybird\n...\n# Best managed ClickHouse ® services compared in 2026\nManaged ClickHouse options in 2026 range from basic hosting to full platforms.\n...\nThat's a perfectly valid reason to choose ClickHouse Cloud or another hosted ClickHouse solution over self-hosting.\n...\n## Current options for Managed ClickHouse®\nFortunately for those who don't want the headaches of scaling their own ClickHouse® cluster, there are a growing number of managed ClickHouse® options.\nYou can find an exhaustive list further below, but three of the most popular managed ClickHouse® products currently on the market are (in no particular order):\n- ClickHouse® Cloud\n- Altinity\n- Tinybird\n...\n## ClickHouse® Cloud\n...\n#### Highlights\n- Available on AWS, GCP, and Azure\n...\nClickHouse® Cloud is a flexible and performant way to host a ClickHouse® database on managed infrastructure.\n...\nAltinity.Cloud provides managed ClickHouse® deployments on both hosted cloud and VPC.\n...\nAltinity.Cloud provides a supported, 100% open source ClickHouse® experience on hosted infrastructure\n...\n- Available on AWS, GCP, and Azure or via VPC on your own cloud\n...\n- Self-managed infra (free)\n...\nTinybird offers Enterprise plans with volume discounts, infrastructure-based credits, optional dedicated infrastructure, and support/availability SLAs.\n...\n## Advanced Deployment & Networking Capabilities\nDeploy inside your own cloud account to keep full ownership of\nyour infrastructure.\nChoose AWS, GCP or Azure and run the service within\nyour existing VPC or VNet, maintaining complete isolation from public\ntraffic.\nAll ingress and egress connections stay under your security\npolicies and firewalls, ensuring that no data ever leaves your private\nenvironment.\nThis configuration aligns perfectly with organisations that\nhave strict governance, compliance, or data-sovereignty requirements while\nstill benefiting from the ease of a managed solution.\nWith this setup, you control the network, you own the data, and\nyou define the perimeter, yet operations, scaling and maintenance remain\nfully managed.\n...\nYou can use your existing cloud credits, apply enterprise\ndiscount programmes, and maintain full cost visibility through your cloud\nprovider’s billing console.\n...\nownership remain entirely under your domain.\n...\nDuring an upgrade, new nodes are deployed with the latest\n...\nBecause the service can run within your own cloud subscription,\nyou can apply enterprise discounts, use existing reserved capacity, or\nleverage committed-use agreements.\n...\n## A list of managed ClickHouse® services\n*Last updated October 2025*\n- Tinybird\n- ClickHouse® Cloud\n- Altinity\n- Aiven Managed ClickHouse®\n- Yandex Cloud Managed Service for ClickHouse®\n- Elestio Managed ClickHouse®\n- Nebius ClickHouse® Cluster\n...\n|Feature|ClickHouse®|Altinity|Tinybird|\n|--|--|--|--|\n|Multi-cloud availability|✔|✔|✔|\n|Bring Your Own Cloud|AWS in beta|✔|No BYOC, but free self-managed.|\n|Usage-based Pricing|✔|Limited|✔|\n|Infrastructure-based Pricing|✔|✔|✔|\n|Free Trial|30 days|30 days|Unlimited|\n|Self-Service Startup|✔|X|✔|\n|High-Availability|✔|✔|✔|\n|Automatic Backups|✔|✔|✔|\n|Automatic Database Upgrades|✔|X|✔|\n|Collaborative Workspaces|X|X|✔|\n|IP White/Blacklisting|✔|✔|X|\n|Managed Streaming Connectors|✔|Limited|✔|\n|Managed Batch Connectors|X|X|✔|\n|Web UI and SQL Console|✔|✔|✔|\n|CLI|X|X|✔|\n|API|✔|✔|✔|\n|Connect to ClickHouse® Client|✔|✔|X|\n|Managed HTTP Streaming|X|X|✔|\n|Managed Import/Export Queues|X|X|✔|\n|Terraform Provider|✔|✔|X|\n|Hosted API Endpoints|X|X|✔|\n|Endpoint Token Management|X|X|✔|\n|Support for Custom JWTs|X|X|✔|\n|Native Charting Library|X|X|✔|\n|Git integration|X|X|✔|\n|SOC 2 Type II Certified|✔|✔|✔|",
+          "source": "web",
+          "title": "Best managed ClickHouse® services compared in 2026",
+          "url": "https://www.tinybird.co/blog/managed-clickhouse-options"
+        },
+        {
+          "date": "2025-10-08",
+          "id": 10,
+          "last_updated": "2026-12-01",
+          "snippet": "# Best cloud-based managed ClickHouse ® services in 2026\n...\n|Provider|Pricing Model|Key Strength|Best For|\n|--|--|--|--|\n|**Tinybird**|Plan-based|API-first development, streaming ingestion|User-facing analytics, real-time dashboards, AI analytics features|\n|**ClickHouse^®^ Cloud**|Consumption-based|Built by ClickHouse^®^, Inc., serverless scaling|Teams wanting official ClickHouse^®^ support, broad ecosystem|\n|**Altinity.Cloud**|Fixed + usage|Deep expertise, BYOC options|Enterprise deployments, custom configurations|\n|**Aiven**|Fixed tiers|Multi-cloud consistency|Organizations using multiple Aiven services|\n...\nTinybird offers both shared clusters for free and pay-as-you-go users, with dedicated clusters optional for enterprise plans.\n...\nThe service is available on AWS, GCP, and Azure (with a BYOC option for AWS) that allows teams to deploy in their preferred cloud environment.\n...\n### Altinity.Cloud\nAltinity.Cloud focuses on providing enterprise-grade ClickHouse^®^ deployments with deep technical expertise and flexible deployment options.\nThe platform runs 100% open-source ClickHouse^®^ without proprietary modifications, giving teams full control over their database configuration and avoiding vendor lock-in.\nThe bring-your-own-cloud (BYOC) option lets organizations deploy ClickHouse^®^ clusters in their own AWS, GCP, or Azure accounts while Altinity handles cluster management and optimization.\nThis approach addresses data residency requirements and compliance constraints that prevent some enterprises from using shared infrastructure.\n...\n### Bring your own cloud requirements\nOrganizations with strict data residency requirements, existing cloud commitments, or compliance constraints may need to deploy ClickHouse^®^ in their own cloud accounts.\nThis rules out shared infrastructure models and requires platforms that support customer-controlled deployments.\nAltinity.Cloud's BYOC option is the most flexible for this use case, allowing full control over infrastructure while still getting expert management and support.\nClickHouse^®^ Cloud also offers a BYOC tier for enterprise customers who need this level of control.",
+          "source": "web",
+          "title": "Best cloud-based managed ClickHouse® services in 2026",
+          "url": "https://www.tinybird.co/blog/best-cloud-managed-clickhouse"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "If you need **managed ClickHouse running inside your own cloud account**, the clearest options are:\n\n- **ClickHouse Cloud BYOC** — the vendor-managed service runs its data plane in your AWS, GCP, or Azure account; it’s aimed at large-scale enterprise deployments and requires a committed contract.[3][6]\n- **Altinity.Cloud BYOC** — runs in your AWS, GCP, Azure, or other supported environments; Altinity manages ClickHouse operations while you retain control of the cloud account, network, and infrastructure.[2][5]\n- **Instaclustr** — offers managed ClickHouse in customer cloud accounts, as well as on-premises and hybrid deployments; its listed cloud support includes AWS and Azure.[7]\n\n**First place to evaluate:** ClickHouse Cloud BYOC if you want the official ClickHouse-managed service; Altinity if you want a managed service with broader deployment flexibility.[3][5][6]\n\nWhen comparing proposals, confirm whether backups and encryption keys stay in your account, what access the provider needs, who manages the underlying Kubernetes or VMs, and the support/SLA and contract requirements.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_c019cc23-59b9-44db-91d3-94ed30fe5f01",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.00067,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00012,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00181
+    },
+    "input_tokens": 7144,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 5361,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 234,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7378
+  },
+  "user": null
+}

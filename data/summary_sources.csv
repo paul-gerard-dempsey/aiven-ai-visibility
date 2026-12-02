@@ -1,0 +1,239 @@
+group,domain,answers_citing,answers_with_sources,pct_of_answers
+All unbranded,instaclustr.com,104,273,38.1
+All unbranded,aiven.io,92,273,33.7
+All unbranded,clickhouse.com,68,273,24.9
+All unbranded,acemq.com,53,273,19.4
+All unbranded,amazon.com,48,273,17.6
+All unbranded,neon.com,43,273,15.8
+All unbranded,confluent.io,42,273,15.4
+All unbranded,redpanda.com,37,273,13.6
+All unbranded,oso.sh,35,273,12.8
+All unbranded,tinybird.co,32,273,11.7
+All unbranded,github.com,29,273,10.6
+All unbranded,automq.com,28,273,10.3
+All unbranded,selfhost.dev,25,273,9.2
+All unbranded,estuary.dev,25,273,9.2
+All unbranded,dev.to,25,273,9.2
+All unbranded,railway.com,24,273,8.8
+All unbranded,supabase.com,22,273,8.1
+All unbranded,encore.dev,22,273,8.1
+All unbranded,google.com,19,273,7.0
+All unbranded,dreamlit.ai,19,273,7.0
+All unbranded,sliplane.io,18,273,6.6
+All unbranded,altinity.com,18,273,6.6
+All unbranded,postgresql.org,14,273,5.1
+All unbranded,warpstream.com,13,273,4.8
+All unbranded,nodejs.tech,13,273,4.8
+All unbranded,nearbase.dev,13,273,4.8
+All unbranded,bigdataboutique.com,13,273,4.8
+All unbranded,render.com,12,273,4.4
+All unbranded,digitalocean.com,12,273,4.4
+All unbranded,prisma.io,12,273,4.4
+All unbranded,enterprisedb.com,12,273,4.4
+All unbranded,inteca.com,11,273,4.0
+All unbranded,conduktor.io,11,273,4.0
+All unbranded,datastorage.com,11,273,4.0
+All unbranded,microsoft.com,10,273,3.7
+All unbranded,bytebase.com,10,273,3.7
+All unbranded,medium.com,10,273,3.7
+All unbranded,techplained.com,9,273,3.3
+All unbranded,fly.io,9,273,3.3
+All unbranded,exoscale.com,9,273,3.3
+Kafka,instaclustr.com,52,94,55.3
+Kafka,confluent.io,42,94,44.7
+Kafka,acemq.com,42,94,44.7
+Kafka,redpanda.com,37,94,39.4
+Kafka,oso.sh,35,94,37.2
+Kafka,amazon.com,29,94,30.9
+Kafka,aiven.io,28,94,29.8
+Kafka,automq.com,28,94,29.8
+Kafka,warpstream.com,13,94,13.8
+Kafka,nodejs.tech,13,94,13.8
+Kafka,google.com,12,94,12.8
+Kafka,inteca.com,11,94,11.7
+Kafka,conduktor.io,11,94,11.7
+Kafka,github.com,8,94,8.5
+Kafka,streamnative.io,8,94,8.5
+Kafka,factorhouse.io,8,94,8.5
+Kafka,medium.com,7,94,7.4
+Kafka,heroku.com,6,94,6.4
+Kafka,dev.to,6,94,6.4
+Kafka,mimacom.com,6,94,6.4
+Kafka,selfhost.dev,5,94,5.3
+Kafka,tacnode.io,5,94,5.3
+Kafka,kafma.app,5,94,5.3
+Kafka,tech-insider.org,5,94,5.3
+Kafka,apache.org,4,94,4.3
+Kafka,estuary.dev,4,94,4.3
+Kafka,kai-waehner.de,4,94,4.3
+Kafka,wplegible.com,4,94,4.3
+Kafka,datacamp.com,3,94,3.2
+Kafka,dzone.com,3,94,3.2
+Kafka,sealos.io,3,94,3.2
+Kafka,microsoft.com,3,94,3.2
+Kafka,softwr.com,3,94,3.2
+Kafka,webcodingcenter.com,3,94,3.2
+Kafka,nomadlab.cc,3,94,3.2
+Kafka,substack.com,3,94,3.2
+Kafka,cloudatler.com,3,94,3.2
+Kafka,cloudcostroom.com,3,94,3.2
+Kafka,olake.io,3,94,3.2
+Kafka,reddit.com,3,94,3.2
+Postgres: developers,neon.com,34,53,64.2
+Postgres: developers,dev.to,16,53,30.2
+Postgres: developers,supabase.com,15,53,28.3
+Postgres: developers,railway.com,13,53,24.5
+Postgres: developers,aiven.io,12,53,22.6
+Postgres: developers,render.com,12,53,22.6
+Postgres: developers,dreamlit.ai,12,53,22.6
+Postgres: developers,encore.dev,11,53,20.8
+Postgres: developers,selfhost.dev,10,53,18.9
+Postgres: developers,prisma.io,9,53,17.0
+Postgres: developers,fly.io,9,53,17.0
+Postgres: developers,digitalocean.com,8,53,15.1
+Postgres: developers,sliplane.io,8,53,15.1
+Postgres: developers,bytebase.com,6,53,11.3
+Postgres: developers,koyeb.com,6,53,11.3
+Postgres: developers,amazon.com,5,53,9.4
+Postgres: developers,agentdeals.dev,5,53,9.4
+Postgres: developers,nearbase.dev,5,53,9.4
+Postgres: developers,swyftstack.com,5,53,9.4
+Postgres: developers,fastero.com,5,53,9.4
+Postgres: developers,clickhouse.com,5,53,9.4
+Postgres: developers,runsite.app,5,53,9.4
+Postgres: developers,github.com,4,53,7.5
+Postgres: developers,techplained.com,4,53,7.5
+Postgres: developers,northflank.com,4,53,7.5
+Postgres: developers,estuary.dev,4,53,7.5
+Postgres: developers,gregale.dev,4,53,7.5
+Postgres: developers,mykavo.app,4,53,7.5
+Postgres: developers,rafftechnologies.com,4,53,7.5
+Postgres: developers,codewithsql.com,4,53,7.5
+Postgres: developers,daily.dev,4,53,7.5
+Postgres: developers,activepieces.com,4,53,7.5
+Postgres: developers,devshot.co,3,53,5.7
+Postgres: developers,findstack.com,3,53,5.7
+Postgres: developers,granite.so,3,53,5.7
+Postgres: developers,howtohosting.guide,3,53,5.7
+Postgres: developers,outplane.com,3,53,5.7
+Postgres: developers,jetadmin.io,3,53,5.7
+Postgres: developers,aiagencyplus.com,3,53,5.7
+Postgres: developers,getvoroa.com,3,53,5.7
+Postgres: decision makers,clickhouse.com,21,42,50.0
+Postgres: decision makers,instaclustr.com,18,42,42.9
+Postgres: decision makers,aiven.io,13,42,31.0
+Postgres: decision makers,enterprisedb.com,12,42,28.6
+Postgres: decision makers,estuary.dev,12,42,28.6
+Postgres: decision makers,postgresql.org,11,42,26.2
+Postgres: decision makers,neon.com,9,42,21.4
+Postgres: decision makers,datastorage.com,9,42,21.4
+Postgres: decision makers,encore.dev,8,42,19.0
+Postgres: decision makers,nearbase.dev,8,42,19.0
+Postgres: decision makers,sliplane.io,8,42,19.0
+Postgres: decision makers,cppcat.com,7,42,16.7
+Postgres: decision makers,dreamlit.ai,7,42,16.7
+Postgres: decision makers,supabase.com,7,42,16.7
+Postgres: decision makers,exoscale.com,6,42,14.3
+Postgres: decision makers,acemq.com,6,42,14.3
+Postgres: decision makers,techplained.com,5,42,11.9
+Postgres: decision makers,railway.com,5,42,11.9
+Postgres: decision makers,raydb.io,5,42,11.9
+Postgres: decision makers,amazon.com,4,42,9.5
+Postgres: decision makers,crunchydata.com,4,42,9.5
+Postgres: decision makers,pulse.support,4,42,9.5
+Postgres: decision makers,bytebase.com,4,42,9.5
+Postgres: decision makers,digitalocean.com,4,42,9.5
+Postgres: decision makers,hoststack.dev,4,42,9.5
+Postgres: decision makers,queryplane.com,4,42,9.5
+Postgres: decision makers,google.com,3,42,7.1
+Postgres: decision makers,microsoft.com,3,42,7.1
+Postgres: decision makers,percona.com,3,42,7.1
+Postgres: decision makers,saptitan.com,3,42,7.1
+Postgres: decision makers,xplore-software.com,3,42,7.1
+Postgres: decision makers,wowsql.com,3,42,7.1
+Postgres: decision makers,prisma.io,3,42,7.1
+Postgres: decision makers,reddit.com,3,42,7.1
+Postgres: decision makers,supabase.io,3,42,7.1
+Postgres: decision makers,pgedge.com,3,42,7.1
+Postgres: decision makers,xata.io,3,42,7.1
+Postgres: decision makers,csmsummit.com,3,42,7.1
+Postgres: decision makers,solanica.io,3,42,7.1
+Postgres: decision makers,scalefield-hosting.com,3,42,7.1
+ClickHouse,clickhouse.com,35,45,77.8
+ClickHouse,tinybird.co,30,45,66.7
+ClickHouse,instaclustr.com,19,45,42.2
+ClickHouse,altinity.com,18,45,40.0
+ClickHouse,bigdataboutique.com,13,45,28.9
+ClickHouse,github.com,9,45,20.0
+ClickHouse,selfhost.dev,8,45,17.8
+ClickHouse,hypequery.com,8,45,17.8
+ClickHouse,aiven.io,8,45,17.8
+ClickHouse,glassflow.ai,5,45,11.1
+ClickHouse,estuary.dev,5,45,11.1
+ClickHouse,benchant.com,3,45,6.7
+ClickHouse,hogonext.com,3,45,6.7
+ClickHouse,itechguides.com,3,45,6.7
+ClickHouse,microsoft.com,3,45,6.7
+ClickHouse,obsessiondb.com,3,45,6.7
+ClickHouse,exoscale.com,3,45,6.7
+ClickHouse,ploi.cloud,3,45,6.7
+ClickHouse,railway.com,3,45,6.7
+ClickHouse,acemq.com,3,45,6.7
+ClickHouse,osstend.com,3,45,6.7
+ClickHouse,wikipedia.org,2,45,4.4
+ClickHouse,chistadata.com,2,45,4.4
+ClickHouse,medium.com,2,45,4.4
+ClickHouse,hardcutover.com,2,45,4.4
+ClickHouse,terraform.io,2,45,4.4
+ClickHouse,pandastack.ai,1,45,2.2
+ClickHouse,copyprogramming.com,1,45,2.2
+ClickHouse,substack.com,1,45,2.2
+ClickHouse,glassflow.dev,1,45,2.2
+ClickHouse,creacosas.com,1,45,2.2
+ClickHouse,holistics.io,1,45,2.2
+ClickHouse,nimocloud.com,1,45,2.2
+ClickHouse,stackhero.io,1,45,2.2
+ClickHouse,jordivillar.com,1,45,2.2
+ClickHouse,quantrail-data.com,1,45,2.2
+ClickHouse,solanica.io,1,45,2.2
+ClickHouse,double.cloud,1,45,2.2
+Platform,aiven.io,31,39,79.5
+Platform,instaclustr.com,12,39,30.8
+Platform,amazon.com,10,39,25.6
+Platform,github.com,8,39,20.5
+Platform,databaas.eu,8,39,20.5
+Platform,clickhouse.com,7,39,17.9
+Platform,europeanstack.com,7,39,17.9
+Platform,stackable.tech,7,39,17.9
+Platform,substack.com,4,39,10.3
+Platform,google.com,4,39,10.3
+Platform,netapp.com,4,39,10.3
+Platform,europeanpurpose.com,4,39,10.3
+Platform,dev.to,3,39,7.7
+Platform,ovhcloud.com,3,39,7.7
+Platform,encore.dev,3,39,7.7
+Platform,gbiimpact.com,3,39,7.7
+Platform,siriusopensource.com,3,39,7.7
+Platform,back4app.com,3,39,7.7
+Platform,cloudficient.com,3,39,7.7
+Platform,cloudfleet.ai,3,39,7.7
+Platform,controlplane.com,3,39,7.7
+Platform,ishosting.com,3,39,7.7
+Platform,ksolves.com,3,39,7.7
+Platform,opinov8.com,3,39,7.7
+Platform,elest.io,3,39,7.7
+Platform,debezium.io,3,39,7.7
+Platform,postgresql.org,3,39,7.7
+Platform,tinybird.co,2,39,5.1
+Platform,usagepricing.com,2,39,5.1
+Platform,acemq.com,2,39,5.1
+Platform,gartsolutions.com,2,39,5.1
+Platform,iteratec.com,2,39,5.1
+Platform,sliplane.io,2,39,5.1
+Platform,datastorage.com,2,39,5.1
+Platform,youtube.com,2,39,5.1
+Platform,apache.org,2,39,5.1
+Platform,a1.digital,2,39,5.1
+Platform,grokipedia.com,1,39,2.6
+Platform,7wdata.be,1,39,2.6
+Platform,stork.ai,1,39,2.6

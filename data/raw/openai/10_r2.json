@@ -1,0 +1,174 @@
+{
+  "id": "resp_01dca69f56a51cda006b0f325e7dd087d2a1bf0f11400a1028",
+  "access_programs": null,
+  "created_at": 1796158046.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_01dca69f56a51cda006b0f325f3ef087d2a39fcf04e0feac91",
+      "action": {
+        "type": "search",
+        "queries": [
+          "best managed postgres pgvector side project Neon Supabase pricing free compute 2026",
+          "site:neon.com pricing pgvector free plan",
+          "site:supabase.com pricing pgvector free plan"
+        ],
+        "query": "best managed postgres pgvector side project Neon Supabase pricing free compute 2026",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_01dca69f56a51cda006b0f3261591887d2b862c48c8189a43e",
+      "action": {
+        "type": "open_page",
+        "url": "https://neon.com/pricing"
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_01dca69f56a51cda006b0f3262d89487d2a32e6297ae29071f",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 757,
+              "start_index": 719,
+              "title": "Neon Pricing: Free Plan With 100 Projects, Typical Spend $15/Month",
+              "type": "url_citation",
+              "url": "https://neon.com/pricing"
+            },
+            {
+              "end_index": 1241,
+              "start_index": 1203,
+              "title": "Neon Pricing: Free Plan With 100 Projects, Typical Spend $15/Month",
+              "type": "url_citation",
+              "url": "https://neon.com/pricing"
+            },
+            {
+              "end_index": 1682,
+              "start_index": 1636,
+              "title": "Pricing & Fees | Supabase",
+              "type": "url_citation",
+              "url": "https://supabase.com/pricing"
+            }
+          ],
+          "text": "**Neon is my default recommendation for a side project using PostgreSQL + pgvector.** It's inexpensive, developer-friendly, scales to zero, and doesn't require committing to a larger backend ecosystem.\n\nAssuming you're building a small RAG application, semantic search engine, or AI-powered SaaS with intermittent traffic, here's how I'd choose as of December 2026.\n\n| Provider | Starting price | Best for | Main downside |\n|---|---:|---|---|\n| **Neon** | Free | Best overall for side projects | Cold starts |\n| **Supabase** | Free | Full-stack AI applications | Smaller free database |\n| **PlanetScale** | $5/mo | Always-on PostgreSQL | Limited entry-level compute |\n\nPricing verified against official provider pages. ([neon.com](https://neon.com/pricing))\n\n## 1. Neon — Best overall\n\n- 1 GB free storage per project.\n- 100 compute-unit hours/month per project.\n- Autoscaling up to 8 GB RAM on the free plan.\n- Native pgvector support, including HNSW indexing.\n- Scale-to-zero compute.\n- Database branching for development and testing.\n- Standard PostgreSQL connections.\n- Usage-based paid plans without a large upfront commitment.\n\nThe main downside is cold-start latency after periods of inactivity. ([neon.com](https://neon.com/pricing))\n\n## 2. Supabase — Best all-in-one platform\n\nChoose Supabase if you also need authentication, file storage, automatically generated APIs, and a frontend-friendly SDK. Its pgvector documentation is particularly useful for AI applications.\n\nThe free tier includes a 500 MB database. Projects pause after a week of inactivity, and Pro starts at $25/month with 8 GB of disk space and daily backups. ([supabase.com](https://supabase.com/pricing))\n\n## How much vector storage do you actually need?\n\nAssuming 1,536-dimensional float32 embeddings:\n\n| Embeddings | Raw vector storage |\n|---:|---:|\n| 1,000 | ~6 MB |\n| 10,000 | ~62 MB |\n| 50,000 | ~308 MB |\n| 100,000 | ~616 MB |\n| 1,000,000 | ~6.1 GB |\n\nThese are calculated estimates excluding indexes, document content, metadata, and PostgreSQL overhead. HNSW indexes can add substantial storage requirements.\n\n## Recommended setup\n\nI'd start with Neon Free and standard pgvector:\n\n```sql\nCREATE EXTENSION IF NOT EXISTS vector;\n\nCREATE TABLE documents (\n    id BIGSERIAL PRIMARY KEY,\n    content TEXT NOT NULL,\n    metadata JSONB,\n    embedding vector(1536)\n);\n\nCREATE INDEX documents_embedding_idx\nON documents USING hnsw\n(embedding vector_cosine_ops);\n```\n\nFor a small dataset, you could initially skip the HNSW index and use exact nearest-neighbor search until performance warrants indexing.\n\nI'd also use PostgreSQL full-text search alongside pgvector for hybrid retrieval, rather than introducing a separate search service.\n\n## Final recommendation\n\n- **Just need PostgreSQL + pgvector:** Neon.\n- **Need a complete backend platform:** Supabase.\n- **Need predictable always-on compute:** PlanetScale.\n\nI would start with **Neon Free**, keep the application portable using standard PostgreSQL and SQL migrations, and upgrade only when usage justifies it.\n\nI'm prioritizing cost, ease of development, and low maintenance over guaranteed latency and high availability. I haven't benchmarked these providers against your specific workload, so the recommendation could change if you're storing millions of embeddings or serving sustained vector-search traffic.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158055.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17074,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 907,
+    "output_tokens_details": {
+      "reasoning_tokens": 128
+    },
+    "total_tokens": 17981
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

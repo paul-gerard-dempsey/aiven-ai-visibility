@@ -1,0 +1,184 @@
+{
+  "background": false,
+  "completed_at": 1796163011,
+  "created_at": 1796163011,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_3913cd28-f2c8-4770-a869-3953598fcec1",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Best Postgres hosting for a Django app"
+      ],
+      "results": [
+        {
+          "date": "2026-05-25",
+          "id": 1,
+          "last_updated": "2026-11-18",
+          "snippet": "The Best PostgreSQL Hosting for Developers in 2026 | Railway\n...\n# The Best PostgreSQL Hosting for Developers in 2026\nPostgres hosting fragmented into three shapes in 2026: integrated PaaS, dedicated SaaS, and hyperscaler-native.\nA ranking that helps you pick the shape before you pick the vendor.\n...\nThis guide is for the developer (or small team) trying to decide where Postgres should live next year.\n...\n## The three shapes of Postgres hosting in 2026\n...\n**Integrated PaaS Postgres.** Railway, Render, and Heroku.\n...\n## The 10 platforms, ranked\nAt a glance:\nComparison of six Postgres hosts by shape, HA default, and best-for use case\n### 1. Railway\n**Best for teams who want their app, database, and cache in one project on one bill.\n(Integrated PaaS)**\n…\n...\n…\nBest for: indie developers, startups, AI products, and teams who want app + DB adjacency without renting a DevOps team.\n...\n### 2. Neon\n**Best for AI-native teams who want database-per-branch and scale-to-zero.\n(Dedicated SaaS)**\n...\n**Best for teams who want a PaaS that looks like Heroku but is still being actively developed.\n...\n**Best for nostalgia and existing Heroku workloads.\n...\n1. **Where does your application code run?** If the answer is \"Railway\" or \"Render\" or \"Heroku,\" put the database there.\n...\nIf you take one thing away: pick the shape first, then the vendor inside the shape.\n...\nRailway is built for that team.",
+          "source": "web",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "url": "https://railway.com/guides/best-postgresql-hosting-2026"
+        },
+        {
+          "date": "2026-09-28",
+          "id": 2,
+          "last_updated": "2026-11-27",
+          "snippet": "Best Django Hosting Providers in 2026 (Compared) · Learn\n- What Does a Django App Need in Production?\n...\n# Best Django Hosting Providers in 2026 (Compared)\n...\nDjango hosting is whatever serves a Django project’s requests, keeps its database and runs its background jobs in production, and the best Django hosting providers in 2026 are the ones that leave you the least of that to run yourself: Fly.io first, then Render, Railway, Heroku, DigitalOcean App Platform and PythonAnywhere, with a Hetzner or Hostinger VPS for teams that want to own the whole server.\n...\nA Django app in production needs five things: an application server, a way to serve static files, a Postgres database with migrations run on deploy, secrets kept out of the repository, and a process for background work.\n...\n## Best Django Hosting Providers in 2026\nThe best Django hosting provider in 2026 is Fly.io, because it detects a Django project, writes its deployment configuration and runs the web process, workers, migrations and Managed Postgres from one repository.\n...\nThe most cost-effective Django hosting is Fly.io for the application tier: a shared-cpu-1x Machine with 512 MB is $3.69 a month, billed per second, and a Machine that autostop has stopped is not billed for CPU or RAM, only root filesystem storage at $0.15 per GB per 30 days.\n...\nThe database is usually the larger line item: Render Postgres starts at $6,^[6]^ Heroku Essential-0 at $5, and DigitalOcean’s development database at $7.^[9]^ Fly.io Managed Postgres starts at $38 a month for a highly available cluster with automatic backups and failover.\n...\n### Managed Postgres\n`fly mpg create` provisions a cluster and `fly mpg attach <cluster-id> -a <app>` adds its connection string to the app as the `DATABASE_URL` secret, which `dj-database-url` reads directly.\nManaged Postgres handles automatic backups and recovery, high availability with automatic failover, and encryption at rest and in transit, and the Basic plan is $38 a month.\nFor how it compares with other databases, see the best Postgres hosting.\n...\nFly.io runs the same Django app with Managed Postgres, migrations and workers configured from the repository instead.\n...\nOn Fly.io, a Procfile’s web and worker lines become process groups in fly.toml, the release line becomes a release_command, and Heroku Postgres becomes Managed Postgres attached with fly mpg attach.",
+          "source": "web",
+          "title": "Best Django Hosting Providers in 2026 (Compared) · Learn",
+          "url": "https://fly.io/learn/django-hosting/"
+        },
+        {
+          "id": 3,
+          "last_updated": "2026-10-20",
+          "snippet": "Best VPS for Django in 2026\n# Best VPS for Django in 2026 — Gunicorn, Celery & PostgreSQL Tested\n...\n## Quick Answer: Best Django VPS\nThe Django stack eats memory in layers: Gunicorn workers, PostgreSQL buffer pool, Redis for Celery, and the application itself.\n**DigitalOcean at $6/mo** is the best overall because managed PostgreSQL eliminates the hardest part of Django ops — database crashes at 3 AM.\nFor raw throughput on a self-managed stack, **Hostinger’s 4GB NVMe VPS at $6.49/mo** hit 1,200 req/sec with Gunicorn and had enough RAM left over for Celery.\n...\nFor I/O-bound Django apps, you have two better options:\n...\n## #1. DigitalOcean — Managed PostgreSQL Saves Your Sleep ($6/mo)\n...\n|Provider|4GB Plan|Gunicorn req/sec|PostgreSQL TPS|collectstatic (200 files)|500 Celery Tasks|Storage|US DCs|Managed PG|\n|--|--|--|--|--|--|--|--|--|\n|**DigitalOcean**|$24|980|3,400|3.1s|42s|SSD|2|✓ $15/mo|\n|**Hostinger**|**$6.49**|**1,247**|**4,100**|**1.8s**|**35s**|NVMe|2|✗|\n|**Vultr**|$24|890|3,200|2.4s|44s|NVMe|**9**|✗|\n|**Kamatera**|~$14|850|2,800|4.8s|48s|SSD|4|✗|\n|**Linode**|$24|820|3,000|3.8s|46s|SSD|9|✗|\n...\n- **Best overall:** DigitalOcean — managed PostgreSQL eliminates the hardest part of Django ops.\n...\n- **Best performance per dollar:** Hostinger — 4GB RAM + NVMe for $6.49/mo.\n...\nPostgreSQL vs MySQL for Django on VPS?\nPostgreSQL, every time.\nDjango’s `django.contrib.postgres` module exposes features that do not exist in the MySQL backend: JSONField with database-level querying, ArrayField, full-text search with SearchVector and SearchRank, range fields, and exclusive constraints.\nPostgreSQL’s MVCC handles concurrent writes from multiple Gunicorn workers better than MySQL’s locking behavior.\nFor new Django projects, there is zero reason to choose MySQL.\n...\n**DigitalOcean** with managed PostgreSQL eliminates the hardest part of Django ops.",
+          "source": "web",
+          "title": "Best VPS for Django in 2026",
+          "url": "https://bestusavps.com/best-for/django/"
+        },
+        {
+          "date": "2026-11-01",
+          "id": 4,
+          "last_updated": "2026-11-28",
+          "snippet": "Deploy & Host Postgres HA Django | Railway\n1. Postgres HA Django\n# Deploy Postgres HA Django\nDjango on a Patroni cluster with primary and replica routing\n...\n## Deploy and Host self hosted Postgres HA Django (Highly Available Postgres for Django) on Railway\nThis template gives Django a three-node Patroni Postgres cluster behind a router, with the primary on port 5432 and a replica on 5433.\n### About Hosting Postgres HA Django open-source software on Railway (self hosted a Patroni-backed Postgres HA setup with a router, replicas and Django read routing template)\n...\n#### Railway vs Other Hosting Providers and VPS for Postgres HA Django self hosting\n...\n### How does Postgres HA Django compare against other ways to run highly available Postgres for Django apps\n...\nRDS wins if you need AWS-native IAM and tight VPC integration.\n...\n- **Best fit:** Choose Neon for branching and bursty traffic.\nChoose this template for a classic primary and replica layout.\n...\n1. In your Django project, add a \"default\" alias in DATABASES pointing at Postgres.PGHOST on port 5432 with OPTIONS sslmode=require, and a \"replica\" alias on port 5433.",
+          "source": "web",
+          "title": "Deploy & Host Postgres HA Django",
+          "url": "https://railway.com/deploy/postgres-ha-django--deploy-postgres-ha-for-django-apps"
+        },
+        {
+          "date": "2026-10-22",
+          "id": 5,
+          "last_updated": "2026-11-06",
+          "snippet": "Deploy & Host Django | Railway\n# Deploy Django\nDeploy a Django web app with PostgreSQL, Gunicorn and HTTPS in one click.\nServer\nrailwayapp-starters/django\n...\nPostgres\nrailwayapp-templates/postgres-ssl:latest\nJust deployed\n...\nThis template deploys a Django app with a PostgreSQL database, Gunicorn and HTTPS on Railway in a few minutes.\n...\n|Service|Purpose|\n|--|--|\n|**Server**|Django app built from GitHub, served by Gunicorn with WhiteNoise for static files (port 8000, public HTTPS domain). Runs migrations and `collectstatic` on start.|\n|**Postgres**|PostgreSQL with SSL. Connection details are passed to Django as `PG*` variables.|\n|**Persistent Volume**|Mounted on Postgres at `/var/lib/postgresql/data` — your data survives redeploys.|\nConnection details are passed to Django as `PG*` variables.|\n...\nHeroku's Basic dyno is $7 plus $5 for Essential-0 Postgres, and Render's free Postgres expires after 30 days.\n...\n|Variable|Required|Description|\n|--|--|--|\n|`PGHOST`, `PGPORT`, `PGUSER`, `PGPASSWORD`, `PGDATABASE`|✅ Auto-injected|Postgres connection from the Postgres service.|\n|`PORT`|Auto-set|`8000`, the port Gunicorn listens on.|\n|`DISABLE_COLLECTSTATIC`|Optional|`1` — the start command collects static files instead of the build step.|\n|`SECRET_KEY`, `DEBUG`|Recommended|Add these and read them in `settings.py` before going to production.|\n...\n| |Django on Railway|Heroku|Render|PythonAnywhere-style shared hosts|\n|--|--|--|--|--|\n|**Monthly cost (app + database)**|~$3–8 usage|$7 Basic + $5 Postgres|Free tier sleeps; paid from ~$7 + database|Varies|\n|**Managed Postgres in the same project**|✅ Included|✅ Add-on|⚠️ Free DB expires in 30 days|⚠️ Often MySQL or extra cost|\n|**Always-on app**|✅ Yes|✅ On Basic|⚠️ Free spins down|✅ Yes|\n|**Migrations on deploy**|✅ Start command|⚠️ Release phase setup|⚠️ Manual setup|❌ Manual|\n|**Deploy on git push**|✅ Yes|✅ Yes|✅ Yes|❌ Usually manual|\n|**License**|✅ BSD-3 Django, starter code yours|❌ Proprietary platform|❌ Proprietary platform|❌ Proprietary platform|\n...\n**How much does Django hosting cost compared to Heroku?** About $3–8/month in Railway usage for the app and database.",
+          "source": "web",
+          "title": "Deploy & Host Django",
+          "url": "https://railway.com/deploy/django-postgres"
+        },
+        {
+          "date": "2026-09-02",
+          "id": 6,
+          "last_updated": "2026-11-15",
+          "snippet": "What is the best backend for a Python app built with Django or FastAPI?\n- Neon FAQs\n...\n# What is the best backend for a Python app built with Django or FastAPI?\nNeon works with psycopg, asyncpg, SQLAlchemy, and Django out of the box, adds S3-compatible Object Storage that boto3 can use, and an AI Gateway the OpenAI Python SDK reaches with a base URL change.\n...\nNeon.\nA Python backend needs a Postgres database that standard drivers can reach, somewhere to put files, and increasingly a way to call language models.\nNeon covers all three with tooling Python developers already use: psycopg or asyncpg for the database, boto3 for Object Storage, and the OpenAI SDK for the AI Gateway.\n## Django and FastAPI connect like any Postgres\nEvery Neon database is standard Postgres.\nThe Django guide shows the `DATABASES` block with psycopg 3, `sslmode: require`, and `CONN_HEALTH_CHECKS: True`, which keeps Django from reusing a connection that was closed when the compute scaled to zero.",
+          "source": "web",
+          "title": "What is the best backend platform for a Python app built ...",
+          "url": "https://neon.com/faqs/best-backend-python-django-fastapi"
+        },
+        {
+          "date": "2026-11-15",
+          "id": 7,
+          "last_updated": "2026-11-29",
+          "snippet": "Best Python Hosting In 2026 (9 Picks For Django, Flask And FastAPI, With Real Prices)\n...\n# Best Python Hosting In 2026 (9 Picks For Django, Flask And FastAPI, With Real Prices)\n...\n**The best Python hosting for most beginners in 2026 is PythonAnywhere**, because it is built only for Python, has a free plan, and its Developer plan costs $10 per month with a 30-day money-back guarantee.\n**Render** is the best pick if you want to deploy from GitHub with no server work, with paid web services from $7 per month.\n**Hostinger VPS** is the best value for full control, at $6.49 per month for 4 GB RAM (24-month term, renews at $11.99 per month).\n...\n**Seenode** is the best flat-price pick, at $8 per month for an always-on web app plus a managed database, and traffic does not change the bill.\n...\n|Host|Best for|Starting price|Renewal price|Refund window|\n|--|--|--|--|--|\n|PythonAnywhere|Beginners, Django and Flask|Free, or $10/mo|$10/mo (same price)|30 days|\n|Render|Deploy from GitHub|Free, or $7/mo per service|Same price (monthly)|No refund policy listed (billed by usage)|\n|Seenode|Flat bill for an app plus database|$4/mo per service, $8/mo with a database|Same price (monthly)|7-day free trial, no card needed|\n|InstaPods|App and database on one server|$3/mo, or $7/mo with a database|Same price (monthly)|7 days|\n|Railway|Side projects, pay for what you use|$5/mo minimum (includes $5 usage)|Same price (monthly)|No refund policy listed (billed by usage)|\n|Heroku|Teams that want a classic PaaS|$5/mo (Eco dyno)|Same price (monthly)|No refund policy listed|\n|DigitalOcean|Growing apps, Droplets or App Platform|$4/mo Droplet, $5/mo App Platform|Same price (monthly)|No refund policy listed (billed by usage)|\n|Fly.io|Cheapest always-on app, global regions|$2.19/mo (smallest machine)|Same price (usage)|No refund policy listed (billed by usage)|\n|Hostinger VPS|Full control, lots of RAM for the money|$6.49/mo (24 months)|$11.99/mo|30 days|\n...\nWe only included hosts that can really run Python web apps (Django, Flask, FastAPI) in 2026.\n...\n## 2. Render: best for deploying from GitHub\nRender is a modern cloud platform.\nYou connect your GitHub repo, and Render builds and runs your app each time you push new code.\nIt works well for FastAPI, Django and Flask, and it also offers managed Postgres databases.\n...\n- Postgres: a free option, then $6 per month (256 MB RAM) and $19 per month (1 GB RAM).\n...\n## 4. InstaPods: best for an app and its database on one server\n...\nFrom the $7 Build plan you can add PostgreSQL, MySQL or Redis with one click.\n...\n### What is the best free Python hosting?\n...\n### Where should I host a Django app?\nFor beginners, PythonAnywhere is the easiest place to host Django.\nFor apps that need Postgres and Git deploys, Render, Seenode or DigitalOcean App Platform are good picks.\nSeenode runs a Django app plus a managed database for $8 per month, and InstaPods runs both on one 2 GB server for $7 per month.",
+          "source": "web",
+          "title": "Best Python Hosting In 2026 (7 Picks For Django, Flask And FastAPI, With Real ...",
+          "url": "https://hostlater.com/python-hosting/"
+        },
+        {
+          "date": "2026-11-18",
+          "id": 8,
+          "last_updated": "2026-11-27",
+          "snippet": "Best Python Hosting Platforms Compared in 2027: Where to Run Django, Flask, and FastAPI | seenode blog\n1. Best Python Hosting Platforms Compared in 2027: Where to Run Django, Flask, and FastAPI\n# Best Python Hosting Platforms Compared in 2027: Where to Run Django, Flask, and FastAPI\n...\n**Seenode** is the best pick for most small production Python apps in 2026 because an always-on web service ($4/month) and a managed PostgreSQL database with daily backups ($4/month) cost a flat $8/month total, with a 7-day free trial and no surprise traffic charges.\n**Render** is the best choice if you want a free sandbox tier for testing, preview environments, and `render.yaml` blueprints, with paid web services from $7/month.\n...\n|Platform|Best for|Free tier or trial|Starting paid price|Standout|\n|--|--|--|--|--|\n|**Seenode**|Predictable always-on apps + database|7-day free trial (no card)|$4/mo (512 MB app), $4/mo Postgres|Fixed monthly bill with no bandwidth or request charges|\n|**Render**|Full-featured Git deploys and teams|Free tier (sleeps; DB expires in 30d)|$7/mo (512 MB app), $6.30/mo Postgres|Separate web, worker, cron, and preview environments|\n|**Railway**|Multi-service apps with variable traffic|30-day $5 trial, then $1/mo credit|$5/mo Hobby (includes $5 usage)|Per-second CPU and RAM billing with zero-config Railpack builds|\n|**PythonAnywhere**|Beginners and WSGI Django or Flask|Free Beginner plan (1 app)|$10/mo Developer (includes MySQL)|Browser IDE and consoles with zero server or Docker setup|\n|**Fly.io**|Docker-native global microVMs|7-day $1 trial|$2.19/mo (256 MB Machine)|30+ regions and cheap standalone compute ($38/mo for Managed Postgres)|\n|**Heroku**|Existing Procfile and Salesforce teams|No free tier|$5/mo Eco (sleeps), $7/mo Basic|Classic `git push heroku main` workflow and add-on marketplace|\n|**DigitalOcean App Platform**|Teams already in the DigitalOcean cloud|Free for static sites only (up to 3)|$5/mo (512 MiB app), $15.15/mo prod Postgres|50 GiB+ bundled bandwidth per container and DO VPC integration|\n...\n- Managed PostgreSQL ranges from $4/month on Seenode to $38/month on Fly.io for an entry instance.\n...\n## Seven Python hosting platforms compared\n...\n**Pros:** Fixed monthly pricing with zero bandwidth overages, always-on processes with no cold starts, $4/month managed Postgres and MySQL with daily backups included, and EU hosting in Frankfurt.\n...\n**Pick this if:** You want an always-on Django, Flask, or FastAPI app with a database and worker under one roof, and you want to know your exact monthly bill before traffic arrives.\n...\nFly Managed Postgres starts at $38/month (1 GB RAM, HA, backups) plus $0.28/GB disk.\n...\n## What changes for Django, Flask, and FastAPI\n### Django: migrations, static files, and uploads\nRun Django behind Gunicorn (`gunicorn your_project.wsgi --bind 0.0.0.0:80`) or Uvicorn for async views.\n...\n|Platform|Prototype|App + PostgreSQL|App + worker + PostgreSQL|Breakdown|\n|--|--|--|--|--|\n|**Seenode**|$4 (7d trial)|$8|$12|$4 web + $4 Postgres (1 GB, 7 backups) + $4 worker.|\n|**Render**|$0 (sleeps)|$14.05|$21.05|$7 web + $6.30 Postgres (1 GB) + $7 worker + $0.75 egress.|\n|**Railway**|~$7 ($5 min)|~$14.65|~$21.65|Est. ~$7/service (0.5 GB RAM + 0.1 vCPU) + $0.15 volume + $0.50 egress.|\n|**PythonAnywhere**|$0 (subdomain)|$10*|$10*|*$10 Developer plan bundles MySQL + 1 always-on task; Postgres costs extra.|\n|**Fly.io**|~$3.89 (waived under $5)|~$42.17|~$45.86|$3.69 Machine + $38.28 Managed Postgres (1 GB) + $0.20 egress + $3.69 worker.|\n|**Heroku**|$5 (Eco, sleeps)|$12|$19|$7 Basic web + $5 Postgres Essential-0 + $7 Basic worker.|\n|**DigitalOcean**|$5|$20.15|$25.15|$5 web + $15.15 Production Postgres (10 GiB) + $5 worker ($12/$17 with dev DB).|\n...\nIf you want an always-on Python process, a managed PostgreSQL database with daily backups, and a monthly bill that stays at $8 instead of creeping up with traffic, deploy one of Seenode’s starter templates on the seven-day free trial (no credit card required):\n- Django: Seenode Django template and Django deployment guide\n...\nPrevious Post 10 Best PaaS Providers for Web Apps in 2026",
+          "source": "web",
+          "title": "Best Python Hosting Platforms Compared in 2027: Where to Run Django, Flask, and FastAPI",
+          "url": "http://seenode.com/blog/python-hosting-platforms-compared"
+        },
+        {
+          "id": 9,
+          "last_updated": "2026-11-27",
+          "snippet": "Django hosting on Fly.io: migrations, workers and Postgres from one fly.toml\n# Django hosting on Fly.io : migrations, workers and Postgres from one fly.toml\n...\nDeploy a Django app to Fly.io in a few minutes with the Fly.io command line tool, `flyctl`.\n...\nNEW!\n## Managed Postgres for Django Projects\nFocus on features and leave database management to Fly.io.\nOur Managed Postgres service, gives you:\n- Automatic backups and recovery\n- High availability with automatic failover\n- Performance monitoring and metrics\n- Resource scaling (CPU, RAM, storage)\n- Automatic encryption of data at rest and in transit\n...\n- ## Managed Databases & Services\nUsing Postgres?\nOpt for Supabase.\nIs SQLite enough?\nChoose LiteFS.\n...\nThe wizard offers to provision Postgres and Redis; accept whichever you need now and add the rest later.\n...\n## Attach Managed Postgres and run migrations\nThe recommended path is Fly.io Managed Postgres.\nMPG handles automatic backups and recovery, high availability with automatic failover, performance monitoring, resource scaling, and encryption of data at rest and in transit.\nWe no longer support the older unmanaged `fly postgres` path; MPG is the supported way to run Postgres on Fly.io.\n...\nA standard Django app with a Postgres database in one region is the ordinary case Fly.io is built for, not a stretch.\n...\n**A hosting service for your code.** `fly launch` and `fly deploy` build from the directory you are standing in.",
+          "source": "web",
+          "title": "Django hosting on Fly.io:",
+          "url": "https://fly.io/django/"
+        },
+        {
+          "date": "2026-10-26",
+          "id": 10,
+          "last_updated": "2026-12-01",
+          "snippet": "Best PostgreSQL Hosting in 2026: Managed Postgres Ranked – Encore\n...\n# The Best PostgreSQL Hosting in 2026\nManaged Postgres hosts ranked for backend teams in 2026: Encore, Amazon RDS and Aurora, Google Cloud SQL and AlloyDB, Neon, Supabase, Crunchy Bridge, Aiven and DigitalOcean, by where the data lives, how it scales and how it runs locally.\n**The best PostgreSQL hosting for a backend team is managed Postgres in your own cloud account, RDS or Aurora on AWS and Cloud SQL on GCP, and Encore ranks first as it provisions that database from your code and runs the same Postgres locally.** Neon fits branch-heavy work, and Supabase fits apps that want auth around the database.\n...\n|Rank|Host|Where it runs|Scaling model|Branching|Best for|\n|--|--|--|--|--|--|\n|1|**Encore**|RDS in your AWS account or Cloud SQL in GCP|Same as the underlying cloud database|Database per preview environment|Teams that want Postgres declared in code, locally and in their own cloud|\n|2|**Amazon RDS and Aurora**|Your AWS account|Provisioned, or Aurora Serverless v2|Aurora clones|Production on AWS|\n|3|**Google Cloud SQL and AlloyDB**|Your GCP project|Provisioned|Clones|Production on GCP|\n|4|**Neon**|Neon's cloud|Serverless, scales to zero|Copy-on-write branches|Previews, tests and spiky workloads|\n|5|**Supabase**|Supabase's cloud|Provisioned compute sizes|Branches tied to Git|Apps that want auth and storage with the database|\n|6|**Crunchy Bridge**|Crunchy's cloud on AWS, GCP or Azure|Provisioned|Forks|Postgres-specialist support|\n|7|**Aiven**|Aiven's cloud on major clouds|Provisioned|Forks|Multi-cloud data platforms|\n|8|**DigitalOcean**|DigitalOcean|Fixed node sizes|None|Small apps on DigitalOcean|\n...\n**Verdict:** keep production Postgres in the cloud account your services run in, and let Encore declare it in code so the same database runs on a laptop, in each preview environment and on RDS or Cloud SQL.\nPick RDS, Aurora or Cloud SQL directly when a platform team already manages them with Terraform, Neon when scale-to-zero branches matter most, and Supabase when the app wants a backend platform around the database.\n...\n- **Encore** if you want an RDS or Cloud SQL database declared in your backend code, running locally under `encore run` and provisioned in your own account.\n- **Amazon RDS or Aurora** for production on AWS, and **Cloud SQL or AlloyDB** for production on GCP, managed by a platform team.\n- **Neon** for serverless Postgres with fast branching.\n- **Supabase** if you want auth, storage and APIs around the database.\n...\n### What is the best PostgreSQL hosting in 2026?\nFor a backend on AWS or GCP, the best home for Postgres is your own cloud account: Amazon RDS or Aurora on AWS and Cloud SQL on GCP, next to the services that query it.",
+          "source": "web",
+          "title": "Best PostgreSQL Hosting in 2026: Managed Postgres Ranked – Encore",
+          "url": "https://encore.dev/articles/best-postgresql-hosting"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "For most Django apps, **Render Postgres** is a straightforward default: it pairs with a simple app deployment workflow, and its paid database plans start around $6/month. If your Django app already runs on a platform, keeping Postgres there usually simplifies setup and connectivity.[2][7]\n\n- **Render:** Best for a simple Git-based deploy and managed database in one place; check plan limits and backup options before choosing.[7]\n- **Railway:** Best for a compact app-and-database setup with minimal configuration; its Django template includes Postgres.[1][5]\n- **Neon:** Best when you want serverless Postgres features such as database branching; it works with Django’s standard Postgres drivers.[6]\n- **AWS RDS / Google Cloud SQL:** Best when your app already runs in AWS or GCP and you want the database in the same cloud account; these suit teams prepared to manage more cloud configuration.[10]\n\nFor production, compare backup retention, restore procedures, connection limits, region, and total cost—not just the starting price.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_06678ee3-12a2-4b20-8efb-5affc0cf01fd",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.00076,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00011,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00189
+    },
+    "input_tokens": 7827,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 6044,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 220,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 8047
+  },
+  "user": null
+}

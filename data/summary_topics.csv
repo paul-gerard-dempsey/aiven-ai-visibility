@@ -1,0 +1,49 @@
+group,topic,titled_citations,pct
+All,Pricing and cost,230,13.8
+All,Free tier,76,4.6
+All,Own cloud (BYOC),77,4.6
+All,Multi-cloud and lock-in,39,2.3
+All,"EU, GDPR and sovereignty",81,4.9
+All,"AI, vectors and MCP",83,5.0
+All,Self-hosting,49,2.9
+All,Names Aiven,151,9.0
+Kafka,Pricing and cost,100,16.5
+Kafka,Free tier,4,0.7
+Kafka,Own cloud (BYOC),39,6.4
+Kafka,Multi-cloud and lock-in,6,1.0
+Kafka,"EU, GDPR and sovereignty",1,0.2
+Kafka,"AI, vectors and MCP",17,2.8
+Kafka,Self-hosting,34,5.6
+Kafka,Names Aiven,54,8.9
+Postgres: developers,Pricing and cost,96,30.3
+Postgres: developers,Free tier,68,21.5
+Postgres: developers,Own cloud (BYOC),0,0.0
+Postgres: developers,Multi-cloud and lock-in,0,0.0
+Postgres: developers,"EU, GDPR and sovereignty",0,0.0
+Postgres: developers,"AI, vectors and MCP",33,10.4
+Postgres: developers,Self-hosting,10,3.2
+Postgres: developers,Names Aiven,12,3.8
+Postgres: decision makers,Pricing and cost,16,5.6
+Postgres: decision makers,Free tier,1,0.4
+Postgres: decision makers,Own cloud (BYOC),0,0.0
+Postgres: decision makers,Multi-cloud and lock-in,3,1.1
+Postgres: decision makers,"EU, GDPR and sovereignty",42,14.8
+Postgres: decision makers,"AI, vectors and MCP",13,4.6
+Postgres: decision makers,Self-hosting,1,0.4
+Postgres: decision makers,Names Aiven,17,6.0
+ClickHouse,Pricing and cost,10,3.9
+ClickHouse,Free tier,3,1.2
+ClickHouse,Own cloud (BYOC),35,13.7
+ClickHouse,Multi-cloud and lock-in,0,0.0
+ClickHouse,"EU, GDPR and sovereignty",0,0.0
+ClickHouse,"AI, vectors and MCP",4,1.6
+ClickHouse,Self-hosting,2,0.8
+ClickHouse,Names Aiven,6,2.3
+Platform,Pricing and cost,8,3.8
+Platform,Free tier,0,0.0
+Platform,Own cloud (BYOC),3,1.4
+Platform,Multi-cloud and lock-in,30,14.4
+Platform,"EU, GDPR and sovereignty",38,18.3
+Platform,"AI, vectors and MCP",16,7.7
+Platform,Self-hosting,2,1.0
+Platform,Names Aiven,62,29.8

@@ -1,0 +1,184 @@
+{
+  "background": false,
+  "completed_at": 1796163158,
+  "created_at": 1796163158,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_2cf6f4d3-919e-4a90-834b-b801d067b880",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Fully managed open-source data platform for a European company"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "last_updated": "2026-11-27",
+          "snippet": "Your sovereign data platform, live in two weeks.\n· Databaas\n# Your sovereign data platform, live in two weeks.\n...\nKeep your data and intelligence on infrastructure you control.\nplatform.databaas.eu/\ndatabaas-platform\n...\nBrowse Iceberg warehouses, tables and previews\n...\nWorkflow orchestration powered by Airflow\n...\nAnalytics and visualisation powered by Superset\n...\n- **Customer**\nInfoplaza, international weather company\n- **Supplies**\nWeather data for shipping, rail and winter road maintenance\n- **Moved from**\n...\n## A E u r o p e a n h o m e f o r y o u r d a t a\nYour data stays in Europe, on infrastructure you choose and under\nlaws you know.\nOpen source and open formats all the way down, so\nyou can always take it with you.\n...\nYour data stays in the EU, under European law and beyond the reach of the US CLOUD Act.\n...\nRun on-premise or on a European cloud like Scaleway, Leafcloud or OVHcloud.\nYou choose the region and keep full ownership of the bucket.\n### No more vendor lock-in\nEverything runs on open source and open formats.\nExport your Iceberg tables and pipelines and walk away.\nNo exit fees, no lock-in.\n...\nDatabaas is the sovereign platform that gives you full control of\nyour data, and the tools to make sense of it.\nBuilt for those\nwith data worth protecting.\n...\nSingle sign-on, one bill and automatic upgrades.\nEvery open-source\nservice is wired together and hosted wherever you want.\n...\n### Dashboards on Superset\nTurn your data into live, interactive visuals, and share them by link\nwith your team.\n### Pipelines on Airflow\nManaged Apache Airflow.\nSchedule jobs, retry on failure, ingest with dlt and transform with dbt.\n### Storage with Lakekeeper\nIceberg tables in a bucket you control, catalogued with full schema history.\nYour data never leaves it.\n### Notebooks on JupyterHub + Marimo\nA managed, reactive workspace for every analyst, so every notebook stays reproducible.\n### Identity & access with Zitadel\nSingle sign-on and MFA, with app and data permissions that follow each person into every tool.\n...\n### Platform licence\nfrom €3,200 / mo\nA managed data and AI platform, everything included, that grows\nwith you.\nPriced per user rather than per query.\n- Support during working hours, 24/7 optional\n- Automatic updates and upgrades\n- Unlimited workloads\n- Runs on any European cloud, or on premise\n...\nYou point us at your bucket and give us access to your source systems.\nWe provision and manage the rest.\n...\nEverything is open formats and open source.",
+          "source": "web",
+          "title": "Your sovereign data platform, live in two weeks. · Databaas",
+          "url": "https://www.databaas.eu/"
+        },
+        {
+          "id": 2,
+          "last_updated": "2026-11-27",
+          "snippet": "Platform: your whole data stack on open source · Databaas\n# Everything your data team needs, in one platform.\nPipelines, storage, query, governance, dashboards and notebooks.\nThe\nopen-source tools your team already knows, wired together and fully\nmanaged on infrastructure you control.\n...\nDatabaas runs the tools the data\ncommunity already trusts, pre-integrated behind single sign-on\nand one bill.\n...\nManaged Apache Airflow.\n...\nApache Iceberg tables on S3-compatible storage you control, with full schema history and snapshots.\n...\nA managed JupyterHub workspace for every analyst, with DuckDB, Polars and pyiceberg ready to use, right next to your data.\n...\nEvery\nopen-source service is wired together and hosted wherever you\nwant.\n...\n### Implementation\n€15,000 one-off\nFrom nothing to production, rolled out on your own European cloud.\n- Platform rolled out on your own European cloud\n...\nfrom €3,200 / mo\nA managed data and AI platform, everything included, that grows\nwith you.\n...\n- Runs on any European cloud, or on premise\n...\nWhich tools are included?\nAirflow (with dlt and dbt) for pipelines, Iceberg and Lakekeeper for storage and the catalog, Trino for SQL, Superset for dashboards, JupyterHub and Marimo for notebooks, and Zitadel for single sign-on.\nThe Databaas portal ties them together with a Data Catalog, SQL Editor and Map Viewer.\nAll pre-integrated and fully managed, so there's nothing to wire together.\n...\nWherever you want.\nOn European infrastructure like Scaleway, Leafcloud or OVHcloud, or in your own private cloud or on premise.\nYou choose the region and keep full ownership of the bucket.",
+          "source": "web",
+          "title": "Platform: your whole data stack on open source",
+          "url": "https://www.databaas.eu/platform"
+        },
+        {
+          "date": "2026-08-13",
+          "id": 3,
+          "last_updated": "2026-11-23",
+          "snippet": "# European Managed Databases and Backends\n...\nThese European providers run managed Postgres, MySQL, Redis and full backend platforms from data centres in France, Finland, Switzerland and beyond.\n...\n## 7 European Managed Databases and Backends\n### Aiven\nManaged open-source data platform across European clouds\nFinland\nPostgres, Kafka, Redis EU regions Multi-cloud\n...\nManaged Postgres, MySQL, MongoDB and Redis in the EU\n...\n### Nhost\n...\n### Elestio\nFully managed open-source services on your own cloud account\nRomania\n350+ services Your cloud Managed updates\n...\n- Aiven ranks #1 among the European database platforms in this directory, because Aiven runs PostgreSQL, Kafka, ClickHouse, OpenSearch, Valkey, MySQL and Grafana under one control plane, pinned to EU regions across several clouds.\n...\n- Elestio inverts the managed-service model: it deploys and fully manages 350+ open-source applications inside your own cloud account, so you get the operations without handing over ownership of the infrastructure.\n...\nEuropean databases and backends are managed data services and backend-as-a-service platforms operated by companies established in Europe, which run standard open-source engines — PostgreSQL, Kafka, ClickHouse, SQLite — in European regions, so the application data and the operational burden are separated without the data leaving European jurisdiction.\n...\n|Position|Tool|Established|Entry price|Best for|\n|--|--|--|--|--|\n|#1|Aiven|Finland|Free tier for small services / from about $20/month, usage-based|Teams running several open-source data services who want them managed in EU regions|\n|#2|Scaleway|France|From about €0.0006/hour (DEV1-S); managed databases priced separately|Developers who want managed databases next to EU-only compute|\n|#3|Clever Cloud|France|From about €1.49/month|European developers who want a PaaS with managed databases attached|\n|#4|Exoscale|Switzerland|From about CHF 5.50/month (Compute); DBaaS priced separately|Organisations needing managed databases under Swiss privacy|\n|#5|PocketBase|Bulgaria|Free and open source|Small to medium applications, internal tools and prototypes needing a real backend|\n|#6|Nhost|Sweden|Free tier / Pro from about $25/month per project|Teams that want the Supabase model with GraphQL and European hosting|\n|#7|Elestio|Ireland|From about $10/month per service plus infrastructure cost|Teams wanting managed open source without giving up the infrastructure|\n|#8|OVHcloud|France|PostgreSQL essential from about €0.16/hour (2 vCPU / 8GB RAM); MySQL, MongoDB, Kafka, Cassandra, OpenSearch, M3DB and Valkey priced separately by engine and tier|Teams already on OVHcloud infrastructure needing EU-hosted managed databases|\n|#9|IONOS|Germany|PostgreSQL from about €0.06/core/hour plus €0.007/GB RAM/hour, plus storage from about €0.04-0.15/GB per 30 days depending on tier; MongoDB and In-Memory DB priced separately|Businesses already on IONOS wanting managed PostgreSQL or MongoDB|\n|#10|Northflank|United Kingdom|Free Sandbox plan (2 services, 1 database, 2 cron jobs) / pay-as-you-go from $0.01667 per vCPU/hour and $0.00833 per GB RAM/hour / Enterprise on request|Teams wanting a Heroku-style deploy flow with a database attached|\n|#11|Qdrant|Germany|Free tier (single-node cluster) forever / Standard is usage-based for production / Premium requires a minimum spend|Teams building AI search or RAG needing a European vector database|\n|#12|Weaviate|Netherlands|Free tier ($0/month, 100,000 objects) / Flex from about $45/month pay-as-you-go / Premium from about $400/month prepaid|Teams already committed to a vector-search stack wanting an EU option|\n|#13|Memgraph|United Kingdom|Community Edition free and open source / Memgraph Cloud and Enterprise scale with memory capacity, from 1GB RAM instances, no per-query fees / 30-day free Enterprise trial|Teams building GraphRAG or fraud/network graphs needing a British graph database|\n...\n**Best for:** Teams running several open-source data services who want them managed in EU regions\n- **Operating company.** Aiven Oy\n...\nAiven is the one European provider that covers the whole data platform rather than a database.\n...\n**Best for:** Teams wanting managed open source without giving up the infrastructure\n...\nElestio deploys and fully manages more than 350 open-source applications inside your own cloud account or on dedicated European hardware — so the operations are outsourced and the ownership is not.\n...\nElestio inverts this: it deploys and fully manages more than 350 open-source applications inside your own cloud account or on dedicated European hardware, handling updates, backups, monitoring and TLS while the infrastructure — and the data — remain yours.\n...\nThe right answer depends on the job: Scaleway or Exoscale when the database sits alongside your compute, Clever Cloud for a PaaS with managed databases attached, Nhost or PocketBase for a full application backend, and Elestio to have open source managed inside your own account.",
+          "source": "web",
+          "title": "Best European Databases & Backends (2026)",
+          "url": "https://europeanpurpose.com/category/databases"
+        },
+        {
+          "date": "2026-10-21",
+          "id": 4,
+          "last_updated": "2026-11-21",
+          "snippet": "Managed Data Lakehouse: Sovereign, Open Source | Stackable\n...\nManaged Data Lakehouse: sovereign & open source | Stackable\n# Managed Stackable Data Lakehouse\nFrom €449 a month.\nYour enterprise data lakehouse as a managed service:\nTrino, Apache Iceberg™, Apache Spark™, Apache Airflow™, Apache Superset™ and Apache NiFi™ on the Stackable Data Platform (SDP), run by our hosting partners at a fixed monthly price.\n**Sovereign** · **Compliant** · **Open Source**\n...\n- Fully managed, no operational overhead\n## Stackable - your sovereign data platform\n...\n## From data silos to a central data platform\nThe Managed Stackable Data Lakehouse is designed for analytical enterprise workloads: sovereign data management independent of industry and company size.\n### Central data platform\nConsolidate data from different source systems (ERP, CRM, machine data, Excel lists) into a single lakehouse, for consistent reporting and self-service analytics instead of manual Excel consolidation.\n...\n## The open source data lakehouse\nAll modules of the Managed Stackable Data Lakehouse are stable, performant and fully managed – future-proof by design.\n...\n### Apache Iceberg\nOpen, high-performance table format for ACID transactions, time travel and cross-schema data consistency on S3 storage.\n...\nA managed data lakehouse is a ready-to-run data platform that combines a data lake and a data warehouse, with a partner running it for you.\nIt is particularly suited to organizations with large data volumes that do not want to build their own platform ops capacity.\nHow does an open source data lakehouse avoid vendor lock-in?\nIt avoids vendor lock-in through open formats (Apache Iceberg on S3) and a platform defined as code, portable via GitOps and built from open source modules.\nCloud, managed partner and components can all be swapped.\nDoes my data stay GDPR-compliant and in Europe?\nYes.\nChoose the infrastructure yourself, for example a cloud service provider under German jurisdiction, a private cloud or your own data centre.\nAll hosting partners and data centres are ISO 27001 certified and operate in full compliance with the European General Data Protection Regulation (GDPR).\nSecure access control via Open Policy Agent and Keycloak, together with an audit-proof history through Apache Iceberg, supports regulated industries (for example DORA in the financial sector).\n...\nNo. In the managed model, the partner handles provisioning, operations, monitoring and updates on Kubernetes, so you can focus on your data applications.\n...\nThe monthly price bundles the SDP subscription, the managed service and the cloud infrastructure with SLA support.\nThis includes running the platform, covering configuration, monitoring, patches and updates.\n...\nTrino is open source software licensed under the Apache License 2.0 and supported by the Trino Software Foundation.",
+          "source": "web",
+          "title": "Managed Data Lakehouse: Sovereign, Open Source | Stackable",
+          "url": "https://stackable.tech/en/managed-data-lakehouse/"
+        },
+        {
+          "date": "2026-11-24",
+          "id": 5,
+          "last_updated": "2026-10-22",
+          "snippet": "Deploy Fully Managed Open-Source Software on Any Cloud | Elestio\n...\n# Deploy Fully Managed Databases, Applications, AI Models, DevOps Tools, Infrastructure\n...\nThe managed DevOps platform for 400+ open-source tools.\nDeploy on any cloud in minutes.\n...\n**10,000+** developers and companies trust Elestio worldwide\n...\n## The Managed DevOps Platform for Open-Source Software\nWe handle setup, configuration, encryption, backups, updates, monitoring and more.\n...\n## 400+ Open-Source Tools Ready to Deploy\n400+\nopen-source tools, fully managed, with backups, updates and monitoring included.\n...\n## Teams that stopped running infrastructure\nFull open-source data platform\n### Databases, BI, analytics, identity and AI workflows on one platform\nUp to 3x faster delivery\n### Shipping AI-built software to sovereign European cloud\nAmbuce Rescue Team\n12 hours a month to zero\n### Keeping analytics in Europe, without running the infrastructure\n...\nElestio stores your account data in the EU, protected by some of the strictest privacy laws in the world.\n...\n## Deploy Fully Managed Open-Source Apps in Minutes\n...\nDeploy 400+ open-source tools on any cloud.",
+          "source": "web",
+          "title": "Elestio: Deploy Fully Managed Open-Source Software on Any Cloud",
+          "url": "https://elest.io/"
+        },
+        {
+          "date": "2022-04-04",
+          "id": 6,
+          "last_updated": "2026-11-24",
+          "snippet": "Aiven - Your AI-ready Open Source Data Platform\n# Your data foundation for production AI.\nEverything your apps and AI agents need from data, unified and managed across any cloud.\nAlways open source, so you're never locked in.\n...\nThe best tool for each workload, with patching, scaling, security and uptime handled.\n...\n## Aiven Data & AI Cloud\nEvery data service your apps and agents need; streaming, transactional, analytics, search, caching, context and runtime - fully managed, open, on any cloud.\n...\n## The open source data tools you already use, fully managed.\n...\nAiven is an open source data platform company founded in 2016 in Helsinki, Finland, by Oskari Saarenmaa, Hannu Valtonen, Heikki Nousiainen, and Mika Eloranta.\nToday, Aiven has over 400 employees across offices in Helsinki, Berlin, Amsterdam, Paris, London, Singapore, Sydney, Auckland, Austin, and Toronto.\nThe company is privately held and backed by investors including IVP, Atomico, Earlybird, Eurazeo, Salesforce Ventures, and World Innovation Lab.\n...\nThousands of companies, including global enterprises like Priceline, Decathlon, Wolt, Sophos, and Fiverr, run their data infrastructure on Aiven.\n...\nAiven is built for developers and engineering teams who need production-grade open source data infrastructure without the operational overhead.\nIn practice, that spans:\n- Enterprise and regulated industries: SOC 2 Type II, ISO 27001, GDPR, and HIPAA-compliant infrastructure, plus Bring Your Own Cloud (BYOC) for teams with strict data residency, compliance, or cost requirements.\n...\nAiven is an open data platform for production AI.\nIt includes a suite of managed open source data services that lets your team deploy and run databases, streaming pipelines, search engines, and analytics services, without managing the underlying infrastructure.\n...\nFrom that point on, Aiven handles backups, security patches, version upgrades, and scaling automatically.\n...\n- Premium: Enterprise-grade production.",
+          "source": "web",
+          "title": "Aiven",
+          "url": "https://aiven.io/"
+        },
+        {
+          "date": "2025-08-19",
+          "id": 7,
+          "last_updated": "2026-10-21",
+          "snippet": "Aiven delivers a powerful combination of managed open-source data technologies coupled with multi-cloud and flexible deployment options.\nThese factors, in addition to Aiven’s partnership with local cloud providers like UpCloud in Europe, help keep data within specific geographic borders, catering to data sovereignty requirements.\n...\n- **Open-Source Freedom, Managed Simplicity**: Aiven provides fully managed open-source data technologies such as Apache Kafka, PostgreSQL, Clickhouse, MySQL, OpenSearch, and Valkey freeing European clients from the complexities of self-hosting while ensuring they maintain control over their data and avoid vendor lock-in.\n- **Flexibility and Portability**: Aiven's platform-agnostic approach means you can run the services you love in the region that works best for your company.\nClients retain the flexibility to deploy and manage their data solutions across various cloud regions within the EU, or even hybrid environments if needed, without sacrificing compliance.\n...\n- **Scalability for European Growth**: Aiven’s easily scalable managed services allow Global and European businesses to grow and expand their data operations confidently, knowing their solutions can scale while respecting data sovereignty.",
+          "source": "web",
+          "title": "The Future of Data Sovereignty in Europe",
+          "url": "https://aiven.io/blog/the-future-of-data-sovereignty-in-europe"
+        },
+        {
+          "date": "2026-03-12",
+          "id": 8,
+          "last_updated": "2026-10-07",
+          "snippet": "Aiven Review 2026 | EuropeanStack\n...\n# Aiven\n🇫🇮\nManaged open-source data infrastructure in the cloud\n...\nWhat Aiven offers is something neither of those alternatives can match: a single, EU-headquartered platform that manages the full spectrum of open-source data technologies across any cloud provider, with enterprise-grade compliance and genuine multi-cloud portability.\nFor organisations that value operational simplicity, open-source foundations, and European data sovereignty, Aiven delivers on a promise that traces back to Finland's decades-long contribution to open infrastructure.\nAiven is a Finnish managed cloud data infrastructure platform offering fully managed open-source databases and data streaming services including PostgreSQL, MySQL, Apache Kafka, ClickHouse, OpenSearch, Apache Cassandra, Valkey, Grafana, Apache Flink, and more.\nFounded in Helsinki in 2016, Aiven provides multi-cloud deployment across AWS, GCP, and Azure with EU hosting options and a 99.99% uptime SLA.\n...\nThe platform manages over ten open-source data technologies — PostgreSQL, MySQL, Apache Kafka, ClickHouse, OpenSearch, Apache Cassandra, Valkey, Apache Flink, Grafana, and others — across AWS, GCP, and Azure from a single control plane.\n...\nAs a Finnish company (Aiven Oy, headquartered in Helsinki), Aiven is fully subject to EU jurisdiction and GDPR.\n...\n**EU-regulated companies** in finance, healthcare, or government that need managed databases with ISO 27001, SOC 2, HIPAA, and PCI-DSS compliance out of the box, combined with EU data residency.",
+          "source": "web",
+          "title": "Aiven Review 2026 | EuropeanStack",
+          "url": "https://europeanstack.com/software/aiven"
+        },
+        {
+          "date": "2026-11-24",
+          "id": 9,
+          "last_updated": "2026-10-04",
+          "snippet": "Customer Success Stories | Elestio\n...\n# Real teams, real results, running on Elestio\nHow companies ship open-source software and AI to production, fully managed, secured, and without the DevOps overhead or vendor lock-in.\n...\nGlobal IT & cloud services · Europe and the United States\n### Scaling deployments on Elestio, from CI/CD to AI environments\nA client since Elestio's earliest days, Atos deploys a growing range of applications, internal tools and infrastructure services on Elestio, delivered through CI/CD from GitHub and GitLab and used by teams across Europe and the United States.\n...\nTravel & ecommerce platform · UK and USA\n### Running an entire open-source data platform on Elestio\nRezcomm runs its entire open-source data platform on Elestio, databases, BI, analytics, identity and AI workflows, all on one platform, with one deployment workflow, and a pricing model that lets them experiment freely.\nFull open-source data platformGDPR and PCI compliantPricing that rewards experimentation\n...\nElestio's CI/CD Target gets that software into production, fully managed, secured, and hosted on 100% sovereign European infrastructure, with backups and metadata held in the EU.\n...\nOne of Belgium's leading patient transport providers kept the open-source Metabase it had already chosen, moved it to managed infrastructure inside the EU, and handed server maintenance, patching and backups to a certified supplier.\n...\nManaged infrastructure, automated deployments, open-source and AI in production.\nNo DevOps required.",
+          "source": "web",
+          "title": "Customer Success Stories",
+          "url": "https://elest.io/case-studies"
+        },
+        {
+          "date": "2026-06-09",
+          "id": 10,
+          "last_updated": "2026-10-31",
+          "snippet": "Aiven Data & AI Cloud – Managed Open Source Data Infrastructure\nAiven Data & AI Cloud\n# Fresh data . Trusted context . Autonomous agents .\nEvery data service your apps and agents need; streaming, transactional, analytics, search, caching, context and runtime - fully managed, open, on any cloud.\nRun genuine open source on open standards, never hostage to a vendor's fork.\n...\nDeploy fully managed services on AWS, Google Cloud, Azure, or others - wherever makes sense for performance, cost, and control.\n...\nOn sovereign cloud\nMeet data residency and national compliance requirements for sensitive workloads - without giving up the flexibility of a fully managed platform.\n...\n| |##### Aiven Data & AI Cloud|##### DIY/Self-hosted|##### Basic Cloud Service|\n|--|--|--|--|\n|##### Infra ops|###### Zero Fully managed, 99.99% uptime SLA|###### Constant You manage patching, scaling, failures, etc.|###### Partial You still tune, and manage versions and plugins|\n|##### Cloud|###### Any AWS, GCP, Azure, Digital Ocean, EU Sovereign Cloud, etc.|###### One Locked to your hardware/VPC|###### One Locked to the provider’s ecosystem|\n|##### Cost|###### Predictable All-inclusive TCO|###### Unpredictable High ops, infra, and downtime costs|###### Complex Pay-per-API-call, I/O, etc.|\n|##### Migrations|###### Easy No-downtime tools|###### Hard High-risk, manual process|###### Hard High friction to migrate out|\n|##### Support|###### 24/7 Expert developer support|###### You (And community forums)|###### Account-level (Often a paid add-on)|\n...\n## Enterprise-grade security and compliance, built in\n...\nSOC 2, ISO 27001, GDPR, HIPAA and more - the certifications your security team will ask for, in one place.",
+          "source": "web",
+          "title": "Aiven Data & AI Cloud – Managed Open Source Data Infrastructure",
+          "url": "https://aiven.io/platform"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "If you mean a **managed analytics/data lakehouse platform** for a European company, **Databaas** looks like a close fit: it combines open-source tools for pipelines, storage, SQL, dashboards, notebooks, and identity, and can run on a European cloud you choose or on-premises. Its listed pricing starts at **€3,200/month**, plus a **€15,000 one-off implementation**.[1][2]\n\nOther options depend on what “data platform” means:\n\n- **Stackable Managed Data Lakehouse** — a packaged, managed lakehouse using Trino, Iceberg, Spark, Airflow, Superset, and NiFi; starts at **€449/month**. Confirm which hosting partner and data-centre region would apply.[4]\n- **Aiven** — a Finnish provider for managed open-source databases and data services such as PostgreSQL, Kafka, ClickHouse, and OpenSearch; suitable if you mainly need managed infrastructure services rather than a pre-integrated analytics workspace.[6][7]\n- **Elestio** — manages a broad range of open-source applications on your cloud account or dedicated infrastructure, offering more deployment flexibility but potentially requiring you to assemble the stack.[5]\n\nBefore choosing, verify the specific hosting region, data-processing terms, support/SLA, and whether the quoted price includes infrastructure.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_71674e20-edac-494b-a119-4300acb3ed67",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.00063,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00014,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00179
+    },
+    "input_tokens": 6810,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 5027,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 276,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7086
+  },
+  "user": null
+}

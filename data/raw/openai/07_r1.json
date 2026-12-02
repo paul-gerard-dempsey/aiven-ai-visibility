@@ -1,0 +1,214 @@
+{
+  "id": "resp_04647b8a03aa86c8006b0f31bf0ee487d29713c559018ba806",
+  "access_programs": null,
+  "created_at": 1796157887.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_04647b8a03aa86c8006b0f31bfc90087d286fbc9320bfec4fb",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed Apache Kafka BYOC bring your own cloud providers Confluent WarpStream Aiven Redpanda AutoMQ StreamNative 2026",
+          "managed Kafka BYOC providers Instaclustr Conduktor cloud Kafka bring your own cloud"
+        ],
+        "query": "managed Apache Kafka BYOC bring your own cloud providers Confluent WarpStream Aiven Redpanda AutoMQ StreamNative 2026",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_04647b8a03aa86c8006b0f31c3155c87d2a9f2703989b4b58c",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:aiven.io docs BYOC AWS Azure Google Kafka",
+          "site:warpstream.com BYOC AWS GCP Azure Kafka",
+          "Kafka BYOC Bufstream StreamNative Ursa Axual managed cloud BYOC Kafka"
+        ],
+        "query": "site:aiven.io docs BYOC AWS Azure Google Kafka",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_04647b8a03aa86c8006b0f31c6184887d2ab52a252465cb1fc",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 492,
+              "start_index": 430,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 686,
+              "start_index": 584,
+              "title": "Compare Deployment Models - Instaclustr",
+              "type": "url_citation",
+              "url": "https://www.instaclustr.com/support/platform/deployment-models/?utm_source=openai"
+            },
+            {
+              "end_index": 872,
+              "start_index": 771,
+              "title": "Bring Your Own Cloud (BYOC) Streaming | Redpanda",
+              "type": "url_citation",
+              "url": "https://www.redpanda.com/data-streaming/bring-your-own-cloud-byoc?utm_source=openai"
+            },
+            {
+              "end_index": 1103,
+              "start_index": 997,
+              "title": "BYOC Kafka Streaming - No Disks, No Ops | WarpStream",
+              "type": "url_citation",
+              "url": "https://www.warpstream.com/bring-your-own-cloud-kafka-data-streaming?utm_source=openai"
+            },
+            {
+              "end_index": 1303,
+              "start_index": 1205,
+              "title": "AutoMQ BYOC Kafka - Fully Managed, Air-Gapped in Your VPC",
+              "type": "url_citation",
+              "url": "https://www.automq.com/bring-your-own-cloud-kafka-data-streaming?utm_source=openai"
+            },
+            {
+              "end_index": 1559,
+              "start_index": 1412,
+              "title": "StreamNative Expands with Kafka Queues, Azure Support, and Ursa for Private Cloud | StreamNative",
+              "type": "url_citation",
+              "url": "https://streamnative.io/blog/streamnative-expands-with-kafka-queues-azure-support-and-ursa-for-private-cloud?utm_source=openai"
+            },
+            {
+              "end_index": 3303,
+              "start_index": 3205,
+              "title": "AutoMQ BYOC Kafka - Fully Managed, Air-Gapped in Your VPC",
+              "type": "url_citation",
+              "url": "https://www.automq.com/bring-your-own-cloud-kafka-data-streaming?utm_source=openai"
+            },
+            {
+              "end_index": 3958,
+              "start_index": 3852,
+              "title": "What is Bring Your Own Cloud (BYOC)? | Confluent",
+              "type": "url_citation",
+              "url": "https://master.www.confluent.io/learn/bring-your-own-cloud/?utm_source=openai"
+            }
+          ],
+          "text": "As of December 2026, at least **six major managed Kafka providers offer Bring Your Own Cloud (BYOC)** deployments, where the data plane runs in your cloud account while the vendor handles management.\n\n## 1. Managed Kafka BYOC providers\n\n| Provider | Supported clouds | Kafka implementation | Architecture |\n|---|---|---|---|\n| **Aiven** | AWS, GCP, Azure | Apache Kafka | Traditional brokers, tiered and diskless storage options. ([aiven.io](https://aiven.io/pricing/kafka?utm_source=openai)) |\n| **NetApp Instaclustr** | AWS, GCP, Azure | Apache Kafka | Traditional managed brokers. ([instaclustr.com](https://www.instaclustr.com/support/platform/deployment-models/?utm_source=openai)) |\n| **Redpanda Cloud** | AWS, GCP, Azure | Kafka-compatible | C++ streaming engine. ([redpanda.com](https://www.redpanda.com/data-streaming/bring-your-own-cloud-byoc?utm_source=openai)) |\n| **WarpStream (Confluent)** | AWS, GCP, Azure, others | Kafka-compatible | Diskless, object-storage-native architecture. ([warpstream.com](https://www.warpstream.com/bring-your-own-cloud-kafka-data-streaming?utm_source=openai)) |\n| **AutoMQ** | AWS, GCP, Azure, Oracle | Apache Kafka-derived | Disaggregated compute and storage. ([automq.com](https://www.automq.com/bring-your-own-cloud-kafka-data-streaming?utm_source=openai)) |\n| **StreamNative (Ursa)** | AWS, GCP, Azure | Kafka-compatible | Lakehouse-native, disaggregated storage. ([streamnative.io](https://streamnative.io/blog/streamnative-expands-with-kafka-queues-azure-support-and-ursa-for-private-cloud?utm_source=openai)) |\n\n## 2. Which provider should you consider?\n\n| Requirement | Providers to shortlist |\n|---|---|\n| Unmodified Apache Kafka | Aiven, Instaclustr |\n| Minimal Kafka migration friction | Aiven, Instaclustr |\n| Low-latency streaming | Redpanda, Aiven, Instaclustr |\n| High throughput and lower infrastructure costs | WarpStream, AutoMQ, StreamNative |\n| Air-gapped deployment | AutoMQ |\n| Object-storage-native architecture | WarpStream, AutoMQ, StreamNative |\n| Lakehouse and Iceberg integration | StreamNative, AutoMQ, WarpStream |\n| Multi-cloud deployment | All six |\n\nThese are architecture-based recommendations, not independently benchmarked performance rankings.\n\n## 3. Important BYOC distinctions\n\nNot all BYOC offerings provide the same level of infrastructure control. Before selecting a provider, verify:\n\n- **Data plane ownership:** Whether all compute, storage and networking reside in your cloud account.\n- **Control plane ownership:** Whether the management plane runs in your environment or the vendor's.\n- **Vendor access:** Whether the provider requires cross-account IAM permissions.\n- **Operational responsibility:** Who handles provisioning, autoscaling, upgrades and incident response.\n- **Infrastructure billing:** Whether compute, storage and networking are billed directly by your cloud provider.\n- **Kafka compatibility:** Support for transactions, Kafka Connect, Schema Registry and administrative APIs.\n- **Network isolation:** Whether fully private or air-gapped deployment is supported.\n\nAutoMQ is particularly notable because it advertises deployment of both the control plane and data plane within the customer's VPC. ([automq.com](https://www.automq.com/bring-your-own-cloud-kafka-data-streaming?utm_source=openai))\n\n## 4. Other deployment options\n\nSome related offerings do not fit the conventional third-party managed BYOC definition:\n\n| Provider | Deployment model |\n|---|---|\n| Amazon MSK | AWS-native managed Apache Kafka |\n| Google Cloud Managed Kafka | GCP-native managed Apache Kafka |\n| Confluent Cloud | Vendor-hosted managed Kafka |\n| Confluent Platform | Self-managed Kafka distribution |\n| AceMQ | Managed Kafka operations within customer-owned infrastructure |\n\nConfluent's dedicated BYOC offering is WarpStream rather than standard Confluent Cloud. ([master.www.confluent.io](https://master.www.confluent.io/learn/bring-your-own-cloud/?utm_source=openai))\n\n## 5. Recommended shortlist\n\nFor an enterprise evaluating managed BYOC Kafka, I would start with:\n\n- **Aiven** — Traditional Apache Kafka.\n- **Instaclustr** — Open-source Kafka with enterprise managed operations.\n- **Redpanda** — Performance-oriented Kafka-compatible streaming.\n- **WarpStream** — Cost-oriented diskless streaming.\n- **AutoMQ** — Cloud-native Kafka with strong infrastructure isolation.\n- **StreamNative** — Kafka streaming with lakehouse integration.\n\nI've included both genuine Apache Kafka distributions and Kafka-compatible alternatives, rather than limiting the comparison to upstream Kafka. The offerings were checked against published provider documentation, but regional availability, contractual SLAs, feature parity and negotiated pricing have not been independently validated.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796157899.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 19213,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1091,
+    "output_tokens_details": {
+      "reasoning_tokens": 128
+    },
+    "total_tokens": 20304
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

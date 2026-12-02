@@ -1,0 +1,383 @@
+{
+  "id": "msg_011ChbigNCFz5w6LzxjrUb5p",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSkwgKEAgUGAI4AUIIdGhpbmtpbmcSDAn9iCpkzvXjck3WnBoMMchNfPQEqe9sEQ8kIjCneYiBayCv8cK6G6wGpYTgE99JpuMVnw0MgcD9aZto+yfdRD+M4Jr4oEUBvxcGR/IqsAfr6MQZ5oyPMQYWfdWD02RoI3OA/YzbX6xHlRtWDPju2QggpaGmDTlIc8nHZtv8iJKVgD+6zg8toOWiqae7vh/jqHPwcYRTT0lcqqspUR195TtzaC4DnsTakgDa06A8tANqjNYXUfjC0xZR4sTNksETg1nexsQRM87SAGeIEXCtnEIsQVTb5x9bqWiEWB6XJ4CXQKqAEIIpaK/rNmypKulSatcMj8uomZfpDXytUZtFmUmnVxUdPRbJtMiZ6jtlNlTo8+yLkCVCJIz19SGyuRNYi4KoNsFdIiGxzg+xjD7ZSbO5Cr/nryBDD4NsvEG8EBDx+6J1TQbfIfPIc7cQwym4DBrQP72wwIIaGKsyYCEefCqtXw+pQO2A/+f49Im68N42zP760weA2fW0Iu7DahzsIaEWZ3FZo5CgDs7pjqB2FQsnlQqtHR4jTAhMvQ8lsE6KPp1QKdzidt5O9PCGGIuRZQBbp/vx9Xfnd5op11dZFoCudMae9ctdevaVQcByKQQpK+elkTFfPtXImwJVrTI/BPt8AWgDwALNiBgKuQaSTH6RsERREF3toBZnZgttojJnW1obNO54fh9PODCfp0jcuh4cqHg/csjt3kqcyYg6Nma84nBIOr7rGArULMHtL+Guh0Tx4W521XoUkDGzcBfPu4OMqVOdiktTTSerSn8Gyw25+pQBaF+PDjRJlhCHNBmgkQkA+fKAq9XMPfqJC3Yf6gijYZjDk25bC20VlknKIAOLnYNj43qXGX7egs5GCCc2uUBJiZRDBpQw3JeM94MkNJAIv0whvu2McLChDoevKu0VFwTOYsWtwLbz/rJLtLBpKpwR1XxCYirBI18cFrgIqPfhv890yAq3lRSi5OwqDDDhoecuKw5n2ubApWxPmCQjq1FfzBoUvQt+c9aVbqHgnxd4KGi2vlLf5Ske02zs491NsW+r5q/Fd2z9NxD+90B4+TzlGe3uDtciR4gDowtm7fgFtQCe2BuHMzsbGUbYKcPRfG2g25aVNRKHLWHnz4bQzeBlICrlnWSohGNuxg17/HOrAeB+XatuVM/+jBwUToNhPVB88hzKIFWJQ7t+oMzKuE+hsehkz03gNk0Y/ckcWhpq6nQxzRX1DMoNNvygP7tdFIJ14X3NGNlhze3LfwJsSjmemmtLxUlDIjUlvcET0paKJhACgOFnI/8J3Bx3H3uufOqYIv3iMZ6oC3OMYtIdMhRF0qSt0mvE5qpj1QvUMnaF31+YLfj7h0B9xcHhWxgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01GfzATWUZdEwYzWMiUNLdrF",
+      "caller": null,
+      "input": {
+        "query": "managed Postgres providers alternatives to RDS Cloud SQL 2026"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "301 days ago",
+          "title": "8 AWS RDS Alternatives for Managed Databases in 2026",
+          "type": "web_search_result",
+          "url": "https://www.digitalocean.com/resources/articles/aws-rds-alternatives"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "152 days ago",
+          "title": "5 AWS RDS Postgres Alternatives in 2026",
+          "type": "web_search_result",
+          "url": "https://sliplane.io/blog/aws-rds-postgres-alternatives"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "6 days ago",
+          "title": "The 5 best AWS RDS alternatives in 2026 (pricing, performance, and migration)",
+          "type": "web_search_result",
+          "url": "https://clickhouse.com/resources/engineering/aws-rds-alternatives"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "0 days ago",
+          "title": "Alternatives to Cloud SQL for PostgreSQL in 2026",
+          "type": "web_search_result",
+          "url": "https://clickhouse.com/resources/engineering/cloud-sql-postgres-alternatives"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "12 days ago",
+          "title": "Best PostgreSQL Hosting in 2026: Managed Postgres Ranked",
+          "type": "web_search_result",
+          "url": "https://encore.dev/articles/best-postgresql-hosting"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "139 days ago",
+          "title": "AWS RDS Alternatives: Transparent Billing Models vs. Hidden IOPs Meters (2026) - xplore software",
+          "type": "web_search_result",
+          "url": "https://www.xplore-software.com/aws-rds-alternatives-managed-postgresql-hosting/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "312 days ago",
+          "title": "Best Managed PostgreSQL Cloud Providers in 2026 - QueryPlane Blog",
+          "type": "web_search_result",
+          "url": "https://queryplane.com/blog/top-managed-postgresql-cloud-providers/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "74 days ago",
+          "title": "Top 7 Managed PostgreSQL Providers of 2026, Ranked - Data Storage",
+          "type": "web_search_result",
+          "url": "https://datastorage.com/articles/top-7-managed-postgresql-providers-of-2026-ranked/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "153 days ago",
+          "title": "10 Best AWS RDS Alternatives for Managed Postgres (Reviewed)",
+          "type": "web_search_result",
+          "url": "https://nearbase.dev/blog/aws-rds-alternatives/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "76 days ago",
+          "title": "Best Managed Postgres 2026: Neon vs Supabase vs RDS",
+          "type": "web_search_result",
+          "url": "https://www.techplained.com/best-managed-postgres"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01GfzATWUZdEwYzWMiUNLdrF",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "You didn't say which cloud you're on, so this list is general. The options fall into a few groups.\n\n**1. Other Postgres specialists and multi-cloud services**\n- **Crunchy Bridge** is aimed at teams that want ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Crunchy Bridge is fully managed Postgres from Crunchy Data, a company with deep Postgres credibility.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMbw1WRHNjj96VKt0RoMubB2BLymq42u3cCIIjDWDoAT3wfjrTwxe6M4UZ15aUmenHRelAWEH+C9BezGaTPtHG3pLevge2x9mhdn3T4qE0Qz5RA/TXtCUks2kAworAH6L0EYBA==",
+          "title": "5 AWS RDS Postgres Alternatives in 2026",
+          "type": "web_search_result_location",
+          "url": "https://sliplane.io/blog/aws-rds-postgres-alternatives"
+        }
+      ],
+      "text": "fully managed Postgres from a company with deep Postgres credibility",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". It ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| 3 | Google Cloud SQL and AlloyDB | Your GCP project | Provisioned | Clones | Production on GCP |\n\n| 6 | Crunchy Bridge | Crunchy's cloud on AWS, GCP...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCMiuRdPKOrHBlIuARoMua2EtsRcjnrX7E21IjCm4Sw9Jtd+wpYBz+oj4bbBgTcq25rz3k6dShEzrZwnxCaLk5cy3JY6EQKISyWHcwkqE35SyY3o7t/jM26cSTRwaTWCUS4YBA==",
+          "title": "Best PostgreSQL Hosting in 2026: Managed Postgres Ranked",
+          "type": "web_search_result_location",
+          "url": "https://encore.dev/articles/best-postgresql-hosting"
+        }
+      ],
+      "text": "runs on AWS, GCP or Azure",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". One comparison flags a caveat: it's now under Snowflake ownership, so ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Cloud SQL alternatives compared at a glance #\n\n| Crunchy Bridge | Postgres-expert managed service | Yes | Plan plus $0.10/GB | \\~$1,220 estimate (S...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDC8h43tKAJAqjzJPgRoMHQ3v4ReWbIM7TUmmIjDDTGVdSbBHRbmhh4LsJkZYBxihsceoOI5hBywY72NJKHAVjsRoh1+vsZaCdQM6h6YqE4P9VkZTg5zWsJFbyQS0LQiquq8YBA==",
+          "title": "Alternatives to Cloud SQL for PostgreSQL in 2026",
+          "type": "web_search_result_location",
+          "url": "https://clickhouse.com/resources/engineering/cloud-sql-postgres-alternatives"
+        }
+      ],
+      "text": "confirm the roadmap",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n- **Aiven** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Multi-cloud managed databases platform\n\nAiven for multi-cloud portability\n\n- Provides fully managed PostgreSQL and MySQL across AWS, Azure, and Goo...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGOfRnfzGluGg33FEBoM6d6y0/9aFXTYx701IjCdrL7bqgmgDUQ9tBJs7KjqXUEwgyz4YkaFd2utnQ8CUz5yEw/vvQwMBu7VyLQIKjwqEzmZ9P827/ljPwSTbZg4mA5STEkYBA==",
+          "title": "8 AWS RDS Alternatives for Managed Databases in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.digitalocean.com/resources/articles/aws-rds-alternatives"
+        }
+      ],
+      "text": "provides fully managed PostgreSQL and MySQL across AWS, Azure, and Google Cloud",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". It suits multi-cloud shops that want a single control plane.\n- **ScaleGrid** gives ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "ScaleGrid provides managed PostgreSQL® with full configuration depth, but it sits outside the AWS managed services graph.",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHkPWrPsTSa7taf+lxoMW0VT/X94uiLPfFW6IjA/UlKIoMvPjFaiktz75VsUDGWLvnKo5nMpPy8p0HLZ1MCcS7v8CnP3paPXABDgrkgqE/MBgU5jghB6Ev+fB4jTg9Z7RsQYBA==",
+          "title": "AWS RDS Alternatives: Transparent Billing Models vs. Hidden IOPs Meters (2026) - xplore software",
+          "type": "web_search_result_location",
+          "url": "https://www.xplore-software.com/aws-rds-alternatives-managed-postgresql-hosting/"
+        }
+      ],
+      "text": "full configuration depth, but sits outside the AWS managed services graph",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". That is also the general trade-off with any third party. You lose native IAM, VPC and Secrets Manager integration.\n- **EDB Postgres AI** runs in your own cloud account and offers ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Cloud SQL alternatives compared at a glance #\n\n| Crunchy Bridge | Postgres-expert managed service | Yes | Plan plus $0.10/GB | \\~$1,220 estimate (S...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHiPdV+8RPf2eQVsmxoMsl/t/Fx1zFLIvKfxIjBKxIcw5A4DM4H+MuukB+/H5SYiRs9zuJBHyglFVCD0B0eNc8UYfWzAMjqJR8f77kYqE7/GtYm3/jAf8Pekve62jw6pJpQYBA==",
+          "title": "Alternatives to Cloud SQL for PostgreSQL in 2026",
+          "type": "web_search_result_location",
+          "url": "https://clickhouse.com/resources/engineering/cloud-sql-postgres-alternatives"
+        }
+      ],
+      "text": "Oracle compatibility",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". The downsides are ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Cloud SQL alternatives compared at a glance #\n\n| Crunchy Bridge | Postgres-expert managed service | Yes | Plan plus $0.10/GB | \\~$1,220 estimate (S...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDK+Lbb0NS7ipOj0NSBoMuNEcc7sd2s5yPVWzIjBz/vZnvurg7nMkXfB9VpVNJVeU3FjPCN/Dn8k36nxbSJscywmfA2Zi45NygHl1ntkqE3yvUhLvC7xiBg6UKb6vcRn5Vw4YBA==",
+          "title": "Alternatives to Cloud SQL for PostgreSQL in 2026",
+          "type": "web_search_result_location",
+          "url": "https://clickhouse.com/resources/engineering/cloud-sql-postgres-alternatives"
+        }
+      ],
+      "text": "two bills and a high floor",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n\n**2. Serverless and developer-platform Postgres**\n- **Neon** is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Best Managed PostgreSQL Cloud Providers in 2026\n- **Google Cloud SQL & AlloyDB** - Google’s offerings for different workloads\n- **Azure Database for...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDH3I3qrV+h6BTlZXGhoMCzt5jMBcL8mGMtfjIjDCnYfx1Rhe+rt+SGK6DN2R9SkBNntjOc5zGiYYPug9phbqPrAe+0GFU6Elr6mS8GwqE2SU+jbql6r/BfS0EZv7A/aq+MoYBA==",
+          "title": "Best Managed PostgreSQL Cloud Providers in 2026 - QueryPlane Blog",
+          "type": "web_search_result_location",
+          "url": "https://queryplane.com/blog/top-managed-postgresql-cloud-providers/"
+        }
+      ],
+      "text": "serverless Postgres with branching",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". It's a good fit when scale-to-zero branches matter most.\n- **Supabase** is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**Azure Database for PostgreSQL** - Microsoft’s managed PostgreSQL · Neon - Serverless Postgres with branching · Supabase - Postgres with built-in bac...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLKyk0RgF7z1P0y45BoMMPI8d7V8+rbqFUqsIjDBr5hgKCWhr0PqFfUGBxXyD7xrxjPJ5YVm8ei6HqEuplI3l3WVvkUs70m8G+biap0qE4QcvzRXUf2pNR31oOExXFlL8ocYBA==",
+          "title": "Best Managed PostgreSQL Cloud Providers in 2026 - QueryPlane Blog",
+          "type": "web_search_result_location",
+          "url": "https://queryplane.com/blog/top-managed-postgresql-cloud-providers/"
+        }
+      ],
+      "text": "Postgres with built-in backend features",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". It adds auth, storage and realtime, and suits apps that want a backend platform around the database.\n- **Render** and **DigitalOcean Managed Databases** are simpler, cheaper options for smaller teams. DigitalOcean's entry price is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# 8 AWS RDS Alternatives for Managed Databases in 2026\n## 8 Managed Database alternatives to AWS RDS\n\n| DigitalOcean Managed Databases | Managed Postg...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLxljkE4h3Az2A3aIBoMfiI0mwPy4h+HABneIjDRVtaf0Ios5+CuiQ1t/2nl23KTRI+mnq214V8UYrvXxU7FPGlN5mjfs1qyqOhN0OYqE50fWM5aG4B8t9kWBHF1PB5OF2wYBA==",
+          "title": "8 AWS RDS Alternatives for Managed Databases in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.digitalocean.com/resources/articles/aws-rds-alternatives"
+        }
+      ],
+      "text": "$15/month for 1 vCPU",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n\n**3. Performance and workload-specific options**\n- **PlanetScale Postgres Metal** and **ClickHouse Managed Postgres** run on local NVMe. They're pitched at ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Disk-bound OLTP that has outgrown network-attached storage: ClickHouse Managed Postgres on local NVMe (generally available on AWS, private preview on ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCIAlMK1ltZSfQHyfBoM3OyJvz9tOyXu/BWyIjA6UQld0GZPRMuDyVMhoGxkGKrZm1IxrVy598zGdX7b/y5wLJBBKelHYoHme5qGTlIqE38r47vNRJeeNy4ly8K0zKCpvmMYBA==",
+          "title": "Alternatives to Cloud SQL for PostgreSQL in 2026",
+          "type": "web_search_result_location",
+          "url": "https://clickhouse.com/resources/engineering/cloud-sql-postgres-alternatives"
+        }
+      ],
+      "text": "disk-bound OLTP that has outgrown network-attached storage",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n- **Timescale (Tiger Cloud)** is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Managed Postgres providers at a glance\n| Tool | Asia / ME regions | Managed scope | Postgres | Pricing model | Best for |\n\n| Google Cloud SQL | Wid...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHfbzcMYOk08auX08hoModPznMnKh0vZMktXIjCui6+X+H5atRBZ0wB2h5S+39uKG2NDpxK1y7n4k2tMXFP9z8MTW5BBIRx/nsh4u4IqE8ONtE+t3x4iSnA9q2BVd2tw1y0YBA==",
+          "title": "10 Best AWS RDS Alternatives for Managed Postgres (Reviewed)",
+          "type": "web_search_result_location",
+          "url": "https://nearbase.dev/blog/aws-rds-alternatives/"
+        }
+      ],
+      "text": "Postgres tuned for time-series at scale",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n- **AlloyDB** (Google) has a columnar engine for mixed transactional and analytical work. It costs ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Azure Database for PostgreSQL Flexible Server\n\n## How This Ranking Works\n| Provider | Entry cost | Standout feature | Best for |\n\n| Cloud SQL for Post...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHlo/iXnlQTrSgkPeBoMKvD9TJSJZzxV/j3ZIjCHTKbZQHOJ1gVHEclAeGn5aZqP0ortxhG7oTarcgQO0rn0AxLxhWkPqAFBs4nHERoqFC2yBWGIHDhlKpAQwgRd7KFkaJuDGAQ=",
+          "title": "Top 7 Managed PostgreSQL Providers of 2026, Ranked - Data Storage",
+          "type": "web_search_result_location",
+          "url": "https://datastorage.com/articles/top-7-managed-postgresql-providers-of-2026-ranked/"
+        }
+      ],
+      "text": "about 39% more than Cloud SQL",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n\n**4. Self-managed**\n- You can run Postgres on VMs or Kubernetes, using operators like CloudNativePG or Crunchy's. You get full control and often lower cost. In exchange, you handle HA, backups, patching and upgrades yourself. One source calls self-managing on EC2 ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Self-Managed PostgreSQL® on EC2: The False Economy\n### Comparing AWS RDL Alternative Managed PostgreSQL® Hosting Options\n\n| Google Cloud SQL | Per-...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPJAhqtaUEkz1rUHfhoM4zliRNHpmkIci+87IjBd3LA/C0TPKR5aiti4uyj02LRQA7D9h/VWghS/Mz6w5IzvhyXDEQNjPfIJ9I/aPAgqE2b6Tzu0bFH27fR3LlLZl2iVqTQYBA==",
+          "title": "AWS RDS Alternatives: Transparent Billing Models vs. Hidden IOPs Meters (2026) - xplore software",
+          "type": "web_search_result_location",
+          "url": "https://www.xplore-software.com/aws-rds-alternatives-managed-postgresql-hosting/"
+        }
+      ],
+      "text": "the false economy",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", so count the engineering time.\n\n**How to choose**\n- **Cost:** Managed bills can surprise you. On AWS, for example, I-O meters are a common source of overruns. Specialists and flat-priced providers can be cheaper.\n- **Extensions and config:** Hyperscaler services restrict which extensions you can install and which settings you can change. Crunchy, Aiven and self-managed give you more freedom.\n- **Latency and egress:** Keep the database close to your app. Running it on a different cloud adds latency and data-transfer fees.\n- **Lock-in and portability:** Plain Postgres is portable. Aurora, AlloyDB and Supabase's extras are less so.\n- **Migration effort:** Moving between standard Postgres services usually means dump/restore or logical replication. For larger databases, use logical replication to keep downtime short.\n\nIf you tell me your current provider, database size, main pain point (cost, performance, extensions, lock-in) and whether you need to stay in your current cloud, I can narrow this to two or three options.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 15302,
+    "output_tokens": 1604,
+    "output_tokens_details": {
+      "thinking_tokens": 153
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

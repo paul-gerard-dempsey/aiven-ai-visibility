@@ -1,0 +1,286 @@
+{
+  "id": "msg_011ChbiQWV8wDwbu7ZFMZx1z",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS6gUKEAgUGAI4AUIIdGhpbmtpbmcSDBlGRXiUYGnLuRV0IxoMlRmHTwu6kzIQHP8BIjB6JzHV3I9In+dIt18ctKZQ+KpQhjTyxoNEwi6YOC7UdDaCDGs/P1DaPHQOU6Ova3MqhwXx2ZwIV0rGeoYVT0eLVNy0MlvnoHcJL/fAjs3/EVqCcP4nvfgeVTNyXd1/RUwuRwgaHmqVimPTywoPb8/C0qUI1Fbb64yZop5jARZxd7/cNpsP1LAD1N+f8M+/hVhIy3j8eGOzT1uwmlhof9B2QDcDu8Ow83F5cRUcAS2AIcszUBqVLrHLCQYMx3C/mxkHhd7cZFhukbQLG67xUfK9YM+CjhHJYA2z2YAvuDjk3haR0hTQne9hFd11lj5HdPXyWBnkLCQLIdtfhZ/64bacOonjE7On9buQOs0Ne5oPtL6Tk2mvsOSpE5K1Hq/qz/CpLWVNphXda7aJHlCHNZijl4tfAPsdpUlGBdA2KnAB5kNVQ8SyIFC45+5VpTvhKaWbY5VGoCpMgdrscnmeeb6o+cxFzbB7+kCb50Nhur0y6El+E96L3wfQXA/YPIztvnYfHMk80znKE36o/crl2pR/ZJCy7t27iFjJDCago9hvN61TAuveBnyj7xENWPkmqvOpW2S6PjggmOb3uttQRqnSfUl5+QfUSMSVUdwUgxduQBUDpYSWZ6/egKsESp8Ejo5zdlB1fGMfX1Jo3GjxSnIaNf+N7wceW/g1tlmPVBrgulRFBa7+KOm8YFqZi74vgpkz4etLlxh/tuCXuLIimdD2KBHIMe/mpLeNQSslSKhLP6BvRoSzwjRCN7B/FVdJ5xum7AFcu7FqHOjs5iq3QjbIfT2SvpLPp0jpnFpZh63X5sqeiHFww27bJJy/MgQmBCV6EPo2d+cdBWU8UqhC0gec+RuALNtpHDNVz63vPtpzDW4Vmw66Z/cm60VDrtJFS/v933yQbCBcL4RaqNZ0YuPGHqPL0ypBM5NGWhgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01Bi1eSgc32nh6ekteETdBPM",
+      "caller": null,
+      "input": {
+        "query": "best managed PostgreSQL hosting for SaaS 2026 comparison"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "159 days ago",
+          "title": "Best Managed PostgreSQL Hosting in 2026: Compared by Use Case",
+          "type": "web_search_result",
+          "url": "https://estuary.dev/blog/managed-postgresql-hosting/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "48 days ago",
+          "title": "Best PostgreSQL hosting providers for developers in 2026",
+          "type": "web_search_result",
+          "url": "https://northflank.com/blog/best-postgresql-hosting-providers"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "32 days ago",
+          "title": "Best Postgres hosting for SaaS and AI agents (2026) - Neon Guides",
+          "type": "web_search_result",
+          "url": "https://neon.com/guides/best-postgres-hosting-saas-and-ai-agents-2026"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "26 days ago",
+          "title": "Managed PostgreSQL Comparison (2026) : $0 to $674/month",
+          "type": "web_search_result",
+          "url": "https://selfhost.dev/blog/managed-postgresql-comparison-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "75 days ago",
+          "title": "10 Best Managed PostgreSQL Hosting Providers in 2026 • Kuberns",
+          "type": "web_search_result",
+          "url": "https://kuberns.com/blogs/best-managed-postgresql-hosting/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "76 days ago",
+          "title": "Best Managed PostgreSQL (2026): Neon vs Supabase vs Aiven vs Crunchy vs RDS",
+          "type": "web_search_result",
+          "url": "https://www.techplained.com/best-managed-postgres"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "69 days ago",
+          "title": "The 6 Best Managed PostgreSQL Hosting Providers, Ranked by True Monthly Cost 6 Best Managed PostgreSQL Hosting Providers Compared 2026",
+          "type": "web_search_result",
+          "url": "https://www.strapdata.com/managed-postgresql-hosting-providers/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "67 days ago",
+          "title": "Best Postgres Hosting in 2026",
+          "type": "web_search_result",
+          "url": "https://devshot.co/reviews/best-postgres-hosting"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "71 days ago",
+          "title": "Best Managed PostgreSQL Hosting Providers 2026",
+          "type": "web_search_result",
+          "url": "https://www.saptitan.com/managed-postgresql-hosting-2026/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01Bi1eSgc32nh6ekteETdBPM",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "Use a managed Postgres service. Running your own database on a VPS costs you backups, failover, patching and monitoring, and you don't want to be doing that while you're still finding product-market fit. The best managed option depends on where the rest of your stack lives.\n\n**Quick picks**\n\n- **You want to ship fast and need auth, storage and realtime too:** Supabase. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Supabase is \"Postgres + Firebase alternative\" — best when you want auth, storage, and realtime from the same vendor.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJsvpleoSTpvagXPkRoMvKLYjQGmkDopUOfoIjCcSyqw6pG1NMXqaguuIRXxSWIWDcNYcJ5n/vWW10ij2NlXgjtFTFXwDF+BobXyzYoqE4kLfhEdpc5xaR6KyAgzlatmTr0YBA==",
+          "title": "Best Managed PostgreSQL (2026): Neon vs Supabase vs Aiven vs Crunchy vs RDS",
+          "type": "web_search_result_location",
+          "url": "https://www.techplained.com/best-managed-postgres"
+        }
+      ],
+      "text": "It's Postgres plus a Firebase-style backend, which suits you if you want auth, storage and realtime from one vendor.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Best Postgres Hosting in 2026\n- 5 tools compared: Neon, Supabase, Railway, Crunchy Bridge, Amazon RDS\n- Supabase (best for: Shipping a product fast ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEjZsw4x6yGWcw28sRoMs7bAGbhi7S2xHKOUIjCb4bZERuJSPc6uT18JQ0xMcBUcvjSmF/AgKVQDEhUMrG4V+4JVwwpAQHo6I/r7W44qE3pCPYXMkrak1BPwysmttUTURIEYBA==",
+          "title": "Best Postgres Hosting in 2026",
+          "type": "web_search_result_location",
+          "url": "https://devshot.co/reviews/best-postgres-hosting"
+        }
+      ],
+      "text": "Pricing starts at $25/month for Pro, and the free plan has a 500 MB database and 50,000 MAU.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Your traffic is spiky, or you want a database per pull request:** Neon. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Best Postgres Hosting in 2026\n- 5 tools compared: Neon, Supabase, Railway, Crunchy Bridge, Amazon RDS\n- Supabase (best for: Shipping a product fast ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEv6XtVEWP6impymQRoM/2SgpELaMtmdFU98IjCZX0f17/k74DB0kQ4OgTXEqnPyLWZcM1g9FKP4yb6n4LaDD6d1DaCLc5HCC8vElEAqE626mZJb1Dx3sLSavnCa+AjGY7YYBA==",
+          "title": "Best Postgres Hosting in 2026",
+          "type": "web_search_result_location",
+          "url": "https://devshot.co/reviews/best-postgres-hosting"
+        }
+      ],
+      "text": "It's serverless Postgres that separates storage from compute, suspends when idle, and branches your data like Git.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "From $0.106/CU-hour (Launch, usage-based); free plan (100 CU-hours, 0.5 GB)\n\n| Tool | Pricing | Best for |\n| --- | --- | --- |\n| Neon | From $0.106/CU...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDACefVUCEjfaK9tDaxoM0ks0seY9cfWj3TajIjBzfbKmu5w9esO9/9Ibt+amzdfZEfAUrIxOAIiHdwT+xd+hxCF8PxgJCJGP7Ieoy4YqE9/+/VuVgXwh4pB1X09uLhDfzkkYBA==",
+          "title": "Best Postgres Hosting in 2026",
+          "type": "web_search_result_location",
+          "url": "https://devshot.co/reviews/best-postgres-hosting"
+        }
+      ],
+      "text": "Its Launch plan is usage-based, from $0.106/CU-hour.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **You're on AWS, or expect to be:** Amazon RDS. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "For most AWS-native startups and SaaS teams, RDS PostgreSQL is typically the better default starting point. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDE9jlT23oNqKIjEe/hoMguplq7y9Y+sOcJrZIjBTNSvWHwsiHQ+WMQlbG5yUJvKV7qrEZZQ0WYCDRezfGLdREerL+5czZjQ4aIn7Y5UqEz4vKrD3X7PXdiNIEeXx2P75+iAYBA==",
+          "title": "Best Managed PostgreSQL Hosting in 2026: Compared by Use Case",
+          "type": "web_search_result_location",
+          "url": "https://estuary.dev/blog/managed-postgresql-hosting/"
+        }
+      ],
+      "text": "For most AWS-native startups and SaaS teams, RDS PostgreSQL is typically the better default starting point.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " The same logic applies to Cloud SQL on GCP and Azure Database for PostgreSQL on Azure, so use whichever matches your app's cloud.\n- **You want predictable billing:** DigitalOcean Managed PostgreSQL. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Provider | Best for | Pricing model |\n\n| Northflank | Managed PostgreSQL with HA, backups, pooling, and application deployment across managed or you...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEpJEdYGbPni38fGJRoM/EcEjp7PjssJTQX3IjANDSGL05PdYE4H3K0jfeB9qwdE4YJZoWmbneiZ6OL/Vp3nLp+fkNXc3cWd8HTBfk8qE/g2T5z1XWcV7RnlcdTknGI2ei8YBA==",
+          "title": "Best PostgreSQL hosting providers for developers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://northflank.com/blog/best-postgresql-hosting-providers"
+        }
+      ],
+      "text": "Single-node configurations start from $15/month, with larger or HA configurations priced separately.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **You want a Postgres specialist with no extra platform attached:** Crunchy Bridge. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "From $0.106/CU-hour (Launch, usage-based); free plan (100 CU-hours, 0.5 GB)\n\n| Tool | Pricing | Best for |\n| --- | --- | --- |\n| Neon | From $0.106/CU...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFol0fljPdo7pYqZGRoMIcmmbYlsPrKbLAOOIjCA2Hgt9Bz1KYszB8FLqFLbJuOlfNJ87w9ytXLV1yF+gqNYjTWQxmEkXWKNBFJIb+EqE6JfFZvSgQ0k7ZqDx+trEPTyJekYBA==",
+          "title": "Best Postgres Hosting in 2026",
+          "type": "web_search_result_location",
+          "url": "https://devshot.co/reviews/best-postgres-hosting"
+        }
+      ],
+      "text": "The Hobby-0 plan starts at $9/month and includes backups and connection pooling.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **You may need multi-cloud portability:** Aiven.\n- **You're prototyping and already deploy on Railway or Render:** Keep the database there. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Best Postgres Hosting in 2026\n- 5 tools compared: Neon, Supabase, Railway, Crunchy Bridge, Amazon RDS\n- Supabase (best for: Shipping a product fast ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHrzn80LteV6GfBplRoMqb0SUeL9DxTjVo4CIjCNqJ2egc/mJOLSN67QjUCaIThBbA2rJVsepFYrTTbAAfmbpQ3NmDst1N5DE+AuicUqE1pmAYAMtntaUQHYE498n2pDApMYBA==",
+          "title": "Best Postgres Hosting in 2026",
+          "type": "web_search_result_location",
+          "url": "https://devshot.co/reviews/best-postgres-hosting"
+        }
+      ],
+      "text": "Railway's Hobby plan starts at $5/month.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Render's backup and point-in-time recovery options are more limited, so plan to move before you have real customers.\n\n**What to check whatever you choose**\n\n1. **Point-in-time recovery (PITR) and automated backups.** Some tiers limit these, so confirm what your plan includes.\n2. **High availability.** Check whether a standby or multi-AZ setup is available, and what it costs. HA often roughly doubles the compute bill.\n3. **Connection pooling.** SaaS apps, serverless functions in particular, can exhaust connections quickly.\n4. **Region.** Put the database in the same region as your app servers. Cross-region latency adds up quickly.\n5. **Hidden costs.** Egress, IOPS and backup storage can matter more than the sticker price. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## The 6 Providers at a Glance\nNumbers · Provider · Pricing Model · Key Hidden Cost · Best For\n1 · ScaleGrid (BYOC) · Management fee + direct cloud co...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDC9zDtubkCaG5qKGkxoMz4GBoCsryBEqCQgkIjAx6wJu7RDqpu0axfOh9IxGfPQXRCjUeXsfb+5RjV10z1I62VzH7mp670WQ6+VwUb0qE0gih0SYBymArsQi0aEt2sBuN6sYBA==",
+          "title": "The 6 Best Managed PostgreSQL Hosting Providers, Ranked by True Monthly Cost 6 Best Managed PostgreSQL Hosting Providers Compared 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.strapdata.com/managed-postgresql-hosting-providers/"
+        }
+      ],
+      "text": "Billing on AWS RDS, for example, combines instance, IOPS, backup storage and egress.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n6. **Lock-in.** Plain Postgres is portable. Features like Supabase's auto-generated APIs or Neon's branching are convenient, but they're harder to take with you.\n7. **Multi-tenancy.** Decide early between a shared schema with a `tenant_id` column plus row-level security, schema-per-tenant, or database-per-tenant. Your provider's pricing and limits can affect that choice.\n\n**My default recommendation**\n\n- If you're building a typical SaaS web app and have no strong cloud preference, start with **Supabase** (if you'll use its auth and storage) or **Neon** (if you only want the database).\n- If you know you'll be on AWS or have enterprise customers with compliance requirements, start with **RDS**.\n\nBecause it's standard Postgres, you can migrate later with `pg_dump`/`pg_restore` or logical replication if you outgrow your first choice.\n\nMost of the comparison sources I found are vendor blogs, so each tends to favor its own product. Check current pricing on the vendors' own sites before committing.\n\nIf you tell me your stack, expected scale, budget and any compliance needs (HIPAA, SOC 2, EU data residency), I can narrow this to one pick.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 14141,
+    "output_tokens": 1557,
+    "output_tokens_details": {
+      "thinking_tokens": 49
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

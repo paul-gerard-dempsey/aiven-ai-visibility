@@ -1,0 +1,227 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:01:20 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=8995",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "The platform you are looking for is **Aiven**.\n\n**Aiven** is a managed cloud data platform (Data Platform as a Service) that allows you to deploy and manage open-source data infrastructure across all major cloud providers—including **AWS**, **Google Cloud Platform (GCP)**, and **Microsoft Azure** (as well as DigitalOcean and UpCloud).\n\n### Key Features of Aiven:\n* **Supported Stack:** Offers fully managed **Apache Kafka**, **PostgreSQL**, and **ClickHouse** alongside other open-source services like OpenSearch, Valkey/Redis, Apache Flink, and MySQL.\n* **Multi-Cloud Portability:** Runs with a single unified control plane. You can deploy PostgreSQL in AWS, stream data using Kafka in GCP, or query analytics in Azure without switching tooling or dealing with proprietary API lock-in.\n* **Enterprise Features:** Includes unified billing, automated backups, high availability (99.99% SLA), VPC Peering/PrivateLink, SOC 2/ISO certifications, and Terraform provider support.",
+            "thought": null,
+            "thought_signature": "EoEQCv4PAVjVB3uQwU_jgDs_MeZzyZMsHLhevbBLC6etGypbMZsQEDIhppCLrALsVweRwJgUpgaulIX3JOHVoOBIzsFtuEFqfkKABqxJydrSDTdrlPCz6Uo8lAhfwBL9daFqqHFqaZxBWp00JfpdrUmCoKCueX8ByOFbu4NSXalHviDGTM7KCIjuzayZJ0PdZseYF2uJxpZ0W21a4CuRy2yTDi5O0SoRiI2W0YJXNCyZ-FR8r05xlafkzwkS2uvVkMvv6a84Wy0adMZYtaXBbfNfPuBjp23kdeuYaxjuoD937R0IpNTsnH13dF0rf309VkpxV0yiCVSzGeGTO1d1wGra-hQ_VJtv0CA17znWPRpGvPtRvrDvKQOY6H1D7z7oTSkZTY86YzqeuDNtZCvjJrtQEgU9MCAvh0gabeH1tDDvZjK4DcXYUuVCjg1lfACGhqlIH3AGgl4Zm7sO742uM7eZ2LSqdrw68hxZB3_AilODyzswSZey5ehmfGDjYkxgdAxNMyfdcZEvqaqV11qVKIZjwT54hiiESx6sAiyprooPiw_krEyDmlUlYyBtamKXH5wke8vaWnxkbVbChSn_IUS6uLjllfsveubW6--FZmRTMvQVhiHPNs8y2bRX5yyOzi5kDTvNNTYNsg5y-YvPxaaJAIiKYP0r2m5eAyzaXsGHilmfF-p3fAiCQcxi9VIR_oILaZ_IsDtk0SK5ZdPh6-mAZD4_sgs4KuWzmxKDGTLGzDozYVBqi23Uljiflz4SJh5CHuNcysh0HSYtwZ-tsqV1LjoG0TCyS94uuv_T_oFaYwBKk1KtTNSEPjCoKgQyg3Q4nDig4DwjKe9bzzTIcPMCxzvu4CSJDHM_O5WBcFrPOWFyeNuxdD-XPmIufraJMNKEKecOd32QgXba5XU7o9wvcMsfKfsUZwF9F5dCX2MzALY3nWZaI08j-kvI_IaUGaNWsT5JsSMhRJDXnzyMezTRd4HQk-280i4_538J4d95tvIdky_tLPNjwii5Z8G6swFrWnxCO8iZnORVZ8hHdpONySa2Nceb3FRejZaJIFFq1dbTashhFk7ZkcujHVtMi8E2Il049x5Rzf86RcGuqWPimtiGc6jBGIILDQTiTPU5_ueHHGuzRJ20n8L0QukttnbBi9rQIH-kAKkvzAraLkCZbyWB1zRMICDV6sESy6RVa67Uf7p7OGGDg_z3aL0IPEDhW9ewVvycns6b3gapra6xQyLHpQJB1tsKa-jQFTFv_vt5m-A1sX6QvduvosEIOZtVzdsZK2ESDfADGpNki6w8dnFkuBc8wfmrhmXg-lVbU-ryqanvPkG2dIYCfZjBMFIxyBNUceILc-qmdHrzMBpdLJirPeamsbrsi4Ue-HDEZilTG6rwh_ExJmhiXyQZ0wGhKauFJ_Gd1L4r8ywdz4mfe6QjtjjB20FCbhG7eWPbkIqgQMMCS5QwcVXCWX4Umiw2Tv_6EGUZZayewPqB3tQCzIXhqGSejLQDfZ16heUsW6RgPsY4XI7bT24LeQuNcxO-qivHeBpgoshMcoJWCWssEhH283pgdUF82i-XOsNsK8MJtHYlAXNm5MU-6nwldDqBvGAchvu8cAIY8UCYcdqlS39RHAc3J5rHXdDJeJQjx9ENnCviMI3Z0pudHxQrOCBkczOBWNCPSLA8gt8PM6SO7NODF-QeHAn7DjcFAa_b0ANYKVlNU7zM_1ErLfJ8kyGb-MukQTxfp-2VAoqupVyfO-9_LxFiJ0qMd1yHXpRSzIQJyGsPm5Eb5BKB5nNADTpvwMlenenXHs8i9-BhXK4FbU9qMMrs-NPUQVeS7JA140v7SCYPGDEB5q7rAPsk9egSqCLttA9iSqzgWLW__qiOKL9D1Bhh0PjsI6yGzDSwvqvqOf1p1vhbj8YA-XrqqZx0t-NjzRmJ9Su4g9jG-1lnGhipwFQ4dMUQtdHDbkOD_xiiDgrKuL2S8EW661dlyxs9Y2xOjjj8tmsk-oo279jbMVqo9lk0kLvYCvoe5qSz6XJgq9bRUVv6QNoQNM1e4GNellVYfarCDOETH7GPTlkD4R42U_llAtSZiZHpF4zkfwre-Xoaqphhl716VeD8zxIy65Xw2U9rkdd7ywEzfvyIIpEPDScyKKxnw2ntOR3XlypimR8VOM0sKD9KrI-f-8kceiL-rYLbA_pBtWoiB-6HOm22B42ec-9NIQpXvqLOTeSbmkyozuR7m7XvMmbF5rvTrlzd9R8cUCCpbwOopohePqwybSTbACHdrZI8fxIFZTJVvjXb0RjE_ZcvenVfv-PhWJnlC-KEVTQz-r1KscWIyF2ZbHM-TmDuPF5b4us-mQGUl2sAKqDMNnawMHlDqEZNQHjwenBiJOzbLiGz4L9RvV5RxbOb5g5Ga0UdorZmklwZ8yHbLiDg_nyOkpj01_xYSC3kbY_Ias8oB9vsELbtrL35ZaOA7Kx9AVDrgfJoXUVEOZkLkkd1m0VGBup6GVMzH1KI9oYVtdNnkkkTHSa_64qSoOOxHAvb2RT_PWciEzu7fP-Y98tmw8tc4l60DB8v5MKLAFlg-yLcF_1MPvpw4ahNeeOVWI5v0Gy0ab5HMqy9CEGul9KIoTnofS2I3PkhQXD-PPmE5iQ4MMaH_W6dkaLOHmEH6cAS_yxLAZb1yZBdxVeI0-xq1CQ_xsIEI_3G45UcgFwl6U51cKUUnLkN3lAvf7dDkELIY_NmADw76T88",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeTvg1FvMEivCvSUwzb6f8fgPKqzNENbPbNtLdKxxxtIDC-O1NdgumZf2GP1UlOXsUG_pZMTOVMqL934-Du5I2Hn3uwlU99UeJ44SugWLkf74yo22yed5qOrBC"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dev.to",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECSt2BiNwO-y2TMl8fFJt-FKAz-yrnTrDwYeL4IWrzc0nGyZMizKo-J7FqLkby3s9yVgIbBhTMzoJsQ54g588bUobUgX7pXubolKD7F6_2INYHOBb2OQNf3lYblfiLpBQyh-6mDVZVNXeynZqVYWxSseyeCCf-Ndh8RqLOyzIh6_MtP6YvuigxIlOp-wRCiIrVutxEkegNjEefELpf_-SQ6BXVHF68RhgXErU="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "alt-cloud.org",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr67k6x9kIC_p9-URTtKqYw3WMGlTVGIG-dPHSQz3INzhf2ZLZIkCfT3K3ZEOd6xpV99vczyMcZXlTbokIem1g0m44wGNj1FQqkcpXShNB2yxonG_xoA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "datastorage.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcPEaajyuGPQXO_VA_TGsYLBJDhsZ3Wwy0dAzoL0vfnWEkd4PGh_Spcw-v9HQQKeb6ifnOdEmE5yWnsCpOGnb01BAy3nqWYHsQrWvR5kbGJPfBS2GKZ7lW-k-Py6iLONg08mN5"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 45,
+              "part_index": null,
+              "text": "The platform you are looking for is **Aiven**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 48,
+              "end_index": 337,
+              "part_index": null,
+              "text": "**Aiven** is a managed cloud data platform (Data Platform as a Service) that allows you to deploy and manage open-source data infrastructure across all major cloud providers—including **AWS**, **Google Cloud Platform (GCP)**, and **Microsoft Azure** (as well as DigitalOcean and UpCloud)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 369,
+              "end_index": 555,
+              "part_index": null,
+              "text": "**Supported Stack:** Offers fully managed **Apache Kafka**, **PostgreSQL**, and **ClickHouse** alongside other open-source services like OpenSearch, Valkey/Redis, Apache Flink, and MySQL"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 559,
+              "end_index": 628,
+              "part_index": null,
+              "text": "**Multi-Cloud Portability:** Runs with a single unified control plane"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 630,
+              "end_index": 789,
+              "part_index": null,
+              "text": "You can deploy PostgreSQL in AWS, stream data using Kafka in GCP, or query analytics in Azure without switching tooling or dealing with proprietary API lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              3
+            ],
+            "segment": {
+              "start_index": 793,
+              "end_index": 976,
+              "part_index": null,
+              "text": "**Enterprise Features:** Includes unified billing, automated backups, high availability (99.99% SLA), VPC Peering/PrivateLink, SOC 2/ISO certifications, and Terraform provider support"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+Kafka+Postgres+ClickHouse+AWS+GCP+Azure&client=app-vertex-grounding&safesearch=active\">Aiven Kafka Postgres ClickHouse AWS GCP Azure</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Aiven Kafka Postgres ClickHouse AWS GCP Azure"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "p0MPa6vjF4aIxN8PoqurqAM",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 298,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 437,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 437
+      }
+    ],
+    "thoughts_token_count": 887,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1622,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

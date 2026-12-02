@@ -1,0 +1,486 @@
+{
+  "id": "msg_011ChbjCoxuDKTyhXWYNjJmP",
+  "container": null,
+  "content": [
+    {
+      "id": "srvtoolu_01Y6No416Fw4XBdRhGjXvETQ",
+      "caller": null,
+      "input": {
+        "query": "Aiven free tier limits"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "147 days ago",
+          "title": "Aiven for OpenSearch® free tier",
+          "type": "web_search_result",
+          "url": "https://aiven.io/docs/products/opensearch/concepts/opensearch-free-tier"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Create a free tier Aiven for Apache Kafka® service",
+          "type": "web_search_result",
+          "url": "https://aiven.io/docs/products/kafka/free-tier/create-free-tier-kafka-service"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Free Kafka® - Managed & Scalable",
+          "type": "web_search_result",
+          "url": "https://aiven.io/free-kafka"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "105 days ago",
+          "title": "Aiven for Apache Kafka® free tier",
+          "type": "web_search_result",
+          "url": "https://aiven.io/docs/products/kafka/free-tier/kafka-free-tier"
+        },
+        {
+          "encrypted_content": "ErULCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAaYruln2OXs3P0+gBoM5KcNAe35Aicf/SoIIjBpAT+aBQtIANMVFsYdlWmvmKswn5uZeitgqtv6ubF4pQrSTaIKMlMrLeo9A7FtqosquAqMdPhExvBPPbeRr133aVlpXJK7wvgsiUWeE+pDXMl7W5+58fV8Rg9mzFeKRaqpFSB4fXJBoKCN52A7oNE07gY/76tK960/E9859EalAgfI6bri+IfWfZrBr+VDKpUbTZJHDO9Z1WLtc5gSlszYkoAp/TAeAb/N5JHmrrW7Tz/nAEbNtMKUr25WgA+EFhxgR5z/y49yuS0EBd+SenKhneEOxIRwrEZLplG9XY/PR4dyq8JUKtmmpSsn8BCpiDsrzkZNmDboYTcAtJAV1FsozHYqT1lra1++KVkItOYLQSBrS3MRTOuYk0krxhKTyxLpi+DzvS0Ln1WLkvU8esa+vMyYMXM0R0uapl59AVjl/ce36PaF/LhtCAJZL5Z7tvyzQ1LjLFnDc9Jf5PyIkxmayjx4XAMAUGFBJMg11ET3jVommwIMCkkNzk2sJQQGPkbebLW6v1gWUYR48RMJAQX66GAyqJLihRp24F7aCTt1pisVh+Rvwn8UNT0tBdCB1bdEaTBK9c1ZQVGdPSTAa81Ul5680UD1MmoTlAvhp79gF0pnEiObMc+jALv8kgo43+XFHUsv5dxL1a0T+k7i6AtKpuCrzb2M/G9zqKpcCKJdDfSyGP1rrHjaKrRcjG2SDodu5wQWXwF8UIl/0ItAeULZ+thf847cFiGBVeYbR7D1x4AcoA9tfAdXSPqvz1y0bH7CdpYW8J+VvVSNY6C47vNtXvXP1Zjwt1xhLvNGZ3/ZMzMqW/o9iV4hMBMcOLoBcAgsuQ1/vHyJ+eg81ffsj57BTd17P7XUmvhKtw1CQOZE8zxXxp+Hd8pR6HHNOH1j2uSB7rZThpSMKCXKHLfnoqdku4jRIR7TvlColhD3j1ORB4z6g/jMLzTxMB11lNN1EkWZw6ssXIUKm21WFsj0VJIHZBELFC4ZKzZ9aF/S1TUQx41MZ1YvbE1yjRqxNd85Ua1pNGQBw4H/ULcZ2yR63tS4hn8OkJ604/7UP4030oF5UkAKUdI2SDzLRgMXYSto7DOWIpJU+wteauHTANJ6FxQeYSxg5VJPOg3FO/dy/QGPlsHrl7PxzPNymU+mdGZg+tewlqPUqwgW4K/TZObGDUx0N7qvw9tvr9eWUZcmDUoHUmvrQvHYmlihlBRKYT1RNjF/s7pK96GxMF+tk+XW4vlwyDA4lPpZML0pntKnjLIjeAJWJvs0uxPqHUPml/r2d9jjUJgACOlevNUZbPiP36/WAl/63mRw/XKQw930f1oFQmsZ/u1HAoAsu0/0jvfIpECmKUpM+4qtncWWBasHjMTGCCiELTHIQ73yk7HAF61oH+DBle9U+eh9wfqRn63rjyyx8p8fu+ENtOqgIcO12TQcmJcIMsua/wqme/hIGu0ItCHTbdU4FEkRiL0lYXYBO7u5BmfJQm82Ce17EJHSWrm36SVjczQQzpsVPlpeA1WPoeQ6Uomkg0iQWztACKVNR3HOJDlCHmribpsWfCiE6QoSi5QN/u8+306WIIlFeD/3QL1reOJcPjOt3AQx270a4MnKlVAm6884jbNj69GCTf3ySHXL0vZX0T9gw6NyZaLqAo/SiPvC1A0bvHU5fyJmH5hWh5sScMiXc1MT4jHhFNlk15ldNIBtXHDMQa9t7XYiWBwfaWcmGDGiijWHSj+mfq377Kfo2Z6YGSw1JH9Mpvb13dXzqcJU1VtNZdBOWjAFpPmVYtf0juTJJcFFcvKB1qLudvP+6NZ9GeDNsQPFGPsnbla+FzY/dvklbYlW99+uo8GbAnhkqblkKuL6GAM=",
+          "page_age": "84 days ago",
+          "title": "Aiven for PostgreSQL® free tier",
+          "type": "web_search_result",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        },
+        {
+          "encrypted_content": "EsUKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDD6pN3UqU2Fh/ARhihoMyuihxpqmUyxD8TNiIjBkakoLYo01HGOp5J2/zcO7SVaa4u8EBEPylivzKN9mn9GCyKna0QGjnM7ABedr5SkqyAlC4XegWg/xjVZQuKNUBbyqQ/QMeJO+oDwBgAvO9xVysBrU2l7UwpNxbSs2APTI9DWQoR4PNwg5+DQKJW3Y4lcJ48gIE9NpimVed4obu1fpAiTOd9eGCt5TTBjcbCtXqCFAfNuEgim2TbZ58QMKPqFb1KCxn8G574awCxBbbKXCHlpOCChxYtANxXwKXA6YR7vAY3A6sOrjmfvA9VOBe2CQehKb0nw4tAA5HWBmau3AEWMw/k9DM1EriOPiJ0Sq/c+xzaFObLovF7aksTEvcu8uhya4BoyWK/APcwF6fuaTodtItXqqK3XZ7GbE10zqgWGkTCipdP9A5APYLha759GOCcKU4uqjI9iL1Ohoe0+2GwI2MxFA2Y9348RYCBn7mnbGeigcOMYlQIrfysacBdo0yFYJTnZ71xMn0bx0yajNcyq/wEXxuu8vFydom0tElYgW6vj+obXpoCCamAZU3oenBvQ7EQ0B6Og3oMwKYbbPDps/PQ+5HooM9v7n7bu3wJlDkaQ84XVtZbkqPNVPWOf/uxdOxTRERafG0sm7QoELRZarofdxIPkD+HyWjxbJnxmJRYLKtRwokWgB2D7o/KFM5JbB+iPtl3sr8logw05iAWzzx2EZU6nERVjfbIqbky6FkOv3mV/SJbxhrcKfy6SM0mFm/ujfz3w8rWCZtpb19XD6L8/g8uVbt7o1SfCWnKbuqYcxwHE0RvI1AudtdgzNQZoqZudQuqIwaduW1t5h40WtjVGKrUkKh43ry920IW5/kvikEgiLj9F8tNvhuI9UCyjdwmo97ZtiMIuTmv9VAWOaqMCKclKvf4ZqcjfnNUX9XeGy4fZqez6YGDlv7galbA2matVAwgDlga07wwAtW/E27ZrUyXyoKCD1JGZ5ONHtLJwxMNEu2zDxVKzr2v61NTtM2kxUbKeBYYA9Rnx2m4dcQMV8L9naua+uEkWExHMlcrAXKUz4Z0LFXGH3gMPq2UroSNHFWUz7/385BPqxrlKIzixVY3GkZmDr7j5nGt/z3A7OH6LMTgt9ATD2kcg3ykSmZxrz9Sq4wBwcIeAYRmIoAC3gb0I5THPy4hI7mk+AhdXZvyXzRKBxthMzlZRonPL+aZH1DsllRFRSJcGPA6GOIgXsyJW6ACgRlx+FYHdD1MmRSGRI5ljlUT2x9OE8tDJLy7qM2dAOTm2bwxW3qTB6Wn0peeTSq44WtMK/6hEFiFcM/pXUaUDsGRFdyBZ0HjMrwZyURUoozVoPcEfbwARrnKontpnOGnZgLdqPq97elRmOtXcqLMjIT2oRJrTRxbp9Mp0kJfbLgdHzYT24YS8xlaAWdtUV59TaUwfNt3EcjwZBntwOY6ZuHEEPb0Yk1tormlYFxHBGvLBtxlVGI6NN9hTfFItzMbY/D/ABc0CZug8nVtdoikV63ocIyrS7eXeYev4fptoTIAdtiFlcaKGhyLSw2U+E6tE/mqafoUjZ+Qk6PrxzIuy1yRZvJnQnHY5yFHtshr1pbZFxF7hETNjXiKlQC5gBg7mAMD0SnluTz1KV/sSCp5j4PSUH+Ei+T7s20jvk6NFf9SMn1dtVBUPZS2sDQsAGgmNPtIfiPQhPWIiMStyI43Fvt38LEh1PA0Qp6x5Wo84YAw==",
+          "page_age": "263 days ago",
+          "title": "Aiven for Valkey™ free tier",
+          "type": "web_search_result",
+          "url": "https://aiven.io/docs/products/valkey/concepts/valkey-free-tier"
+        },
+        {
+          "encrypted_content": "Ev0HCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEy0UsW+QuZtW/fUoBoMduyKDd4hVIrM2E/VIjCjqJW+Xi8cxK/SW74U/muI//O/XUNA7IO6Q1FGMnmuH+RHMMxcvsRnCIagIx1gnUcqgAf9KA4puIV/XwGS1PZf/F3XS6h6rwX7zsa39BZXJq1Qfr8PEbUJWJcC/sHMlqhDU7lEAUlTlvnEgROT5JHqeOYzHnYTYW2U+HkrncemEeyqkpinEHiC4FmYT84YnUo42+wyq/21Hchysx8ph+GPceh/WA2Mhrp/0ClAaTMzshn5cjNeiRc/+3Qu8ElB5QGZp2w6Ofqnp3kL+SXXidYhOc6TsUgSx4CN9AOhi9Z451nF5BhNz2mSt1JmeD+fujdH8cq7Ww80ZfeGCaJCnG6dbKmCGdgw97a0OArbuk1m0LCeD6QjUwOjvGTzaOc78RSXuzTeNv6gk92NW19hhiV1MayBDFiTsvAfXVLejuDYeFsK/WbHJT/gUdC3Te3ocZWvoSmgzVCCzikvSVrxRblMGXbADODqTBKITpc4GrAAgl4FtSXaijC9XgxqkuU5hABwxrC43H0W9aQjIzxoumYMp1jgpGao6CIODvNq0zEls9RdU9F3OEHiZ/xuAU3abQhwWyN+WHO19ccyj3U1PX2pJT01FS8ivsOn943p6PCPxXb2VAkRRud6lHH9Mk0u0Z5llAFcnC37BSa4n1vqvomAJAFhuoJqdgftqUrIRAzPtghdOHQCS96Wg7Upsxu9DojDar7nLhRKREhSc8rUdNqjguHqHVJQmVRt2+nGuqmUAEsUNYJf6IYspKXwhFDVrcGFLsnI0eISHpD9wFXxolZJAa8S6C4phEUE8Ffq+Ls/6mmLzXqU9iGH74qtRVn1chxY3pDcd+6mxJfzvyj3Vs7cQ3Wzpvdg9lq6udA+a57QbmZLea/O9NZepx7V7XG6AUPqbWUqmPWFvmDgDCDTx2gl7wiOms8oMUdVks4Jv2xrN4aaRse/lEpGqpI/6U63+0sPqGDhiyl+dEO2jYMMJ1yQhxT2AbQ+8e+m9aeaaprHpG4RfCqCRN6av5hBvaGrdf467bRTKE184EbgWB9mWrRNdICf86k2nbdhY4gmJXyVSYbLk6myDokBIi+FR+kELErKL+BBgLgsEHsFV5e+deQq4J3hLImil4lfUL8u0/eRNstp2gedZd8O0vyuMrHV9oybnJw8GZ91u+nm6RgUiSRdc5+XP8bGMgYKLXegNoDzXuIAqmNTygIObFgaA8L12k2gIemlmj5V1/daY2mnqQqjjENcUnBBxtH5XCO1OD4I6nJ46hgD",
+          "page_age": null,
+          "title": "aiven-docs/docs/products/kafka/free-tier/kafka-free-tier.md at main · aiven/aiven-docs · GitHub",
+          "type": "web_search_result",
+          "url": "https://github.com/aiven/aiven-docs/blob/main/docs/products/kafka/free-tier/kafka-free-tier.md"
+        },
+        {
+          "encrypted_content": "EvAKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIqPRKkxoyTJnQtj7BoMXm5nXPfJSOaXPyE0IjADIgK641045orQ7zswM11hqRU1rEMTwzOYrATOSowdiIZ/YwOtTm06qLcM/2w0NSEq8wlryUG9c0JduqweQWHVu7Rbr43SRLQRQBtXd3a2xNaRfBA5IOd/DsYaHy4rAkh3f8QEyrpI5A5KZBkEJLWv/tTijshZJFQpqyGvCqaLMC9xNJUfFfHC2OpW9JNwEdhB3v2eGyQ41Re5Fai3rJxCmNyjb0AgnjiG7MrOrkdos2i+25Mc5emafRr0B5WQhOO4qBd7ZWrFVkpt1EpcmHzSkG2b1MThSRZU0QVhEZBSZVFjXQY1kk4a2XH/KsLBkLkS6wXk3qoNepo/RZYdXX0ntSkw9Rrid2D/PGfVjl5ULH9O5xAj9cIAd/lIqD16NyCPFQPsHJNBTCuQI/rSuoUTiFbHS0n0Rvd0qpL2GAx+kA99M7H08twKyl33lx1p9XKFdFs3FhH7KcANt/uuagYafE1mGkqSGiSsrR48bidwhpEHn42G44RGSlVSzG4fVnCVujHeiK7stQ6Qz1rshoWlDYhTsxkPtKViSHhy7oYr8qGFKe8dwW+EvCzZisuFz+4aGbLDKb1btoZ5VtDa6VyKLWYsOQ3vXk2OxBu0P/B+bD+qPiZBkMwRRAzMg+layeYj0NSrj6HVL+2IpvIb2gw9IRGAplViZpNVbU1ZhyoWnmy1Yj0kcJFkpQ0wF6L+tIELFzFfpyf8FJB+5P2aVLeVrwKshLEjadsqfiWTh6bLEySWxGw0nl0DlhAeDv2dGJJq2ZL/eLIbzSWpqNLnI7ox8tjvqKFmBvPr8SremUaKT/ayDXBkU/agEmt9EbRLxbk2LLZsYTuRrX0n+nu5pqtvv3bjDlIN1+JIIVyyk+YzlrTBTItEYN9FxKIXJgX235Qa3nLWS9ZDXCyLE37Aj/P3rP3Gu+KsoAXFdtRIb/7PX+32q2ji9FAVZRhsgFKNt7lV/4lqRWgB5dwsE1xpm2Tp1CLAl/O7cHbpHIWWXJtPAebIpVet7Q9IQh9nFZU/72wZbz1iFWFZ1CivWHeRHSezqpwJoubYwTF3FZdAaclBxluKQ+iOXWHcJ2eWI3nbwvjhc0YaQpa7Zf1O+zZHh00OR0ovM515B8M1XGn9wxHuuewb/9Z/HfXwDVBc8PsLLBsVGBnC6p7Qi29+jkx6N4/KGBT2CvaDsMbp5+hHdWVbHEAK2fJEVRTBo/AT6B/0c+TiiRoGm185CA/anRqn2SvCUYdyTyGjOwP5ZqmFCAvNrbJt1PUAOlYT3BdlduQj2qViit1QcaNxNB+Eem/KT9iFlckbclXmaAkKnEdhhGn6crJdcZ0WoU0INhBfNTQLQgFY+7gAn+kf2p0FxiNTzT19RGX5jVQDBVtk+WWDJVdO+v6eVEI5ywbrJSLwhak0Iy/BemE5tYTTv3KK93VHWnxsJmJvl5rRWaqWtoJF5Yjg/jV9WRxsiwzz9IyCQmbNLahSyOnELtW8iS0c9jkcwEKTtOTfzeaBJQfpL9sqpYbr5o1e76dLQkBHhTOAVoP8T6+xy3wcVD/x8hih6eWJRy97w8Hpu3nWXhhzTfOkn1MBzVV+kaCDe2wlorB+Z1PRZhDBV3ocWYkmHdjLovMHMJpxY4GhWD49BTlt9XOfwZqBjzBESZckV5TOQAVeIRjA+kZoDDUCO4W08Z8+ovKtiYODxeIn9En9GIe5TPFU2sdoM9hdQiKAoviAImU27SejIV68QRLjXLbMM9OtF52LzpO36s3W6UUMGAM=",
+          "page_age": "25 days ago",
+          "title": "Service pricing",
+          "type": "web_search_result",
+          "url": "https://aiven.io/docs/platform/concepts/service-pricing"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "132 days ago",
+          "title": "Aiven free tier - Always Free DBs and Kafka",
+          "type": "web_search_result",
+          "url": "https://freetier.co/directory/products/aiven"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Aiven Free Tier 2026: Run Postgres, Valkey, Kafka and OpenSearch for $0 — StacksFree — Free Web Dev Tools",
+          "type": "web_search_result",
+          "url": "https://stacksfree.com/blog/aiven-free-tier-guide-2026/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01Y6No416Fw4XBdRhGjXvETQ",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "Yes. Aiven has a free tier with no time limit and no credit card required. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Service pricing\n## Service plans\n### Free tier\nThe Free tier is available for the following service types:\n\n- Aiven for Apache Kafka®\n- Aiven for Op...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAWnoUJl21/dLmZN8RoMopjyKAZnIT1P+1PRIjCMOX7dWPu0z0uo1CqBZbv8zg1Sjl/1kj1sCfc/NDkcii/earl61JuCfttHFdOUBmUqE5SkELVG81kYq2ll/rTxc+gtvXwYBA==",
+          "title": "Service pricing",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/platform/concepts/service-pricing"
+        }
+      ],
+      "text": "It's available for Aiven for Apache Kafka, OpenSearch, PostgreSQL and Valkey.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " A third-party guide also lists a free MySQL plan, whose docs I didn't check directly. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Free services do not have any time limitations. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHSUcUhuZgG6t69ubBoMuBtmEbXdya17YRabIjARZhlPjRIqFqtBG/DHvg+lQZmGEFAwpoWdaKvQ/JqoPmoBSIGPhXcRgtdJR3GwAiQqEwb2rrmeeshT5pbEM+MVASBogdkYBA==",
+          "title": "Service pricing",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/platform/concepts/service-pricing"
+        }
+      ],
+      "text": "Free services don't have any time limitations",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", and ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Free services also continue running after your trial has expired. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCpJ6+tsyBW36F+SVxoMOnPKQXjbvXG/te44IjAFrTmyMUfbEsDJaoT1rZ+JFbvJglx/L0QbHzQE7tb5uFPX8zfZM8lpk2jv/v5xY1sqE7aTUjvF7dAJ2VG72jpiK7vOJd4YBA==",
+          "title": "Service pricing",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/platform/concepts/service-pricing"
+        }
+      ],
+      "text": "they keep running after a trial expires.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Limits that apply to all free services**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Cannot fork a service to a free plan · No static IPs · No integrations · No connection pooling · **max_connections limit set to 20** · No support serv...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCDWgx43GB3qoTE/hxoMsnGJL9JgXyzECBVgIjAJNimRu1P5Ta/sROOQohwS+B+d0FLs0UnUWoRsRcei+8xederguiF912rvWpub+S0qE3zU5GtXW/2jAVFMoNfiU5qpwkwYBA==",
+          "title": "Aiven for PostgreSQL® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        }
+      ],
+      "text": "Only one service of each type per organization.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Cannot fork a service to a free plan · No static IPs · No integrations · No connection pooling · **max_connections limit set to 20** · No support serv...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDNxMV0bQITpl0W9+7RoMhatwFZotyBIgR095IjC16llLrET34IfUcBwfSBMYzE1qO58EtQlzOHx8SBnCkBaOOvSvCX78jSpKE+Fjs8AqE0M046fbu5AxEMfGdLq3PfdR76UYBA==",
+          "title": "Aiven for PostgreSQL® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        }
+      ],
+      "text": "They aren't covered by Aiven's 99.99% SLA.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- There's no support services, no integrations and no static IPs. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Features and limitations\nFree Valkey™ services include:\n\n- A single node\n- 1 CPU per virtual machine\n- 1 GB RAM\n- maxmemory set to 50%\n- Monitoring...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBn2YNIrN6hH0dAFDBoMogFBOFcHU7rhiD48IjD2ho7SRzvAuMd4PvqsMkm7ZT1HJVLJ/elpsbTBZPxyt0UZIdraK+2ZNQNklqoa2QQqE/HFZz3kP8qwJxXuc3q32qkSIrEYBA==",
+          "title": "Aiven for Valkey™ free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/valkey/concepts/valkey-free-tier"
+        }
+      ],
+      "text": "You also can't create them in a VPC.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- Aiven may power off idle services. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "A notification is sent before the service is powered off. You can power them back on at any time.\n",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCPAoW97Vaal7w4rNhoM28bIiLGGBfJOJEvlIjBzqlWCoMAXgVLMXETmbP0PpK+0BdqTKFFhTD2sm3lbZzBFR41yoKpj0lF2uTf3YRMqFf1O24lsEh/J+bu8TTdQbh0UPOj+BxgE",
+          "title": "Aiven for PostgreSQL® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        }
+      ],
+      "text": "It sends a notification first, and you can power them back on at any time.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "You can upgrade your free service to a paid plan at any time by adding a payment method to the project's billing group.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBQNktVgZOSvCJLGTBoMnlzBDJz+NauRFDoDIjD1ql5TwnWyxMf+U5j9wcsYGTRIVWLAu97eUJEcDVf6rxYY5Vd4Y3+IpVMF6Yw5TrsqE6a0s8QuNp9KeIMu2AiSES4gUSwYBA==",
+          "title": "Service pricing",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/platform/concepts/service-pricing"
+        }
+      ],
+      "text": "You can upgrade to a paid plan at any time by adding a payment method to the project's billing group.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**PostgreSQL**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Cannot fork a service to a free plan · No static IPs · No integrations · No connection pooling · **max_connections limit set to 20** · No support serv...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHe6rdGeT1uViCUL5BoMbsKkSuclDr2Kei3KIjDVPTK4RZt4rxjwu6v5fFF4/vfgdHdAevVPDB1U6JOBGI5SYdHf+ztCvpVkEke3QhgqEwt70vpB3TLQ2ZHqqdYp1crZvmEYBA==",
+          "title": "Aiven for PostgreSQL® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        }
+      ],
+      "text": "A single node with 1 CPU, 1 GB RAM and 1 GB disk, plus monitoring, backups and extension support.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Cannot fork a service to a free plan · No static IPs · No integrations · No connection pooling · **max_connections limit set to 20** · No support serv...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMZlMBMVF2uOZag+YhoM8muXqs0MJeCTlKCJIjAQuTYBIIEMILzm1WlFIc9xys5GXPBW0UgvvnCr3xVn1Kth7/oVMiTfD4XMXXQF+kkqE+YkZMKvnw3EMpVSXdbBGQ08i0EYBA==",
+          "title": "Aiven for PostgreSQL® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        }
+      ],
+      "text": "max_connections is capped at 20, and there's no connection pooling.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Cannot fork a service to a free plan · No static IPs · No integrations · No connection pooling · **max_connections limit set to 20** · No support serv...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIWD0TWyPW30XZUKGhoMnx1RuB59srRXTUqfIjDPNUgejO/reUi6E8CRQKO3Glc8dHma8/3n/jkCujPJVTyMkRh2AHyswqPqL/5RxYMqE1nLdWeSAamat+fNwNaNnBx23qgYBA==",
+          "title": "Aiven for PostgreSQL® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        }
+      ],
+      "text": "You can't fork a service to a free plan.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Valkey**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Features and limitations\nFree Valkey™ services include:\n\n- A single node\n- 1 CPU per virtual machine\n- 1 GB RAM\n- maxmemory set to 50%\n- Monitoring...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGe2xlmvivzlsUKRLxoMEQsQg7KlUF3PGVPbIjD1udMJ+JGivcuBnPEF/SGPmsYMgTW2V1jSkzF6l8emryqzZp1KLKSC4Fh9mSdYPQsqE19+lATsBCgtxBkWQ4WqMuESm1MYBA==",
+          "title": "Aiven for Valkey™ free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/valkey/concepts/valkey-free-tier"
+        }
+      ],
+      "text": "A single node with 1 CPU and 1 GB RAM, with maxmemory set to 50%.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Features and limitations\nFree Valkey™ services include:\n\n- A single node\n- 1 CPU per virtual machine\n- 1 GB RAM\n- maxmemory set to 50%\n- Monitoring...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPiegFwAG9EqDC1/9xoMzLYzjlWxPmyf/kORIjBZsOV/wM7LAm3Ca7MWFaXQPElwnal7/k7/MTep9gryeVqceplr9CiH+X04kX6gO2MqE0EFsX25I0s6kF0X5UfvmIeBRUcYBA==",
+          "title": "Aiven for Valkey™ free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/valkey/concepts/valkey-free-tier"
+        }
+      ],
+      "text": "No forking.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Apache Kafka**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "· **Up to 250 KiB/s total throughput** · **Up to 5 topics, each with two partitions** · Karapace Schema Registry and REST Proxy\n\n# Create a free tier ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHLaYohalj7BDUgNQxoMWh6ii+fRy5sQHh1AIjDw+zi3KU3Jvsocm4EjUHm9Crjd6kVa/jnKuwLHuT5LOZGQ170j1AoGzjdKddbhAOUqE/gX18UiI0D+KuMQdk2euyian2cYBA==",
+          "title": "Create a free tier Aiven for Apache Kafka® service",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/kafka/free-tier/create-free-tier-kafka-service"
+        }
+      ],
+      "text": "Up to 250 KiB/s total throughput and up to 5 topics, each with two partitions.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It also includes Karapace Schema Registry and REST Proxy.\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Service restrictions: Cloud provider is fixed with a limited set of regions · **Free tier services are not covered by an SLA** · Maintenance window is...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDDJK+VxByBUjKGtS0xoMwLX+XI3pI1gUHqh+IjCEQSQ+D9Sf4VIMPNXBlVmDAd0DGOq+LhX1OD6NFORnXeeZayZ9mS2WTbdasn8kzQIqE4rQ3LJ9ubEOFnNINRajyJMO6EkYBA==",
+          "title": "aiven-docs/docs/products/kafka/free-tier/kafka-free-tier.md at main · aiven/aiven-docs · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/aiven/aiven-docs/blob/main/docs/products/kafka/free-tier/kafka-free-tier.md"
+        }
+      ],
+      "text": "Kafka Connect, MirrorMaker 2 and tiered storage aren't available.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Service restrictions: Cloud provider is fixed with a limited set of regions · **Free tier services are not covered by an SLA** · Maintenance window is...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDP9ktEBiA4w5ambkShoMFSfy2EgmfRzz8fmtIjCnhozKczYr/C05xEQ+mnGw4A60Y10FE/v9ysv/cIcRZz3knjerUv/CZzEvID5YRzQqE7mCI4wQkoXemzgADN/q1evY2IwYBA==",
+          "title": "aiven-docs/docs/products/kafka/free-tier/kafka-free-tier.md at main · aiven/aiven-docs · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/aiven/aiven-docs/blob/main/docs/products/kafka/free-tier/kafka-free-tier.md"
+        }
+      ],
+      "text": "The cloud provider is fixed with a limited set of regions, the maintenance window is fixed, and you can't add disk storage.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Service restrictions: Cloud provider is fixed with a limited set of regions · **Free tier services are not covered by an SLA** · Maintenance window is...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDM69Dt5AF0WTURdyrhoM8ED755gMMfekWcm/IjB8X55nAyd/XygZ2QGB0A9Pww1qNPpgCkD3Ot8nKQ3AjdatFN6QSJUCQV73y5hrix4qE4v7xbbHz38I4VcS5Z6H7UTiO9oYBA==",
+          "title": "aiven-docs/docs/products/kafka/free-tier/kafka-free-tier.md at main · aiven/aiven-docs · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/aiven/aiven-docs/blob/main/docs/products/kafka/free-tier/kafka-free-tier.md"
+        }
+      ],
+      "text": "Paid services can't be reverted to the free tier, and you can only create free services through the Aiven Console.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**OpenSearch**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## What the free tier includes\nThe free tier features:\n\n- Managed Aiven for OpenSearch cluster with a fixed configuration\n- 4 GB RAM, 20 GB storage\n- ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDABsiUNsk5jraPuI6BoMg8+g+w+wfCARDp/KIjCwKqGIt+Zv1mN4jZlhajDMe4NuCf0k9Yr3VeMvmjtUAZ/CSju6BylbKzdcHzOpm64qEzyQvW//RNdQ0dQ9ioPoEuAiPskYBA==",
+          "title": "Aiven for OpenSearch® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/opensearch/concepts/opensearch-free-tier"
+        }
+      ],
+      "text": "4 GB RAM, 20 GB storage, 2 shards, and snapshot retention of up to 3 days.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "### Performance and configuration limits\n\n- Max 20 shards per node\n- 50 concurrent connections\n- Fixed storage and performance limits\n- Fixed cluster ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKJ4B1rJ76V5Ohtn0xoMsTrz3NfVlnCoW959IjDBjXWfAVmdWvWS0EllYg25diTr0J2ua5WBaAreG1/064OpRBIPnp4g3+EUzzvv1NAqE+dqDTPYOM9iAL2voUxcFLvAJzgYBA==",
+          "title": "Aiven for OpenSearch® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/opensearch/concepts/opensearch-free-tier"
+        }
+      ],
+      "text": "Max 20 shards per node and 50 concurrent connections.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "### Performance and configuration limits\n\n- Max 20 shards per node\n- 50 concurrent connections\n- Fixed storage and performance limits\n- Fixed cluster ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMXEhJ6j6plsVm0jdRoMozPsO5PBUtvid3yGIjAqcJu+pZYv/W4IRIc5i9hiWHXa8CWXn+iE76yCmYADi67Ipaj91/SVS7p5EB9wu/0qE1wgyUI9PWy3OgQM7CD11RpHa7YYBA==",
+          "title": "Aiven for OpenSearch® free tier",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/docs/products/opensearch/concepts/opensearch-free-tier"
+        }
+      ],
+      "text": "The cloud region is fixed, and integrations such as SAML, OIDC and JWT aren't available.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\nLimits can change, so check the per-service docs on aiven.io before relying on any specific number. Aiven positions the free tier for learning, prototyping and evaluation, not production.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 13789,
+    "output_tokens": 1174,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

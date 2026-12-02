@@ -1,0 +1,171 @@
+{
+  "id": "resp_03b312dbd4ff0d9b006b0f30f8343c87d2bd0f943ed80bf8d3",
+  "access_programs": null,
+  "created_at": 1796157688.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_03b312dbd4ff0d9b006b0f30f96f1087d28d0f5f875be53081",
+      "action": {
+        "type": "search",
+        "queries": [
+          "cheapest managed hosted Kafka pricing small startup 2026 Aiven free tier Kafka Confluent WarpStream Redpanda serverless pricing Upstash Kafka discontinued AWS MSK",
+          "managed Kafka pricing Aiven free Kafka Confluent basic Redpanda serverless pricing minimum monthly Kafka"
+        ],
+        "query": "cheapest managed hosted Kafka pricing small startup 2026 Aiven free tier Kafka Confluent WarpStream Redpanda serverless pricing Upstash Kafka discontinued AWS MSK",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_03b312dbd4ff0d9b006b0f30fcca5c87d28d3b7d3144c2fa82",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 992,
+              "start_index": 930,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 1465,
+              "start_index": 1403,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 2033,
+              "start_index": 1964,
+              "title": "Confluent Pricing–Save on Kafka Costs | Confluent",
+              "type": "url_citation",
+              "url": "https://www.confluent.io/pricing/?utm_source=openai"
+            },
+            {
+              "end_index": 2437,
+              "start_index": 2375,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/kafka?utm_source=openai"
+            }
+          ],
+          "text": "For a small startup, **Aiven Free Kafka ($0/month) or Confluent Cloud Basic (usage-based pricing)** would be my first choices. There's little reason to spend hundreds of dollars a month on Kafka infrastructure when you're just getting started.\n\nI've checked the current published pricing as of December 1, 2026.\n\n## Cheapest hosted Kafka options\n\n| Provider | Starting cost | Best for |\n|---|---:|---|\n| Aiven Free | $0/month | MVPs and small workloads |\n| Confluent Cloud Basic | $0 base compute, plus usage | Variable workloads and growing startups |\n| Aiven Developer | $35/month | Predictable infrastructure bills |\n| Self-hosted Kafka on a VPS | ~$5–15/month (estimated) | Teams comfortable managing infrastructure |\n| Amazon MSK Serverless | ~$540/month + usage | AWS-native, larger workloads |\n\nManaged service pricing is based on published Aiven, Confluent and AWS rates. Regional pricing and networking charges may vary. ([aiven.io](https://aiven.io/pricing/kafka?utm_source=openai))\n\n## 1. Aiven Free Kafka — best overall starting point\n\nAiven offers a genuinely free managed Apache Kafka service, rather than a time-limited trial.\n\n- $0/month\n- 250 KiB/s throughput\n- 5 topics\n- 2 partitions per topic\n- 3-day maximum retention\n- Fully managed infrastructure\n- Schema Registry included\n- REST proxy included\n\nIts biggest limitations are capacity, retention and production-grade availability. ([aiven.io](https://aiven.io/pricing/kafka?utm_source=openai))\n\nFor an early-stage SaaS startup handling application events, notifications or lightweight data pipelines, this could be sufficient for quite some time.\n\n## 2. Confluent Cloud Basic — best for growing workloads\n\nConfluent is worth considering if you're likely to outgrow Aiven's free-tier restrictions but still have relatively low traffic.\n\nIts usage-based pricing accounts for compute, data transfer and storage. You also get access to a mature Kafka ecosystem without managing brokers yourself. ([confluent.io](https://www.confluent.io/pricing/?utm_source=openai))\n\nThe downside is less predictable billing, particularly if you introduce multiple consumers, managed connectors or longer retention periods.\n\n## 3. Aiven Developer — best predictable pricing\n\nFor $35/month, Aiven's Developer plan provides up to 1 MB/s throughput, 20 topics and 100 partitions, with a maximum retention period of three days. ([aiven.io](https://aiven.io/pricing/kafka?utm_source=openai))\n\nIt's a reasonable middle ground between free hosting and expensive production clusters, provided you don't require high availability.\n\n## 4. Self-hosted Kafka — cheapest paid infrastructure\n\nIf fully managed hosting isn't a requirement, you could rent a small VPS and run Apache Kafka in KRaft mode using Docker.\n\nA single server could potentially cost around $5–15/month, excluding additional backup storage. However, you'd be responsible for security, monitoring, upgrades, recovery and uptime.\n\nFor a small startup, engineering time is often more expensive than managed hosting. I wouldn't self-host purely to save $20–30 a month.\n\n## Do you actually need Kafka?\n\nIf you're not already committed to Kafka, simpler alternatives may be even more economical:\n\n| Use case | Alternative |\n|---|---|\n| Background jobs | Redis + BullMQ |\n| Asynchronous microservices | AWS SQS |\n| Lightweight event streaming | NATS JetStream |\n| Database-backed job processing | PostgreSQL + pg-boss |\n| Event replay and multiple independent consumers | Kafka |\n\nIf you just need to process background jobs asynchronously, Kafka may introduce unnecessary complexity.\n\n## What I'd choose\n\nFor a bootstrapped startup, I'd follow this progression:\n\n| Startup stage | Infrastructure | Monthly Kafka budget |\n|---|---|---:|\n| MVP | Aiven Free | $0 |\n| Early customers | Aiven Developer or Confluent Basic | $10–35 target |\n| Growing production traffic | Highly available managed Kafka | $100–300+ budget |\n| Large-scale workloads | Evaluate providers based on actual usage | Workload-dependent |\n\n**Start with Aiven Free, use standard Kafka client libraries, and upgrade only when you encounter a measurable limitation.** That keeps your infrastructure costs low without tightly coupling your application to a particular hosting provider.\n\nI'm assuming you're running a low-throughput workload, don't require multi-zone high availability immediately, and have no existing cloud spending commitments. The cheapest production-grade option could be different.\n\nIf you share your approximate daily message count, average message size, number of consumers, retention requirements and preferred cloud provider, I can estimate your monthly Kafka bill more precisely.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796157699.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10906,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1047,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 11953
+  },
+  "user": null,
+  "billing": {
+    "payer": "openai"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

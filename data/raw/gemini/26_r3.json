@@ -1,0 +1,473 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:04:31 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=24934",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When looking for a **fully managed, open-source data platform for a European company**, the main priorities usually center on **data sovereignty**, **GDPR compliance**, avoiding vendor lock-in, and mitigating exposure to non-EU extraterritorial laws (such as the US CLOUD Act).\n\nThe leading platforms and services fit these requirements:\n\n---\n\n### 1. The Top European Managed Open-Source Specialist: **Aiven**\n* **Headquarters:** Helsinki, Finland (EU)\n* **What it is:** A fully managed, multi-cloud data platform built strictly on open-source technologies.\n* **Core Offerings:** PostgreSQL, MySQL, Apache Kafka, Apache Flink, OpenSearch, ClickHouse, Valkey (Redis), Apache Cassandra, and DataHub.\n* **Why it fits European companies:**\n  * **EU Legal Jurisdiction:** Headquartered in Finland, operating under strict EU data protection laws (GDPR).\n  * **Multi-Cloud Freedom:** You can deploy managed databases across AWS, Google Cloud, and Azure in their European regions (Frankfurt, Dublin, Amsterdam, Paris, etc.).\n  * **Sovereign Cloud Options:** Aiven allows native deployment on **OVHcloud** and **UpCloud** (European sovereign infrastructure providers) to eliminate exposure to foreign cloud acts.\n  * **Zero Vendor Lock-in:** Operates true open-source engines and provides Terraform providers and Kubernetes operators for GitOps deployments.\n  * **Certifications:** ISO 27001, SOC 2 Type II, C5 (Germany).\n\n---\n\n### 2. Sovereign European Cloud Providers (Native DBaaS)\nIf your organization requires **100% European ownership** (full immunity from the US CLOUD Act), deploying managed open-source databases directly on European cloud infrastructure is a strong choice.\n\n#### **A. OVHcloud (France)**\n* **Core Offerings:** Managed PostgreSQL, MySQL, Apache Kafka, OpenSearch, and Cassandra (powered in partnership with Aiven).\n* **Best For:** Companies needing strict EU sovereignty, SecNumCloud readiness (France), transparent predictable pricing, and high-performance bare-metal infrastructure.\n\n#### **B. Scaleway (France)**\n* **Core Offerings:** Managed PostgreSQL, MySQL, Redis, Serverless Messaging (NATS/Kafka compatible), and Object Storage.\n* **Best For:** Modern cloud-native workloads, startups, and scale-ups needing a European alternative to AWS with intuitive UI and strong developer APIs.\n\n#### **C. STACKIT (Germany)**\n* **Core Offerings:** Managed PostgreSQL, Redis, RabbitMQ.\n* **Best For:** German and DACH region enterprises. Owned by the Schwarz Group (Lidl/Kaufland), STACKIT is designed for strict compliance, carrying BSI C5 certifications.\n\n#### **D. Exoscale (Switzerland / Austria)**\n* **Core Offerings:** Managed Kafka, PostgreSQL, MySQL, OpenSearch, Redis.\n* **Best For:** European businesses requiring high data privacy standards (Swiss and EU compliance) with automated DB operations.\n\n---\n\n### 3. Specialized / Enterprise Managed Service Options\n\n* **Percona Managed Services:** \n  * **What it is:** Enterprise-grade managed services for open-source databases (PostgreSQL, MySQL, MongoDB).\n  * **Best For:** European companies running databases on-premises or in private clouds who need 24/7 DBA support and compliance without using a public cloud DBaaS.\n\n* **Instaclustr (by NetApp):**\n  * **What it is:** Managed open-source platform for Apache Cassandra, Apache Kafka, OpenSearch, and PostgreSQL.\n  * **Best For:** Enterprise scale-out data pipelines, offering EU data residency (though the parent company is US-based).\n\n---\n\n### Comparison Summary\n\n| Platform | Ownership / HQ | Supported Open-Source Engines | Sovereign Cloud Infrastructure Options? |\n| :--- | :--- | :--- | :--- |\n| **Aiven** | **Finland (EU)** | PostgreSQL, Kafka, OpenSearch, ClickHouse, Valkey, Flink, Cassandra | Yes (OVHcloud, UpCloud, AWS/GCP/Azure EU) |\n| **OVHcloud** | **France (EU)** | PostgreSQL, MySQL, Kafka, OpenSearch | Yes (100% EU Owned Infrastructure) |\n| **Scaleway** | **France (EU)** | PostgreSQL, MySQL, Redis | Yes (100% EU Owned Infrastructure) |\n| **STACKIT** | **Germany (EU)** | PostgreSQL, Redis, RabbitMQ | Yes (Sovereign German Cloud) |\n\n### Strategic Recommendation\n* **If you want a single pane of glass to manage multiple open-source data services across any cloud (with EU data residency):** Go with **Aiven**.\n* **If you need 100% European sovereign infrastructure to completely avoid foreign jurisdiction (CLOUD Act):** Use **Aiven hosted on OVHcloud** or **Scaleway / STACKIT** natively.",
+            "thought": null,
+            "thought_signature": "EroeCrceAVjVB3txOpXA9jG7ZBc2B-7EkkHKlg-6pjqQb-JF-NwX9_6FKwOVJgda2RhwNAwyzPo-YkzDe-tQ-Je1FwV_kxwvEl2Qm1MZis8OoffRgm-npWDooZcm5qVesZzE9MfnloaXTAHCBPe4ICMhgwO8Y2OdTG1TGUHC09NVCHLChJ-X7tSJfHJbubL00fSc8ZmFzqK8lMlmz7borpRzOeQEh2du2boslNER3nfVnofUJ4UQMkwB4Wai-vxURYzRYCsaKEpYCeGu60lB2PyyOd3kqRHF_EWbmri1vu66HKR-TfLwcU-em5GAeUnwx0LrgHzaW8bZQQzpwfuuh658cnIMFiMH0Phx8NUAqdrqkvmv5MyTDdK5RXa_EpdFNf2NRs7pLOjEJl570XVjkTMsrXgLO3UUqsW36sVhXsvxTEbKx5nhRUPgVNxqCAn3DmeFWhhDiEHdz9oAGAgmUGB3Ewijq3zXPbCW8yZbOFM-MSi7Dy1B8wsKsB1DiaMuSkXkex58qREr0sPJTDuXmlYi5mUYsbJ5fjsfhA2JL1s9x4LazWf0xU2LVtZsYhZCMvx_pUW07cGIJ8yrK-ioROuwsVAnI8YXXj2aNwojOeFvoURbPoY0fxakiBsd_OzBEaR0cOMZ9hS5y7EJc0-Uh2RsZR5AfBRLvnr4dOhVbrEc5g7vPobZn6yV1tYveGOU-U44oIbok2ihtU4gEIoRHFLzXlypofcl1EcQHQjCV99im0i3UqhWKSk2HHXavqABCTZzFkQmPkLXkKKHCor1GCy_tzYotuwQy4k3SOBQ3ixxJy1y0JYPvvN210mdQUvj3jZQjOjppXlXLGCrjKRiJDGVMrlEwmVBHhiNboLVjjekjQ-hGaZxjzt17mrlffbIeEDo2uFPyj34O2XRMteH_X3u145SnJmiR5nAKfHtR5tP_4FNalwQOLfFJ4sOh8jXXqkkbNfQzplL0VxEyZkrcru_B-6ty5ZmdHuSLLqhMc1nNFExs1gKr-hwUtgm1Ej_KeT-wNbKpg2aGi9KLXns5UIF5uAGHCeuiZTwILOglMGnDBtwoK_6gWHrAUU7nk5eWlGEYgeisY4kMilDr_534AL17e0iIVR9yiIQ4j8p5koemKB3WWCwsPXNiE7t-va6GgmWT2-PjakaReuWkKQKgXe5HZMsp6g4bmUds2bOxF38rbXSVDZqy13CG0G2FU_Q__z8whP-nZjei4--QYrfb7PeZnjoPtjl4JSEOBoGtFLt6iJZskOaPqQIhrlCkrbd5E8P-31PWdOgxTl4tqyHiCYCN_i_BF5tNYCI30Ub1fov30dbPJpqD5aZ1hl_09ubk7MBJ08xlU8ZV3im-Q7CqGI0dgK1OXbJ9WgetlT97e71VXAGXqiFe0EL0lIEr7H97THNNFt9dM4Tee4GS3Vb-qEYv9w9djSgdlyCf1taRtUWXjg5TAtnwMp96vswdUrIbIX2I1HGk-AW0ly2sRcTsI0TsqVfOaIhPBGoPWHeoqmTGYVrcRWE8bPfZPDEhKMs0CSM-0kDlsKCFtv69FyID969qRnYOe7T69279njT7Vms50k9O0Ku6SF9jOFapkWzNVmVtux8VYlUdLVmCK8aZeYWgLYJjWGCTr2-P7L5PccLtvdjrgD6onfxBj69FpBrOB0nPBtSCFDVcbf6ZdSZxdYwZDv0JulMASKppzuiNZFb1J0ppAY_xIlD7TwklF5Ftg3F4yed__FA7btWYhN3wcWVb-5VhRXS2AhhMceirhMWFjT-B2cK2L-c9QGak98EJZubn2-hRhJQr2q-9MdgIRYBX5SnMGY5IaP6p4mXM56ly2Xnz37WTz8XqNn4jJmf7n-fofJqjBeYOWK4wXaz__zfBdDinQog6hgI2Ggart5R84xUjgXF_9c5lZfbjdg_ByyWrSB7jutswacjIjrVhRiMqlsKMcNXkq2sV_Bj4hCAY5fuOjlv0OYOH5bbZCDHf1fZzpVEJmYfHsLXkuyXSqgnz6R2ux6XOzgeKKDn6rYUsF7VyKXuzKM4U3D_S-vfMgLAsf28mhGHeZKTUMN_NAoyqdOHHs7SrX7HJZudImVeJ9cYQ4CgH-5nmQidUKRrwD7hXYlUwULk2l3m5GWoRUeDe8XX2MQEnnViG6SqR7Ghz1FiYrsULzfUF_zDzH3hwylofRRQqhNAR7efqMkvISHVz8uM7zEnvJ7-7tULQLm511qSH2YTZYxeUdKVqPnn4LzDqq8n7t_SWDw_A7SCJISmaIo7U7sPs4r2LuR7ruWYahdXfdjQ2TLkUFskAqTHHTTwLGx0Xdfqgla2vOiNkhFx5wyrc-h7JY-Y_pmOfIW05WsdTCMIWrrO9ZrsoCZdvtCIWXVy2DZgY_XP1hC-Rry6KvdhVLF4QNbRIjzLoeBRT3XC8iiJ4bGCoRWjZzE7wGyc0DTkL_lFSaA7ipB5CT6RlDx0RQrbIiqnEi9B_grACznFrM4d_K212ypQHraA0Kcm0yzJyrb90qlokBOpzqGMU_q3v3XqzFD81oMRX_IHw4co9vtnJsYcU35D1cg_NRiLRs14dsqSt6qs4egL5_Dn0ym1Y-ugFt8gbiyhctHKPMTl-wvkAy_gZt6m9yMPgTXwfXX2ZJDbDmHTo5Oj8KPSd6E1zXx4LCnkNr4F9SC7oEOMV3uRCjilmuE3M0-DVP6n2g6Kw8KzPsa6pgBJa6Dgst-zwA12SrUfjdG7Twc-dfTBRz0V_wHb-LUCBTAbwxDrAQvWimZuk6xsdc010ybJf6XeUXMpR-OP8jKorOfbWeY4S_z47Rg1Dk9ymO9c-b1PGpMp8MEJEM1pJ4DiGRMT4dwLYBnb17pVvVlQDsrHiGPqTqaMcnEBbz82R26-hZNN3oGJQDicaoV09T9FangHW9cFnoiY2OcPVytvzpMztdIcRw-F2UxT0Qarrs1EVAPAJwh1NbgRZasugI0QN6Jr2m2hy-lQmVjhYrtUJb2Jba0xtK7nXM5D7_XtTL3pCHEXjwdZtn82hU2S2h_7vdwRjaACJ4vSbZe7fPRzvIprli_uAJyUkO09skjskyiFeS9WQD1oDfTvYE2tzGt1QRsQ45wLNj1ajSFKCBNg3U_QoEdSGFY9q8xyaAtLF8ENKaPl2o17-J73Y0CGPZfvIJXDQkHI5LPyyjBKu3Hof0mn6o43JacOvdbK-pOeCvuEMh-H0DxuD3__n87VWAqyfkFFCq9JGpL8_GJ1CYdqvyGp3yWyIuew_XWHawJajJbORY_mOFsKCOkS0SuklZzkweHDM4FNo9we81skfc-9FGmvnFRyjFCsp9lMWzz8mYBDTo4VBKw2eGJvBajHpUDc8Nl92t0KEwYfCHAOq9pDDY2eAPkCs5TB_Hq-URUfr3LXiBuLrNr0yeSArL9jl9rG0H6chS4l8HAP83FYDTIuXOIeSHe59kUJ0ToqhjnFtF-uWzss-8JyoxoGMo5d7DJktU_E-d8cHJVYkihjzHUYDVM7aogH3iuDucZhhnr-uiOt8_4v6OVW9W1QiM17ojtPFqWn6cr22y6DOdOI1M8llQTgFBCj7jiGhZaLmFKFW0DWPZnsvdmO_1Z9ZOC5Pc8dvIUMw3oCUzVY5pf4xEr5nsK4_mm2l_JWfD0SqjOyJWF3XA3fykfA11oH36m7QIxTRYuAvH0aD4t8xf-z6NiRYSSlJFIixpegoMM2kFriulAzsGWlumEorwr72jSxOvrFD5-4thQvnX-g3E0TzxMxUzHKavsHtiFN8Dkr2_Ixjd0BLQSVGr_l7zJfUAaK6piwD2B-vHTLN5ZhkZydzYObSWcViB461QpRIgpVgYc4f5ntG0ZhEM9a2xBYZ6B7yq49wiFS0pd74R1UszoXQiw_gVFr9x1vImYd3f6QCh8DHZNxVmVECn4dEEAphoDm-5B8nI3rqITNWWfgRDXlwKEKnwoF7Zd345mLkeQnI3korRj4pA4XY1sp45ZgrLe3mkEYjvdmWRfe4e9MW8sMHIz5FcpvoPAnoc9pdC3DKeNe--8wf7NftRRb3F8_PYog8aswYS3BBC3-wl4ifeSEfsh8ILfhtKP3wLO4HToCgYhHFa3GF2tnUAvsstP5O59ZI5FoGpfjzWWkz_Qy-uFliZivBg1LlbZ9htdbXWJS_sCOHvumc68puaeQiU77GgxzOL79sDI-HGKaUJJv_6iuSf8x3dDtp0GgKGwLplsQlWaaqX5d0GmSSaFF7ABvanOKMaTNv6YFpWICnuUEtfxk1gYRb7shlGiX_HmXUdZ2HAsnccMqgvdeNxeJTg-v3NAvUsmMKKDkrNmJ70s8v0dPaKT-Se23s5nW0E1H63A_utWk8MIRYbq61T7iYfByZNiZ6WLsoHhTlWDXsLuNc35dyEBGZcyaTFy1UFXmCz9RB5ycqF8JW9Re4gXGeqj-QYbs1Ncdfiu--bArANI-YK58EDtG_Gq1O8MWCP9iaSl2jHd-603zwV1QqUgKKJ_DBPZnX20zSi2OFpXPhxV6lxr86Gxq8C67rmdQVvDJFIQ97jOpUqZVIIu20SDQPalRcdDuxqEs3Cwi8-718brLA8qzarJsz1v5oTB0YiwJSU08r73l1JWNeE9yGwUnEJDW76CgkE7v-hAFKO6G9RCTlJVGkBxqP2uofoxFu_ebH_zXc49C2f_cNXd3jxzU3EFUDEbC4xvdTY28tg0Lk9qNgSAUtV5S0Nq9bWwzRZ3INVkuraMpBCdm5XsWA8ArsfdN7QQ-L7nFamDUVw3DBsxRTHRoFz94sNDQTo6k5tchVoqmPpRanL__QSfk2IRLvpmePR6hmSuz48myBrEvad-W9WCefFPpn6zRGTjhXl5Aszi-Iz27pMtXmzZzFTbgeA4cjHQEouhD1O6gIxcRBgwE8Ui7a8AOQ7iNBeYhbHwjO5b2U4b35_0A1e5kSK65FAwX17W4vw2-TwPxqhsem5X-VYhfBtSWAIXCKx85rDF42249wyexcxet2M0ZdAssWQHR4qgAYAhk9SIODvsLSWuEE2oyO_zzd_2T6a1ORb0j4dm18Z6O8GF-WDQvcQHvR_xq6LGA93lrL_4YJPKdubz7Kn7VZiBEYbG05wixtkulUt0ZnoGnMihbbzETv6DeihC1US9qlK4TfrLkqYwtxBa25Twv8KQovuNhxW0YiSu8CFolVStiBRICyBOtAxjyn3sioeoLJw==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "ovhcloud.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJRPuHJ_duS_jEPuUDEmw1MnFKGSBAihlZPEO4x7EUEqQE-3IaoSr0KqZM4Exu06ZWUWGAGCrHjlurgvxxdUWPLcIvuYNnKPV9F1WstCM6EHOKi1E2qahNrD5SsBMxpvLHbngOMGGpTFP-FBQW6nhm9V8wCnWEnbEsIfi1ewKD-RSb48ZB8ikMNAA="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2mFOTW1onHq0S0iI3ZqTbY90v5N7WuFtskkRa5LOrEYZzB7ozx1AfoA2NL0ECXjd62sTt8iyNsgFJcdZmrJ8MGSG6CQK_nyKsylxYjCvoSGytY0p7o7KVp-J7p8lsFJJubitWAKrT1ZMLP0M8jQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZMFifJclymaYa_EJjOYZLJhn7faugxZ0Zlj3SLsTzpVrrt6Rn94f0eT5Opoy3Nnt6VRvY_QDoPGPfByeit9f9sgBHPacRJq-hkYWMqT0j"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA5cMey0E3dwcyLFeuskpOPjsOSVFsVIhs9vqmO6iXQZPxd0ULzHvf5VjlNYC6YkqmFMkoBeLg7MXpsuDMdyGp_dDFmiTx4lJqn-jDKDDgPNG_Ealwuei2Ow=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9ZFnIhHpxu5OyYdUdh_XxJmMNEJ4YM13cZeSk_dwzY3kcJ7iuzmV6Umha0YlLL8Irm8EZePsIR0PaZigIVpV4018ZlNcsnXC_K9rz6yRSTjE6Va9DRzPsrALkYMAGmTQb7H9VpVqexTXT1zArh29KWMT_QZo="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUZlIWji8HJ2yTq-eMTjVyaNXbNAqeFF--fF14GOHNh3yC_fn8eM8t2cqdu-PYzgFwBswMo06ZXKXfERYwx83yqEtfnM3TkZA0WZklQ2w="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "datastorage.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKA3K2RCqnOzdX6dDh2JC1Rk9dkvEv7-7V7ovqMfhEtacUU5seWp-gZoVbu44vOMGoS9pPeT6Bb6s5_4eRnldP0IgJZ7s3OuXLil-qmyigDzFJ0X-cNiE9kiz8bTHklXqeJPud"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFazjFsRbogJUKGIEqSM5M99RPhzjh1_zo5KL6Gwwz3oyYiBxkD9A8Ksjmpw08GFyX7v4DFKsLwqZk68Ki3JEFZvzHEiKhxUhvWFdjnamiXypZy2ssawaJAHR75cahl0JH0nEQbE8ZHlmN6_AxgPEyBCIl2hrl5beYbAsEYM6G5A0qGjv8IbG0ZfwZiHLQMpU43lcy8"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZhyGuk2AGq8r6VXRbmSkK6_Rxxrluen3AmyxHGr0l9GYNRL7-LTD0ZMUigEM9_iuEU7eLzQ7qSHJNFX3AAKp53nHBnBM1S7FvXQ5A0fbpOqyyJ-YO1Gw1HFjzIa5Qhnqv"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjTUOiGaMw-NskslIRo6Nrwd9jCurnjraQqe2_BI84smMwRFya5gFygwtVxqKy076LrKt4twZhPLA3IGlBLy6xNtx0vI-aB1eqMHUdGVMjLioG5TZDpNY="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "ovhcloud.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJEfeRLQo5DB6L7YWxqfnpb_2Zd9nW9WqCXQi9r559mk_tyJNVHE41HDFMVS3VVPU7SyNlemRQ8RWEkpoIv2EjIDQwzQJYtb6FDdfjkOLxdOt_g0Ed5hA8N3mjKwkv73rXWmE1O9cgYDsahyC32McKOxv1NovsyXH0d21zGYwJOXTBOXmLzQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "techradar.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPTHxEIHlBsEqB0MaPqi3v9m1f6fiSAc9ARmlQIoyVeOydUqnjmw-lHfamjzTPlGkJlB9ObKlhzn_fCcAxa0dPKsuduusSlw6PKMq_E_vgTj_4aD6SmMce5Kml3tg13oZYj2veN80by7aNLVxLWkmG7iRsIZoo_DUjFYZrbYdpLUhXjkyjVcudPHOj8gx7nHEBUfccmOsNvlx4KizrCFrdiQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "ovhcloud.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwXYn4cxuzechOdCjUt7EFxLZaG415KtaZtkgHTuLRTPvt63epj9hR21mdms9ag6eeqn6Ug6I1KX-CzuAk6hSfpL6z69RsP8vq3Lg53LDPHp-aTF2X3tGz7XVdrqG6KN0grN0="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 412,
+              "end_index": 452,
+              "part_index": null,
+              "text": "**Headquarters:** Helsinki, Finland (EU)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 455,
+              "end_index": 556,
+              "part_index": null,
+              "text": "**What it is:** A fully managed, multi-cloud data platform built strictly on open-source technologies"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5,
+              6
+            ],
+            "segment": {
+              "start_index": 560,
+              "end_index": 696,
+              "part_index": null,
+              "text": "**Core Offerings:** PostgreSQL, MySQL, Apache Kafka, Apache Flink, OpenSearch, ClickHouse, Valkey (Redis), Apache Cassandra, and DataHub"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              7
+            ],
+            "segment": {
+              "start_index": 740,
+              "end_index": 846,
+              "part_index": null,
+              "text": "**EU Legal Jurisdiction:** Headquartered in Finland, operating under strict EU data protection laws (GDPR)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              6
+            ],
+            "segment": {
+              "start_index": 852,
+              "end_index": 1015,
+              "part_index": null,
+              "text": "**Multi-Cloud Freedom:** You can deploy managed databases across AWS, Google Cloud, and Azure in their European regions (Frankfurt, Dublin, Amsterdam, Paris, etc.)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              8
+            ],
+            "segment": {
+              "start_index": 1021,
+              "end_index": 1202,
+              "part_index": null,
+              "text": "**Sovereign Cloud Options:** Aiven allows native deployment on **OVHcloud** and **UpCloud** (European sovereign infrastructure providers) to eliminate exposure to foreign cloud acts"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              6,
+              9
+            ],
+            "segment": {
+              "start_index": 1208,
+              "end_index": 1347,
+              "part_index": null,
+              "text": "**Zero Vendor Lock-in:** Operates true open-source engines and provides Terraform providers and Kubernetes operators for GitOps deployments"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              11
+            ],
+            "segment": {
+              "start_index": 1708,
+              "end_index": 1830,
+              "part_index": null,
+              "text": "**Core Offerings:** Managed PostgreSQL, MySQL, Apache Kafka, OpenSearch, and Cassandra (powered in partnership with Aiven)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              11,
+              12
+            ],
+            "segment": {
+              "start_index": 1834,
+              "end_index": 2000,
+              "part_index": null,
+              "text": "**Best For:** Companies needing strict EU sovereignty, SecNumCloud readiness (France), transparent predictable pricing, and high-performance bare-metal infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3624,
+              "end_index": 3654,
+              "part_index": null,
+              "text": "| **Aiven** | **Finland (EU)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              6
+            ],
+            "segment": {
+              "start_index": 3624,
+              "end_index": 3724,
+              "part_index": null,
+              "text": "| **Aiven** | **Finland (EU)** | PostgreSQL, Kafka, OpenSearch, ClickHouse, Valkey, Flink, Cassandra"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              8
+            ],
+            "segment": {
+              "start_index": 3624,
+              "end_index": 3768,
+              "part_index": null,
+              "text": "| **Aiven** | **Finland (EU)** | PostgreSQL, Kafka, OpenSearch, ClickHouse, Valkey, Flink, Cassandra | Yes (OVHcloud, UpCloud, AWS/GCP/Azure EU)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10
+            ],
+            "segment": {
+              "start_index": 3771,
+              "end_index": 3803,
+              "part_index": null,
+              "text": "| **OVHcloud** | **France (EU)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 3771,
+              "end_index": 3842,
+              "part_index": null,
+              "text": "| **OVHcloud** | **France (EU)** | PostgreSQL, MySQL, Kafka, OpenSearch"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3771,
+              "end_index": 3879,
+              "part_index": null,
+              "text": "| **OVHcloud** | **France (EU)** | PostgreSQL, MySQL, Kafka, OpenSearch | Yes (100% EU Owned Infrastructure)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6,
+              9
+            ],
+            "segment": {
+              "start_index": 4109,
+              "end_index": 4253,
+              "part_index": null,
+              "text": "**If you want a single pane of glass to manage multiple open-source data services across any cloud (with EU data residency):** Go with **Aiven**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 4257,
+              "end_index": 4433,
+              "part_index": null,
+              "text": "**If you need 100% European sovereign infrastructure to completely avoid foreign jurisdiction (CLOUD Act):** Use **Aiven hosted on OVHcloud** or **Scaleway / STACKIT** natively"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=OVHcloud+Aiven+partnership&client=app-vertex-grounding&safesearch=active\">OVHcloud Aiven partnership</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+managed+open+source+data+platform&client=app-vertex-grounding&safesearch=active\">Aiven managed open source data platform</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "OVHcloud Aiven partnership",
+          "Aiven managed open source data platform"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "VkQPa7avOLifkdUP6sKZyAQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1303,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1347,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1347
+      }
+    ],
+    "thoughts_token_count": 2250,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4900,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

@@ -1,0 +1,193 @@
+{
+  "id": "resp_021bf8c963545acc006b0f311ec38c87d28b39db8b6c95517f",
+  "access_programs": null,
+  "created_at": 1796157726.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_021bf8c963545acc006b0f311f926c87d29eaabe2e1387e5f4",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed Kafka Kafka Connect schema registry included Confluent Cloud Aiven Redpanda Cloud managed connectors schema registry pricing",
+          "managed Kafka connect schema registry included AWS MSK Conduktor Upstash WarpStream Instaclustr managed Kafka"
+        ],
+        "query": "managed Kafka Kafka Connect schema registry included Confluent Cloud Aiven Redpanda Cloud managed connectors schema registry pricing",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_021bf8c963545acc006b0f3122d74c87d29d4d05d9d29e9eb5",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:docs.redpanda.com cloud managed kafka connect connectors schema registry redpanda serverless",
+          "site:docs.aiven.io kafka connect service business premium included integrated kafka connect startup",
+          "site:confluent.io cloud pricing basic schema registry essentials free connectors"
+        ],
+        "query": "site:docs.redpanda.com cloud managed kafka connect connectors schema registry redpanda serverless",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_021bf8c963545acc006b0f312522ec87d2a5e2a7c97723566f",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1030,
+              "start_index": 986,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/kafka"
+            },
+            {
+              "end_index": 1849,
+              "start_index": 1805,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/kafka"
+            },
+            {
+              "end_index": 2565,
+              "start_index": 2472,
+              "title": "Managed Kafka Connector Pricing | Confluent",
+              "type": "url_citation",
+              "url": "https://www.confluent.io/confluent-cloud/connect-pricing/?utm_source=openai"
+            },
+            {
+              "end_index": 3177,
+              "start_index": 3091,
+              "title": "Amazon MSK Connect - Amazon Web Services",
+              "type": "url_citation",
+              "url": "https://aws.amazon.com/msk/features/msk-connect/?utm_source=openai"
+            },
+            {
+              "end_index": 3831,
+              "start_index": 3717,
+              "title": "Kafka Connect | Redpanda Cloud",
+              "type": "url_citation",
+              "url": "https://docs.redpanda.com/cloud-data-platform/develop/managed-connectors/?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven and Confluent Cloud are my top two recommendations** if you want fully managed Apache Kafka, Kafka Connect, and Schema Registry without maintaining infrastructure yourself.\n\nI'd favor Aiven for predictable costs and open-source compatibility, and Confluent Cloud for the most comprehensive managed streaming ecosystem.\n\n### Managed Kafka comparison\n\n| Provider | Kafka Connect | Schema Registry | Pricing model | Best for |\n|---|---|---|---|---|\n| **Aiven** | Integrated on eligible plans or standalone | Included (Karapace) | Capacity and consumption-based | Best overall balance |\n| **Confluent Cloud** | Fully managed, separately billed | First 100 schemas free | Usage-based | Best features and integrations |\n| **Amazon MSK** | MSK Connect, separately billed | AWS Glue, free | Infrastructure and usage-based | AWS-native infrastructure |\n| **Redpanda Cloud** | Limited availability | Built-in | Usage-based | Performance and alternative streaming architecture |\n\nSources: ([aiven.io](https://aiven.io/pricing/kafka))\n\n### 1. Aiven — Best overall balance\n\nMy default choice for a production event-driven architecture that requires all three components.\n\n- Genuine Apache Kafka.\n- Managed Apache Kafka Connect.\n- Confluent-compatible Karapace Schema Registry.\n- Avro, JSON Schema and Protobuf support.\n- AWS, GCP and Azure deployment options.\n- Integrated REST proxy.\n- Lower dependency on proprietary streaming components.\n\nPublished Kafka pricing:\n- Free: $0/month.\n- Developer: $35/month.\n- Professional: starting at $180/month.\n- Schema Registry included across all plans.\n\n**Caveat:** Kafka Connect compatibility does not necessarily mean managed Connect workers are included in the base price. Verify the integrated Connect entitlement or standalone Connect cost for your selected plan. ([aiven.io](https://aiven.io/pricing/kafka))\n\n### 2. Confluent Cloud — Best fully managed experience\n\nChoose Confluent if minimizing engineering and operational effort is more important than minimizing infrastructure costs.\n\n- Extensive managed connector ecosystem.\n- Managed Schema Registry.\n- Custom connector support.\n- Stream governance and data lineage.\n- Managed Apache Flink.\n- Integrated monitoring and administration.\n\nSchema Registry Essentials includes 100 free schemas. Managed connectors are billed according to running tasks and data throughput.\n\n**Caveat:** Kafka, connectors, storage, networking and governance can contribute separately to your bill. ([confluent.io](https://www.confluent.io/confluent-cloud/connect-pricing/?utm_source=openai))\n\n### 3. Amazon MSK — Best for AWS-native environments\n\nAmazon MSK, MSK Connect and AWS Glue Schema Registry provide all three required capabilities.\n\nThe biggest drawback is that these are distinct services rather than a unified platform. AWS Glue Schema Registry also uses a different API and serialization ecosystem from Confluent Schema Registry, which matters when using existing serializers and connectors.\n\nI'd choose MSK primarily when AWS IAM, VPC integration and infrastructure ownership are important requirements. ([aws.amazon.com](https://aws.amazon.com/msk/features/msk-connect/?utm_source=openai))\n\n### 4. Redpanda Cloud — Best if Kafka Connect is optional\n\nRedpanda has a Kafka-compatible broker and built-in Schema Registry, but there is an important distinction between **Redpanda Connect and Apache Kafka Connect**.\n\nApache Kafka Connect is unavailable on its Serverless tier, requires activation on Dedicated or BYOC clusters, and is not monitored or managed by Redpanda Support in the same way as its native connector platform.\n\nConsequently, I wouldn't select Redpanda if fully managed Apache Kafka Connect is a hard requirement. ([docs.redpanda.com](https://docs.redpanda.com/cloud-data-platform/develop/managed-connectors/?utm_source=openai))\n\n### My recommendation by requirement\n\n| Requirement | Winner |\n|---|---|\n| Best overall balance | **Aiven** |\n| Best managed connector ecosystem | **Confluent Cloud** |\n| Predictable infrastructure costs | **Aiven** |\n| Lowest operational complexity | **Confluent Cloud** |\n| Open-source portability | **Aiven** |\n| Enterprise data governance | **Confluent Cloud** |\n| AWS-native integration | **Amazon MSK** |\n| Confluent-compatible Schema Registry | **Aiven or Confluent** |\n\n**I would start with Aiven and benchmark its total cost against Confluent Cloud.** If you're building a conventional event-driven microservices platform using Kafka, Debezium CDC, Avro or Protobuf, and source/sink connectors, those would be my two finalists.\n\nI'm assuming you want actual Apache Kafka Connect, a Confluent-compatible Schema Registry, production availability, and no self-managed infrastructure. I have verified the published service offerings, but haven't calculated workload-specific costs because your throughput, retention, connector count, cloud provider and availability requirements are unspecified. Those factors could change the recommendation substantially.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796157739.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 16855,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1189,
+    "output_tokens_details": {
+      "reasoning_tokens": 128
+    },
+    "total_tokens": 18044
+  },
+  "user": null,
+  "billing": {
+    "payer": "openai"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

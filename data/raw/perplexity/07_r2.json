@@ -1,0 +1,183 @@
+{
+  "background": false,
+  "completed_at": 1796162946,
+  "created_at": 1796162946,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_79a7291e-faea-48a6-9c4f-326a4a75b926",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Which managed Kafka providers offer bring-your-own-cloud deployment?"
+      ],
+      "results": [
+        {
+          "date": "2026-10-15",
+          "id": 1,
+          "last_updated": "2026-11-29",
+          "snippet": "Kafka BYOC Options: WarpStream, Redpanda, Aiven, AceMQ | AceMQ\n...\n# Kafka BYOC (Bring Your Own Cloud) Options Compared\nKafka BYOC means the cluster runs in your own cloud account while a vendor manages it.\n...\nThis page compares the main BYOC offerings, Confluent with WarpStream, Redpanda, Aiven and Instaclustr, against Amazon MSK as the baseline and AceMQ's managed Kafka in your account.\n...\nThe main offerings come from four vendors.\n**Confluent** offers it through WarpStream, a Kafka-protocol-compatible, diskless design on object storage.\n**Redpanda** runs its own Kafka-API-compatible engine in your account.\n**Aiven** and **Instaclustr** run Apache Kafka in your account; Aiven's BYOC is set up from its console on AWS, GCP or Azure but needs a commitment deal and the Advanced or Premium support tier, while Instaclustr offers self-service BYOC set-up on AWS and a separate on-premises model.\n**Amazon MSK** is not BYOC: it is an AWS-managed service and the usual baseline.\nIf you want upstream Apache Kafka operated by named engineers in your account, Kubernetes cluster or data centre, with the same operator whether you pick BYOC-style or hosted, that is AceMQ's managed Kafka at Tier 3.\n...\n| |Confluent (WarpStream BYOC)|Redpanda BYOC|Aiven BYOC|Instaclustr (NetApp) BYOC|Amazon MSK (baseline, not BYOC)|AceMQ Tier 3: managed in your account|\n|--|--|--|--|--|--|--|\n|Kafka engine|WarpStream Agents speak the Apache Kafka protocol but are not Apache Kafka brokers: stateless agents that talk to object storage and a metadata store.|Redpanda's own engine, compatible with the Kafka API.|Apache Kafka (Classic Kafka on fixed plans). Diskless topics can be enabled on supported custom clouds.|Apache Kafka.|Open-source versions of Apache Kafka.|Apache Kafka, including on Kubernetes.|\n|Where it runs|Agents and data in your cloud and object storage; the metadata store and control plane are WarpStream's.|A dedicated network in your own cloud account (VPC or VNet). Redpanda states your data never leaves your environment.|Your cloud account on AWS, GCP or Azure; Oracle Cloud on request.|Your cloud account on AWS, GCP or Azure. A separate On-Premises model covers infrastructure you own, including data centres.|An AWS-managed service: you choose the Region, Availability Zones and VPC subnets.|Your cloud account, Kubernetes cluster or data centre.|\n|Who operates it|You deploy and run the Agents; WarpStream runs the control plane.|Redpanda manages provisioning, monitoring, upgrades and security policies.|Aiven manages the Kafka infrastructure and operations.|Instaclustr manages the clusters and creates and manages resources in your account.|AWS runs the brokers. Topics, consumers and connectors stay with you.|AceMQ: monitoring, patching, upgrades, capacity, change execution and on-call.|\n|How you get it|Through Confluent and WarpStream. Confirm availability, regions and terms with the vendor.|Create a BYOC cluster in the Redpanda Cloud console, or a BYOVPC cluster where you build the network yourself.|Self-service on AWS, GCP and Azure. Eligibility needs a commitment deal with Aiven and the Advanced or Premium support tier.|Self-service BYOC set-up for AWS from the console, API or Terraform provider.|The AWS console and API.|Contact AceMQ. An assessment comes first, then a scoped proposal.|\n|What you pay|Cloud infrastructure on your own bill plus the vendor's fee. Confirm the structure in the quote.|Cloud infrastructure on your own bill plus the vendor's fee. Confirm the structure in the quote.|Custom pricing. Two invoices: Aiven for the service, your cloud provider for infrastructure.|Your cloud provider bills infrastructure directly; Instaclustr charges a per-node, per-month management fee.|Broker hours and storage on the AWS invoice.|You keep the cloud bill. AceMQ is priced on the size of the estate and the response commitment.|\n|Vendor access to your environment|Confluent describes WarpStream's design as zero-access, separating data from metadata.|Redpanda documents what it can and cannot access in your account and how emergency access works.|Aiven publishes a responsibility matrix for BYOC; read it before signing.|Instaclustr's roles create and manage instances, load balancers, IAM roles and volumes in your account.|AWS-managed service.|A scoped role AceMQ assumes under your audit trail, with no shared human accounts.|\n|Wins when|You want a diskless, object-storage design and accept a Kafka-compatible engine.|You want a single-binary, Kafka-compatible platform managed in your account.|You want upstream Kafka, accept a commitment deal, and have the support tier.|You want upstream Kafka with self-service set-up on AWS, or an on-premises option.|An all-AWS estate, a standard workload and procurement simplicity.|You want upstream Kafka run by named engineers in any environment, including your data centre.|\n...\nBring your own cloud is a deployment model in which an organisation hosts applications and data in its own cloud accounts instead of the vendor's.\n...\nConfluent states that it supports BYOC deployments through WarpStream.\n...\nAceMQ's answer is an operator, not a product.\nAt Tier 3 AceMQ operates Apache Kafka in your cloud account, Kubernetes cluster or data centre: monitoring, patching, upgrades, capacity planning, change execution and on-call.\n...\n### Which vendors offer BYOC Kafka today?\nConfluent through WarpStream, Redpanda, Aiven and Instaclustr (NetApp) all document BYOC offerings.\nAmazon MSK is an AWS-managed service and is not BYOC.\nAceMQ operates Apache Kafka in your own cloud account, Kubernetes cluster or data centre as managed services at Tier 3.",
+          "source": "web",
+          "title": "Kafka BYOC Options: WarpStream, Redpanda, Aiven, ...",
+          "url": "https://acemq.com/compare/kafka-byoc-options/"
+        },
+        {
+          "date": "2026-09-09",
+          "id": 2,
+          "last_updated": "2026-11-18",
+          "snippet": "The best managed Kafka providers beyond the hyperscalers in 2026 are Confluent Cloud for the fullest platform, Aiven and Instaclustr for open-source Apache Kafka across clouds, Redpanda for a Kafka-compatible engine, and OVHcloud or DigitalOcean for small clusters with simple pricing.\n...\n…\n| |Confluent Cloud|Amazon MSK|Self-managed with a support contract|Operated for you (AceMQ managed operations)|\n|--|--|--|--|--|\n|Where the cluster lives|Confluent's account, in your chosen cloud and region|Your AWS account, as a managed service|Wherever you put it|Your infrastructure or cloud account|\n|Who chooses the version|Confluent|AWS, from its supported list|You|You, with an upgrade path planned and executed for you|\n|Connectors and components|Confluent's catalogue and Schema Registry, ksqlDB, Stream Governance|MSK Connect and the open-source ecosystem; check each connector|Anything Apache Kafka supports|Anything Apache Kafka supports|\n|Who answers an incident|Confluent support tiers|AWS support tiers for the service; your team for topics, consumers and connectors|Your on-call, with the contract as escalation to a senior engineer|Named senior engineer, 24/7, response targets from 15 minutes, by plan|\n|Cost shape|Usage-based; throughput, storage, connectors and partitions billed separately|Broker-hours and storage on the AWS invoice|Infrastructure plus a contract priced on cluster count and response tier|Engineer time; more than a support contract, without infrastructure leverage|\n|Data residency and compliance|Confluent's account; check region and attestations|Your account and region|Unchanged|Unchanged|\n|Exit|Mirror out; connectors and governance features do not travel|Mirror out; MSK-specific IAM auth does not travel|Nothing to exit|Runbooks and monitoring stay yours; exit is a handover|\n|Bring your own cloud (BYOC)|Not Confluent Cloud itself; Confluent's BYOC offer is WarpStream, a Kafka-protocol-compatible engine|Not BYOC: the brokers sit in your AWS account, but AWS runs them as its own service|Not needed: the cluster is already in your account and you run it|BYOC in effect: Apache Kafka in your account, operated by AceMQ (Tier 3)|\n|Wins when|You want the fullest managed feature set and are not residency-bound|All-AWS estate, standard workload, procurement simplicity|Custom estate, residency constraint, or a capable platform team|No Kafka specialist to spare and the data cannot move|\n...\nVendor BYOC offerings sit close to this model: the cluster runs in your cloud account and the vendor manages it, sometimes on an engine that is not Apache Kafka.\nKafka BYOC options compared puts WarpStream, Redpanda, Aiven and Instaclustr side by side.\n...\nFor Apache Kafka itself, Confluent Cloud lists Azure among its clouds and Redpanda's bring-your-own-cloud option runs on Azure, and AceMQ's managed Kafka services run Kafka in your own cloud account, Kubernetes cluster or data centre, which includes an Azure subscription.\n...\n### What is managed Kafka, and which services offer it?\n...\nConfluent runs in its own account on AWS, Azure and Google Cloud; Aiven, Instaclustr and Redpanda also offer bring-your-own-cloud options; OVHcloud and DigitalOcean run in their own clouds.\n...\nFor Apache Kafka itself on Azure, Confluent Cloud lists Azure among its supported clouds and Redpanda's bring-your-own-cloud option runs on Azure; AceMQ's managed Kafka services run Apache Kafka in your own cloud account, which can be an Azure subscription.",
+          "source": "web",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "date": "2026-10-13",
+          "id": 3,
+          "last_updated": "2026-11-22",
+          "snippet": "|Criterion|What to ask|\n|--|--|\n|Deployment model|Does it run as SaaS in the vendor’s account, as BYOC in your account, or on your own hardware?|\n|Cost model|Do you pay per broker, per throughput unit, per partition or per GB stored?|\n|Kafka version cadence|How quickly do new Apache Kafka releases reach the service?|\n|Connectors|Are Kafka Connect and common connectors managed, or do you run them?|\n|Schema Registry|Is a schema registry included, and is it compatible with your clients?|\n|SLA|What uptime is promised, and does it need a multi-zone set-up?|\n|Support|Who answers at 3am, and do they know Kafka internals?|\n|Exit path|Can you replicate topics, schemas and offsets out with standard tools?|\n...\nFor data that must stay in your account, Confluent sells WarpStream BYOC as a separate product (Confluent on BYOC).\n...\nA BYOC option runs Classic Kafka in your own cloud account.\nDiskless topics, which write data straight to object storage, are an optional BYOC add-on.\n...\nRedpanda Cloud comes as Serverless, Dedicated or BYOC (Redpanda Cloud overview).\n...\n|Provider|Engine|Clouds|Runs in your account?|Managed extras|\n|--|--|--|--|--|\n|Confluent Cloud|Confluent’s Kafka service|AWS, Azure, Google Cloud|Via WarpStream BYOC|Connectors, Schema Registry, five cluster types|\n|Amazon MSK|Apache Kafka|AWS only|AWS-run, attached to your VPC|Serverless, Express brokers, MSK Connect|\n|Aiven|Apache Kafka|AWS, Google Cloud, Azure|Yes, BYOC|Karapace, Kafka Connect, diskless topics|\n|NetApp Instaclustr|Open-source Apache Kafka|AWS, Azure, Google Cloud|Yes, BYOC|MirrorMaker 2 mirroring, 24×7 support|\n|Axual|Apache Kafka on Strimzi|Axual Cloud, private cloud, on-premises|Yes, private cloud or on-premises|Self-service, governance, Apicurio|\n|Redpanda Cloud|Kafka API-compatible engine|AWS, Google Cloud, Azure|Yes, BYOC|Serverless tier, Redpanda Connect|\n...\nWhat is BYOC Kafka?\nBYOC means bring your own cloud.\nThe provider manages Kafka, but the clusters run inside your own cloud account.\nAiven, NetApp Instaclustr and Redpanda Cloud offer it, and Confluent offers WarpStream BYOC.\n- What to compare\n- Provider comparison",
+          "source": "web",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        },
+        {
+          "id": 4,
+          "last_updated": "2026-10-03",
+          "snippet": "BYOC - Bring Your Own Cloud\nproducts / apache kafka\n# Apache Kafka\n## managed hosting providers\ndon't want to self-host?\nthese vendors offer managed Apache Kafka services.\n### Confluent Cloud\nPay for writes + storage only\nWarpStream BYOC - diskless Kafka in your VPC with data in your object storage.\n80% more cost-effective.\n### Aiven\nContact sales\nManaged open source data infrastructure with BYOC across AWS, GCP, Azure.\n### Instaclustr\nVia AWS/Azure Marketplace\nManaged open source data infrastructure in your cloud account.\n...\ncheck the official documentation for installation guides, docker images, and deployment options.",
+          "source": "web",
+          "title": "Apache Kafka - BYOC",
+          "url": "https://www.byoc.sh/tools/kafka"
+        },
+        {
+          "date": "2026-09-12",
+          "id": 5,
+          "last_updated": "2026-10-27",
+          "snippet": "NetApp Instaclustr is best for teams wanting strong SLAs and BYOC control, Confluent Cloud fits full-platform needs, Aiven works for predictable plan-based pricing, and DigitalOcean Managed Kafka is the flat-rate option for early-stage workloads.\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Data streaming vendors|NetApp Instaclustr for Apache Kafka|Fully managed open source Kafka with high SLAs|Up to 99.999% SLA, BYOC or hosted, 24×7 Kafka support|No free sandbox tier|\n|Data streaming vendors|Confluent Cloud|Teams needing a platform beyond core Kafka|Serverless autoscaling, 120+ connectors, managed Flink|Cost climbs with volume; features gated to higher tiers|\n|Data streaming vendors|WarpStream|Startups needing Kafka-compatible streaming with usage-based pricing|Diskless BYOC architecture, no inter-AZ fees, volume-tiered unit pricing|Runs in your own cloud account; younger product with thinner review coverage|\n|Data streaming vendors|Redpanda Cloud|Kafka-compatible streaming with zero base cost|Serverless with no base cost, tiered storage, 300+ connectors|Cloud pricing not published; wide community/enterprise gap|\n|Cloud platform providers|Amazon MSK|AWS-centric teams running Kafka beside AWS services|Express brokers, serverless option, native AWS integration|Dedicated brokers cost a lot at low volume|\n|Cloud platform providers|Google Cloud Managed Service for Apache Kafka|Google Cloud teams streaming into BigQuery|Cluster-level sizing, automatic broker sizing, tiered storage|Three-zone clusters only; no zone or local storage choice|\n|Cloud platform providers|Azure Event Hubs|Azure teams ingesting events via a Kafka endpoint|Throughput-unit pricing, Kafka endpoint, Capture to storage|Kafka excluded from Basic tier; short retention windows|\n|Cloud platform providers|DigitalOcean Managed Kafka|Small teams wanting flat-rate managed Kafka|Flat monthly cluster price, schema registry, storage autoscaling|Fewer advanced features; pricing steps up sharply|\n...\n### 1. NetApp Instaclustr for Apache Kafka\n...\nNetApp Instaclustr runs production Apache Kafka clusters in the cloud, on-premises, or in hybrid setups, currently on Kafka 4.0.\n...\nDeployment works either as Bring Your Own Cloud, where clusters run in the customer’s own cloud account, or as fully provisioned hosting.\n...\nConfluent Cloud, now part of IBM, is the fully managed deployment of Confluent’s data streaming platform, built on Kora, its cloud-native Kafka engine.\n...\nWarpStream is a Kafka API-compatible streaming platform that eliminates local broker disks entirely, writing data directly to object storage such as S3, GCS, or Azure Blob Storage.\nIt runs as Bring Your Own Cloud, meaning stateless Agents deploy inside the customer’s own cloud account and compute, so data never leaves the customer’s environment while WarpStream operates only the control plane.\n...\n- **Three deployment models:** Serverless for instant, shared, zero base cost clusters; Dedicated for single-tenant clusters on Redpanda’s infrastructure; and BYOC for fully managed clusters inside the customer’s own VPC.\n...\nStandard brokers offer more configuration flexibility.",
+          "source": "web",
+          "title": "Top 8 Most Cost-Effective Hosted Kafka Tools for Startups",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-apache-kafka-tools-top-5-services-in-2026/"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-10-30",
+          "snippet": "Managed Kafka: Confluent Cloud, Amazon MSK, Azure Event Hubs and Redpanda | Compile N Run\n...\nThe four covered in depth are Confluent Cloud, Amazon MSK, Azure Event Hubs and Redpanda Cloud.\nAiven for Apache Kafka and Google Cloud's Managed Service for Apache Kafka are credible alternatives that sit close to MSK in the comparison below.\n...\n|Concern|Self-managed|Provisioned managed (MSK Standard, Aiven)|Serverless or fully managed (Confluent Cloud, MSK Serverless, Event Hubs)|\n|--|--|--|--|\n|Broker count and instance size|You|You choose, provider runs|Provider|\n|Disk sizing|You|You, or auto-expanding storage|Provider|\n|Kafka upgrades|You|You trigger, provider executes|Provider|\n|Partition rebalancing across brokers|You|Usually you|Provider|\n|Broker configuration|Full control|Most settings|A small allowed subset|\n|Topic design, partition counts, keys|You|You|You|\n|Client tuning, consumer lag, schemas|You|You|You|\n...\nRedpanda Cloud comes in three deployment models:\n|Model|Where it runs|\n|--|--|\n|Serverless|Multi-tenant, in Redpanda's cloud account; pay per use; no Kafka Connect|\n|Dedicated|Single-tenant, in Redpanda's cloud account on AWS, Azure or GCP|\n|BYOC|Single-tenant data plane in your own cloud account, operated by Redpanda|\n...\n- Redpanda reimplements the Kafka protocol in C++ and offers serverless, dedicated and bring-your-own-cloud deployments.",
+          "source": "web",
+          "title": "Managed Kafka: Confluent Cloud, Amazon MSK, Azure Event Hubs ...",
+          "url": "https://www.compilenrun.com/docs/middleware/kafka/kafka-getting-started/kafka-managed-services/"
+        },
+        {
+          "date": "2026-06-02",
+          "id": 7,
+          "last_updated": "2026-10-03",
+          "snippet": "Managed Kafka Providers Compared: How to Choose the Right Kafka Service | AutoMQ Blog\n...\nA platform team choosing among Confluent Cloud, Amazon MSK, Redpanda Cloud, WarpStream, Aiven, Upstash-style serverless options, AutoMQ, or self-managed Kafka is not buying \"Kafka hosting.\"\nIt is choosing a responsibility boundary.\nThe practical way to compare managed Apache Kafka options is to start with deployment categories, then pressure-test each category against workload and governance constraints.\n...\n|Category|Where the data plane runs|Who operates Kafka infrastructure|Usually fits|\n|--|--|--|--|\n|SaaS Kafka|Vendor cloud account|Vendor|Teams that value speed, rich ecosystem features, and minimal infrastructure ownership|\n|Cloud-provider Kafka|Your cloud provider environment or provider-managed VPC integration|Cloud provider|Teams standardized on AWS, Azure, or GCP procurement and networking|\n|BYOC Kafka|Your cloud account or VPC/VNet|Shared between vendor and customer|Regulated teams that need data locality and managed operations|\n|Private cloud / software|Your Kubernetes, VMs, or private environment|Customer, sometimes with vendor support|Organizations that need maximum control, custom policy, or on-prem deployment|\n|Serverless Kafka-like service|Provider abstraction|Provider|Spiky, lightweight, API-first workloads where full Kafka semantics may not be required|\n|Self-managed Kafka|Your infrastructure|Your team|Teams with deep Kafka skill, strict customization needs, or internal platform economics|\n...\nBYOC moves the data plane and cloud bill back into the customer environment while preserving part of the managed experience.\n...\nSaaS providers such as Confluent Cloud are attractive when teams want a managed data streaming platform with integrated ecosystem services, multiple cluster types, elastic capacity options, and private networking choices documented across AWS, Azure, and Google Cloud.\n...\nCloud-provider services such as Amazon MSK are attractive when a team wants Kafka close to existing cloud identity, VPC, billing, and procurement.\nAWS documents MSK Provisioned, MSK Serverless, MSK Connect, MSK Replicator, IAM integration, encryption, and multi-VPC private connectivity.\nThe tradeoff is that multi-cloud portability and non-AWS operating patterns require additional design.\nBYOC and private-cloud products serve a different buyer.\nRedpanda Cloud BYOC documents a model where the data plane runs in the customer's cloud environment while Redpanda manages provisioning and operations.\nWarpStream documents a diskless, Kafka-compatible architecture where stateless Agents run in the customer's cloud and object storage is the primary storage layer, with a managed control plane.\nAiven documents managed Kafka and diskless options.\nAutoMQ fits this same architectural conversation when teams want Kafka compatibility, stateless brokers, and object-storage-backed shared storage deployed in a customer cloud, VPC, or software environment.\nUpstash is worth mentioning for historical context, not as a default production Kafka shortlist item.\n...\nConfluent Cloud documents public and private connectivity across major clouds.\n...\nRedpanda BYOC and WarpStream BYOC move the data plane into the customer's network, but still require control-plane connectivity and IAM design.\n...\nAutoMQ fits when teams want Kafka compatibility, a customer-cloud or private deployment model, stateless brokers, and object-storage-backed shared storage.",
+          "source": "web",
+          "title": "Managed Kafka Providers Compared: How to Choose the Right Kafka Service",
+          "url": "https://www.automq.com/blog/managed-kafka-providers-compared-how-to-choose-the-right-kafka-service"
+        },
+        {
+          "date": "2024-07-26",
+          "id": 8,
+          "last_updated": "2026-11-13",
+          "snippet": "Apache Kafka is self-managed by default, though third-party managed offerings exist through Amazon MSK, Confluent, Aiven, and others.\n...\nDeployment options include self-managed (bare metal, Kubernetes, VMs) and Redpanda Cloud, which offers Serverless, Dedicated, and BYOC (bring your own cloud) tiers.\n...\nBYOC deployment offers specific advantages: since customers provision the infrastructure in their account, they can use their cloud vendor discounts and credits, as well as their networking and security architectures.\n...\nIt is now a vendor with two distinct, separately branded, separately priced products that market comparisons frequently conflate: **Confluent Cloud** and **WarpStream**.\n...\n**Confluent Cloud** is Confluent's fully managed cloud-based Kafka service.\n...\n**WarpStream**, which Confluent acquired in September 2024, is architecturally unrelated to Confluent Cloud.\n...\nWarpStream is typically deployed BYOC-style, meaning the customer runs the agent fleet inside their own cloud account, on their own cloud bill, while Confluent operates the control plane and metadata coordination as a managed service on top.\n...\nDeployment is self-managed, with StreamNative providing a managed offering.\n...\nManaged deployment is available through Synadia Cloud.\n...\nManaged offerings (Confluent, Aiven) provide their own production-grade storage backends.\n...\nApache Pulsar, RabbitMQ, NATS/JetStream, Kinesis, Pub/Sub, and Redis Streams do not offer a comparable cloud-topic model where object storage is the primary storage tier for a running stream.\n...\nIt is supported and well-documented, but not enabled by default in self-managed deployments, so you bring your own certificates.\n...\n|Platform|Kafka API|Protocol|Tiered Storage|Cloud Object Storage|Disaster Recovery|TLS (In Transit)|Encryption at Rest|Authentication|Deployment|License|\n|--|--|--|--|--|--|--|--|--|--|--|\n|Apache Kafka|Native|Kafka|KIP-405 (production-ready since 3.9; pluggable storage backend)|KIP-1150 (accepted, upstream in progress)|MirrorMaker 2 (add-on)|Yes (self-configured)|No native (disk encryption)|SASL, mTLS, ACLs|Self-managed / Managed|Apache 2.0|\n|Redpanda|Native|Kafka|Yes, core feature (S3/GCS/ABS)|Yes, cloud mode|Shadowing (enterprise)|Yes, TLS 1.2/1.3|Provider AES-256; SSE-S3 for object storage|SASL, mTLS, RBAC (Enterprise), OIDC|Self-managed / Cloud (Serverless, Dedicated, BYOC)|Community Edition (free up to 50 cores) and Enterprise Edition|\n|Confluent Cloud|Native|Kafka|Yes|No|Yes|Yes, TLS 1.2/1.3|Relies on cloud vendor or local OS or disk provider|SASL, mTLS, RBAC, OIDC|Self-managed Confluent Platform; fully-managed Confluent Cloud|Proprietary|\n|WarpStream|Native|Kafka|No, cloud object storage only|Yes|Yes|Yes (needs config)|Relies on cloud vendor encryption|SASL, mTLS, RBAC, OIDC|Fully-managed BYOC cloud service; self-managed on-premises option|Proprietary|\n|Apache Pulsar|Partial (KoP)|Pulsar|Yes, Apache Offloaders|No|Native geo-replication|Yes|No native (disk encryption, client-side msg encryption)|JWT, mTLS, Kerberos, OAuth2, RBAC|Self-managed / StreamNative|Apache 2.0|\n|RabbitMQ|No (external connectors only)|AMQP|No|No|Shovel/Federation (add-on)|Yes|No native (disk encryption)|Password, TLS certs, LDAP, OAuth2|Self-managed / Managed|MPL 2.0|\n|NATS/JetStream|No|NATS|No|No|Super-clusters (manual config)|Yes|No native (disk encryption)|NKey, JWT, TLS, password|Self-managed / Synadia Cloud|Apache 2.0|\n|Amazon Kinesis|No|AWS SDK|No|No|Customer-designed cross-region replication|Yes, enforced|Yes, KMS (included)|AWS IAM|Managed-only|Proprietary|\n|Google Pub/Sub|No|Google SDK|No|No|Built-in multi-zone; cross-region failover requires customer design|Yes, enforced|Yes, Google-managed / CMEK|Google IAM|Managed-only|Proprietary|\n|Redis Streams|No|Redis|No|No|Manual setup (Cluster/Sentinel)|Yes (v6.0+)|No native (disk encryption)|ACLs (v6.0+), password, TLS certs|Self-managed / Redis Cloud|RSALv2 / SSPLv1 / AGPLv3 (Redis 8+)|",
+          "source": "web",
+          "title": "Apache Kafka alternatives in 2026: A comparison guide",
+          "url": "https://www.redpanda.com/guides/kafka-alternatives"
+        },
+        {
+          "date": "2026-09-26",
+          "id": 9,
+          "last_updated": "2026-10-27",
+          "snippet": "Top 5 Kafka Hosting Services for Mission-Critical Applications\n# Top 5 Kafka Hosting Services for Mission-Critical Applications\nKafka as a Service (KaaS) provides fully managed Apache Kafka clusters, letting organizations stream and process real-time data at scale without the operational overhead of self-managing infrastructure.\nLeading platforms include NetApp Instaclustr, Confluent Cloud, Aiven, Amazon MSK, and AutoMQ.\n...\nProviders offer access to fully managed Kafka through APIs or web-based dashboards, abstracting away the cluster management layer.\n...\n|Category|Solution|Best for|Key strengths|Things to consider|\n|--|--|--|--|--|\n|Fully managed multi-cloud|NetApp Instaclustr|Fully managed open source Kafka with high SLAs|SLAs to 99.999%, run-in-your-account option, 24/7 experts|Managed premium over self-hosting; docs could be deeper|\n|Fully managed multi-cloud|Confluent Cloud|Broad, serverless multi-cloud Kafka estates|Kora autoscaling, 120+ connectors, Flink, Tableflow|Costs climb with volume; some features Enterprise-only|\n|Cloud-native / cloud-provider|Amazon MSK|Teams standardized on AWS|Express brokers, multi-AZ, deep AWS integration|Limited config options; cost for smaller workloads|\n|Cloud-native / cloud-provider|Google Cloud Managed Service for Apache Kafka|GCP-native streaming into BigQuery|Automated sizing, PSC networking, IAM, tiered storage|Preview features; three-zone only; pinned to Kafka 3.7.1|\n|Cloud-native / cloud-provider|AutoMQ|Cost-driven, high-volume Kafka on object storage|Diskless S3 design, seconds-scale elasticity, no cross-AZ cost|Low latency needs a WAL layer; younger vendor|\n...\n**Strengths:** SLAs to 99.999%, run-in-your-account option, 24/7 Kafka experts\n...\nNetApp Instaclustr provides fully managed Apache Kafka clusters that run in the cloud, on-premises, or across hybrid environments.\n...\nThe service can run inside the customer’s own cloud provider account or in Instaclustr’s, and stays 100% open source with no proprietary licensing.\n...\nConfluent Cloud is a fully managed, serverless deployment of Confluent’s data streaming platform, built on the Kora cloud-native Kafka engine and available across AWS, Microsoft Azure, and Google Cloud in more than 100 regions.\n...\nAmazon Managed Streaming for Apache Kafka (Amazon MSK) is a fully managed service that provisions, maintains, and scales Apache Kafka clusters on AWS.\nIt lets teams run Kafka applications and Kafka Connect connectors without operating the underlying infrastructure, and offers both provisioned and serverless deployment.\n...\nIt is offered as a managed BYOC service and as software for teams that run their own Kubernetes, and it runs on AWS, Google Cloud, Azure, and Oracle Cloud.",
+          "source": "web",
+          "title": "Top 5 Kafka Hosting Services for Mission-Critical Applications",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-kafka-as-a-service-platforms-top-5-in-2026/"
+        },
+        {
+          "date": "2026-07-06",
+          "id": 10,
+          "last_updated": "2026-10-15",
+          "snippet": "Managed & Hosted Apache Kafka as a Service | Instaclustr\n...\n# Managed Apache Kafka ® scale real-time data streaming with confidence\n...\nNetApp Instaclustr delivers fully managed Kafka clusters tailored to meet your business needs.\n...\nSpin up production-ready Kafka clusters in minutes without needing advanced technical skills.\nUse our console, API, or Terraform provider for an effortless setup.\n...\nManage bursting demands worry-free, whether running on-prem, in the cloud, or hybrid environments.\n...\nInstaclustr for Apache Kafka runs Kafka in the cloud or on-prem, providing a production-ready and fully supported Kafka clusters.\n- Fully managed and hosted, 100% open source +\n- Bring Your Own Cloud or Ours\n- 24×7 Support\n...\n- Provision via Console, API or Terraform Provider\n...\nWe’ve done all the hard work so that you can spin up a production-ready cluster within minutes via our console, API or Terraform.",
+          "source": "web",
+          "title": "Managed Apache Kafka® scale real-time data streaming with confidence",
+          "url": "https://www.instaclustr.com/platform/managed-apache-kafka/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "The clearest managed Kafka BYOC options are **Redpanda Cloud, Aiven, and NetApp Instaclustr**. **Confluent** also offers BYOC through **WarpStream**, a Kafka-protocol-compatible service rather than Apache Kafka brokers.[1][3]\n\n- **Redpanda Cloud:** Managed data plane in your cloud account; Redpanda uses its own Kafka-compatible engine.[1][3]\n- **Aiven:** Managed Apache Kafka in your account; BYOC availability may depend on plan and support eligibility.[1]\n- **NetApp Instaclustr:** Managed Apache Kafka in your account, with BYOC and hosted options.[1][3]\n- **Confluent via WarpStream:** Agents run in your cloud account, but WarpStream is a distinct, diskless Kafka-compatible product—not Confluent Cloud’s standard Kafka service.[1][8]\n\n**Amazon MSK is not usually classified as BYOC:** although it connects to your VPC, AWS operates it as an AWS service.[1]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_81cf283f-4c95-4c16-b04b-aac95922abfb",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 9e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00011,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.0012
+    },
+    "input_tokens": 8607,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8604,
+      "cached_tokens": 8604
+    },
+    "output_tokens": 212,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 8819
+  },
+  "user": null
+}

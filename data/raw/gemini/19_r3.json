@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:57:53 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=13606",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When choosing the **easiest hosted ClickHouse service for real-time analytics**, the best choice depends on whether you want a **pure managed ClickHouse database** or an **abstraction layer (Data API platform)** built on top of ClickHouse.\n\nHere are the top options categorized by simplicity and use case:\n\n---\n\n### 1. ClickHouse Cloud (Best Overall / Official)\n**Best for:** Native ClickHouse performance, auto-scaling, and simple web-based management.\n\n* **Why it’s easy:** \n  * Created and maintained directly by ClickHouse, Inc.\n  * **Serverless auto-scaling:** Computes and storage scale up and down automatically based on query demand without manual sharding or cluster management.\n  * **Decoupled storage and compute:** Uses S3/GCP/Blob storage under the hood, making storage cheap and elasticity effortless.\n  * Integrated web SQL console, built-in query monitoring, and standard client/driver support.\n* **Setup Time:** 2–5 minutes.\n* **Pricing Model:** Consumption-based (pay for compute, storage, and data transfer).\n\n---\n\n### 2. Tinybird (Easiest for Developer Experience & REST APIs)\n**Best for:** Software engineers and product teams who want to build real-time analytics APIs without managing database infrastructure.\n\n* **Why it’s easy:** \n  * Tinybird runs ClickHouse under the hood, but abstracts away the database management.\n  * **Stream to API in minutes:** Ingest data via Kafka, Segment, Webhooks, or HTTP APIs, write SQL queries, and turn those queries into high-throughput **REST APIs** with a single click.\n  * Git-integrated workflows (Data-as-Code), CI/CD support, and built-in rate-limiting and token security.\n* **Setup Time:** Instant (no DB tuning or index setup required).\n* **Pricing Model:** Consumption-based (ingested rows, data read, API calls).\n\n---\n\n### 3. DoubleCloud\n**Best for:** Teams looking for an easy, end-to-end data stack (Managed ClickHouse + Streaming ETL + Built-in BI).\n\n* **Why it’s easy:** \n  * Founded by former ClickHouse core developers.\n  * Includes integrated data transfer tools (Kafka/Postgres/MySQL to ClickHouse) and an embedded BI/visualization tool.\n  * Provides an intuitive visual UI to configure ClickHouse clusters with high-availability and Kafka connectors out-of-the-box.\n* **Setup Time:** ~10 minutes.\n* **Pricing Model:** Managed cluster capacity + storage costs.\n\n---\n\n### 4. Altinity Cloud\n**Best for:** Enterprise security, custom VPC deployments, and complex ClickHouse configurations.\n\n* **Why it’s easy for Ops:**\n  * Runs in Altinity’s cloud or inside **your own AWS/GCP VPC** (Bring-Your-Own-Cloud).\n  * Highly managed, backed by Altinity’s deep ClickHouse expertise and 24/7 DBA support.\n  * Good if you need specific custom configurations or compliance boundaries (SOC2, HIPAA, PCI).\n* **Setup Time:** Variable (fast for cloud, slightly longer for BYOC setup).\n\n---\n\n### 5. Aiven for ClickHouse\n**Best for:** Teams already using Aiven for Kafka, PostgreSQL, OpenSearch, or Redis.\n\n* **Why it’s easy:**\n  * Single dashboard and unified billing if you use multiple open-source technologies.\n  * Smooth integration with Aiven for Apache Kafka for real-time ingestion pipelines.\n\n---\n\n### Summary Recommendation: Which should you pick?\n\n| Goal | Top Recommendation |\n| :--- | :--- |\n| **I want pure native ClickHouse with zero server maintenance** | **ClickHouse Cloud** |\n| **I want to push real-time data and serve fast APIs directly to my frontend/app** | **Tinybird** |\n| **I want managed ClickHouse + built-in ingestion & dashboarding** | **DoubleCloud** |\n| **I need ClickHouse inside my own AWS/GCP account for compliance** | **Altinity Cloud** |",
+            "thought": null,
+            "thought_signature": "EpkiCpYiAVjVB3sgTkZG2jt5Sa7b_jUuOKanyX3BIwespMsleGvtvakH18RRlPf5braPNqfE7GYF6zUPwllp71pRuh2MgFN4Oe56epr_FejdLow5HjdS0xO76nHUuiEJZgADAThWWJaM4cHWIX9sR5kqFL5A6NviM1mty4azF2YxECVUF7SsNIM6aXBkgWuEYNtZVH44A9bZ1DLJdsM1GIzDeJl44wIrFmg7m09-Tsq-0PPBrRjyARwW1cIPUo5lUr4mFfA97jqDaVLmfENV1w07q5VhN_hMb9_j99l_KzqGU2V0W6-FHrIdKrzusBefz6OH8fLhjquQKsJR19t-t3VXvAMPcr1P_Uk2V1kJUiv6S22NthjdLzYpqFbztCGFqzyTUvfF-YbrXOUCfq4Wv11TbqbzswRi3Qd87IvL7jLXD0TfYE260QgssiPYvVcc2ZpLyLkcLgPkDPxhVOWjN9udHXCIGu49eJiHsjKvqlaMC-xePHiFHH7DBBXuJ1aVSX4jhS-Fpth7_uYkNtoEZ9cYyGJRY8KPWkN-JT_cvHHUi7txcJzO_tVYYeCmpjKNs9CDSuWRbIC5wZiKkCRL_fNTyl7lK2jXU73EO-SFljgdK3cHM0Q0pWhp912ClEs5tUMmg2wGgtfHy2g7YtpTbFkAy3d8LLyCANkvcXXijOm4hCYCyWCJb_GwwjQ543q7lKNlxRXuHquca1pas8gwlFYNPuj_tpzYG83KDOvcupqliR4ZZ9Bo1P1w9KF6rBGWp6oQZqWksLEKF5ZGqhNukydgXL3kPFJ15ix2tBfuOVkDcEIQwPxjlHz_FaASX7ChALwGIAe43iGO1hXKQ9xich47AoyJkG4I8NqrZRzcztnDgwN3Ew8z9gZjr41ke15EPABzatIVaQ4zvS76pj2iGy9mWbf7NPNSuwIGViJLDQeendEogDNEMr9hF4gT4tyVB6UBV3LP93FbaVeXe0JJCJKvxgb1bJiDWhgkoGcdhx4tJJLo0vuFxE4Sj3FQeXN7jYNo8o33vMSCD1mSMCwYFCN-T5HqdBJR6SiyrgXbyTI-T4e0HlO8ei_WDuXzHjBnp8IK6EmCOloJrN6aw8zeMW3XLMOAdzoBM_qR1cvGVbaCcHpl4PhpKXXnY6SwPIXL9tvpAdMWXYru2SKlanUYcJItDhKxyn0VbEZKFoRm0AxJy6tl8-y1IkK5FV22uso1e36D_gI9d_OXPxajGKYczDFbxAx9trmpGsKEdcqb3Wb_TQdKFsa5agpofwJ25nNDx-IBoqi9T8WA9sVVHGZNdvolymqRvttqTfW-Q0cCSdFzNMQdtTveov8EjzCwm-j6OKHnXoQ_bE_i2U97HHbPcwAxpMtEIe8sbR0gCePqzETlDDOpLJuOiDtyrziZeoqqMvQ7acKPHcmj9UEpkr3yjtEo3FJB7Il7SsvdqeNaUpGntPBwOdBpD3ESgNr35-IwKuvZLMdvwLCiGf1iZRRvgOjTuglSGp3Ou8DkiJiAf1_7mdbTgalv5Yd2RM_buPGHg840YPcghZb1g4GcqbFLejEt-phNbjR-hAUWjTIb3tohJAOqrU2Ll6gbSJiW_vzD_0ICt1opY2uAs08KfvA-4dTvKBIOvVvzKYGcttZF4ZnjMyn4nkzxcP6VpHfV0wfqTK8v_chNC83dyE_PfjyX4eyvCAEMgYCfXvhkqDtH0qo1ZyF6RGysXQbMjCwbODrAcDdKWD5sIql2OHsINS3X5lRKT7miKKAKakq1CoQxl-kzP246TDUkM6mOxBYPcNrOpIX3rkKwVbxPhij4uTdp-jAOIUjPofQbFrwlsF4OcX31BDNZEcxkQXZdpaZfBqk1iH0zkj4vujwKlAyYI05Zyw1MPOcW297yhnloYY0dnOTpoSIgL_N_3VEKWu6nWfAkhtp_el-780DP6q_d1jT8NIkfX27ZyneJ3aWqB7gR-kiYtsBZEmU7ceUU8df5XKQzC4tXA51L1x8dQ2mWJb_AHf5o9tLC95yq_YBBbA6almWqdh0abdmVU1NLYFvny29lVXWzTNZyODzD87-QFYOgeafO7FuppvcSV53yDXktSAdzHlTjvkcDIP_onIGPUqMRG33EsR6NtacKaUcdJn9qQKKKQqlUbsqOIQmbpAti877DOk_4R7ia1UjOpPTDwe_DWiflDCIXKdz_SlHscgaadkWM5JNmvvpah_AFaSBhzR3EjJtuwys0bRVjXST09NgGOTL7Ykt_V2Ey0J0H70Re6oRjlmf1Iawwt2nFn7MeUJ0xXLnxHVd5jcNpHlLG2qhgTxo3MD3u0ERY2exmXAmZ8X6fYMj1WXyXQurS1ToeDf4OJXlOSEfF0BcHRwExNaNp_YkhRL_2ylR0_jkUKZ8JWJzrDdH-_Nuv03_kh9z5Z8VE39bz6rRGbsmSdzQimPt1zkdrVx2xxeAcYyan_2YZQ7AIsTEaoQFeQyWcltu94lp9dElBGsjNbSRba1eOd0oClX4opidf2VQ78ZHVxcX4nhShF_J0i36ucvb55RogoJ5ur1xuczf_BjaTVi3mp1SIK_ZmwohWluG4sXEfPOpfhCUESO71LkGu2jd4oGgZHpUn3cnW_uTcncDz6VytXMdztSHXouH3i1ZhdyCi6Lb9LQviA_QQBFyxyfWHSJRe2Lao1ojQBhjB9PUz_aJsPflY0hFVIkhGhQ_PJCphNC98HloAC8Kjc86cxsU29p4VNpaVScbKceBbAOvuWgrqCgl9Ib8-TJlhE-n55u3i_c_sOefS0ZdnyJEFi8LdtF6PvBcxjgD4-Y0r6YoXhro6M65XMBP9_wW6eVcrsLdLeBfSixK2keHah9Y-zSnC4W9Ip1g8s10rNOerjxEGflSOmPd1U13onIk7XdJZo3Td8FVvB1odOjKomLad556NKrnS5OR_Eeg3096nhaVe3z6A48oeSNLLS7Si-FgGI8obdlhQ4DKoSB2h7JgbEIU60AMqDF-vZr0LI6mrQ-SR4FXAMkx5ih5MOPfw_AxfgpSTJ38H_GWGYxueDSntXAw6FqtxCFOoVJSuErf6pDgmbQk8Vgr2UH0wmLzor5SpI9zTGKrNt3OfP0DUjrK_cSHWjEWsDx344MAQSUCDTxL2K9gf7fr8X3EyFPUWDadR7ZW3WsBFzDgJJNAt71zg8GlzrTGvnre6w_7fJI8oMTIWNlP9R5mssuujA-_wTpvaP7WtnPrgFX9t-a86tVzBLCsdK89mMoWOf4vVq-1z7bN3Bzg7Z4KCLvbou8nbhR3G-Tpu4itmoWQP7M1tSvqZAQe_pm7TPVfn__Dxy7vjaznXSmXO6gnOTPjLMiBpMOhzwr9-Xl81ZNdOQJ3dgrvvqf9uWElAmKW6dAHbBnUSW84uBEdWVTLhCd0cc_YY4h3TZQ2xh5iyJgmQB6GMtKzIupHrYgxJIgs-c2RyQjUzNCKg8-Er53fxbIYp1J2Bk8dfXTgNHQve8OQJOOg9ZajXLsbn31lWftPXsc-jgT67Zjg8AiwMcAglAMtaQsJsxpTGrJwGU2lGfQnR41A9KVAkjpyNWS5XnOdSzzK655tSgbAiRhjeced-R8PKfSfRWv_A2NiRwy4VmpiJaNyMZph0B4Bho7nNaTzRKbd4KFyaA3MbpUZ5AXI-SPxkmW2jvzrb5nCeWfyD7BK_OJbrOu854od20tPw8l-v_1Deie_yCD5vZHglKnbXAzDSICKaChqD0_7iPwusUQC9pkKlWXk1hcSnNtSGzR8dUj2s7lOVe4BE2M44CR4xzdDpM58pF7mOa6lOgm5pEZUOlsevLtkQ45DWjdHcaQRedS2_jzwa3q8trb7uAqdKh7Uh3QvdjR2Oa4ZPwgIVsHaz1UFlQ34XW-n4Lgit1ypARC2y4-ARqo0xaFR2WhZxLofVRlWnZMboSjOnKzutx8zaDd4EejJ7n0cBTKfLOINc_ifeRwSwBkVe2T--LWWAQ4Oh_w1UoSPUHLCPKXXZ7IzGonkpKHIPpitEW9CEy0pzj1HOhf7lUnHWGjDvPSzCypkPFOenD4DW18PtH3PEqBPmEPTk1GH1P73RV3rm1_pA93bhmFTVNoJ_VQ50IQMqRR0-JBp2a_GgD3TP0CmK8T94miNjxbOwhDf8VdLO2OCicOYul-qkedkqtVoxoBKm5SylLyQwr8eQvtg85S1buJhdcl1l_i4NV2uXTvJPA8_1L3ZK8UnKz3Kw29F-JS3e48ZvjsxPd4fGRTGx30vje-Tj9K-VnJPiAMyz5uCZkt139gU-sI1cP3FUJnzizwJagB-b8CCBBQeNQ057LU1olo-jusGI4e0wNHYQYRZJphbdkqHS5Cn-gp8IjK3nli6jqLIcAHxvj4y9SGy3jkT5EeGGhIOvqXOi9-kikGrdYzr4vMmAdQ9X-R33lb_OrN4UH9oZjgdoI5VFKzYWbjJRixjGrFvkLnHVjYxA5qS7PeQ0E0XA4X6VHcSrkmkUoMUd9Ck0EvL9TkwvAPGcS1gsZOtk368oiZgLNmyXH6gdBVwt6Z2i6ZRfrIhX-H3krLe7UOJndnZxkFDwAaGBANe8_rqKtUywNSOK6noyYYCICuX3QDEmdS6UYdTRfpx1kfBGAMVaAMacT9BptiwveHM_b1M-rajsME6TGtIGJ7KVKJNCmcnLhY5qt5AjJAJBSRL4ZourZNnVwHGimM4svfUVTR0RDL8UPbv3kLaBQ64LExOiBmAJmWLVYgzi9G3BuPrqM69-lqwQKsZVTXGFhoh3KO_OUlOOXK4DQTIUbJsWjhiZmsHmfFGrTbmqpCw4G-enFA9ibLM4Ja7l6iu1P58rhAMDsz7mzEjV62o3UrTIHodLM2dG2ABkqI28HwT5Mguw-N99C2dZ7X68WcOfScGVRFT4btCNMEd6h53oKAnwHcmtQGf-qUg8u8LtGSfAcuD-37cz9tIdDdpwZF-uxwyhnhuF7fIyk6XXRta9FZ7e2n8kujGxGnY32AKNA1Vs63OMgG6jbNCDZZrJS1e0vC_qmoVnzqfr7pTTT73N8J4j5lJrVb_PNOc6SvNe4hNpOWpcjXIV8GEMTlhjX6D2vJnaYmPti6fDWLTD1gP9_i1bLmq7VhPitmRHQqaSNT6oJEGrXeLN7yRRAOrEiSCsbJ6MiuZxMVd27Fp7z5HyEKE5_IcZF42baw0RBOeqn16ZJH5Pf5ZBwZxxhl24RQdw9Gn18Sf3-Kkhj-qpThJ1xqASD2uf5V5mV292uwL9KTDkJy8fRfmvb5eqnvZbrQOuO-7uySaWgSwcwMl9bFENNTUIwJeCSmQZNXrUH3CpgChLObp8b4LX7CpSKGtlXSim_E0Ksh9OQ6OKyQFkCraqyMhP_GOlvwHpn6_Zh4iXKjy6QnFWKi3-awVDMvIZNgwHasz7EwSjwW2tDywELZ9abli2bO7iMOC6ClVYuJvDr2_3cK5SQk5u8lHYoLSsIEv1TRVqha9Rq_kuaFNdrFrQJq0RjteLd1LjnSaGKnDZCMweTCopUBOYtj6B9KkNeExVp3aBxWFZ8Jolr92udgbSwaAFP3bxOVuHrO9Z4rnAHhT6zElI-xj1j60yAVW4_ilvWlipSkLjvUQP55ERfsDozIdA3vbHJgw_PkS9dDTkyjUYv4GuOFK7mrMQ26XxgtNRlTUiKcpIvlgVm5cYDP0FFYxM6CNN97Onrrjf7vXM3VDOgUMiit0NOsolBbfdvpq8Wi7H3T58YfkSi6665_vxPJBAEuXbhuEKYHReqtT_Mp7dtk989s6ncGe3H810DwhdPbseyUME9YSFLSugpv4QugO3pnUUzE_IszSkwcG4O7mQ6wNr2CpIce84proP20vo",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "00IPa4bBLsWqkdUPtfv1-Ao",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 898,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 12,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 12
+      }
+    ],
+    "thoughts_token_count": 1006,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1916,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

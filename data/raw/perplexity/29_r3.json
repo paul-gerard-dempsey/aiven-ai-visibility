@@ -1,0 +1,184 @@
+{
+  "background": false,
+  "completed_at": 1796163198,
+  "created_at": 1796163198,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_7115b946-2613-4719-bd68-4b0f99893c89",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Aiven vs Confluent for managed Kafka"
+      ],
+      "results": [
+        {
+          "date": "2025-09-09",
+          "id": 1,
+          "last_updated": "2026-11-23",
+          "snippet": "Aiven for Kafka: A Head to Head Comparison with Confluent\n# Apache Kafka®\nNow running 4.3\n## A better approach to managed Kafka\nGet complete control in any cloud with Aiven for Apache Kafka's fully managed, enterprise-grade streaming service.\n99.99% SLA\n50+ connectors\nRuns on any cloud\nIncludes $300 in free credits\n## Aiven for Kafka: A Head to Head Comparison\nAiven for Apache Kafka is designed from the ground up to deliver transparency, automation, and seamless integration across any cloud.\nBuilt to avoid the operational overhead, vendor lock-in, and unpredictable costs of proprietary platforms like Confluent.\n|Feature|Aiven|Confluent|Why it matters|\n|--|--|--|--|\n|**Predictable TCO**| | |Aiven's pricing provides clear and predictable costs, allowing for accurate budget forecasting and a lower Total Cost of Ownership.|\n|**Bring Your Own Cloud (BYOC)**| | |Aiven offers a true Bring Your Own Cloud (BYOC) model, giving organizations the best control over their cloud environment, data residency, and security posture. Complete freedom to deploy Kafka in any public cloud with multi-cloud approach that ensures you're never locked into a single provider.|\n|**Commitment to Open Source**| | |Aiven is built on 100% open-source technologies and actively contributes to the community, giving customers the freedom and flexibility to avoid vendor lock-in. Not just Kafka, but Kafka's entire open-source ecosystem - Connect, MirrorMaker 2, Schema Registry, and all essential components in one unified platform.|\n|**Powered by Diskless Kafka**| | |Aiven offers Open Source Diskless Kafka topics for BYOC customers that can cut your cross AZ data replication costs by as much as 80%. Confluent’s Diskless Offering is proprietary and only available at cluster level without the flexibility of both low latency and diskless topics in the same cluster.|\n|**Optimised Provisioning**| | |Aiven delivers opinionated Kafka with all the capabilities you love - legendary performance, retention, and replay. Pick throughput, retention, and replication tiers and click go. Get a secure, properly-sized cluster in seconds.|\n|**Scalable Growth**| | |Aiven's architecture and transparent pricing model are designed to support cost-effective growth, allowing businesses to scale their operations seamlessly and affordably.|\n|**All-Inclusive Pricing**| | |Aiven's all-inclusive pricing model bundles networking and other costs into a single, transparent price, simplifying budget management and eliminating surprise fees.|\n|**Unified Open Source Platform**| | |Aiven provides a unified platform where the best open-source services like PostgreSQL and OpenSearch can be easily integrated, creating a powerful and flexible data ecosystem.|\n|**Open Data Governance**| | |Aiven empowers customers with open data governance by supporting and contributing to open-source tools like Klaw, ensuring control over data policies without proprietary constraints.|\nComplete freedom to deploy Kafka in any public cloud with multi-cloud approach that ensures you're never locked into a single provider.|\nNot just Kafka, but Kafka's entire open-source ecosystem - Connect, MirrorMaker 2, Schema Registry, and all essential components in one unified platform.|\nConfluent’s Diskless Offering is proprietary and only available at cluster level without the flexibility of both low latency and diskless topics in the same cluster.|\nPick throughput, retention, and replication tiers and click go.\nGet a secure, properly-sized cluster in seconds.|\n## Enjoy high availability even with the smallest plan\n##### Startup\nStarting from\n$200/month\n##### Professional\nFor business-critical production and larger test environments\nStarting from\n$180/month\n##### Business\nStarting from\n$500/month\n## Why choose Aiven for Kafka\nBuilt on 100% open-source Kafka, Aiven eliminates complexity, reduces cost, and offers the flexibility modern teams need to scale quickly without lock-in.\nAnd, unlike proprietary platforms that add operational overhead, vendor lock-in, and unpredictable costs, Aiven is designed from the ground up to deliver transparency, automation, and seamless integration across your cloud environment.\nSimplified Operations\nAutomatic updates and upgrades.\nZero stress.\nFully managed Kafka reduces engineering effort, allowing teams to focus on innovation.\nMature Ecosystem\nAn ecosystem allowing schema management, enterprise integration, and data\nsynchronization.\nCost Optimization\nPredictable pricing, efficient resource allocation, and BYOC help control expenses and reduce total cost of ownership (TCO).\nAiven’s Committed to Open Source\nAiven not only offers Open Source we also contribute to the community by making key features available and sustainable, like tiered storage.\nEnterprise Reliability\n99.99% uptime SLA, automated failover, and self-healing infrastructure ensure business continuity with dedicated, experienced support staff.\nStreamlined Solutions\nEasily integrate Kafka with any of our other services, like ClickHouse or OpenSearch, for a single pane of glass, simplifying your platform and data operations.\n## How our customers use Apache Kafka\nAiven’s customers unlock major cloud savings and full control with it's BYOC (Bring Your Own Cloud) model.\n\"Aiven’s BYOC on AWS solution has saved us between 30% and 40% of our total spend on the mission-critical Aiven for Kafka service.\nAnd cost savings translate into competitive advantage for us.\"\nBrian Campbell\nSenior Director Software Engineering\nSee how Sophos saved 30%-40% on costs\n“Previously, the storage for each Kafka cluster was substantial.\nNow, thanks to tiered storage, we’ve reduced it by around 80% which has saved us a huge amount of money — and all without any latency issues.”\nYotam Spenser\nHead of Data Engineering\nSee how WalkMe reduced TCO by 40%\n## Frequently asked questions\n### How do Aiven and Confluent differ in their approach to monitoring?\nBoth platforms provide out-of-the-box monitoring.\nAiven provides a Grafana-based monitoring screen for all plans, offering metrics dashboards and easy integration with external monitoring tools like Datadog or Prometheus.\nConfluent's managed service features the Confluent Control Center for platform-wide monitoring, with integrations for other systems.\n### What is the difference in your open-source approach? Are all components truly open source?\nThis is a key differentiator.\nAiven is built on a 100% open-source foundation.\nWe provide **Karapace**, our open-source alternative to Confluent's Schema Registry and Kafka REST proxy.Confluent changed the license for some of its platform components (like Schema Registry and certain connectors) from the open-source Apache 2.0 license to the proprietary Confluent Community License.\nThis license restricts users from \"making available any software-as-a-service... that competes with Confluent.\"\nWith Aiven, you get a fully open-source data platform without vendor lock-in or proprietary licenses.\n### We want to move off a self-managed cluster but need to decide on a managed service. How do we choose?\nThe best choice depends on your team's priorities.\n- **Choose a managed service** like Aiven or Confluent if you want to free your developers from managing infrastructure.\nThis allows your team to focus on building applications, not managing clusters, while benefiting from a 99.99% uptime SLA.\n- **Aiven is ideal** if you prioritize transparent, all-inclusive pricing (including networking), a data platform with 10+ open-source services (not just Kafka), and a commitment to 100% open-source components.\nWant to try before you commit?\nStart with free Kafka, then prototype on the Developer Tier from $35/mo.\n### What do our migration options look like? Can we run a hybrid setup?\nYes.\nAiven supports flexible migration strategies, including a **hybrid-cloud model**.\nYou can use Aiven's migration services to move non-confidential data streams to the cloud while keeping highly confidential data on your existing on-premises environment.\nThis allows you to modernize at your own pace while ensuring compliance with any local data regulations.\n## Ready to See the Difference?\nLet us show you how Aiven for Kafka can reduce your costs, boost flexibility, and simplify your architecture—without locking you in.",
+          "source": "web",
+          "title": "Aiven for Kafka: A Head to Head Comparison with Confluent",
+          "url": "https://aiven.io/aiven-vs-confluent"
+        },
+        {
+          "date": "2026-11-30",
+          "id": 2,
+          "last_updated": "2026-12-01",
+          "snippet": "Aiven for Apache Kafka vs Confluent Cloud: Message Broker Comparison (2026) — Zaira Labs\n# Aiven for Apache Kafka vs Confluent Cloud: Message Broker Comparison\nAiven for Apache Kafka: Managed Apache Kafka with 99.99% SLA, independent storage and compute scaling, and leaderless S3 writes..\nConfluent Cloud: Fully managed Apache Kafka with serverless autoscaling across AWS, Azure, and GCP..\n...\n- Your project requires a managed Kafka cluster with zero operational overhead and automatic scaling to handle variable throughput without manual capacity planning.\n...\n|Aiven for Apache Kafka: avoid when|Confluent Cloud: avoid when|\n|--|--|\n|You need self-hosted or on-premises Kafka deployment—Aiven is cloud-only SaaS with no self-hosted option.|You require on-premises or private cloud deployment with full control over infrastructure—Confluent Cloud is cloud-only; use Confluent Platform or Confluent Private Cloud for self-managed options.|\n|Your compliance or data residency requirements mandate running Kafka in a private data center or air-gapped environment.|You need a free or freemium tier to prototype—Confluent Cloud has no generous standing free tier (only the first eCKU of a Basic cluster is free), only a one-time $400 trial credit; consider Apache Kafka or Confluent Platform for cost-free evaluation.|\n|You require custom Kafka broker modifications or internal plugins that deviate from upstream Apache Kafka—Aiven enforces upstream alignment.|Your organization cannot commit to consumption-based pricing or requires fixed monthly costs—Confluent Cloud charges per GB ingested/egressed and per connector instance, making costs variable and difficult to cap.|\n|You have extremely latency-sensitive workloads requiring sub-millisecond P99 guarantees—Aiven's diskless topics show P99 latency of 1500ms in production, with future targets of 800ms.|—|\n...\n|Aiven for Apache Kafka|Confluent Cloud|\n|--|--|\n|Managed operations and 99.99% SLA reduce operational burden and time-to-production, but cloud-only deployment eliminates options for on-premises or hybrid infrastructure.|Serverless autoscaling eliminates capacity planning and over-provisioning, reducing infrastructure spend by up to 60% vs. self-managed Kafka, but Consumption-based pricing (per GB ingested/egressed, per connector) makes costs variable and harder to forecast than fixed monthly infrastructure bills.|\n|Upstream-aligned Kafka ensures compatibility with all existing clients and tools, but custom broker modifications or internal plugins are not supported.|80+ fully managed connectors eliminate months of custom connector development, testing, and maintenance, but Connector pricing is per-instance; running many connectors across multiple topics increases operational costs compared to a single self-managed connector fleet.|\n|Independent storage/compute scaling and diskless topics lower TCO for mixed hot/cold workloads, but P99 diskless latency (1500ms production, future 800ms) may not suit ultra-low-latency use cases.|99.99% uptime SLA and built-in multi-region replication provide high availability and disaster recovery without custom failover logic, but Vendor lock-in to Confluent Cloud; migrating to self-managed Kafka or another platform requires significant refactoring of governance, security, and connector integrations.|",
+          "source": "web",
+          "title": "Aiven for Apache Kafka vs Confluent Cloud: Message Broker Comparison (2026)",
+          "url": "https://zairalabs.ai/guide/compare/aiven-for-apache-kafka-vs-confluent-cloud/"
+        },
+        {
+          "date": "2026-10-21",
+          "id": 3,
+          "last_updated": "2026-10-27",
+          "snippet": "## Finding the perfect fit for your business\n|Managed service offering|Aiven for Apache Kafka®|Confluent|\n|--|--|--|\n|Experts manage your data infrastructure for you|✓|✓|\n|Supported Open-Source Technologies in same platform|10 - Kafka, Flink, OpenSearch, ClickHouse, PostgreSQL, MySQL, Redis, Cassandra & Grafana.|2 - Kafka, Flink|\n|Multi-Cloud|5 - AWS, Microsoft Azure, Google Cloud, Digital Ocean & UpCloud|3 - AWS, Microsoft Azure & Google Cloud.|\n|Dedicated Servers|✓|✓|\n|Default configurations based on use-case|✓|✓|\n|Replication|✓|✓|\n|Wide range of integrations|✓|✓|\n|Availability|99.99% across all plans|99.95% Basic & Single AZ clusters. 99.99% Multi AZ clusters|\n99.99% Multi AZ clusters|\n...\n|Pricing model|Aiven for Apache Kafka®|Confluent|\n|--|--|--|\n|Transparent pricing at all plans|✓|No|\n|Networking included|✓|No|\n|Data Migration Services included|✓|No. Data transfer costs added to cluster costs|\n|Bring Your Own Cloud (BYOC) support, to run on your cloud account|✓|Not supported.|\n|Unlimited number of Kafka topics/partitions|✓|No|\n|Virtual Private Cloud|✓ Included for all plans|✓ Only with Enterprise|\n|Data Storage charges|Included in Price|Per GB/Hour Charge|\n|Kafka Connector included|✓|Charge / Connector Unit|",
+          "source": "web",
+          "title": "Cut costs by 40% on Apache Kafka",
+          "url": "https://aiven.io/cut-your-apache-kafka-costs-with-aiven-by-up-to-40-percent"
+        },
+        {
+          "date": "2026-10-13",
+          "id": 4,
+          "last_updated": "2026-11-22",
+          "snippet": "Confluent Cloud suits teams that want connectors, governance and stream processing in one service.\n...\nAiven and NetApp Instaclustr run open-source Kafka on several clouds.\n...\n**Confluent Cloud.** Confluent’s fully managed service runs on AWS, Microsoft Azure and Google Cloud.\n...\n**Aiven.** Aiven for Apache Kafka runs on AWS, Google Cloud and Azure.\nIt includes Karapace as a schema registry and offers managed Kafka Connect (Aiven for Apache Kafka).\nA BYOC option runs Classic Kafka in your own cloud account.\n...\n|Provider|Engine|Clouds|Runs in your account?|Managed extras|\n|--|--|--|--|--|\n|Confluent Cloud|Confluent’s Kafka service|AWS, Azure, Google Cloud|Via WarpStream BYOC|Connectors, Schema Registry, five cluster types|\n|Amazon MSK|Apache Kafka|AWS only|AWS-run, attached to your VPC|Serverless, Express brokers, MSK Connect|\n|Aiven|Apache Kafka|AWS, Google Cloud, Azure|Yes, BYOC|Karapace, Kafka Connect, diskless topics|\n|NetApp Instaclustr|Open-source Apache Kafka|AWS, Azure, Google Cloud|Yes, BYOC|MirrorMaker 2 mirroring, 24×7 support|\n|Axual|Apache Kafka on Strimzi|Axual Cloud, private cloud, on-premises|Yes, private cloud or on-premises|Self-service, governance, Apicurio|\n|Redpanda Cloud|Kafka API-compatible engine|AWS, Google Cloud, Azure|Yes, BYOC|Serverless tier, Redpanda Connect|\n...\n## Frequently asked questions\nConfluent Cloud suits teams that want many managed extras, while Amazon MSK suits AWS-first teams.",
+          "source": "web",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        },
+        {
+          "date": "2026-09-09",
+          "id": 5,
+          "last_updated": "2026-11-18",
+          "snippet": "The best managed Kafka providers beyond the hyperscalers in 2026 are Confluent Cloud for the fullest platform, Aiven and Instaclustr for open-source Apache Kafka across clouds, Redpanda for a Kafka-compatible engine, and OVHcloud or DigitalOcean for small clusters with simple pricing.\n...\n**Beyond AWS, Google Cloud and Azure, the managed Kafka providers worth shortlisting are Confluent Cloud (Standard from about $385 a month), Aiven (Professional from $180 a month), Instaclustr (quote only), Redpanda Cloud (no published rates), OVHcloud (from about $139 per node a month) and DigitalOcean (from $147 a month for three nodes).\n...\n|Route|List price|What drives the bill|Published uptime or response terms|Who answers a Kafka-layer incident|\n|--|--|--|--|--|\n|Self-managed Apache Kafka|No licence fee (Apache 2.0); you pay for brokers, storage and cross-zone traffic at your own cloud or data-centre rates|Infrastructure, plus engineer time: AceMQ puts a partial engineer at $50,000 or more a year fully loaded|Whatever you build|Your on-call|\n|Self-managed Kafka with AceMQ support|Quote only; independent Kafka support generally runs about $24,000 to $72,000 a year|Broker count, environments and response tier|24/7 cover with response targets from 15 minutes, by plan, (a response time, not an uptime figure)|A senior Kafka engineer on topics, consumers and connectors, for self-managed, Confluent Platform and MSK clusters|\n|Amazon MSK|Standard broker kafka.m7g.large $0.204 an hour in US East (N. Virginia), about $149 for a 730-hour month; storage $0.10 per GB-month; no charge for replication traffic between brokers|Broker-hours and storage; Express brokers and MSK Serverless meter differently|Service credits of 10%, 25% and 100% when monthly uptime falls below 99.9%, 99.0% and 95.0%|AWS supports the service under your AWS Support plan (Business Support+ is the greater of $29 a month or 9% of the first $10,000 of monthly charges); topics, consumers and connectors stay yours|\n|Confluent Cloud|Basic $0 a month; estimated starting cost about $385 a month for Standard and about $895 for Enterprise; storage $0.08 per GB-month|eCKU-hours, data in and out ($0.035 to $0.050 per GB on Standard), storage, connectors and Flink billed separately|Basic 99.5%; Standard and Enterprise 99.9% with one eCKU and 99.99% with two or more|Confluent support plans: Business is the greater of $1,000 a month or a tiered percentage of usage, with a 60-minute P1 first response; Premier is priced on request|\n|Aiven for Apache Kafka|Free $0; Developer $35 a month; Professional from $180 a month|The plan you pick, from Aiven's pricing page|Developer 99%; Professional 99.99%|Aiven support tiers: Advanced is the greater of $2,500 or 10% of monthly charges (30-minute P1 response); Premium the greater of $10,000 or 10% (15-minute)|\n...\nThe fullest managed Kafka: Confluent runs the cluster in its account in your chosen cloud and region, and sells the surrounding platform with it: Schema Registry, a connector catalogue, ksqlDB, stream governance, and tiered storage.",
+          "source": "web",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "date": "2026-09-28",
+          "id": 6,
+          "last_updated": "2026-11-25",
+          "snippet": "It's easier to use because Aiven for Apache Kafka handles the maintenance, so we have less to manage.\nWe only use Kafka to manage its connectivity.\"\n...\n\"We ensure seamless management of Kafka through Confluent, allowing all of our Kafka activities to be handled by a third party.\"\n...\nAiven for Apache Kafka is a robust data streaming platform utilized for real-time analytics, event-driven architectures, and message brokering, enhancing data processing across systems.\n...\nKey features like Kafka Connect and real-time processing make it valuable for data streaming projects while ensuring high availability with a Multi-Region Cluster.",
+          "source": "web",
+          "title": "Aiven Platform vs Confluent comparison",
+          "url": "https://www.peerspot.com/products/comparisons/aiven-platform_vs_confluent"
+        },
+        {
+          "date": "2026-11-29",
+          "id": 7,
+          "last_updated": "2026-12-01",
+          "snippet": "Confluent Cloud vs Aiven for Apache Kafka (2026)\n...\n# Confluent Cloud vs Aiven for Apache Kafka\n...\nAiven for Apache Kafka is cheaper to start at $35/mo against $385/mo.\nOn deployment model, Aiven for Apache Kafka gives you Hybrid where Confluent Cloud offers Cloud.\nConfluent Cloud leads on connectors listed: 80 connectors versus 36 connectors.\nConfluent Cloud is the better fit for enterprises needing governed managed Kafka.\nAiven for Apache Kafka is the better fit for teams wanting affordable managed Kafka.\n...\n|Feature|**Confluent Cloud** **9.2**/10 Visit ↗|**Aiven for Apache Kafka** **9.0**/10 Visit ↗|\n|--|--|--|\n|At a glance|||\n|Editor score|9.2|9.0|\n|Ranking|#2 in Event Streaming Platforms|#3 in Event Streaming Platforms|\n|Best for|Enterprises needing governed managed Kafka|Teams wanting affordable managed Kafka|\n|Pricing model|Free plan + paid|Free plan + paid|\n|Starting price|$385/mo|$35/mo (best)|\n|Free plan|✓|✓|\n|Free trial|30 days|30 days|\n|Free trial length|30 days · card required|30 days|\n|Deployment|Cloud|Cloud|\n|Platforms|Web|Web|\n|Support|Tickets, Community, Docs · 24/7|Community, Docs|\n|Compliance|SOC 2, ISO 27001, GDPR, PCI DSS, SSO/SAML|SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS, SSO/SAML|\n|Integrations|150+ integrations|4 integrations|\n|Built for|Small business, Mid-market, Enterprise|Small business, Mid-market, Enterprise|\n|Features Confluent Cloud 2/2 · Aiven for Apache Kafka 2/2|||\n|Stream processing|✓|✓|\n|Schema registry|✓|✓|\n|Specs|||\n|Deployment model|Cloud|Hybrid|\n|Maximum retention|Not checked yet|3 days|\n|Delivery guarantee|Both|Both|\n|Connectors listed|80 connectors (best)|36 connectors|\n|Supported client languages|Java, Python, Go, JavaScript, .NET, C/C++|Java, Scala, Python, Node.js|\n|Our review|||\n|Pros|- Fully managed Kafka with autoscaling and 80+ connectors - Schema Registry, Flink processing, governance, and lineage - TLS, RBAC, ACLs, audit logs, and SAML/SSO controls|- Free plan includes Schema Registry and REST proxy - 36 connectors plus Kafka Connect and MirrorMaker 2 compatibility - TLS, SASL, ACLs, and client-certificate authentication|\n|Cons|- Standard starts at $385 per month - Consumption-based billing varies by usage and cloud region - Advanced enterprise features require the $895-per-month plan|- Free plan is limited to 250 KiB/s and five topics - Retention is limited to three days on Free and Developer - Developer pricing and retention vary by cloud and region|\n|Our verdict|Confluent Cloud is a cloud service for organizations building real-time data pipelines, event-driven applications, streaming analytics, and data integrations. It provides fully managed Apache Kafka clusters through web and API access, with…Read the review →|Aiven for Apache Kafka is a fully managed Apache Kafka service for event-driven applications, data pipelines, and stream-processing systems. It provides managed clusters with configurable topics, partitions, and retention, alongside…|\n...\nIt provides fully managed Apache Kafka clusters through web and API access, with…Read the review →|Aiven for Apache Kafka is a fully managed Apache Kafka service for event-driven applications, data pipelines, and stream-processing systems.\nIt provides managed clusters with configurable topics, partitions, and retention, alongside…|\n...\nManaged Kafka with a free plan, schema tools, connectors, replication, and hybrid deployment.",
+          "source": "web",
+          "title": "Confluent Cloud vs Aiven for Apache Kafka (2026)",
+          "url": "https://www.itechguides.com/compare/confluent-cloud-vs-aiven-for-apache-kafka/"
+        },
+        {
+          "date": "2026-02-12",
+          "id": 8,
+          "last_updated": "2026-10-31",
+          "snippet": "Aiven for Apache Kafka® is now FREE!\nStart your cluster with fully managed Schema registry and REST proxy.|\n...\n## Aiven for Kafka: A head to head comparison\nAiven for Apache Kafka is designed from the ground up to deliver transparency, automation, and seamless integration across any cloud.\n...\n|Feature|Aiven|Confluent|Why it matters|\n|--|--|--|--|\n|**Predictable TCO**| | |Aiven's pricing provides clear and predictable costs, allowing for accurate budget forecasting and a lower Total Cost of Ownership.|\n|**Bring Your Own Cloud (BYOC)**| | |Aiven offers a true Bring Your Own Cloud (BYOC) model, giving organizations the best control over their cloud environment, data residency, and security posture. Complete freedom to deploy Kafka in any public cloud with multi-cloud approach that ensures you're never locked into a single provider.|\n|**Commitment to Open Source**| | |Aiven is built on 100% open-source technologies and actively contributes to the community, giving customers the freedom and flexibility to avoid vendor lock-in. Not just Kafka, but Kafka's entire open-source ecosystem - Connect, MirrorMaker 2, Schema Registry, and all essential components in one unified platform.|\n|**Powered by Diskless Kafka**| | |Aiven offers Open Source Diskless Kafka topics for BYOC customers that can cut your cross AZ data replication costs by as much as 80%. Confluent’s Diskless Offering is proprietary and only available at cluster level without the flexibility of both low latency and diskless topics in the same cluster.|\n|**Optimised Provisioning**| | |Aiven delivers opinionated Kafka with all the capabilities you love - legendary performance, retention, and replay. Pick throughput, retention, and replication tiers and click go. Get a secure, properly-sized cluster in seconds.|\n|**Scalable Growth**| | |Aiven's architecture and transparent pricing model are designed to support cost-effective growth, allowing businesses to scale their operations seamlessly and affordably.|\n|**All-Inclusive Pricing**| | |Aiven's all-inclusive pricing model bundles networking and other costs into a single, transparent price, simplifying budget management and eliminating surprise fees.|\n|**Unified Open Source Platform**| | |Aiven provides a unified platform where the best open-source services like PostgreSQL and OpenSearch can be easily integrated, creating a powerful and flexible data ecosystem.|\n|**Open Data Governance**| | |Aiven empowers customers with open data governance by supporting and contributing to open-source tools like Klaw, ensuring control over data policies without proprietary constraints.|\nConfluent’s Diskless Offering is proprietary and only available at cluster level without the flexibility of both low latency and diskless topics in the same cluster.|",
+          "source": "web",
+          "title": "Zero-risk migration for Kafka.",
+          "url": "https://aiven.io/aiven-migrate-off-confluent"
+        },
+        {
+          "id": 9,
+          "last_updated": "2026-11-23",
+          "snippet": "Aiven for Apache Kafka vs. Confluent Comparison\n# Aiven for Apache Kafka vs. Confluent Comparison Chart\n| | | | | | | |\n|--|--|--|--|--|--|--|\n|## Aiven for Apache Kafka Aiven| |## Confluent| |+| |+|\n|Learn More about Aiven for Apache Kafka Update Features for Aiven for Apache Kafka| |Learn More about Confluent Update Features for Confluent| |Add To Compare| |Add To Compare|\n...\n### About Apache Kafka as a fully manag\ned service, with zero vendor lock-in and a full set of capabilities to build your streaming pipeline.\nSet up fully managed Kafka in less than 10 minutes — directly from our web console or programmatically via our API, CLI, Terraform provider or Kubernetes operator.\n...\nWith Aiven’s hosted and managed-for-you Apache Kafka, you can set up clusters, deploy new nodes, migrate clouds, and upgrade existing versions — in a single mouse click — and monitor them through a simple dashboard.| |Confluent:\n...\n### Audience Companies interested in a powerful managed Apache Kafka service| |Confluent:",
+          "source": "web",
+          "title": "Aiven for Apache Kafka vs. Confluent Comparison",
+          "url": "https://sourceforge.net/software/compare/Aiven-Apache-Kafka-vs-Confluent/"
+        },
+        {
+          "date": "2026-10-26",
+          "id": 10,
+          "last_updated": "2026-11-28",
+          "snippet": "Kafka Pricing 2026: Confluent vs MSK vs Aiven vs Self-Hosted | AceMQ\n- Databases & Caching6\n...\nAceMQ sells that support as Kafka support and operates clusters as managed Kafka.\n...\n| |Self-managed Apache Kafka with AceMQ support|Confluent Cloud|Amazon MSK|Aiven for Apache Kafka|Redpanda|\n|--|--|--|--|--|--|\n|What you pay for|Your own infrastructure, plus a support contract; Apache Kafka is Apache 2.0 licensed|Elastic capacity (eCKU-hours), data in and out, stored data, and add-ons billed separately|Broker-hours and storage (provisioned), or cluster-hours, partition-hours and data (Serverless)|A plan billed per hour, plus storage, extra services and networking by use|Cloud usage (hours, GB in and out, GB stored), BYOC compute units, or a self-managed Enterprise Edition licence|\n|Published list price|Support is quote only; independent Kafka support generally runs about $24,000 to $72,000 a year, roughly $2,000 to $6,000 a month|Basic $0 a month; Standard about $385; Enterprise about $895; Freight about $2,300 (starting costs at 70% utilisation)|Standard kafka.m7g.large $0.204 per broker-hour; Express express.m7g.large $0.408 per broker-hour; Serverless $0.75 per cluster-hour|Free $0; Developer $35 a month; Professional from $180 a month|No numeric rates published; Serverless is pay as you go or annual commit, BYOC is annual commitment|\n|Data in and out|Your cloud's network rates|$0.035 to $0.050 per GB on Standard; $0.020 to $0.050 on Enterprise|Provisioned: no charge for replication between brokers. Express $0.01 per GB ingested. Serverless $0.10 per GB in, $0.05 per GB out|Metered on consumption|Ingress and egress billed per GB (rates not published)|\n|Stored data|Your disks or object storage|$0.08 per GB-month (Freight $0.03)|$0.10 per GB-month|Set by plan and storage added|Billed per GB-hour (rate not published)|\n|Billed separately|Monitoring, on-call, upgrades|Connectors, Schema Registry per environment, networking, Flink; Dedicated clusters are price on request|MSK Connect $0.11 per MCU-hour; Replicator; multi-VPC connectivity; standard AWS data transfer|Support tiers, BYOC, extra services|Enterprise connectors and enterprise features need a paid plan or licence|\n|Where the bill surprises|Cross-zone traffic and the hours engineers spend on the cluster|Data charges and extra consumer groups at high throughput|Idle Serverless clusters and replicated storage on provisioned brokers|Network use above the plan's fair-use allowance|Unknown until a quote|\n...\n|Monthly cost, rounded to $100|5 MB/s|50 MB/s|250 MB/s|\n|--|--|--|--|\n|Apache Kafka with AceMQ support: support contract only|$2,000 to $6,000|$2,000 to $6,000|$2,000 to $6,000|\n|Confluent Cloud Standard (1, 2 and 10 eCKUs)|$1,700 to $2,100|$12,700 to $16,700|$63,600 to $83,300|\n|Confluent Cloud Enterprise (1, 1 and 5 eCKUs)|$2,000 to $3,200|$9,000 to $17,200|$44,800 to $86,000|\n|Amazon MSK Express (3, 4 and 17 brokers)|$1,300 to $1,900|$5,500 to $11,600|$26,800 to $57,000|\n|Amazon MSK Serverless|$2,900|$23,400|$114,300 (check the Serverless quotas first)|\n|Aiven for Apache Kafka|Between $1,391 (3 MB/s) and $4,226 (10 MB/s), Aiven's own estimates|Not published|Not published|\n|Redpanda|Not published|Not published|Not published|\n...\n## Aiven and Redpanda pricing\n**Aiven** publishes plan prices: Free at $0 a month for up to 250 KiB/s, Developer at $35 a month (or $0.04 an hour) for up to 1 MB/s with a 99% SLA, and Professional from $180 a month (or $3.84 an hour) with unlimited throughput and a 99.99% SLA.",
+          "source": "web",
+          "title": "Kafka Pricing 2026: Confluent vs MSK vs Aiven vs Self-Hosted",
+          "url": "https://acemq.com/compare/kafka-pricing/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "**Choose Confluent Cloud if you want a broader, integrated streaming platform; choose Aiven if you prioritize upstream Apache Kafka, cloud flexibility, and simpler cost forecasting.** The deciding factors are usually ecosystem features, deployment model, and the *total* bill for your workload—not the entry price alone.\n\n| | Aiven | Confluent Cloud |\n|---|---|---|\n| **Kafka and portability** | Closely aligned with open-source Apache Kafka; supports multiple clouds and offers BYOC options. A good fit when keeping infrastructure and vendor choices flexible matters.[1][4] | Managed Kafka with an extensive set of platform features. Some surrounding components are proprietary, so assess their licenses and portability requirements.[1] |\n| **Platform features** | Provides managed Kafka tooling, including Kafka Connect and Karapace, plus other open-source data services on the Aiven platform.[1][4] | Stronger fit when you want a tightly integrated streaming stack with a broad connector catalog, governance, and stream processing.[4][5] |\n| **Pricing** | Pricing is presented as plan-based and more predictable; listed tiers include Developer from about $35/month and Professional from about $180/month, though actual costs depend on configuration and region.[5][10] | Usage-based costs can include capacity, data transfer, storage, connectors, and add-ons. This can suit variable workloads, but estimate your actual traffic and features before comparing totals.[5][10] |\n| **Availability** | Aiven advertises a 99.99% SLA for its service.[1][3] | Availability depends on tier and cluster configuration; multi-zone setups can offer 99.99%.[3][5] |\n\n**Rule of thumb:** Pick **Aiven** for open-source alignment, multi-cloud/BYOC flexibility, or a more predictable bill. Pick **Confluent** when its connectors, governance, and integrated streaming tools reduce the amount your team would otherwise have to build and operate. Compare both using your expected throughput, retention, regions, connector count, and network traffic; published starting prices are not apples-to-apples.[1][4][5][10]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_3cefa35d-f4a3-47dc-be4a-f2596ef0202e",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 9e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00022,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00131
+    },
+    "input_tokens": 8969,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 8966,
+      "cached_tokens": 8966
+    },
+    "output_tokens": 443,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 9412
+  },
+  "user": null
+}

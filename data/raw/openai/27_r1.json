@@ -1,0 +1,170 @@
+{
+  "id": "resp_0ddaec168ccdc6d5006b0f52944f5487d2aeade20e1cb31429",
+  "access_programs": null,
+  "created_at": 1796166292.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0ddaec168ccdc6d5006b0f5295008487d29e845dc0768ab23d",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Aiven what is Aiven pricing PostgreSQL Kafka free tier official pricing"
+        ],
+        "query": "Aiven what is Aiven pricing PostgreSQL Kafka free tier official pricing",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0ddaec168ccdc6d5006b0f52972b6887d2b0b31e4ad14d71df",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 485,
+              "start_index": 418,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql?utm_source=openai"
+            },
+            {
+              "end_index": 1776,
+              "start_index": 1727,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/?utm_source=openai"
+            },
+            {
+              "end_index": 2361,
+              "start_index": 2294,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql?utm_source=openai"
+            },
+            {
+              "end_index": 4078,
+              "start_index": 4011,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven is a fully managed cloud data platform** that allows developers and businesses to host databases, data streaming services, analytics engines, and search engines without having to manage the underlying servers themselves.\n\nIt runs on cloud providers such as AWS, Google Cloud, Microsoft Azure, and DigitalOcean. Aiven handles infrastructure provisioning, maintenance, backups, monitoring, and software updates. ([aiven.io](https://aiven.io/pricing/postgresql?utm_source=openai))\n\n## 1. What can you use Aiven for?\n\n| Service | Purpose |\n|---|---|\n| PostgreSQL | Relational database for applications |\n| MySQL | Relational database for websites and applications |\n| Valkey | Redis-compatible caching and in-memory storage |\n| Apache Kafka | Real-time data streaming and event processing |\n| OpenSearch | Full-text search and log analytics |\n| ClickHouse | High-performance data analytics |\n| Grafana | Monitoring and data visualization |\n| Kafka Connect | Data integration and automated pipelines |\n\nFor example, if you're building a website, mobile application, AI application, or SaaS product, you can use Aiven to host your database rather than configuring and maintaining your own database server.\n\n## 2. How much does Aiven cost?\n\nAs of December 1, 2026, Aiven offers both permanently free and paid hosting plans.\n\n### Starting prices\n\n| Service | Free tier | Starting paid price |\n|---|---:|---:|\n| PostgreSQL | Yes | $5/month |\n| MySQL | Yes | $5/month |\n| OpenSearch | Yes | $5/month |\n| Apache Kafka | Yes | $35/month |\n| Valkey | Yes | Configuration dependent |\n| ClickHouse | — | Configuration dependent |\n\nThese are advertised starting prices in USD, not necessarily the cost of production-grade deployments. ([aiven.io](https://aiven.io/?utm_source=openai))\n\n## 3. What do you get for free?\n\nUsing Aiven PostgreSQL as an example:\n\n| Feature | Free plan | $5/month plan |\n|---|---:|---:|\n| CPU | 1 | 1 |\n| RAM | 1 GB | 1 GB |\n| Storage | 1 GB | 8 GB |\n| Dedicated virtual machine | Yes | Yes |\n| Managed hosting | Yes | Yes |\n| Automated backups | Yes | Yes |\n| Monitoring | Yes | Yes |\n| Always-on operation | Subject to inactivity restrictions | Yes |\n\nThe free PostgreSQL plan also has a maximum of 20 database connections and does not include built-in connection pooling. ([aiven.io](https://aiven.io/pricing/postgresql?utm_source=openai))\n\nThe free tier requires no credit card and has no fixed expiration date.\n\n## 4. What are the advantages and disadvantages?\n\n| Advantages | Disadvantages |\n|---|---|\n| Permanently free hosting options | Limited free-tier resources |\n| No server administration | Higher costs as infrastructure scales |\n| Automated database backups | Inactive free services may be powered off |\n| Multiple cloud providers | Some advanced features require paid plans |\n| Open-source database technologies | Free plans have no guaranteed uptime SLA |\n| Predictable plan-based pricing | Not a complete application backend by itself |\n\n## 5. Is Aiven suitable for your project?\n\nAiven is worth considering if you're building:\n\n- A personal website or portfolio.\n- A SaaS application.\n- A Python, Java, PHP, or Node.js backend.\n- An AI application that needs a database.\n- An e-commerce platform.\n- A real-time data processing system.\n- A database for a school or personal project.\n\nFor example, your application could run on Vercel or another hosting provider while its PostgreSQL database runs on Aiven.\n\n**For a small application, you could potentially spend nothing on your database hosting or just $5 per month if you need additional storage and continuous availability.**\n\nFor larger commercial applications, the exact cost depends on which database you choose, storage requirements, RAM, cloud provider, geographic region, and high-availability requirements. Since you haven't specified a particular workload, the prices above represent entry-level plans rather than a customized cost estimate.\n\nYou can check the full pricing through Aiven's official pricing page. ([aiven.io](https://aiven.io/pricing/postgresql?utm_source=openai))",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166300.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10859,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 905,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 11764
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

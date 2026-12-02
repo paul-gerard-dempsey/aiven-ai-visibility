@@ -1,0 +1,192 @@
+{
+  "id": "resp_08559a802ac58ae2006b0f330a187087d28bf8dcf64d35b21b",
+  "access_programs": null,
+  "created_at": 1796158218.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_08559a802ac58ae2006b0f330ac88c87d2a35e25196624185c",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed postgres free tier Neon Supabase 2026 pricing free postgres prototyping",
+          "free managed postgres tier Aiven free PostgreSQL Render free 30 days pricing"
+        ],
+        "query": "managed postgres free tier Neon Supabase 2026 pricing free postgres prototyping",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_08559a802ac58ae2006b0f330e33e087d2a00f950f219a15c9",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:neon.com pricing free 100 CU hours 1 GB project Neon",
+          "site:prisma.io postgres pricing free 2 GB 200000 operations"
+        ],
+        "query": "site:neon.com pricing free 100 CU hours 1 GB project Neon",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_08559a802ac58ae2006b0f33104e4887d2a2b538939a26cd1e",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 916,
+              "start_index": 792,
+              "title": "Neon gives you 100 projects for free, with 1 GB of Postgres storage each - Neon",
+              "type": "url_citation",
+              "url": "https://neon.com/blog/neon-free-plan-1-gb-per-project?a=d1d838a4-ed12-4a55-948f-01079b60dd68&utm_source=openai"
+            },
+            {
+              "end_index": 1285,
+              "start_index": 1161,
+              "title": "Neon gives you 100 projects for free, with 1 GB of Postgres storage each - Neon",
+              "type": "url_citation",
+              "url": "https://neon.com/blog/neon-free-plan-1-gb-per-project?a=d1d838a4-ed12-4a55-948f-01079b60dd68&utm_source=openai"
+            },
+            {
+              "end_index": 1598,
+              "start_index": 1534,
+              "title": "Pricing & Fees | Supabase",
+              "type": "url_citation",
+              "url": "https://supabase.com/pricing?utm_source=openai"
+            },
+            {
+              "end_index": 2006,
+              "start_index": 1929,
+              "title": "Aiven for PostgreSQL® free tier | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+            },
+            {
+              "end_index": 2345,
+              "start_index": 2258,
+              "title": "Free PostgreSQL Hosting | Prisma Postgres",
+              "type": "url_citation",
+              "url": "https://www.prisma.io/postgres/free-postgresql-hosting?utm_source=openai"
+            }
+          ],
+          "text": "**Neon is my default recommendation for free managed PostgreSQL for prototyping.** Supabase and Aiven are also excellent alternatives, depending on your requirements.\n\n### Free managed PostgreSQL providers\n\nCurrent free-tier offerings as of December 1, 2026:\n\n| Provider | Free database storage | Free-tier limitations | Best for |\n|---|---:|---|---|\n| **Neon** | 1 GB/project, 20 GB total | 100 compute unit-hours/project/month | General-purpose prototyping |\n| **Supabase** | 500 MB/project | Pauses after 7 days of inactivity | Full-stack applications |\n| **Aiven** | 1 GB | 1 CPU, 1 GB RAM | Traditional managed PostgreSQL |\n| **Prisma Postgres** | 2 GB | 200,000 operations/month | TypeScript applications |\n| **Render** | 1 GB | Expires after 30 days | Temporary prototypes |\n\nSources: ([neon.com](https://neon.com/blog/neon-free-plan-1-gb-per-project?a=d1d838a4-ed12-4a55-948f-01079b60dd68&utm_source=openai))\n\n### 1. Neon — Best overall\n\n- Up to 100 projects.\n- Automatic scale-to-zero.\n- Database branching.\n- Connection pooling.\n- Standard PostgreSQL connection strings.\n- Particularly suitable for intermittent workloads and serverless applications. ([neon.com](https://neon.com/blog/neon-free-plan-1-gb-per-project?a=d1d838a4-ed12-4a55-948f-01079b60dd68&utm_source=openai))\n\n**Drawback:** Potential cold-start latency.\n\n### 2. Supabase — Best all-in-one backend\n\n- Two active free projects.\n- Built-in authentication.\n- Automatically generated APIs.\n- Real-time subscriptions.\n- 1 GB file storage.\n- Web-based SQL editor. ([supabase.com](https://supabase.com/pricing?utm_source=openai))\n\n**Drawback:** Inactive projects are paused, and automatic backups aren't included. Paid plans start at $25/month.\n\n### 3. Aiven — Best traditional managed PostgreSQL\n\n- Single-node PostgreSQL instance.\n- 1 CPU and 1 GB RAM.\n- Backups included.\n- Metrics and log monitoring.\n- No credit card required.\n- No fixed expiration date. ([aiven.io](https://aiven.io/docs/products/postgresql/concepts/pg-free-tier))\n\n**Drawback:** Limited infrastructure configuration and storage.\n\n### 4. Prisma Postgres — Best for Prisma ORM users\n\n- 2 GB free storage.\n- Up to 50 databases per workspace.\n- Connection pooling.\n- Unlimited data transfer.\n- No credit card required. ([prisma.io](https://www.prisma.io/postgres/free-postgresql-hosting?utm_source=openai))\n\n**Drawback:** Monthly query-operation limits and no automated backups on the free tier.\n\n### Which should you choose?\n\n| Your use case | Recommendation |\n|---|---|\n| Just need a PostgreSQL connection string | **Neon** |\n| Python, FastAPI, Django, Flask backend | **Neon** |\n| Next.js or serverless application | **Neon** |\n| Authentication, database and file storage | **Supabase** |\n| Traditional database instance with backups | **Aiven** |\n| Prisma ORM and TypeScript | **Prisma Postgres** |\n| Multiple experimental projects | **Neon** |\n\n**I'd start with Neon**, store the connection string in a `DATABASE_URL` environment variable, and use your preferred ORM or PostgreSQL driver.\n\nThis recommendation assumes a low-traffic prototype with intermittent usage. If you require continuous availability, predictable latency, larger datasets, or guaranteed backups, the choice may differ.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158228.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 17086,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 827,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 17913
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

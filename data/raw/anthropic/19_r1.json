@@ -1,0 +1,390 @@
+{
+  "id": "msg_011Chbinr1WVqhzz5qvhLR56",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS2wUKEAgUGAI4AUIIdGhpbmtpbmcSDIiY3N44mAxQNkKI7BoMHMFI8imhHsvYLYdWIjDF/wc+JN3U/1rjFwpRF3IafN8TBTlj56h+QacgR5XXEqlutJVebyqRiDSLHjkV6pkq+ASxb1GdbG05rJH11SMzBYduafKxEy5zo8UyY2W787ARJzh3IZYrUzro6B+MPLtEj/7PNAV137HwXuntY8xJ5P0JNdCXY0QfViDUXOiMX/UIEx477tcd71GApPrU1AkiwuNg4i8O82ESQvUXer7couAfjUwLweO/6wlYqsloAUwwfiqPLKH7x/Jwtilv2AiqJ+GlIa83py4R/LtaVK9VD9x2EAtzZcfYTbw6yd4E39F81LmwQpX6yhWVP6/UX4OOj8xgqKLeVQDWDnQ9vGU/yddeqx0yDAOc8oQfqYpKTTg6/A04V/KBVyD6lujT/3nwxedMOgDtU6zAoYfb3Tz6WyLJs01rH41UJb3OxRbnN+SSdA3McLiAAkgGNPck8SkpUCT90ntIHWBRCLo8Yb5USwmMDpqCyTphAy7ato1LWqf/k0dQgnjHHysO1aUfCq1TxaZfFZpYXGG1gSZRFIwXTTKKi60yai2g/v9ga1gnxKpOnK5DbPNHB8PPHuoq2cLvEsn1JPBBKH01TtoHFrtUPhy/M9G9ivreUgum2wdWHm6+KKZ7B8UCpnp0KyXDF6iEvtl2Hjm0S3yBPp3T1BiCWtrpdWzsT98gSmCdgK8XCYD6D4TTq4Qoz+eJ8abUKgssdrKcfxiz78ui4TNN3boqXEKe2e6Bxr8zuO710WAL4hDhC8VGZmgmAHlLTlKzf1e5CKJ5/kOrGtrbN6ZXXm3KX74AKerWWMMaJRoTeGBqdzinYtPNutMe6mQKt9tF9J5SL8BSZsfJ7sJh4X2eaHG8P0x4ArgQr1cJWVyXbtoLPWDVbrJ5H9DinkO3g7QUIDCHlSl1PlKh2y5UTxgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_013ptumEQTkofUf6YiVdk7nZ",
+      "caller": null,
+      "input": {
+        "query": "hosted ClickHouse providers comparison ClickHouse Cloud Tinybird Altinity 2026"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "418 days ago",
+          "title": "Best cloud-based managed ClickHouse® services in 2026",
+          "type": "web_search_result",
+          "url": "https://www.tinybird.co/blog/best-cloud-managed-clickhouse"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "49 days ago",
+          "title": "Best Managed ClickHouse Services Compared (2026)",
+          "type": "web_search_result",
+          "url": "https://bigdataboutique.com/blog/best-managed-clickhouse-services-compared-2026"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "197 days ago",
+          "title": "Honest guide to the best ClickHouse® alternatives in 2026",
+          "type": "web_search_result",
+          "url": "https://www.tinybird.co/blog/clickhouse-alternatives"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "101 days ago",
+          "title": "Best ClickHouse Hosting With Built-in Monitoring: Top 5 in 2026",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/education/clickhouse/best-clickhouse-hosting-with-built-in-monitoring-top-5-in-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "115 days ago",
+          "title": "Best Enterprise ClickHouse as a Service Providers: Top 7 in 2026",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/education/clickhouse/best-enterprise-clickhouse-as-a-service-providers-top-7-in-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "320 days ago",
+          "title": "Hetzner ClickHouse® Hosting vs. 8 Managed Alternatives",
+          "type": "web_search_result",
+          "url": "https://www.tinybird.co/blog/hetzner-clickhouse-hosting"
+        },
+        {
+          "encrypted_content": "EsINCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPdAAHrGRVl0TNIcMBoMjBpniawoZ/1XJFYwIjBveEXx16SY0E2Fh3Ii17CfywEpbbKG13WJJBSstgJoZmSq6lWNIRsHZgQQXHEDgIgqxQx6QIeu3JVLfyaAwkfakW/2e5c4y6C6LhTnsHGpktjFQ5Lf4/Q9dDvEFWA75kja2ErmEMwYKNbFSChIyhR/udSQHZgkzkHc5VimcnDFwGETi4mIj2pCaWQeKP/cgs2XhqV5eW19Cegqa+5n9iv/FJxo9NmLjzogWwUr0NdnXgQa2XLYUjSCVAbSfRj7aK9dqwc/mvvBfeg6xTz+Uxsb2/mw1Uegx0K0GTIHC14oIaT28zmrtEn51MPtj9fJLTk6bdcIHq5XR37RllmdXX4au70xdapaquY6aM7+IM7NYtbVhUBZgx8+sTFdDa6sEHUS+kh/1i13CyZJQlbz6mQxpSLVpOwTUCN6Pv89tRsX8Mx5kJU6YmNa15x676Jz4026TOnfMRXJAZ61addyEeFQ4gonXxJTwWbPPKka1St1obryz83csABz+m2ybJxkkoHCFJ7y58vddg4gdo/TN5h0z62Bh4gMRdqVHAFHhVhg6x//XZJRHAkVO1zEzzggiKwsiCX30MLFy9anP6rGJt4SX4WvkD91MjoeQQGj00LoPnyoF7/wpBgApMghH23qjJrNl5RMAA6slARtLdRFe2C8jF7jkG+H3tkSWRfsS1y2bALPEOaxzqAhF8tnAqFcAI3jo/r/f4DqzSCmx4DlBiWvwRuEO2VxDXEhNPzcLB72nVJk7kgmAW8aEBR5Qp68O2/0Kwbh7ZAgvfi55lr/S3IxGYiCmEICwWMXu6bB6iWwlgFy+JfPv3/+1FHXJr8KMP+GUyzA5aDKJVPvLIQoYMjcRbhCOkcHhZaPZ7t6MD9gbJqs9t9D0GgWuNHvfEPInDjaxD8tCodfcycx232n/sQ26DsisPWsZasU/9eJcEagIpeRLkBf8y6JO6WRdQEt+qe2Pt6tSKXE0XS8AMAt5A8Wj+al5JmwXUzGGyBKda0SRrnPVNoyuLhYKn+d9HhlB3RVvPZF528fwSD0A/ik5+K9Y7x5DYouuG0ZjteNeBvw0Bx7Gk+rjeyT9zdh9xjXIj5JdAUmJpIpoV6JhUaeAsY91GExWQOemL00aantZHewvd/ZRyDJJIeZrW8pSuZuCJZcQt/XFcYcFda2Bai0uGl47JGhCXSDKGmL0v0bC3q7qiu+oGGiBR1Bmz7Wql+72Nmm3cNYLGGjMKQ0plfftczgvMveQvQRABapk2AGEGgkXp7WXH1MWJGIyHSyk3QHnti1jJyMq8e8oVEW5YCVVzRYv5+MjeedMcOuvWy40Bu5UHjykXwjTOoQ2J9HfVBbugWrbD7aJRYHEmPCCNHSlShBMVGyUJn0RhPAziOa/Qhwh03bPrnAYo4oRft77aRaGO13fDfBSo5cueq94pxPaYiqmtvhhF/UCBw5Zw1nHkiZ4v76psBgeMa3qmg6WlO2Iq5905Ao203XJPq7H4sNgfCdrw+05OHu+ZG7T6ER9IZmqCkROypwSMwQOGzG8e0CyfWN2OTyXiDN9/ksz33D8cuO9PFHCsva44Sx5y5WHel1rV2DY9s0xTFzWa15l6hv8U8Q+2hmjk3p7wWALawvsTdT3jPa7ydNMKChJUIZCe1+ojKTTc4xrdJdlnb8JjBnGhc5OGeYwc0gPMv69eN/0uLatNc/zcitQPoagrtkomJGjU0ozhpCbWD88V97YyaCyG+Cp87oCkgAEnR0lEdbi04RMNzyBjtZLOWdLGpG01KMALarAYsRgVC1Jm1lUW2LyLFYGMFuJncF46q8K5wNlGV/+M/NbMZ9xHaW8AGOMQWlJ51TAP/IVVkUWnh5ja/vSy0SkCGtXDAwuM+yqaMPWMoxeuvaZh6i30TQr87cu+mwpdOaIzpEkA6em/o2SDo/md459IESkcLhM/9oQ84CDnp+gzgU3+vh8KzkcPE8Vdh7QS6HBrrrjvTHY0l5L29gLagDVOMNtQv5Se/UdOUzMhgrkUCpS+IWrV4/+QhZ82OifvS0fovHERPHrI35PnKsJqN3+ZFCyT/Xsb2cIDOLFiqL0tBfuJqhwdWuEepytKK/fp3TYGpUiUEhjU4ZhYShF7tm3HSekZJk2UiJGrjDhwBUwXEe229EJcmaiWIasEXdKakCOwpXXJTleOnvGDBZbfP4qPUwTuh3e5vDqG9hd9tAqt7H/MHkWIwYAw==",
+          "page_age": "107 days ago",
+          "title": "How to Evaluate Managed ClickHouse Solutions and Top 7 Solutions Compared",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/education/clickhouse/how-to-evaluate-managed-clickhouse-solutions-and-top-7-solutions-compared/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "ClickHouse",
+          "type": "web_search_result",
+          "url": "https://en.wikipedia.org/wiki/ClickHouse"
+        },
+        {
+          "encrypted_content": "Es8LCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDO4uu+n61dcyX2iTyBoM+idrZeOkbAsvwvROIjCCnIphFYTsRikxL6+E2uS9P6nQoGnSaJywIyGARsZHNI1I6lLvXmi9BJ/6JasJLSEq0goBJkcW5I6KE9GP0vR13PCAgKt3QAPUnpKIzUWAIEZ4jfu65MLqxR2soBL1A4u1eOPg58uo1EuH2DQeeLWIpXpXSHYYJvM4TSZfIC/a+ohNrhK8lIYSuqwvyHrMPakUzWaxfbKyx+RDZuXU3hsq6S00YTxSkASn74UmgyID7uK0JRCpIYX6HJ/7ZGKMDTCv9jpxP8Wub8MHmNim19zpKkWb3RiKTLTxRW6J2Vft1HGu8oSaWVzKrGDWb9bc3tjqG3xaBihLYQubfLJDH7UuA7R6dwsK8fI16D/+RiSxRFSuIeWNBbF2+p6dsbtI65GTDNWgtOdAUxu5VETvIGyBJoAzST8Emq1wUKJ/EwXcEuRzh6AcPmDGrN29mUJUjzqMiCst9kkC/k7MJovuE48c4cpij6INYqXJPhHLgljnhHIQkM57XKZW8qHKpiD1GrQYe3Wgcg9NKgYw5UFvloMsSLLUDJ9RqkQULfgBdJyzUjrrplWJeJ9xhV+ZaRu4bHmUuZ3JkW7NwmO89aZ9dHbhU9cURdLNy9ULoE8RiFgRIK5D5SQTpXRBqRyDozG9e7knNPzdXT3LGQ6oP8aB5pLg57FDpo62IvuE5GF+15cUFwbI0F1an6JU13JYa0TvfQJDWGdbHJeQxRSqmTqde1vBO0NDgNympQ8tHfw5H0BO5a/iaQw1m4SGClXaBf5X6+8Qw9qO5ytJuEvB1xjai45+thY0i/bxuYmQuNYisB0YJ641YCzy7afriX4EOX/IQLly9oCqpIFDISzUe4N7OAiosipgaavbefG7QPOvOw/HBOWhFEXgGbBlBtNx/LoY+YKnFvwSdXoyqsGL5lwd5/CgkBPrcoaeRQNo5P+8rrE6P0LbL+IuASuVnuEEqrfO+2Zo8oGqBUfrpsgsr9T46stU6vhhotOJLwrOPYS6lbuBTrRGMxFb/VqEpDs+8baIDq/EWdjhQV8WDotIsG5W7WAw+eQ2/vZHhDZCW3bGDvC0zKCEZk4FkaVtWWH7G++b86OJcQo5T6qdDzlcQ6YLOpKN2k5Uso7f/28cBPFP7vVf5v1GAIalpJRfb63zq6l4bojA/7l0tDGKJJc3/+VVDyQSewoEwoS4OMugd2pqQ2AvD+2X12IkZn2aLs9XlKV0vLxOhUdO1zDLiLgm+LdKrVYqkEH6SDxHZOeYEyDotoZgcEwQyMwdyUe/mzy0Gvch2tP2KQzXr9iio2r1Um/cPZUontXq1GLUtASEOGxWsj/6KmVpfow5YBd5ldXylKplg067yvhdZuYji5W6iXwWo1BsW07/rx6T0+6NjNuBwgR09NPzXffZncupUoW9+hx/81WV1ye/XubQ20aN0a9aUo0Jx3r2r7R3xn8QqvZruUeyTJpgd0spbYI/koPsMaCbxdRN5MU0YiRPt4jOlNqZdIWfPmY5y6Dt2/1yTJdC/q0uDUCO8oLVqXCP084xNQqRUoUAWYddbhOCuCQ8roukE0xsMVNrltU4wKGiF7acuIb6Dp8QUC96aOlson1Rm+8VI9r0htF1ZC4rzOIbYxLklPQUMbhv999/VzXpcBAmIt4pRvREnUvMFMCqC+Vx2nNpMFXF7QpZP9hjsGpxD/r7S6CyRveSRmXn1yaXAAbl6Axw6dVZePSVmowiYmC3rV3PxODq3w9mGlR2JGO9SrJ7w+riiuOF1rQqObAAyid79zMeEqy30u3hWt8jrA+PCwsCkk51qVcJ8eL/tIVruGZDfzb2qlMXG2gDtzElqfBsDgiGj0ipWt2ema2twVuEXoLW9MwcG0SZfvinf0a3wW8zjGXKkK2dm+UYAw==",
+          "page_age": "413 days ago",
+          "title": "Here are some ClickHouse® Cloud alternatives to consider",
+          "type": "web_search_result",
+          "url": "https://www.tinybird.co/blog/clickhouse-cloud-alternatives"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "21 days ago",
+          "title": "Best Managed ClickHouse Service: 6 Honest Picks (2026)",
+          "type": "web_search_result",
+          "url": "https://selfhost.dev/blog/best-managed-clickhouse-service/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_013ptumEQTkofUf6YiVdk7nZ",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "**Short answer:** the easiest option depends on whether you want a database or a finished analytics backend.\n\n**1. Tinybird is the easiest if you're building an app or API on top of the data.**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**Tinybird is a data platform built on ClickHouse®**, not just managed database hosting. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFSGQJNu5kXYsmRJFhoMFU3zpeuj5dz7miqhIjBv3gTm1pQ7QqQOhJr9uNM2DVc1o8wIEVafU68QMwnVZeyP/izXEOb/NXAfFu4HWbIqE5kaFzDdHwhLuG9dCEkTv/FjFqUYBA==",
+          "title": "Hetzner ClickHouse® Hosting vs. 8 Managed Alternatives",
+          "type": "web_search_result_location",
+          "url": "https://www.tinybird.co/blog/hetzner-clickhouse-hosting"
+        },
+        {
+          "cited_text": "**Tinybird provides infrastructure plus ingestion, transformation, and API layers**—a complete solution for building real-time data products.",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHKGLhw3qdEyOnJmvRoM07JGTtnjUMlhjljaIjDY60pyCOm9TNxHkJOnTbCIX53Ctx1Hz1TT6Im/uSj4O0n2pE7n8MpOMWqZ8AAzjZAqEyOLTKWA50GJQSXVlh827/WxswQYBA==",
+          "title": "Hetzner ClickHouse® Hosting vs. 8 Managed Alternatives",
+          "type": "web_search_result_location",
+          "url": "https://www.tinybird.co/blog/hetzner-clickhouse-hosting"
+        }
+      ],
+      "text": "Tinybird is a data platform built on ClickHouse, not just database hosting. It adds ingestion, transformation and API layers.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Fully managed | Altinity.Cloud | Enterprises wanting 100% open source ClickHouse with support | Any ClickHouse version, BYOC, 24/7 expert support | ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHBx9m8sLxtfIGAfrRoMO8svRMO0+OuU2UPiIjBa0NGx9T+B+H628AEtNkqGGU9F/itm3aijEJYnd4K6F/inupyimdrOv750sIWbBw4qE+FD/nGAmStMLD4xotu21EQqn+wYBA==",
+          "title": "Best ClickHouse Hosting With Built-in Monitoring: Top 5 in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/clickhouse/best-clickhouse-hosting-with-built-in-monitoring-top-5-in-2026/"
+        }
+      ],
+      "text": "It targets developers building real-time analytics APIs, with API-first design and streaming ingestion.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Independent providers | ClickHouse Cloud | The official managed ClickHouse from its creators | Sub-second queries, autoscaling, ClickPipes ingestion...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDL+0gahXweHcC1i7oRoM3Y1qERdMVsWUfxEmIjDAj54wrUfODdOoXx7/AmSwKgShIgiW3uxQPdc8LBI1CsnZ9E4hK1yY9WPec4qnVFYqE0Xmc8SShnbQCIc3IiVNKncOas8YBA==",
+          "title": "How to Evaluate Managed ClickHouse Solutions and Top 7 Solutions Compared",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/clickhouse/how-to-evaluate-managed-clickhouse-solutions-and-top-7-solutions-compared/"
+        }
+      ],
+      "text": "The trade-off is that it's a managed platform rather than a raw cluster, so you get fewer low-level controls.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Fully managed | Altinity.Cloud | Enterprises wanting 100% open source ClickHouse with support | Any ClickHouse version, BYOC, 24/7 expert support | ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDOSUAP9QsjEg+FyG3hoMJ98ltGPGrVercQoaIjCC/cq/KBGhRQ5ZFr7wes2SZpFkszffpgtaKfurYhWOQyKT7Lh640A18muJNZ7y+VMqE5wyFoEOAabLA+O2VhulgmkZNT8YBA==",
+          "title": "Best ClickHouse Hosting With Built-in Monitoring: Top 5 in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/clickhouse/best-clickhouse-hosting-with-built-in-monitoring-top-5-in-2026/"
+        }
+      ],
+      "text": "You also bring your own UI, and costs can spike at scale.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Hetzner ClickHouse^® Hosting vs. 8 Managed Alternatives\n\n**Tinybird**\n\nClickHouse® Cloud\n\nAiven for ClickHouse®\n\nAltinity.Cloud\n\n## Quick Comparison...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPPYWlNZgr5htYJDqRoMYOCH+WE8daxTWT90IjBakfk/R8g9HhRLJg2J0ZjmaqIjHPdFsiqzodI8CpMv3XHZSQA0iEwGmHmRasAvM+MqE+sTRHRjredyZQSQGmMgTQWeHnsYBA==",
+          "title": "Hetzner ClickHouse® Hosting vs. 8 Managed Alternatives",
+          "type": "web_search_result_location",
+          "url": "https://www.tinybird.co/blog/hetzner-clickhouse-hosting"
+        }
+      ],
+      "text": "Fixed plans start at $25/month.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " That figure comes from an older comparison, so check current pricing.\n\n**2. ClickHouse Cloud is the easiest if you want actual ClickHouse.**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Independent providers | ClickHouse Cloud | The official managed ClickHouse from its creators | Sub-second queries, autoscaling, ClickPipes ingestion...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMijv2JuxVgvXPp6UBoMLP0O8/nIBg/vf5DpIjDZRGpsm5fm5vzkBi3PuWCesbM/zqtNCPCdSfOxEaDFd5Tny3Ll8g5lkX6i/cE2/ZcqE6zFl5jaIENcQ+R7FH1khYqMlF0YBA==",
+          "title": "How to Evaluate Managed ClickHouse Solutions and Top 7 Solutions Compared",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/clickhouse/how-to-evaluate-managed-clickhouse-solutions-and-top-7-solutions-compared/"
+        }
+      ],
+      "text": "It's the official managed service from ClickHouse's creators. It has autoscaling and ClickPipes ingestion.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Hetzner ClickHouse^® Hosting vs. 8 Managed Alternatives\n\n**Tinybird**\n\nClickHouse® Cloud\n\nAiven for ClickHouse®\n\nAltinity.Cloud\n\n## Quick Comparison...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLV6jZDgQ5VbjBPaUhoMvYLvYDCXFLUoLS50IjA7K3NtQ5UrTpfwXeDXR0uQHweoAX4qXuyZYqwFsJ1T1Diw9IYhMlL2FQ22IN0jQPcqE88nMBnu/ondh5wprUkp68cWEaIYBA==",
+          "title": "Hetzner ClickHouse® Hosting vs. 8 Managed Alternatives",
+          "type": "web_search_result_location",
+          "url": "https://www.tinybird.co/blog/hetzner-clickhouse-hosting"
+        }
+      ],
+      "text": "One comparison rates it \"very easy, serverless\" and suited to fast deployment and variable workloads.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "ClickHouse, Inc. offers a hosted version of PeerDB through ClickPipes, a managed ingestion service for ClickHouse Cloud that supports seamless integra...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGpdYrN0Sn00Fz28IhoMH3G0e75oB5VA/q6RIjCOWUjiHr/d2l4l5pn5wsUSRuyLVoWcBvfDcl9qwnH+t0BYcLUvPudqF39AJ+qhdL0qE1zMiPexxCV4UThVeqqji2rJGU4YBA==",
+          "title": "ClickHouse",
+          "type": "web_search_result_location",
+          "url": "https://en.wikipedia.org/wiki/ClickHouse"
+        }
+      ],
+      "text": "ClickPipes also supports Postgres as a source.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Fully managed | Altinity.Cloud | Enterprises wanting 100% open source ClickHouse with support | Any ClickHouse version, BYOC, 24/7 expert support | ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDM/bvqH2jVYX7N/ethoMLh50iOMkRe2YoKhNIjBhuyzUCoadoduIHbyDG66MaBxkORLOaLEaoOBXt9XoOcyya4DmlWbIE4SqmyAvkFYqE2PdRraKQtPuNlz0sxZOKssWSKoYBA==",
+          "title": "Best ClickHouse Hosting With Built-in Monitoring: Top 5 in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/clickhouse/best-clickhouse-hosting-with-built-in-monitoring-top-5-in-2026/"
+        }
+      ],
+      "text": "The downsides are consumption pricing that's hard to predict, and a learning curve.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "That is why scaling is fast, and also why SHOW CREATE TABLE on Cloud returns Shared\\* engines that self-hosted ClickHouse does not have: exiting means...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBqFj8S73vCsRDDN/hoMKrYeLCNDekTXjTMgIjBTdSlqjj1a+uaUzKDG3l/s/USWBlVjZRz/UU7UYpyFKB/ITgd6TMMrsia/4OVtmGoqE/es3ReYW4ZymR9VaYlHmdyJMdcYBA==",
+          "title": "Best Managed ClickHouse Services Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://bigdataboutique.com/blog/best-managed-clickhouse-services-compared-2026"
+        }
+      ],
+      "text": "It also uses Shared\\* table engines that self-hosted ClickHouse doesn't have, so leaving later means exporting data and re-declaring engines.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**3. Altinity.Cloud is not the easy route.**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Fully managed | Altinity.Cloud | Enterprises wanting 100% open source ClickHouse with support | Any ClickHouse version, BYOC, 24/7 expert support | ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEZ17Exkp26q1NUbThoMjH+Pu1piZLpagmkdIjCxZYuZLoxiHwHoIzU0NsoVR2AfroOa+X/1sRjCb61lTSli7vRjgy90u3bv9xy9yk0qE6M5uLynm1aNXNQ1WUbkMFksTlAYBA==",
+          "title": "Best ClickHouse Hosting With Built-in Monitoring: Top 5 in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/clickhouse/best-clickhouse-hosting-with-built-in-monitoring-top-5-in-2026/"
+        }
+      ],
+      "text": "It has no self-serve signup and requires onboarding and review.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Managed ClickHouse providers compared\n\n**Altinity.Cloud** runs 100% open-source ClickHouse, so exiting later is a data copy, not a migration projec...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHUePnS63h4pac9y2xoM9fdBCvShzWAOBpQkIjDPxPTW+22uqK0nViMHWQBiKIFy+dOzHnhgKpO0oRYtm5aSwhQKLWkjFEa9YLsM73cqEx9CCKw47xsp6ncOkYeHTfZ1UwoYBA==",
+          "title": "Best Managed ClickHouse Services Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://bigdataboutique.com/blog/best-managed-clickhouse-services-compared-2026"
+        }
+      ],
+      "text": "It runs 100% open-source ClickHouse, so exiting later is a data copy rather than a migration project.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- It makes sense if you need BYOC or 24/7 expert support.\n\n**Other options:** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Aiven suits existing Aiven shops, Tinybird suits API products, and OVHcloud suits EU-hosted workloads and Elestio suits tight budgets.",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCrWoeDIP0GYAy1wyxoMqF0iIiWkO91sMo7/IjDsrLx04Ma5ogVr2VjUsIjjjIdtSQPBsXaRItS/1oigw+HNmwfXZpOH7YsvokV+h8AqFKNOTjIfueHXLn+Gtkialf6SW0/zGAQ=",
+          "title": "Best Managed ClickHouse Services Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://bigdataboutique.com/blog/best-managed-clickhouse-services-compared-2026"
+        }
+      ],
+      "text": "Aiven suits teams already on Aiven, OVHcloud suits EU-hosted workloads, and Elestio suits tight budgets.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**My pick:**\n- **Building a product feature or dashboard API:** use Tinybird.\n- **Wanting SQL access and full ClickHouse features, with minimal ops:** use ClickHouse Cloud.\n\nMost of these comparisons are written by vendors. Tinybird, Instaclustr and others each rank themselves favorably, so treat them with some skepticism. Before committing, estimate your costs for your own workload. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| ClickHouse Cloud | Hands-off, multi-cloud serverless | No (serverless) | GA, committed contract | No | High (usage-metered) | Usage-based | Metered ...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDD/7IyWr4kdjMZ8f7RoMFebdxGLFGSrB4r5uIjCLeyFjXqedGqIlaGVtAgOJ32NMVPh/nVyWezcY7cTA1uHJ8kV9qy2oSyOIuS9c5MYqFAQ6YSwMllK9Wbd8Zc1WL60czYgRGAQ=",
+          "title": "Best Managed ClickHouse Service: 6 Honest Picks (2026)",
+          "type": "web_search_result_location",
+          "url": "https://selfhost.dev/blog/best-managed-clickhouse-service/"
+        }
+      ],
+      "text": "Usage-metered bills on ClickHouse Cloud can climb fast.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\nIf you tell me your data volume, how you ingest (Kafka, Postgres CDC or events over HTTP), and whether you need an API layer, I can narrow this to one option.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 15219,
+    "output_tokens": 1208,
+    "output_tokens_details": {
+      "thinking_tokens": 44
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

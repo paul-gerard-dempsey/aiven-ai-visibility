@@ -1,0 +1,183 @@
+{
+  "background": false,
+  "completed_at": 1796162976,
+  "created_at": 1796162976,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_f18cef70-5233-4d55-b1ab-91fb6aa6f469",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "How can we cut our managed Kafka costs without self-hosting?"
+      ],
+      "results": [
+        {
+          "date": "2026-07-06",
+          "id": 1,
+          "last_updated": "2026-12-01",
+          "snippet": "AWS MSK Cost Optimization: How to Cut Managed Kafka Costs by 30-50% | nOps\n...\n# AWS MSK Cost Optimization: How to Cut Managed Kafka Costs by 30-50%\nAmazon Managed Streaming for Apache Kafka (MSK) removes the operational complexity of running Kafka clusters.\n...\nMSK cost optimization means minimizing the cost of running Amazon Managed Streaming for Apache Kafka clusters while maintaining throughput targets, partition leadership availability, and other SLAs.\n...\nUnlike serverless compute services that scale to zero, MSK charges for running brokers 24/7 whether they're processing messages or sitting idle.\nOptimization targets vary by organization, but most teams aim to reduce MSK spend by 30-50% within 90 days while maintaining sub-second consumer lag, 99.9%+ partition leadership availability, and zero message loss.\nThis typically involves right-sizing broker types to match actual CPU/network/disk utilization patterns, migrating to ARM Graviton instances for 24-29% cost reduction with equivalent or better throughput, optimizing partition placement to avoid leader concentration on specific brokers, and tuning retention policies to align with actual replay requirements.\n...\n|**Strategy**|**Typical Savings**|**Implementation Effort**|**Risk Level**|\n|--|--|--|--|\n|Right-size broker instances|20–30% broker cost reduction|Medium (requires CloudWatch analysis and staging tests)|Low (reversible via broker type update)|\n|Migrate to Graviton (kafka.m7g)|24% broker cost reduction|Low (configuration change and compatibility testing)|Low (AWS-supported migration path)|\n|Optimize storage retention|40–60% storage cost reduction|Low (adjust retention policies per topic)|Medium (ensure retention meets recovery requirements)|\n|Minimize cross-AZ traffic|20–40% network cost reduction|Medium (rack awareness and client co-location)|Low (improves latency while reducing cost)|\n|Optimize partition placement|10–20% efficiency gains|High (requires partition reassignment analysis)|Medium (can temporarily increase replication load)|\n...\nDownsizing to kafka.m5.xlarge ($0.172/hour, $125/month) cuts broker costs by 50% while maintaining adequate headroom for traffic spikes.\n...\n**Right-sizing methodology:** Monitor `CPUUser` and `CPUSystem` CloudWatch metrics for each broker over 30 days.\n...\n**Co-locate producers and consumers with brokers:** Deploy Kafka clients (producers/consumers) in the same Availability Zones as MSK broker nodes to eliminate cross-AZ consumer traffic charges.\n...\n**Enable compression:** Configure Kafka producers to compress messages before sending to MSK brokers.",
+          "source": "web",
+          "title": "AWS MSK Cost Optimization: How to Cut Managed Kafka Costs by 30-50%",
+          "url": "https://www.nops.io/blog/aws-msk-cost-optimization/"
+        },
+        {
+          "date": "2022-05-26",
+          "id": 2,
+          "last_updated": "2026-11-24",
+          "snippet": "Managed Apache Kafka as a service | Aiven\n...\nTake provisioning, patching, failover, backups, and security off your plate, so you run Apache Kafka without running a Kafka team.\nIt's the Kafka you already know and love, with up to 80% lower TCO.\n...\nAiven for Kafka is upstream Apache Kafka, minus the ops work.\nStorage and compute scale independently, so you can add brokers without paying for disk you don't need.\n...\nRun sub-100ms streams and cheaper diskless topics in the same cluster, instead of splitting hot and cold data across separate clusters.\n...\n### Slash Kafka costs by up to 80%\nA leaderless architecture writes straight to Amazon S3 or Google Cloud, cutting cross-AZ fees and local disk costs.\n...\n> \"Aiven's BYOC model gave us the control we needed to leverage our existing AWS discounts, significantly cutting costs without any downtime.\"\n...\nReduced Kafka spend by 30-40% by migrating 79 clusters to Aiven's Bring Your Own Cloud (BYOC) with zero downtime\n...\n> \"Thanks to tiered storage, we've reduced our Kafka storage by around 80% which has saved us a huge amount of money — and all without any latency issues.\"\n...\nAiven for Kafka scales compute and storage independently with tiered storage.\n...\n$35/month\n...\n$274\n...\n###### Cost savings with diskless topics\nCost breakdown\n- **Compute**\n$237 USD\n- **Network**\n$36 USD\n- **Classic topics traffic**\n$36 USD\n- **Diskless topics traffic**\n$0 USD\n- **Storage**\n$1 USD\n- **Total**\n$274 USD\n...\nAiven handles all the operational overhead of running a Kafka cluster, including server provisioning, patching, high-availability, backups, and security.\nAllowing you to focus on building your application, rather than on managing infrastructure.",
+          "source": "web",
+          "title": "Managed Apache Kafka as a service | Aiven",
+          "url": "https://aiven.io/kafka"
+        },
+        {
+          "date": "2026-08-16",
+          "id": 3,
+          "last_updated": "2026-10-27",
+          "snippet": "A hosted Apache Kafka service, often referred to as managed Apache Kafka or Kafka as a Service (KaaS), is a cloud-based solution where a third-party provider manages the infrastructure and operational aspects of an Apache Kafka cluster.\n...\n- **Reduced operational cost and expertise:** By outsourcing the management to a specialized provider, organizations can minimize the need for in-house Kafka expertise and reduce the total cost of ownership.\n...\nOperating Kafka clusters in-house demands significant investments in engineering time, both to set up the environment and to keep it running optimally.\nHosted services help reduce these operational costs by centralizing expertise and automating much of the routine work.\nTeams can avoid expenses related to recruiting and retaining specialized Kafka administrators, as well as costs related to hardware, networking, and maintenance.\nAdditionally, managed services often use economies of scale to deliver reliable infrastructure at a lower cost than individual organizations could achieve on their own.\nThe pay-as-you-go or subscription pricing models typically mean customers only pay for the resources they use.\n...\n- **Zero-disk architecture:** WarpStream eliminates local disks by writing directly to S3-compatible object storage, reducing storage costs by more than 24x compared to local EBS volumes.",
+          "source": "web",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        },
+        {
+          "date": "2026-09-12",
+          "id": 4,
+          "last_updated": "2026-10-27",
+          "snippet": "The most cost-effective hosted Apache Kafka options for startups prioritize serverless billing, scale-to-zero capabilities, or object-storage architectures that minimize expensive local disk provisioning.\n...\nA cost-effective hosted Kafka service minimizes both infrastructure spending and operational work.\nPricing models matter: serverless and usage-based services can be economical for startups because costs track actual throughput rather than continuously provisioned broker capacity.\nScale-to-zero support can reduce costs further for development environments and intermittent workloads.\n...\nServices that move retained data to object storage can avoid the cost of keeping large datasets on broker-attached disks.\nSeparating compute and storage can also let teams scale processing capacity independently instead of adding brokers simply to gain storage.\n...\nDeployment works either as Bring Your Own Cloud, where clusters run in the customer’s own cloud account, or as fully provisioned hosting.\n...\n- BYOC can be more cost-effective for teams that want to use their own cloud discounts and keep infrastructure spend in their existing account.",
+          "source": "web",
+          "title": "Top 8 Most Cost-Effective Hosted Kafka Tools for Startups",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-apache-kafka-tools-top-5-services-in-2026/"
+        },
+        {
+          "date": "2024-09-06",
+          "id": 5,
+          "last_updated": "2026-11-13",
+          "snippet": "|Concept|Description|\n|--|--|\n|Simplified deployment and management|Automates setting up and maintaining Kafka cluster, reducing manual work. You can create managed clusters in just a few clicks.|\n|High availability and reliability|Ensures Kafka cluster continues operating even during outages.|\n|Management costs|Managed Kafka solutions provide automated tools for provisioning, upgrades, and patching to significantly reduce management costs.|\n|Security and compliance|Provides built-in security measures and adheres to industry regulations for data protection.|\n|Cost efficiency|Optimizes cost with pay-as-you-go pricing based on resource usage.|\n|Operational focus|Managed services handle the complexities of running Kafka, allowing your team to concentrate on building data pipelines and delivering business value.|\n...\nManaged Kafka solutions significantly reduce these management costs.\nThey provide automated tools for provisioning, upgrades, and patching.\n...\nAdditionally, managed services offer auto-scaling features that adjust resources based on real-time demand, optimizing both performance and cost efficiency.\n...\nThe pay-as-you-go pricing model of managed Kafka services helps organizations manage costs more effectively.\nSelf-managed clusters often require over-provisioning of resources to accommodate peak loads.\nIn contrast, managed services automatically scale resources up or down based on actual usage.\nThis flexibility leads to significant cost savings, especially in environments with variable workloads.\n...\nBy offloading the operational burden to a managed service provider, you can reduce the direct costs associated with running Kafka and the indirect costs related to potential downtime or performance issues.\n...\nRedpanda is a drop-in Kafka replacement that can reduce costs by 6x while improving the performance of your Kafka workloads.\n...\n- BYOC clusters are hosted on your cloud but are fully managed by Redpanda.\n...\nSet up suitable data retention policies for your topics to manage storage costs.\nLeverage tiered storage options so non-critical data is archived in cheaper storage service.\nSet up automatic deletion of idle topics to reduce their storage cost.\nYou can also enable compression for your Kafka topic to reduce the size of messages being sent.\nThis helps lower storage costs and improve throughput.",
+          "source": "web",
+          "title": "Managed Kafka solutions—Benefits and options",
+          "url": "https://www.redpanda.com/guides/kafka-cloud-managed-kafka"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-10-31",
+          "snippet": "- **Potential for Lower Direct Costs**: For organizations that already have the necessary hardware and in-house expertise, the direct software cost is zero since Apache Kafka is open source.\n...\nA managed Kafka platform is a fully-hosted, cloud-native service that handles all the operational burdens of running Kafka for you.\n...\n### Key Advantages\n- **Reduced Operational Burden**: The service provider handles everything from provisioning and configuration to security, updates, and 24/7 monitoring.\n...\nYou can scale your clusters up or down with a few clicks, paying only for what you use.\n...\n- **Direct Subscription Costs**: There is a clear, ongoing subscription cost.\nHowever, when compared to the hidden costs of a self-managed solution (salaries, hardware, downtime), a managed service often provides a lower and more predictable TCO.\n...\n### The Managed Service Model: A Shift to OpEx\nA managed service like Confluent Cloud shifts the entire financial model to a predictable, pay-as-you-go operational expense.\nInstead of building and maintaining the infrastructure, you pay a subscription fee that covers everything.\nThis model eliminates the high upfront CapEx and the unpredictable costs of maintenance.\nOrganizations can easily estimate their expenses based on actual usage—data streamed, stored, and the number of connectors used.\n...\n|**Cost Factor**|**Self-Hosted (CapEx-Heavy)**|**Managed Service (OpEx-Heavy)**|\n|--|--|--|\n|**Engineering Team**|Dedicated SRE/DevOps team required (High Cost)|Included in service (Low/No Direct Cost)|\n|**Infrastructure**|Large upfront hardware investment (High CapEx)|Included in subscription (Zero CapEx)|\n|**Maintenance & Upgrades**|Performed by in-house team (High OpEx)|Handled by the provider|\n|**Security & Compliance**|In-house responsibility|Built-in features and certifications|\n|**Scaling Costs**|Requires new hardware provisioning|Elastic; pay only for increased usage|\n|**TCO Predictability**|Low; subject to unexpected failures and costs|High; based on predictable usage metrics|\n...\n|**Consideration**|**Build (Self-Hosted Apache Kafka)**|**Buy (Managed Service like Confluent Cloud)**|\n|--|--|--|\n|**Total Cost of Ownership (TCO)**|Low initial software cost but high hidden costs in engineering salaries, infrastructure, and downtime. (CapEx-heavy)|Predictable subscription fees with a lower overall TCO for most use cases. (OpEx-heavy)|\n|**Control & Customization**|Absolute, root-level control over infrastructure, versioning, and source code. Ideal for deep customization.|Strategic control with operational guardrails. Focuses on application and data control rather than infrastructure.|\n|**Operational Complexity**|High**.** Your team is fully responsible for upgrades, scaling, monitoring, and 24/7 incident response.|Low**.** All infrastructure management, scaling, and security patching are handled by the provider with a guaranteed uptime SLA.|\n|**Feature Velocity & Ecosystem**|Limited to the pace of community innovation. Requires manual integration of third-party tools.|Access to a rapidly evolving, integrated ecosystem with enterprise features like managed Flink, Stream Governance, and 120+ connectors.|\n|**Security & Compliance**|DIY implementation**.** Your team must build, manage, and certify every security control (RBAC, encryption, audit logs).|Built-in by default. Comes with enterprise-grade security and pre-certified compliance for standards like SOC 2, HIPAA, and PCI DSS.|\n|**Ideal Use Case**|Organizations with strict data sovereignty needs, existing expert SRE teams, and a requirement for deep, non-standard customization.|Organizations that want to accelerate time-to-market, reduce operational burden, and focus engineering talent on building applications.|\n(CapEx-heavy)|Predictable subscription fees with a lower overall TCO for most use cases.",
+          "source": "web",
+          "title": "Apache Kafka® Tradeoffs: Cost, Control, and Complexity",
+          "url": "https://www.confluent.io/learn/kafka-tradeoffs/"
+        },
+        {
+          "id": 7,
+          "last_updated": "2026-10-31",
+          "snippet": "The result: Kora, the cloud-native Kafka engine that powers our fully managed data streaming platform with:\n- Serverless, autoscaling clusters that save over half your infrastructure costs\n...\n- **Fully-Managed & Cloud-Native:** automates the entire Kafka lifecycle—provisioning, upgrades, scaling, and partition balancing—so users focus on applications, not ops.\n...\n- **TCO Savings:** by migrating to Confluent Cloud by leveraging features like PNI (Private Network Interface) & auto-scaling; Confluent guarantees to match or beat the price of AWS MSK\n...\n| |Confluent Cloud|Amazon MSK|\n|--|--|--|\n|**Summary**|Confluent offloads most manual operations with its automated capabilities for scaling Kafka clusters and connector instances.|Your operational burden stays high as Amazon MSK only offers limited automated capabilities for deployment tasks, even for MSK Serverless Clusters|\n|**Automated Product Capabilities vs Manual Operations & Custom Development**|**Self-managed:**- Topic monitoring **Automated on all clusters:**- Sizing - Provisioning - Connect worker infrastructure - Stream processing infrastructure - Kafka UI - Up-to-date software patches - Upgrades - Infrastructure monitoring - REST proxy - Storage capacity & management - Scaling to 0 - Connectors - Cluster expansion **Custom:**- Bring your own custom connectors **On all Confluent Cloud clusters*|**Self-managed:**- Sizing - Upgrades - Infrastructure monitoring - Topic monitoring - Storage and capacity management - Cluster expansion - Scaling to 0 **Custom:**- Up-to-date software patches - REST proxy - Connectors **Automated:**- Sizing* - Provisioning - Connect worker infrastructure - Stream processing infrastructure - Infrastructure monitoring* - Upgrades* - Up-to-date software patches* - Cluster expansion* - Scaling to zero* - Storage capacity & management* **Only on MSK Serverless clusters*|\n|**Freedom of Choice**|Available on AWS, Google Cloud, and Microsoft Azure|Available only on AWS|\n...\n*Hosting Kafka on a cloud server doesn’t make it cloud-native, which means your teams are still responsible for complex patching, scaling, tuning, cluster provisioning, and load balancing*\n...\n|Service|Confluent Cloud|Amazon MSK|MSK Serverless|\n|--|--|--|--|\n|**Provisioning**|Self-serve, on-demand for Kafka, Schema Registry, and Flink|Self-serve, on-demand for Kafka only|Self-serve, on-demand for Kafka only|\n|**Autoscaling**|Serverless, autoscaling clusters right-sized for any workload|Manual scaling|Elastic scaling to limited quota (200/400 MBps)|\n|**Cluster Types**|Flexible, cost-effective cluster types for any workload and use case|Standard and Express clusters, which both require manual scaling|MSK Serverless clusters are MSK’s pre-provisioned clusters, suitable for unpredictable, mission-critical workloads|\n|**Infrastructure as Code**|For both control plane and data plan|For control plane only|For control plane only|\n|**Infrastructure Monitoring**|Proactive monitoring|Manual monitoring|Proactive monitoring|\n|**Topic Monitoring**|Free, pre-aggregated metrics|Topic-level metrics cost extra|Default monitoring is free|\n|**Upgrades**|Always the latest stable version|Limited version support|Limited version support|\n|**Software Patches**|Proactive fixes|Reactive fixes|Reactive fixes|\n|**Cluster Expansions**|Elastic scalability|Manual data rebalancing|Elastic scalability|\n|**Scaling Connectors**|Pre-built and fully managed|Self developed and managed|Self developed and managed|\n...\n- **Confluent Cloud uses throughput-based sizing:** This eliminates cumbersome performance testing and reduces infrastructure costs with elastically scalable, scale-to-zero clusters where you only pay for what you use.\n...\n- **Reduced infrastructure costs**: Confluent Cloud’s serverless, cloud-native architecture eliminates the need for over-provisioning that is common with MSK’s node-based pricing.\nFeatures like Infinite Storage and Tiered Storage decouple compute and storage, further reducing infrastructure spending.\n...\nChoosing Confluent Cloud can reduce your self-managed Kafka costs by 40-70%.\n...\n- **Usage based consumption**: Confluent Cloud’s pay-as-you-go pricing is based on actual usage (e.g., throughput) rather than provisioned infrastructure.",
+          "source": "web",
+          "title": "Simple Transparent Pricing - Confluent on AWS",
+          "url": "https://www.confluent.io/compare/confluent-cloud-vs-amazon-msk/"
+        },
+        {
+          "date": "2023-05-30",
+          "id": 8,
+          "last_updated": "2026-11-29",
+          "snippet": "8 Ways to Cut Kafka Costs Without Sacrificing Performance | Conduktor\n# 8 Ways to Cut Kafka Costs Without Sacrificing Performance\n...\nThis guide covers eight ways to reduce Kafka expenses using Conduktor Gateway, a Kafka proxy that sits between your apps and brokers.\n...\n## Replace Physical Clusters With Virtual Clusters\nCompanies accumulate clusters for historical, technical, or political reasons.\nDozens or hundreds of clusters, each costing money whether self-hosted (maintenance, support, tooling) or managed (AWS MSK, Confluent, Aiven).\nConduktor Gateway creates virtual clusters on a single physical cluster.\nSame isolation, same user experience, fraction of the infrastructure.\nYou choose when to use physical vs. virtual.\nVirtual clusters reduce infrastructure costs, installation costs, and monitoring overhead.\n...\n## Cache Data to Cut Networking Costs\nIf your Kafka provider lives outside your VPC, you pay networking costs and latency penalties for every round trip.\nGateway sits between clients and clusters.\nDeploy it close to your applications, and it caches immutable Kafka data locally.\nFirst request fetches from Kafka.\nSubsequent requests for the same data hit the cache, bypassing external network traffic entirely.\n...\n## Enforce Compression at the Gateway\n...\nConduktor Gateway's compression interceptor enforces compression at production time.\nA 1 MB batch becomes 100 KB.\n...\n- 10x less networking\n- 10x less storage\n...\n## Prevent Partition Sprawl at Creation Time\nPartitions cost money.\n...\n## Concentrate Topics to Eliminate Partition Costs\n...\nTopic concentration maps multiple virtual topics onto a single physical topic.\nApplications create and consume topics as usual.\nBehind the scenes, partition costs collapse.\n...\n## Proactively Block Developer Mistakes\n...\n## Replace ACLs With Real RBAC\n...\nThese eight approaches target the real cost drivers: cluster sprawl, storage, networking, partitions, developer mistakes, security overhead, and compliance complexity.",
+          "source": "web",
+          "title": "8 Ways to Cut Kafka Costs Without Sacrificing Performance",
+          "url": "https://www.conduktor.io/blog/8-new-ways-to-drastically-reduce-your-kafka-costs"
+        },
+        {
+          "date": "2026-09-09",
+          "id": 9,
+          "last_updated": "2026-11-18",
+          "snippet": "The best managed Kafka providers beyond the hyperscalers in 2026 are Confluent Cloud for the fullest platform, Aiven and Instaclustr for open-source Apache Kafka across clouds, Redpanda for a Kafka-compatible engine, and OVHcloud or DigitalOcean for small clusters with simple pricing.\n...\n**Beyond AWS, Google Cloud and Azure, the managed Kafka providers worth shortlisting are Confluent Cloud (Standard from about $385 a month), Aiven (Professional from $180 a month), Instaclustr (quote only), Redpanda Cloud (no published rates), OVHcloud (from about $139 per node a month) and DigitalOcean (from $147 a month for three nodes).\nSelf-hosted Kafka costs infrastructure plus engineers, and independent 24/7 support runs about $24,000 to $72,000 a year.\n...\nIf the workload is standard, already in a public cloud and not bound by data residency, a **hosted service** is the fastest route: Confluent Cloud for the fullest Kafka feature set and connectors, Amazon MSK for AWS-native billing and IAM.\nIf the data cannot leave your account, the estate is customised, or you run components the platform does not offer, **self-managed Kafka with a support contract** keeps control and adds an engineer when it breaks.\n**Operated for you on your infrastructure** sits between: your account, your topology, someone else's pager.\n...\nThe shape of the answer: managed cloud Kafka is cheapest for small or spiky workloads and when nobody on the team wants the pager, and it gets expensive on steady high throughput.\n...\nIt keeps version choice, connector freedom and data residency entirely yours, at a cost well below a managed service.\n...\n**Who holds the pager:** self-hosting is cheap until the first multi-hour incident with nobody who has seen that failure before.\n...\n2. **Do you need Confluent's platform components, or just Kafka?** If the platform, Confluent Cloud or Confluent Platform.\n...\n3. **Is there a platform team that can hold the pager?** If yes, self-managed with a support contract.\nIf no, a hosted service or operated-for-you.\n...\nA small or spiky workload that can leave your account is usually cheaper on Confluent Cloud, Aiven or the simpler providers above, because you pay for use and run no infrastructure.\n...\nKafka at scale on steady throughput usually costs less per GB on hosted Apache Kafka with a fixed plan or per-node price (Aiven, OVHcloud, DigitalOcean), or on Kafka infrastructure you deploy and run yourself with Kafka experts behind it.",
+          "source": "web",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "date": "2025-06-24",
+          "id": 10,
+          "last_updated": "2026-11-07",
+          "snippet": "5 Steps to Immediately Reduce Kafka Cost and Complexity | Kong Inc.\n...\nIf your team is managing Kafka at scale, here are five concrete steps you can take to immediately reduce cost and operational complexity — without sacrificing performance.\n## 1. Stop duplicating clusters for isolation\nWhen teams ask for isolated Kafka environments, spinning up a new cluster might feel like the safest path.\n...\nUse **Virtual Clusters** in Kong Event Gateway to offer logical isolation on shared infrastructure.\nYou get the benefits of dedicated environments without multiplying your cluster footprint.\n**Result:** Less infrastructure to manage.\nLower cloud costs.\nFaster provisioning.\n## 2. Reduce topic sprawl with centralized, filtered access\n...\nKong Event Gateway lets you expose subsets of data from a single topic, using **virtual topics** and policy-based filtering*.\nNo need to create and manage parallel topics for every access pattern.\n...\n## 3. Replace custom glue code with protocol mediation\nNeed to expose real-time data to non-Kafka consumers?\n...\nUse Kong Event Gateway’s **protocol mediation** capabilities to expose Kafka streams as REST APIs or using Server-Sent Events — instantly accessible to any application.\n...\nNo glue code.\nLower development and maintenance overhead.\n## 4. Apply consistent access control and auditing\nManaging ACLs and client permissions inside Kafka is complex, inconsistent, and tough to scale across large teams or external users.\n...\nShift security and access control to the **API layer**.\nKong lets you enforce OAuth2, JWT, API key policies, and RBAC for both APIs and Kafka — with full observability and audit trails.\n...\n## 5. Centralize discovery and promote reuse\n...\nDevelopers don’t know what topics exist or how to get access, resulting in duplication of effort and infrastructure.\n...\nExpose Kafka topics through AsyncAPIs in Kong’s [Developer Portal](https://konghq.com/products/kong-konnect/features/developer-portal)Developer Portal alongside traditional APIs.\nInclude documentation, usage guidelines, and access workflows — all in one place*.\n...\nReducing Kafka overhead doesn’t mean scaling back your real-time ambitions.\nIt means managing Kafka like a platform — with the same controls, automation, and self-service you already apply to your APIs.\n**[Kong Event Gateway](https://konghq.com/products/event-gateway)Kong Event Gateway brings modern API management to Kafka** — so you can scale event streaming without scaling your infrastructure, team, or complexity.",
+          "source": "web",
+          "title": "5 Steps to Immediately Reduce Kafka Cost and Complexity",
+          "url": "https://konghq.com/blog/enterprise/reduce-kafka-cost-and-complexity"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "Cut costs first by reducing what you provision and retain; if that isn’t enough, compare managed pricing models. You can stay fully managed—none of the steps below require self-hosting.\n\n- **Right-size brokers and storage.** Review broker CPU, network, disk, and throughput over a representative period; reduce oversized capacity only after testing peak loads and failover headroom. For AWS MSK, also check whether Graviton broker types fit your workload.[1]\n- **Trim retention and replication overhead carefully.** Set topic retention to actual replay and recovery needs, remove stale topics, and review replication settings against availability requirements. Storage-retention changes can save substantially, but overly aggressive settings may remove data you still need.[1][5]\n- **Reduce bytes and network charges.** Enable producer compression, and place clients near brokers—ideally in the same cloud region and availability zones where practical. Check cross-zone and cross-cloud traffic on your bill before changing topology.[1][5]\n- **Control partitions and cluster sprawl.** Audit underused clusters, topics, and partitions; consolidate only where shared capacity and access controls still meet isolation and reliability needs. Excessive partitioning and duplicated clusters can inflate infrastructure and operational costs.[8][10]\n- **Compare managed billing models.** For intermittent or variable traffic, price usage-based or serverless options; for steady high throughput, compare fixed-plan or per-node managed Kafka. Include networking, storage, connectors, support, and migration effort—not just broker rates.[4][9]\n- **Ask your provider about storage decoupling and discounts.** Tiered/object storage or BYOC may reduce costs when they fit your data-access and cloud-account requirements; verify the full quote and service trade-offs rather than relying on advertised savings.[2][4]\n\nA sensible first pass: break the bill into brokers, storage, network, and add-ons; identify the largest category; test one change in staging; then compare cost and latency, consumer lag, and availability against your current baseline.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_435b9a4a-f461-4dd2-988d-b276ae0be984",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 7e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00021,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00128
+    },
+    "input_tokens": 7295,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7292,
+      "cached_tokens": 7292
+    },
+    "output_tokens": 414,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7709
+  },
+  "user": null
+}

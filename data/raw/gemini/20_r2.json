@@ -1,0 +1,638 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:58:25 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=17590",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "If you want to run ClickHouse without managing servers, provisioning clusters, or maintaining database infrastructure, you have several options depending on your architecture requirements, cloud provider, and budget. \n\n---\n\n### 1. Official Serverless & First-Party Cloud\n\n* **ClickHouse Cloud** *(Official SaaS by ClickHouse, Inc.)*\n  * **How it works:** This is the flagship serverless offering. It separates compute and storage, auto-scales automatically based on workload, and scales down to lower states when idle.\n  * **Where it runs:** AWS, Google Cloud (GCP), and Microsoft Azure.\n  * **Best for:** Teams looking for the official vendor service with consumption/usage-based billing, automatic patching, and features like ClickPipes (managed data ingestion). \n  * **Deployments:** Offers standard public cloud execution as well as **Bring Your Own Cloud (BYOC)** for enterprise compliance.\n\n---\n\n### 2. API-First / Developer Platforms (Built on ClickHouse)\n\n* **Tinybird**\n  * **How it works:** Tinybird abstracts the database layer entirely. You stream data into Tinybird, write SQL queries, and it instantly exposes those queries as low-latency REST APIs.\n  * **Best for:** Developers building user-facing analytics, real-time dashboards, or microservices who want to interact with ClickHouse via API endpoints rather than managing a traditional database connection string.\n\n---\n\n### 3. Managed Open-Source Database Providers\nIf you prefer running **standard, 100% open-source ClickHouse** without serverless modifications (or need fixed, predictable per-node pricing), these platforms manage all infrastructure operational tasks (backups, updates, monitoring, SLAs):\n\n* **Altinity.Cloud**\n  * **Highlights:** Maintained by Altinity (creators of the open-source ClickHouse Kubernetes Operator). Offers 24/7 expert DBA support.\n  * **Where it runs:** AWS, GCP, Azure, or inside your own cloud account (BYOC).\n  * **Best for:** Enterprise workloads requiring deep ClickHouse tuning, strict data governance, or custom cloud deployments.\n\n* **Aiven for ClickHouse**\n  * **Highlights:** A fully managed database service offering flat, predictable monthly pricing plans rather than usage-based spikes.\n  * **Where it runs:** AWS, GCP, Azure across over 70 cloud regions.\n  * **Best for:** Teams already using Aiven's data ecosystem (Kafka, PostgreSQL, Redis) who want integrated infrastructure.\n\n* **NetApp Instaclustr**\n  * **Highlights:** Managed ClickHouse with SOC2 compliance, enterprise SLAs (up to 99.99%), and multi-cloud capabilities.\n\n---\n\n### 4. Regional & Budget-Friendly Managed Hosting\n\n* **Exoscale** (European Cloud): Offers fully managed ClickHouse in GDPR-compliant European data centers with automated back-ups and dynamic scaling.\n* **Elestio / OVHcloud:** Offers simple, low-cost managed ClickHouse instances for teams on a tighter budget who want dedicated hardware managed by a platform provider.\n* **Alibaba Cloud (ApsaraDB for ClickHouse):** Native managed ClickHouse service optimized for workloads running on Alibaba Cloud.\n\n---\n\n### How to Choose:\n\n| Use Case | Recommended Platform |\n| :--- | :--- |\n| **Want true serverless & auto-scaling with standard SQL** | **ClickHouse Cloud** |\n| **Want to build REST APIs over analytics quickly** | **Tinybird** |\n| **Need data to stay inside your VPC / BYOC** | **Altinity.Cloud** or **ClickHouse Cloud BYOC** |\n| **Prefer predictable, fixed monthly plans** | **Aiven for ClickHouse** |\n| **Strict EU/GDPR compliance needs** | **Exoscale** or **OVHcloud** |",
+            "thought": null,
+            "thought_signature": "EowYCokYAVjVB3s0sKYbZGMP3hBPNBEQ5PAWy09vaV8KYS0F8RRmlQYJVV_G59ts0zp7cfpwsNKzDmIzcIWJ-g7XE7WGnZXTrzNMmIAavxuywMX--yGvCJ0CPqbSfD0Z84zcCvJf3x-r7tFH76llHnTaGlCbYPSZSsWNhcl9O3wozPXKJ-nFw7-_uOGeKWgsB2AnjEH8vHh_nY8IAYugLFbJNSeK_Wij9Ec3XI1u-w85kkuvv58HDYjncuYuYnGlXT7LTu21p0hGlGf-A4M8yaV9K-PBe-vXLuK_QHvwStXyWVNyKWEwRlZHQxL_JTg19ND8vZVKCJOclqXgn2SfgmTZAvqaarYg9Yzf0ik47Ne4rrmndFx7ekjxA2OeYgQOjf1P-VdjUJTq1o0I6xz77XAFT1oJQU0uEaKdcM3nRkEL-0_c5WxYWmL1tgAXhAAV1teCYJHzL0p-5vE7coebIwuM8aMIzGRYjtuUWNLe3lQGiNS7N_KY8UpLKm4-NEfKBavfwJnqFs_BTFp0XEjZ-H6KY6Ypt-Cmo5NCTxOUuPjWur3-a5a_9ANudMviTFE6KAkGVEylt6h_FtiF7WV6syvz3atPcH3O7vz0KCZYYGuvUmS5CQtwyQnD1xNmonyi-3m5-p6WkR3QWPAU8M7YjdWeBjap7NBDngxGhw9aOSMgmZ6qlkKwfMJdMJUv9JJ-2J0kFMwZ3IILrauQGL6jP8GU5IJdr_T0qC8CAndPUpPmvZT0g2QHE6WGz95O0HlUS8uZO05945GT4AhrBaqxpB8pVI1mvdzDVLRkufPFZ595KQ6rbOSWRLEW-CmpCZIseW16GGigpXKFk09FsByXB01J19eKVEjxYtK5LKxW8Lj9yLXPU-vSaU-u4kyoovNLGi-dWC9CQHWsULQS31rKjT76M6f8JIDXJyoAH0P3lPFI7PwmI8ORxeP1QCw3t59UtxYmsLtVNe_VAUqUj11T9S1db8QXk0gCqkz5WwnuxDiJGOPM-OsKZWAjt2AzVyPUVYHCCkLykplUh1hOpWfoT91IVX4hzEZl0k4oMIG-_gsPycNFqNIF06KBP87tseGdKp40zSeJgoOhNzfmViPZpj6Cuicwe85fjdHBZdL4BdpCyu9e97C-dvmf-Xk1d_us8DkjJdtVfyXRUwQj9HdC5TSa-9FX2ZSGfFkz_2PUx8wf46I1JGpYpBQxm4xy_JXqspPknvZNk1EVKxI0zvgNMQxrhci-1y1lHDZsDsyq_JIsIEvpP8XVwZdyO4V_qdCkoKHjhRZBItvv2eTurYG3l5Zj9cD7fLdfG--ZCKfoggvQlNzKU4otj7AnBJZ8SFExZYZnQm1qXbdkbiA3JMdN8X_AQm3r4Oe8TERxLyVqbMKiEYMiKk9n8ef4ewoGG4vyb7hjd1btCWRwWDSyWVdlNasY2vauF-qPApa7n1sq2R8_nTzUsjsF2UH-4RgfMm1094MKd3MhfErIZJ0C1zXPBB5xl0Gv9a00Ib14nBNBJZFz4J2_OfWmaVEajXKgATUG7rQUDfNoJ71UwHrAkC7lQtI96WoQSIik78gXxvIzKZbhioyatKZfTx5WRu7TpE84JP0H5AC7S7RaHUKGN6l0vquHMUIeqpZwkRFRG5lJfuo8KTwl7QXTMLAyJcuUCHBAHEurIFCjFC2eSA_jOw3fNSanQIyQBGsBKig4wpu3bStP-Qu-4j26sT_REBodLXgaFXGpp9q3yeOCW-eCl1JFaosojEZkttfq3r3C_bN-rg_OpJBpUAHUeroZBROZAIE8gb7vhhh_3TD_vqQejnZe9RD-xlkxwMO3Nxg_GwePEC1F55aLBjVgy-PpDRdhtg58RuD2Zfy-mUd4kBkb7xTUT-VX7sosvux0GK3JDG2iWZcmvdULgMU2seh5y1tZjskz8kVw2EgAe4xk2ptLwP6mOZGt5xRIF_hx_Kf9xxgP3nXPW3N6QEZjKBc4QQtQKBRw-rR53oh5bhJAblfElbU-eLUzW4p3FXPo4d5MSBmG2VOLF8rUFyh7sXCS0uDA090TYAkqzY25N94SieLHkfKF5LHFYfyqnUfHDoNGj3vhica-ugdI_Fze5QB5CEZN9sa2eD4MRk3f71_WB7M0xgjIG3nngnvEV-ZkDXyGf936lUi8r_8Z3W13YKkp7MftS_mZ21Wxx4_3sYwWKT4pzEJMIk7PJgIPAn2CkIuu1-x4XNwhqd6_GXJCKwThuq5dP-TS02xi2rss41RXABCFjWF7QAID_K03SiGmZF-Jlo88A60SnE73XgtGKGUWcwpBKMLmdCO1W-yYSYFthOzqwFeKZPFtb4Z8sc5AqBCt1JmPWHRSm_23JJGmWDuiL8etJbWNNpQiP2xsH1JSeqg4N9ncYl8v9rLQuWwIKyCJvTuimPRdIfvIVPsEeRB1pu4vidT1tK48WA8aA7Fhcw92cR6NbztW2exVFaqcQhqNP_pdexKBSe7X1n0_yrQLzVjUBqifwXRrTtOnQwKovXmtkwvM53FqW0Fu13Yyig3qDnTFEqS2wsl1upI04qW2PN0jDHSxU3trbcKp3fTrvOAy-khB0CoG4yisY5FkzAP0y2k2pVKI5X9_5-igv8uWxEqOTE2vLypuR2zO-vxP3714mYtyxYpsXgaTWPI6G7PknuY8-ldZC8WMKri9uRYJ5YlXXnpebAnuQwXBOYyAERT84eEnmEQ8nqEp_cG_TuKpj5mCkyOFLF82gOIz1ENP1idRhkyVIXii0f9gMuoLxvhGMuNRxMqqq9gUA94zK-OhT5l5DD4s3ZYoa89HQdLBNj1hRE_BVmRQGmpVSf46agL_ihpf3kcSVuVRgELYh8v5YTRn3gOePlxvQEMzt-z6AmWXupX5zwI7DFc8-oVeTmBRyY_3-X3FA9Fvh4WGZ5B-VU9rcs5eQ5VfpJ0Q8j5_xbNw_RQHdZ_9MAAJRIr__yRWRxT2Sgi0wulIhSYBmov4rhmhXe2aRKnRR_cMYTJuut4ee-n0UnyjidrxSAWJFGiFSpM4qtvwRzcxr8HnqXUGFSDrnJXvgLp6ZK0TfTUG0dkTOH_5ZJ9iJNSa0QshSiU9z23R9dCdUJKn0S_iFQnYClqrQLXm4ItuP34JXshrybmvYQAmpGFM2eZ_OsaXzKFX1JuOGPtXD2-t1kOfBZwXEN3S-WxNFJCx_GjLG26yH_y6O7w_-8qRa23euD6D4tXxlvtLq76rvgC_DTZlczXm2mr2qnl-Y-oKOmawDfmfSDby__1sZ7I7INGy2cAoAe1eM_BbDjfxrpiHWee7yvUQrNSDvh44OV53fZL_34jMp61p2wVzgq0rtu2JDDyjfylbLrpyJw8ssxOkHblNaVEz0va1Xne_M1Z3gDmnnNamZNi0ZNTL85tJvx4Lr0eDp35Eq4grPnh9ZUSXVS3fpmR1C_ZX8AzRd5N2HSK1aVU7Q-GpEaIPedZ2lym5VRSWkMea3As-LngTkmTNwey1PyUKe-qOolYv4DIr-BaWsvqQrs3ZbrjeRWuz9GoubFIkzoOgP7ey5dZjzXD709C1UWHx_mP_y0RMTBUKB31rXlahNt6E13Mw_t3GYbnb7EaYlaV2J5jQLl4gRbwMB2TsRmADdzxSnCqUEITFCX0vjjPMhjyEHxbHSOZD01fK9PtTBl5GY5Boczsc0CDy9riIHbcZ0rT9s_mkR1ypOFLr_C2ge-EuR1G35ehQVad70LnD1RmsRK9a13i5ShPYoEOIXcOhqSNfg_XKRcjoaofNFBhidXKdgYJPUxBkSGZ1jDLZgz0yPl1ej3W4KZqit-Nu9OXycANNpurE2QpJ3r3gZ6O49e2hgfYz-_wS_Z_ZvWts5yiDxsfotyyrERes27D9bSx-Q5oBRKFtQPDjz4irCSdTUWmBgW1E61VmQ_0Kch7U6Q4gNwO3LWAVm1dPRK9SJN0Zcz1K29l0cQZ2NNWeaTqi-8BBU7ZF3Ww21GcHu_Uydlg8b4yRqnnVUSYRGLFnIDIAfe2l2F7LkDYOcZU-5QeFPM3Dc7MwYuteAWxClbed3A2ALMDforPRfynRgzUO3kh7In2C_u5Br3Pz-9LkWsDkS8r7AUgFmQg3CrB0tTyVQ3k4vBrr",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "hypequery.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwjrbTAsF9BsMDKvuO9oBcl85hppgDnvwup32PuVhwwUqd2Fewz8L34MgUk5vCqUR36nGt7BUMjr3mMcfI2inrXFU2lDYJflTg8BmYfT0xkvhzYpmZPnUCU3hfLUZDgBNtkJTWtTVikfkr9hc43bWrERAwKTE="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "bigdataboutique.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtHXtNnuZo7wzy1fzL5wTizgdnEWVZWfUb9H2Do6npAk_zfv6tahN_XrOKPvYdhPCqv_iPmxWjjSiNLycRUYPZUOs8ZYX1LRc7twlHwR2JKbUzO2uN-D_uSj6m2VoP5qZcZZNDYbP7vzrR24UrPcc14CSscqCR-sU6Z5UtRsd3S_DtPHk2"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV-F7eYMzzIl4XlZZo3_CGRQa72KUx03sT4dbYdAXIjeFPmsuEd5T-z94y9KWIc8Pa598dXEHcEahkMA1Xbp684-l8sKww5n8pDRLjhvGFOhjBglM4ECCj9xYC5qW1QzM_jTHccVba7WYGjP8DBenLT3w9LM6P_hqw-pMk"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "instaclustr.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbkNO1W4RqrnrRBsHZAfOm542UUlg6PWfGtAoogpUeH11JRY5JydDPXs8shSYFGqqqfmyAoUjN_Wo1-jgXyqQ6Sb14VtzcNeRFOKVyefDwFkwUnz_77UxfYRr9RLxQbbhhjU09rFyGfooQXifGgQU1rN7bGzawtBVRlNhisaCYvHonqJ-eYnJ7mXx0ORqVZR3zv2XtewbDjkMEh5ROnp3KHv8u-3sE"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEZ4wj0-HxGahqeFO2iF3HWsynKdsX9JkegWP8hQAzOlIE2hDCk0gQhOjvLrXZXiPX4jmbTmYUkLgaJBHuR8DNNmS8TeTHNB-JE_JDy5x70IHW3L1evlPPbUhz-iRHioCHHHolnMGrlNX0"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmC0IzwjKKHQVvdCCjPACGxvCvCaxd7QgcgRRdeg-pWrTE--g32exqwrDD7WulQYJMOdrMBHHXoUJj9GUZeQ8YqAvtRIaSfLYyl3M1cKZJ8oPZ0ltgGrr0Gnz0ik5PwhE7mk48GMTfaPXoSyk73AP0X6JCwQmJg-JN7D-vMaKHmV8IqkJjtTI2se3z"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "tinybird.co",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgHpJKnIBYgj-GsDOS1gh3S-5UMbu4kqRivum-pTaFnJvG0VYl3xOPnC4Tk3KvR4St_Yloc86StF71MG7DXotyaD0D0pjEQ9j2jyQ2yhqW-MtEIdzDDawPZwgv6YfUqKZy6GzN7ivqLfgJbPuI"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "altinity.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmiywKPcFWV6_NG6QuJ5GTG8A_WpaNhw4-kcCp7acp27_35GoO02KIO3ZBqY2eUqxd9XZzMBT794O_0fUZxqcy1yK0bc-SSfmUmbuw8zxTeB9xeW4vdHOJF7vvE31k"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "hypequery.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwjrbTAsF9BsMDKvuO9oBcl85hppgDnvwup32PuVhwwUqd2Fewz8L34MgUk5vCqUR36nGt7BUMjr3mMcfI2inrXFU2lDYJflTg8BmYfT0xkvhzYpmZPnUCU3hfLUZDgBNtkJTWtTVikfkr9hc43bWrERAwKTE="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "exoscale.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbzmvKNhHMeSvcjwHVp-GnG8q0hX9iFM3-pSoNedPFHdvpugGKHnaqSwF2dEkiDBYNqw6Fl8xINjb2nk2uK2DCE1O93mRJrfY_j6ecwuUgpXjT8cKg4zh_mIT8ezkAYTg="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "bigdataboutique.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtHXtNnuZo7wzy1fzL5wTizgdnEWVZWfUb9H2Do6npAk_zfv6tahN_XrOKPvYdhPCqv_iPmxWjjSiNLycRUYPZUOs8ZYX1LRc7twlHwR2JKbUzO2uN-D_uSj6m2VoP5qZcZZNDYbP7vzrR24UrPcc14CSscqCR-sU6Z5UtRsd3S_DtPHk2"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 215,
+              "part_index": null,
+              "text": "If you want to run ClickHouse without managing servers, provisioning clusters, or maintaining database infrastructure, you have several options depending on your architecture requirements, cloud provider, and budget"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 274,
+              "end_index": 332,
+              "part_index": null,
+              "text": "**ClickHouse Cloud** *(Official SaaS by ClickHouse, Inc.)*"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 337,
+              "end_index": 395,
+              "part_index": null,
+              "text": "**How it works:** This is the flagship serverless offering"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 397,
+              "end_index": 517,
+              "part_index": null,
+              "text": "It separates compute and storage, auto-scales automatically based on workload, and scales down to lower states when idle"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 523,
+              "end_index": 586,
+              "part_index": null,
+              "text": "**Where it runs:** AWS, Google Cloud (GCP), and Microsoft Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              4
+            ],
+            "segment": {
+              "start_index": 592,
+              "end_index": 763,
+              "part_index": null,
+              "text": "**Best for:** Teams looking for the official vendor service with consumption/usage-based billing, automatic patching, and features like ClickPipes (managed data ingestion)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              1
+            ],
+            "segment": {
+              "start_index": 770,
+              "end_index": 894,
+              "part_index": null,
+              "text": "**Deployments:** Offers standard public cloud execution as well as **Bring Your Own Cloud (BYOC)** for enterprise compliance"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 966,
+              "end_index": 978,
+              "part_index": null,
+              "text": "**Tinybird**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 983,
+              "end_index": 1047,
+              "part_index": null,
+              "text": "**How it works:** Tinybird abstracts the database layer entirely"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 1049,
+              "end_index": 1162,
+              "part_index": null,
+              "text": "You stream data into Tinybird, write SQL queries, and it instantly exposes those queries as low-latency REST APIs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              3,
+              1
+            ],
+            "segment": {
+              "start_index": 1168,
+              "end_index": 1380,
+              "part_index": null,
+              "text": "**Best for:** Developers building user-facing analytics, real-time dashboards, or microservices who want to interact with ClickHouse via API endpoints rather than managing a traditional database connection string"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              4,
+              1
+            ],
+            "segment": {
+              "start_index": 1434,
+              "end_index": 1674,
+              "part_index": null,
+              "text": "If you prefer running **standard, 100% open-source ClickHouse** without serverless modifications (or need fixed, predictable per-node pricing), these platforms manage all infrastructure operational tasks (backups, updates, monitoring, SLAs)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1679,
+              "end_index": 1697,
+              "part_index": null,
+              "text": "**Altinity.Cloud**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1702,
+              "end_index": 1801,
+              "part_index": null,
+              "text": "**Highlights:** Maintained by Altinity (creators of the open-source ClickHouse Kubernetes Operator)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              7
+            ],
+            "segment": {
+              "start_index": 1803,
+              "end_index": 1833,
+              "part_index": null,
+              "text": "Offers 24/7 expert DBA support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1839,
+              "end_index": 1914,
+              "part_index": null,
+              "text": "**Where it runs:** AWS, GCP, Azure, or inside your own cloud account (BYOC)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              1
+            ],
+            "segment": {
+              "start_index": 1920,
+              "end_index": 2040,
+              "part_index": null,
+              "text": "**Best for:** Enterprise workloads requiring deep ClickHouse tuning, strict data governance, or custom cloud deployments"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 2045,
+              "end_index": 2069,
+              "part_index": null,
+              "text": "**Aiven for ClickHouse**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 2074,
+              "end_index": 2202,
+              "part_index": null,
+              "text": "**Highlights:** A fully managed database service offering flat, predictable monthly pricing plans rather than usage-based spikes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 2208,
+              "end_index": 2271,
+              "part_index": null,
+              "text": "**Where it runs:** AWS, GCP, Azure across over 70 cloud regions"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              1
+            ],
+            "segment": {
+              "start_index": 2277,
+              "end_index": 2395,
+              "part_index": null,
+              "text": "**Best for:** Teams already using Aiven's data ecosystem (Kafka, PostgreSQL, Redis) who want integrated infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 2400,
+              "end_index": 2422,
+              "part_index": null,
+              "text": "**NetApp Instaclustr**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              1
+            ],
+            "segment": {
+              "start_index": 2427,
+              "end_index": 2544,
+              "part_index": null,
+              "text": "**Highlights:** Managed ClickHouse with SOC2 compliance, enterprise SLAs (up to 99.99%), and multi-cloud capabilities"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 2605,
+              "end_index": 2751,
+              "part_index": null,
+              "text": "**Exoscale** (European Cloud): Offers fully managed ClickHouse in GDPR-compliant European data centers with automated back-ups and dynamic scaling"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              1
+            ],
+            "segment": {
+              "start_index": 2755,
+              "end_index": 2920,
+              "part_index": null,
+              "text": "**Elestio / OVHcloud:** Offers simple, low-cost managed ClickHouse instances for teams on a tighter budget who want dedicated hardware managed by a platform provider"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 2924,
+              "end_index": 3051,
+              "part_index": null,
+              "text": "**Alibaba Cloud (ApsaraDB for ClickHouse):** Native managed ClickHouse service optimized for workloads running on Alibaba Cloud"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 3131,
+              "end_index": 3213,
+              "part_index": null,
+              "text": "| **Want true serverless & auto-scaling with standard SQL** | **ClickHouse Cloud**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 3216,
+              "end_index": 3283,
+              "part_index": null,
+              "text": "| **Want to build REST APIs over analytics quickly** | **Tinybird**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              6
+            ],
+            "segment": {
+              "start_index": 3286,
+              "end_index": 3382,
+              "part_index": null,
+              "text": "| **Need data to stay inside your VPC / BYOC** | **Altinity.Cloud** or **ClickHouse Cloud BYOC**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 3385,
+              "end_index": 3457,
+              "part_index": null,
+              "text": "| **Prefer predictable, fixed monthly plans** | **Aiven for ClickHouse**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              1
+            ],
+            "segment": {
+              "start_index": 3460,
+              "end_index": 3528,
+              "part_index": null,
+              "text": "| **Strict EU/GDPR compliance needs** | **Exoscale** or **OVHcloud**"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=fully+managed+clickhouse+cloud+providers&client=app-vertex-grounding&safesearch=active\">fully managed clickhouse cloud providers</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=managed+clickhouse+serverless+options+2025+2026&client=app-vertex-grounding&safesearch=active\">managed clickhouse serverless options 2025 2026</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "fully managed clickhouse cloud providers",
+          "managed clickhouse serverless options 2025 2026"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "8EIPa9OSDpnyvdIPo8vwgAU",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1171,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 620,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 620
+      }
+    ],
+    "thoughts_token_count": 1313,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3104,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

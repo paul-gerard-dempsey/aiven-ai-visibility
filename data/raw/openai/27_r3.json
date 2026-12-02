@@ -1,0 +1,184 @@
+{
+  "id": "resp_076e25b2cddd6ce4006b0f52ab652887d289e90ea67245365f",
+  "access_programs": null,
+  "created_at": 1796166315.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_076e25b2cddd6ce4006b0f52ac807c87d2a3a6edbf0d80bee9",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Aiven what is Aiven pricing free tier PostgreSQL Kafka managed cloud pricing Aiven official"
+        ],
+        "query": "Aiven what is Aiven pricing free tier PostgreSQL Kafka managed cloud pricing Aiven official",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_076e25b2cddd6ce4006b0f52ae81a887d2a996baa29a68e600",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1140,
+              "start_index": 1091,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/?utm_source=openai"
+            },
+            {
+              "end_index": 1781,
+              "start_index": 1732,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/?utm_source=openai"
+            },
+            {
+              "end_index": 2359,
+              "start_index": 2310,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/?utm_source=openai"
+            },
+            {
+              "end_index": 2802,
+              "start_index": 2744,
+              "title": "Free Cloud Database & Streaming: Kafka, PG & OpenSearch",
+              "type": "url_citation",
+              "url": "https://aiven.io/free-tier?utm_source=openai"
+            },
+            {
+              "end_index": 3147,
+              "start_index": 3080,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql?utm_source=openai"
+            },
+            {
+              "end_index": 4252,
+              "start_index": 4185,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven is a fully managed cloud data platform** that allows developers and businesses to host databases, data streaming services, search engines, and analytics infrastructure without having to manage the underlying servers.\n\nIt runs on major cloud providers, including Amazon Web Services (AWS), Google Cloud, and Microsoft Azure.\n\nEssentially, you're paying Aiven to handle infrastructure management while you focus on building your application.\n\n## 1. What can you use Aiven for?\n\n| Service | Purpose |\n|---|---|\n| PostgreSQL | Relational database for applications |\n| MySQL | Relational database for websites and applications |\n| Apache Kafka | Real-time data streaming and event processing |\n| Valkey | Redis-compatible caching and in-memory data storage |\n| OpenSearch | Full-text search and log analytics |\n| ClickHouse | High-performance data analytics |\n| Grafana | Data visualization and monitoring |\n| Kafka Connect | Integration and data pipelines |\n\nAiven handles infrastructure provisioning, security patching, software upgrades, monitoring, backups, and scaling capabilities. ([aiven.io](https://aiven.io/?utm_source=openai))\n\n## 2. How much does Aiven cost?\n\nAiven offers both permanently free and paid plans. You do not need an enterprise subscription to use it.\n\nAs of December 1, 2026, its advertised starting prices include:\n\n| Service | Free tier | Starting paid price |\n|---|---|---:|\n| PostgreSQL | Yes | $5/month |\n| MySQL | Yes | $5/month |\n| OpenSearch | Yes | $5/month |\n| Apache Kafka | Yes | $35/month |\n| Valkey | Yes | Configuration dependent |\n| ClickHouse | No permanent free tier advertised | Configuration dependent |\n\nPaid services are generally billed hourly based on the provisioned resources. ([aiven.io](https://aiven.io/?utm_source=openai))\n\n## 3. Aiven pricing tiers\n\n| Plan | Pricing | Best for |\n|---|---:|---|\n| Free | $0/month | Learning, experimentation and personal projects |\n| Developer | From $5/month | Small applications and MVPs |\n| Startup | Variable | Small production workloads |\n| Business | Variable | Production applications requiring high availability |\n| Premium | Variable | Enterprise and mission-critical applications |\n\nHigher tiers offer additional resources, redundancy, longer backup retention periods, and stronger availability guarantees. ([aiven.io](https://aiven.io/?utm_source=openai))\n\n## 4. Is Aiven really free?\n\nYes. Aiven offers a permanent free tier with:\n\n- No credit card required.\n- No expiration date.\n- One free instance per supported service type.\n- Managed cloud infrastructure.\n- Monitoring and database backups.\n- The option to upgrade as your application grows.\n\nFree services have resource limitations and may be powered down after extended inactivity. ([aiven.io](https://aiven.io/free-tier?utm_source=openai))\n\n### Example: PostgreSQL Free vs. Developer\n\n| Feature | Free | Developer |\n|---|---:|---:|\n| Monthly cost | $0 | $5 |\n| CPU | 1 | 1 |\n| RAM | 1 GB | 1 GB |\n| Storage | 1 GB | 8 GB |\n| Dedicated virtual machine | Yes | Yes |\n| Suitable for | Prototypes | Small applications |\n\n([aiven.io](https://aiven.io/pricing/postgresql?utm_source=openai))\n\n## 5. Why use Aiven instead of hosting your own database?\n\nSuppose you're building a website, SaaS product, mobile application, or AI application that needs PostgreSQL.\n\nInstead of renting a server, installing PostgreSQL, configuring security, setting up backups, and maintaining the database yourself, you can create a managed database through Aiven and connect your application using a database connection string.\n\nYou retain responsibility for your application and its data, while Aiven manages the database infrastructure.\n\n## 6. When is Aiven worth using?\n\nAiven is particularly useful for developers who want managed open-source infrastructure, startups building SaaS applications, businesses processing real-time data, and teams that don't want to maintain their own database servers.\n\nFor a personal project or prototype, I would start with the **$0 free tier**. For a small application that needs more storage and consistent availability, the **$5/month Developer plan** is an attractive starting point.\n\n**Official pricing:** ([aiven.io](https://aiven.io/pricing/postgresql?utm_source=openai))\n\nThe prices above are advertised starting rates in USD, not customized quotes. Your actual production costs will depend on the service, cloud provider, region, storage, computing resources, and availability requirements.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166323.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10771,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 976,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 11747
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

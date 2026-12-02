@@ -1,0 +1,697 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:59:14 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=26885",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Streaming data from **Apache Kafka to ClickHouse** is one of the standard architectures for real-time dashboards. Because ClickHouse excels at sub-second OLAP queries over billions of rows, how you ingest data into ClickHouse dictates your dashboard latency, system reliability, and query performance.\n\nThere are **four primary methods** to stream Kafka data into ClickHouse, ranging from native built-in engines to external connectors.\n\n---\n\n### Comparison of Methods\n\n| Method | Latency | Operational Complexity | Deduplication / EOS | Best For |\n| :--- | :--- | :--- | :--- | :--- |\n| **1. Native Kafka Engine** | Very Low (<1s) | Low (No extra servers) | At-least-once (Needs `ReplacingMergeTree`) | Simple setups, self-hosted ClickHouse, minimal ETL |\n| **2. Kafka Connect Sink** | Low (~1–3s) | Medium (Requires Kafka Connect) | Supported (via Sink config & tokens) | Teams with Schema Registry (Avro/Protobuf) & Confluent/MSK |\n| **3. Lightweight Pipeline (Vector / Redpanda Connect)** | Very Low (<1s) | Low (Lightweight binaries) | At-least-once | High throughput, light transformations, offloading CPU from DB |\n| **4. Apache Flink / Stream Processor** | Low (~1–3s) | High (Requires Flink cluster) | Exactly-once via transactional sinks | Complex join streams, windowing, or stateful transformations |\n| **5. ClickPipes** | Very Low (<1s) | Very Low (Fully managed) | Built-in Exactly-Once | ClickHouse Cloud users |\n\n---\n\n### Option 1: Native ClickHouse Kafka Engine (Best for Minimal Infra)\n\nClickHouse includes a native `Kafka` table engine. It consumes messages continuously from a topic and passes them into a `Materialized View`, which batches and inserts them into a target `MergeTree` table.\n\n#### Architecture (The 3-Table Pattern):\n1. **Kafka Queue Table:** Defines the stream format and topic metadata.\n2. **Target Table (`MergeTree`):** Stores the actual data for dashboard queries.\n3. **Materialized View:** Continuously polls Kafka and executes the insertion into the target table.\n\n```sql\n-- 1. Create target table optimized for dashboards\nCREATE TABLE analytics.user_events (\n    event_id UUID,\n    user_id UInt64,\n    event_type String,\n    event_time DateTime,\n    created_at DateTime DEFAULT now()\n) ENGINE = MergeTree()\nORDER BY (toStartOfHour(event_time), event_type, user_id);\n\n-- 2. Create Kafka Engine Table\nCREATE TABLE analytics.user_events_kafka (\n    event_id UUID,\n    user_id UInt64,\n    event_type String,\n    event_time DateTime\n) ENGINE = Kafka\nSETTINGS kafka_broker_list = 'kafka:9092',\n         kafka_topic_list = 'user_events',\n         kafka_group_name = 'clickhouse_consumer_group',\n         kafka_format = 'JSONEachRow',\n         kafka_skip_broken_messages = 100;\n\n-- 3. Create Materialized View to automatically push stream into MergeTree\nCREATE MATERIALIZED VIEW analytics.user_events_mv TO analytics.user_events AS\nSELECT event_id, user_id, event_type, event_time \nFROM analytics.user_events_kafka;\n```\n\n* **Pros:** No extra infrastructure or third-party services required.\n* **Cons:** JSON parsing happens on ClickHouse query nodes, which can spike CPU during traffic bursts and compete with real-time dashboard queries.\n\n---\n\n### Option 2: ClickHouse Kafka Connect Sink (Best for Enterprise Kafka Ecosystems)\n\nIf you are already running Kafka Connect (or using **Confluent Cloud / Amazon MSK / Aiven**), the official **ClickHouse Kafka Connect Sink Connector** is the standard.\n\n* **How it works:** The connector runs on Kafka Connect nodes, reads topics, formats batches, and pushes them directly into ClickHouse target tables via the ClickHouse HTTP/Native API.\n* **Pros:** \n  * Offloads message parsing from ClickHouse to Kafka Connect workers.\n  * Native support for **Schema Registry** (Avro, Protobuf, JSON Schema).\n  * Handles consumer rebalances and backpressure gracefully.\n* **Cons:** Requires managing or paying for a Kafka Connect cluster.\n\n---\n\n### Option 3: Lightweight Pipeline Agents (Vector / Redpanda Connect)\n\nIf native engine parsing stresses your ClickHouse server, but Kafka Connect is too heavy to manage, lightweight data shippers like **Vector** (by Datadog) or **Redpanda Connect** (formerly Benthos) are ideal:\n\n* **Why use it:** They run as lightweight Rust/Go binaries that pull from Kafka, transform/parse payload schemas, micro-batch rows, and perform HTTP `POST` requests directly into ClickHouse.\n* **Pros:** Extremely low memory and CPU footprint, zero JVM overhead, and offloads JSON parsing completely from ClickHouse nodes.\n\n---\n\n### Option 4: ClickPipes (For ClickHouse Cloud Users)\n\nIf you are using **ClickHouse Cloud**, the recommended option is **ClickPipes**. It is a zero-ETL managed ingestion service integrated directly into the console. \n\n* **Features:** Built-in connection wizard, offset tracking, automatic schema inference, and built-in **Exactly-Once Semantics (EOS)** using offset high-water marks.\n\n---\n\n### Best Practices for Real-Time Dashboard Pipelines\n\n1. **Always Batch Inserts (Never Insert Row-by-Row)**\n   ClickHouse is designed for bulk writes. Ensure your ingestion pipeline batches at least **10,000 to 100,000 rows per block** or flushes every **1 to 3 seconds**. Small single-row inserts will exhaust ClickHouse's file descriptors and severely degrade performance.\n\n2. **Deduplication for Exactly-Once Guarantees**\n   Kafka provides *at-least-once* delivery by default. To prevent duplicate data on dashboard charts:\n   * Use **`ReplacingMergeTree(version)`** with a unique event ID as the primary key.\n   * Execute dashboard queries using `FINAL` (e.g., `SELECT ... FROM table FINAL`) or aggregate using `argMax()` to dynamically get the latest value without performance hits.\n\n3. **Optimize Primary Key for Dashboards**\n   Design your ClickHouse `ORDER BY` key based on your dashboard query filters (e.g., time ranges, tenant IDs, event categories).\n   ```sql\n   -- Ideal for real-time dashboards filtering by time and organization\n   ORDER BY (org_id, toStartOfMinute(event_time), event_name)\n   ```\n\n4. **Decouple Ingestion from Query Compute**\n   If real-time dashboard responsiveness (sub-100ms) is critical, do not let your database spend all its CPU parsing raw JSON from Kafka. Either use an external worker (Kafka Connect / Vector / Flink) or run ClickHouse with decoupled compute/storage nodes.\n\n---\n\n### Which approach should you choose?\n\n* **Choose Native Kafka Engine (`Engine = Kafka`)** if you want the simplest, zero-dependency setup for low-to-medium throughput streams.\n* **Choose ClickHouse Kafka Connect Sink** if you use Schema Registry (Avro/Protobuf), run MSK/Confluent Cloud, or need standard enterprise Kafka tooling.\n* **Choose Vector / Redpanda Connect** if you want to offload JSON parsing overhead from ClickHouse without complex JVM infrastructure.\n* **Choose ClickPipes** if you are on ClickHouse Cloud and want a fully managed solution with native deduplication.",
+            "thought": null,
+            "thought_signature": "EqQVCqEVAVjVB3suoP2_7lri82LfqJv_F4dB2J8qRmEqaTt208KuhjykTUYaMG5qYmNwFiCh83zby_fxkwHSjory9FUViIM_5wuQ-IgiUUS81bCbiJudFbJxjRjt7TQ_4t3ABFAoDIRM1b13TnORrk88jkWiKsw6RQeUWXWx_uD1oDoPTzeGKUuQpXauOde2qj-3APCcNnXnt1I9a_a98nuUcfNQ6BPCPj9WeHfeIoL1Va4u4NlR8mEMgiQVCBVR8rquOGDCfCOid1dVH9cau_t_VGRRotkCAH9tFVxIfkwB-Jfc8svG1GrUVLsTmZ5Iyy1LC_DwAEI3-Z5T7wU4PDWvh-EwIu3rvhnGT3p4eSWXZ0H7Vj-YhmVxMtyvWEP6oGeNNN6ukYtcJ8IFmrfZXGTL8uhmUo7eczYuGZYItHWYIM1WuKJLFzXufJ7oeUNCAveAl8V_8t4jsWd93148nibf9mRQozfwPRO---VcJBFk2wHbPTUKIRbPgBR7t0QCvT0JmbYuBXfYd05MR_c6NKSy5Yj2TIHmPDH7rQCXGxd64zkPbZWQ5MgvOoq4a_tcBOoVqCo2cNtrET_oILE2FDfl2qnv_ctJUo4GRIOv0_9Z1ZtC5eHs0y7DC97v_QamzrLZKtVyTljfoYXER-uW-rKZdtgz7q3UDg46OEVKUIUXdhU25_tuijFx3tBZeFzq47TOOYWCBzo87-ouDgBnFB2YupWHMlhn9yqoyAl8VTVaHNNfMR5UPbUsAdbOB8Ab7Z-nWw1WQLUbmWWEUhQm0s-JKtDmHgkYrTm11MHaz0-wdRGku2ASjr8OkECKmqMybn6zDahL30TPpNAL56BXTgNzR2P8N4gzms21KQtRYTxCEQLh8yEppmpvhTIo0oYpR6GdphDV9A6s_O9O35CNkPrKqXv4ZzamNV6I4wCLbdtGOJKO2NVAIw2foP6VDw-rb1y3yuPrE7iHI1Jsz_OEYK8Zr-cx5B44-Nk3dpZPBjq3m1d-IxMm6N72oavjhfpU4IZqfFAzw3aMcwYFNvrePXj3oXwN8B_yoBqOcFLyu-BrmRQT3Vn8Xf9dXQfeVfob-CMECOc8_fGGPnPloSFq_4E8HZjKoKbav-3JKde0D15spyplg-p9Rp7yVnWsjRgO2ZWRh3pfAOhMCWIM0UfKIB42E2bT5BB8J28OP6nACnV32dhZd6vfyCWSWfKCt8QFPvRB8skHVJP6fAukFvqKxWq6lzqFGvf9nFQfU33kDUe8qVAokRinWtJnCIs4UIslWb5PX_ghZONI7zZfxF-V36ZrioxH5AjfI1B0Qhywlexd6VFBC4owM3AAXEH8mBUj30zw6WBcqwHWZKIENHJnEi9JQsAONYCYOWQiNy0UxFo1Vyp5eDpFegVOvEq36gjxbfrhvp_2aqxdJSKpZGViZe-MiXJvWPi68QjuJBC8TAcnI21eYczCdgPqhyKiD8D63dKpwrH5z8ldKTeslIwmWZTdvqN9YixIgMk2t1yysdxOKkbUCvwsfVBeM2WLbuE829MM5gKpyyl5nxFfRk6w3-SGJzAWszqWUPNMtL2DJGWQldD1gD5WJubhiqWoATjtI4pS5d9eiyVkmsWqqbjYA6hrIOTpK6amjVj58GB0LANLm32bXrqe85Ogc9Q-grGCM7uy4GmCw8RE9NKrKLMvhFX-MTDuE7Fb3fWvm84yYMVQIlwILZiWKmpWK_f1zjqh1JLiQftLwwGSs3NJ75HBgFgxsSJoTqrldgZ5osbAaODIyV7lUAM2atXMAuU3aZBPGKTVWIcgy1mto-kkHxkrbfqRTBA3ku-9w62NFBbW6m_6Xrf1MfsOAmm22Q3dBS11CG3X165OVGb_YBKRW0MAijzilpkPpLKV_Inp3jNDkA63YFrFgz1UwjzMPLVoVI0YT3QITCQ-MHU2I09TFNdUmz-u-EumpAxkmQWeteJd0-1Hh97___ajdhWfcNFarOKB5CgObm0dMZ2wBUQTqyo3my0fcVRA-7LCi1A7ZGU_XHRb3TCARsCAxspB_G2LG9tgp3gv6VRNBHTt3nnxiGopX_NlD4EK_Ai8rVKlKYdDw3eWTAQfflKY1-2Cy6x7WPY4WmV8F0S5U44_Fh1sBWJ5ZQUP4D5oD64omCi3hPVM-KdmlgOb_Anp467Vb0STfJeQ5cBBZVpKvJBQ01qJY6HyHDvnA3twc4aVznkHoyV2Qmiv89S7ZzmumYd8E5tmDmIEDFJvjiPPWGzHvWH6LeYgMczpFR30nAZtmjCiGTpP3w1fXcHa7iWc4OzCpZDfZm9vy03rDWbrjEDsKh0-yoCrD3KRIak1vu2Ba8RoXwD7fBcCZlUs2AgSpqqRuomNDAXgMWnPd0Drc6ePX0KfkpXGfwSsMbKgmAjemPHOhAJp257LiXboBlT2v-7AYI938iwkCaU_oUANMyUlebhNyEVTNhMtJDCZSEY8viabLbDLBeYm9kIzuMBf27c6Zb7FUsuYnv62k8A3gk97vm2tmYr3tudQfL6bp9nVCP6fH_x9UlZm9TZQ_gM4RnJZP7x_lSKbNSDdP9U4cf03udfWWgBfpQ74awTn5bSy0iZxhF35Z8-P8Y72tQi7ztkFYoUUjzyL1Ycs03gWSuBJR5Jvu0TfsAzEijXAkKeXddJizyBLtkCwP2Vh9Urhlrm0ONjAZGpZG1mqfLVVPMwfOxOlZMAcR9uNuE3E0NmrmctUsfJ5uXq4n5aCwh4eo6Bg05ZQIaCpqs4ub9OBQ21NEc0g3XEvZQXlPB7uM_OPLbzUv91PdEr3WDecYb8SYS9Ukh37reAAl5np-NhnFJ_3f3ysimcP54rkLVXIZoYK7ElEWkTv7e7ibaYtoZyRzcVM3QrMIlMYQBRQ0pZ6XVWGLMA4S3DidCgEbdieQgQo3U3qmA_pSJ060ckpLRKVVrdNpy-TaYfoST2P9JN7P8yNWcwOtTJYeHYfPn2h_N1JmrHFpZRE8K2gwPJHJ6UxodkDoaZQvI8O80A07zW-PwJ4TtnGHwHkAhuJ5tlYSBmPqJ_UVznXVpK1IX5B1C6AtE7P2kH4PxiutiOvg6Zv8fX0x2IOxPnCTiGivFbMUXJsElScH34cF8jMcuVr24L3DXFr2J4v_M6_3-WxkP6jSnqGihkcwqGBhwLg8WIzlEHOnNoPY-eR-f3m9q8GpG-kG6rESPU5oPwLMe-VF1wd52-qq0eVVypYrOnw3DAaUqIiGBXmPZZ9jPxt7xBP9OwrOLv1AbZD7lpHBjV_HvQrXc4Cy4DcFJ9P5ouyBurw3JFTe8g1zlBOVA5SFInv0bWRBdqLXIQahA6bAgAtzNuay9NnPcxqwGyTHj7eRIhqBqedOEANY2XnnWqVGckf7HQluallpRVm7wWQgLUKasBL8Kliyc7Lso0FT850aVZc5FIl2xSvS9C0owKwce9jyBxn91hT_6l8DgplquY0UeGxFkGKbc7S7L0iBL0OzInyNoxjJ9v_eWDkFe2Negx59f2i6SizVK1JkoAWbEa1jYYRpAz18Dhe0VpmTt3EyOYWKqvEUydod2peXmc0Sf78J4znkvTXcMZBAs0TVTusSvSo9XYikOqO3Y-pfjP2xCoeFKcLHTmXxTkJ-jkMnGoGccbl",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "glassflow.ai",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM6dN2IVAWE4PPyCMWzDgYaBxgIa2HlG33qsrzDDWuX1tahDZ5rZtuAHFqYZjIZ7Vgu2pdVrqL4spZycML05WVnHiVUoWcGihU3GEcxlPcrjNi_k4J0hlmKr6TsWLhUZKR3lxMPtx3"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "estuary.dev",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGehmi5R9ee9OHQ54W_oZ7QcxDAdggjSJB70Oi1SGvBwfsONWv7IdEdIoVtOKOpjNepYsGNuOWbsTMHTyJMoistu64ksG0h7jkTTK44mqnu-z1k5HZHFMiA6k8E2fce7HaWxTE="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "quantrail-data.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHECHdKYHOMrksndaBwnMW4srcjkuuZ6muZ4DH37Q2OC8EyBButaI0j9UCPhm2iRCWYOVfx8Q9aDkvJ7XjRhcbfW4UzbpBGjDT-84LfiVCLjVg1JMHC6-Z2-6_YrDjTEK5beLEg4p9g69erF8W2Vpvoly79KmUKpbWsKy-IZjiNixTXQlggvhHN1tfUrukOHKA="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "medium.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGskcLG82QO8fpDVm1jO0W5VXjQOj7LmTQrdfWyR37Ci90D9e1Mm3G-oWeftO3CphmDIoCFtL-mYKa7kgx1sDLpeJvw7tNS0XwJ68Csds97GXrxKOoM0e2GC8wDQzsDDT8hfp_20XYu_m8Jw4eMmzFftQZjE9qxIg0PnDcH3NeMAyNX0ZmVeb-HeN4bjhFgvtYdWJJ7SDd8hkrz0g5ax6h1nDuK0KtSZYhCqrvq"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-VrkpjL7LbcWQ8LyLDUzL0mFhq5gCGKUhHuIA6_OhEr7L_B1l_OWU8H_7J6UR-xZ6_-TDT_txdpfAt1SXZhRi0qBVzEU0gg5eP4MVDQ7STJk6unl-zsGpo7Bqep-pe6WFDHnt2xn2ML-4whHUO1jCnRf_wNtbOwlfFP7bUTI="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "tinybird.co",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVmdpsq4hBVBlrA9Pw6NJObHo63CbfU_zHJPQpUHLx4YaESIRL2I-BYihAU4_KaDYdm6EoQKQx1FpC0itKJ_fpK32Mn0smFI_rWHzpXZB7_Zag2bzzU0RIVb3658x9BHpPu5teIrYAtNKLJ4U4"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-vOXdpLK2fUdnRw8AGpT9Si1BViy6hlzFWOD59z5HfqjExkRY1gHg9kPE8uxqZrI2_f9nrTtpaj6MIVw5ltabwvg1BpbhF1BG9_WZNlxSpJBMYpMKY8T_4mCWcrEkqQQhlIHgD3MEqZsaGTtPcF28piB4rC4ypO6tdfm2dOQ="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "medium.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF62pG_lz-vUC4YoYrliZWURgIvUy1nustiKXJ2Gfz_aZy3CWRKv70StH5RkgCDNB5VvZSTxWzq3HgCZ9PkIgu34NbvKa_tfYNW6pcO5YBjVHrlmF6fIxng5z9BFFvL1ZHzhBlYaBGiddr_lDbZu25XulvFHJTUu-pC2wZ3wp-mYiPD4hJUWp7SrMJne6b4kI7weopidLH5bSB1l4MH5eJZeeXYpgvpTKZtrtEa1V6_BQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkT4QG_GFSyuvfwB46Y9vOTb-iLZC4Og3RoeEfGpqq1cAjwTcMZrlXmcP4RNEIkt5J1Ot6HJa6Pht-FqU3g4nE4ruMzsZFmJ6_jgkA1VMOGvrsqv3U1K932zZzZQsaMcLAgyl66-3SKmJ-H7vBsdIS3XccP1cjzwWraMzkenfZsP25zxYJQnjZgi6UxuUCSiXpF6bn4NJkzlXhwLU="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVy1LbRNN6TGxlP0IbBultn59FLOpLj1WuxUjux1ZeYSMbGYKEHjsIoRYFRcpGOcF8lWn-s1v9QblM8BNvhiueI91m26JT-ItelXRuhHZ6WmoIsXdSpeXKwaqk9C4nUvOZ9xDhkk6xE_TU-FO0YG7aVumyjYJDghiaAEFEedKVWQMZtkDHwPDV3oiwbtT-0OBcoIgbEDKa7g=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "instaclustr.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3TYxen6Lcj2jUj4vJDzDiv3A1R25J9a2nIdOzLcK5r4ckOO1sMr8XvV4XEhWQ2Dao2_387Dt5ZNpO7d8ua5xPTh4-GenvViE1JT92n0XgICSnJ3Jbb4l1cgUYZzTT6gG2BtOrsGFuEPERqC-T_SJO7fuZyjA6HYbzTZmtioTtJotRwwGyenWETes7AhmZ7k_RTVc="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 303,
+              "end_index": 374,
+              "part_index": null,
+              "text": "There are **four primary methods** to stream Kafka data into ClickHouse"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 593,
+              "end_index": 614,
+              "part_index": null,
+              "text": "Native Kafka Engine**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 593,
+              "end_index": 656,
+              "part_index": null,
+              "text": "Native Kafka Engine** | Very Low (<1s) | Low (No extra servers)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 593,
+              "end_index": 701,
+              "part_index": null,
+              "text": "Native Kafka Engine** | Very Low (<1s) | Low (No extra servers) | At-least-once (Needs `ReplacingMergeTree`)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 593,
+              "end_index": 754,
+              "part_index": null,
+              "text": "Native Kafka Engine** | Very Low (<1s) | Low (No extra servers) | At-least-once (Needs `ReplacingMergeTree`) | Simple setups, self-hosted ClickHouse, minimal ETL"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 764,
+              "end_index": 784,
+              "part_index": null,
+              "text": "Kafka Connect Sink**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 764,
+              "end_index": 834,
+              "part_index": null,
+              "text": "Kafka Connect Sink** | Low (~1–3s) | Medium (Requires Kafka Connect)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 764,
+              "end_index": 873,
+              "part_index": null,
+              "text": "Kafka Connect Sink** | Low (~1–3s) | Medium (Requires Kafka Connect) | Supported (via Sink config & tokens)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              6
+            ],
+            "segment": {
+              "start_index": 764,
+              "end_index": 934,
+              "part_index": null,
+              "text": "Kafka Connect Sink** | Low (~1–3s) | Medium (Requires Kafka Connect) | Supported (via Sink config & tokens) | Teams with Schema Registry (Avro/Protobuf) & Confluent/MSK"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 1324,
+              "end_index": 1336,
+              "part_index": null,
+              "text": "ClickPipes**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 1324,
+              "end_index": 1380,
+              "part_index": null,
+              "text": "ClickPipes** | Very Low (<1s) | Very Low (Fully managed)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 1324,
+              "end_index": 1404,
+              "part_index": null,
+              "text": "ClickPipes** | Very Low (<1s) | Very Low (Fully managed) | Built-in Exactly-Once"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 1324,
+              "end_index": 1429,
+              "part_index": null,
+              "text": "ClickPipes** | Very Low (<1s) | Very Low (Fully managed) | Built-in Exactly-Once | ClickHouse Cloud users"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 1509,
+              "end_index": 1558,
+              "part_index": null,
+              "text": "ClickHouse includes a native `Kafka` table engine"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              2
+            ],
+            "segment": {
+              "start_index": 1560,
+              "end_index": 1713,
+              "part_index": null,
+              "text": "It consumes messages continuously from a topic and passes them into a `Materialized View`, which batches and inserts them into a target `MergeTree` table"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 1760,
+              "end_index": 1827,
+              "part_index": null,
+              "text": "**Kafka Queue Table:** Defines the stream format and topic metadata"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              7
+            ],
+            "segment": {
+              "start_index": 1832,
+              "end_index": 1908,
+              "part_index": null,
+              "text": "**Target Table (`MergeTree`):** Stores the actual data for dashboard queries"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              7
+            ],
+            "segment": {
+              "start_index": 1913,
+              "end_index": 2009,
+              "part_index": null,
+              "text": "**Materialized View:** Continuously polls Kafka and executes the insertion into the target table"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2963,
+              "end_index": 3029,
+              "part_index": null,
+              "text": "**Pros:** No extra infrastructure or third-party services required"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              5
+            ],
+            "segment": {
+              "start_index": 3033,
+              "end_index": 3177,
+              "part_index": null,
+              "text": "**Cons:** JSON parsing happens on ClickHouse query nodes, which can spike CPU during traffic bursts and compete with real-time dashboard queries"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              6,
+              9
+            ],
+            "segment": {
+              "start_index": 3269,
+              "end_index": 3435,
+              "part_index": null,
+              "text": "If you are already running Kafka Connect (or using **Confluent Cloud / Amazon MSK / Aiven**), the official **ClickHouse Kafka Connect Sink Connector** is the standard"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              9
+            ],
+            "segment": {
+              "start_index": 3440,
+              "end_index": 3621,
+              "part_index": null,
+              "text": "**How it works:** The connector runs on Kafka Connect nodes, reads topics, formats batches, and pushes them directly into ClickHouse target tables via the ClickHouse HTTP/Native API"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 3640,
+              "end_index": 3705,
+              "part_index": null,
+              "text": "Offloads message parsing from ClickHouse to Kafka Connect workers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 3711,
+              "end_index": 3779,
+              "part_index": null,
+              "text": "Native support for **Schema Registry** (Avro, Protobuf, JSON Schema)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              10
+            ],
+            "segment": {
+              "start_index": 3785,
+              "end_index": 3840,
+              "part_index": null,
+              "text": "Handles consumer rebalances and backpressure gracefully"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 4391,
+              "end_index": 4518,
+              "part_index": null,
+              "text": "**Pros:** Extremely low memory and CPU footprint, zero JVM overhead, and offloads JSON parsing completely from ClickHouse nodes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 4581,
+              "end_index": 4660,
+              "part_index": null,
+              "text": "If you are using **ClickHouse Cloud**, the recommended option is **ClickPipes**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              3
+            ],
+            "segment": {
+              "start_index": 4662,
+              "end_index": 4741,
+              "part_index": null,
+              "text": "It is a zero-ETL managed ingestion service integrated directly into the console"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 4747,
+              "end_index": 4909,
+              "part_index": null,
+              "text": "**Features:** Built-in connection wizard, offset tracking, automatic schema inference, and built-in **Exactly-Once Semantics (EOS)** using offset high-water marks"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 5345,
+              "end_index": 5395,
+              "part_index": null,
+              "text": "Kafka provides *at-least-once* delivery by default"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 5449,
+              "end_index": 5528,
+              "part_index": null,
+              "text": "Use **`ReplacingMergeTree(version)`** with a unique event ID as the primary key"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              5
+            ],
+            "segment": {
+              "start_index": 6079,
+              "end_index": 6212,
+              "part_index": null,
+              "text": "If real-time dashboard responsiveness (sub-100ms) is critical, do not let your database spend all its CPU parsing raw JSON from Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 6214,
+              "end_index": 6276,
+              "part_index": null,
+              "text": "Either use an external worker (Kafka Connect / Vector / Flink)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 6380,
+              "end_index": 6514,
+              "part_index": null,
+              "text": "**Choose Native Kafka Engine (`Engine = Kafka`)** if you want the simplest, zero-dependency setup for low-to-medium throughput streams"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              6,
+              9
+            ],
+            "segment": {
+              "start_index": 6518,
+              "end_index": 6669,
+              "part_index": null,
+              "text": "**Choose ClickHouse Kafka Connect Sink** if you use Schema Registry (Avro/Protobuf), run MSK/Confluent Cloud, or need standard enterprise Kafka tooling"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              4
+            ],
+            "segment": {
+              "start_index": 6809,
+              "end_index": 6921,
+              "part_index": null,
+              "text": "**Choose ClickPipes** if you are on ClickHouse Cloud and want a fully managed solution with native deduplication"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=ClickHouse+Kafka+connector+options&client=app-vertex-grounding&safesearch=active\">ClickHouse Kafka connector options</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Kafka+to+ClickHouse+ingestion+best+practices&client=app-vertex-grounding&safesearch=active\">Kafka to ClickHouse ingestion best practices</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "ClickHouse Kafka connector options",
+          "Kafka to ClickHouse ingestion best practices"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "F0MPa__-LorBvdIPvN6wqAU",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 2024,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1200,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1200
+      }
+    ],
+    "thoughts_token_count": 1789,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 5013,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

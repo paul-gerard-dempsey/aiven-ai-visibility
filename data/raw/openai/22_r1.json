@@ -1,0 +1,170 @@
+{
+  "id": "resp_059c070c1ddc92fa006b0f51e84d5c87d2a338806a1d49c9c4",
+  "access_programs": null,
+  "created_at": 1796166120.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_059c070c1ddc92fa006b0f51e8fe6c87d2be28c93d6ef0a4cd",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed ClickHouse BYOC own cloud account enterprise ClickHouse Cloud Altinity DoubleCloud managed 2026"
+        ],
+        "query": "managed ClickHouse BYOC own cloud account enterprise ClickHouse Cloud Altinity DoubleCloud managed 2026",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_059c070c1ddc92fa006b0f51eb507487d2bc5075562671139f",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1275,
+              "start_index": 1111,
+              "title": "clickhouse-docs/docs/cloud/guides/infrastructure/01_deployment_options/byoc/01_overview.md at main · ClickHouse/clickhouse-docs · GitHub",
+              "type": "url_citation",
+              "url": "https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/cloud/guides/infrastructure/01_deployment_options/byoc/01_overview.md?utm_source=openai"
+            },
+            {
+              "end_index": 1947,
+              "start_index": 1783,
+              "title": "clickhouse-docs/docs/cloud/guides/infrastructure/01_deployment_options/byoc/01_overview.md at main · ClickHouse/clickhouse-docs · GitHub",
+              "type": "url_citation",
+              "url": "https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/cloud/guides/infrastructure/01_deployment_options/byoc/01_overview.md?utm_source=openai"
+            },
+            {
+              "end_index": 2549,
+              "start_index": 2452,
+              "title": "Bring Your Own Cloud for ClickHouse® | Altinity",
+              "type": "url_citation",
+              "url": "https://altinity.com/managed-clickhouse/bring-your-own-cloud/?utm_source=openai"
+            },
+            {
+              "end_index": 3011,
+              "start_index": 2927,
+              "title": "Managed ClickHouse as a Service | DoubleCloud",
+              "type": "url_citation",
+              "url": "https://double.cloud/services/managed-clickhouse?utm_source=openai"
+            }
+          ],
+          "text": "What you're looking for is **Managed ClickHouse with Bring Your Own Cloud (BYOC)** — enterprise-grade managed database operations, with infrastructure and data residing inside your organization's own cloud account.\n\nThis gives you the benefits of a managed database without surrendering ownership of your infrastructure or data to a SaaS provider.\n\n## 1. Enterprise managed ClickHouse providers\n\n| Capability | ClickHouse BYOC | Altinity.Cloud BYOC | DoubleCloud BYOC |\n|---|---|---|---|\n| Deployed in your cloud account | Yes | Yes | Yes |\n| AWS | Yes | Yes | Yes |\n| GCP | Yes | Yes | Yes |\n| Azure | Supported; confirm availability | Yes | Not advertised |\n| Managed database operations | Yes | Yes | Yes |\n| Managed backups | Yes | Yes | Yes |\n| Enterprise support | Yes | Yes | Available |\n| Open-source portability | More limited | Strong | Verify |\n| Bring your own Kubernetes | Verify | Yes | Not advertised |\n| On-premises alternatives | Separate offering | Available | Not advertised |\n| Vendor lock-in | Higher | Lower | Verify |\n\nSources: ClickHouse, Altinity and DoubleCloud product documentation. ([github.com](https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/cloud/guides/infrastructure/01_deployment_options/byoc/01_overview.md?utm_source=openai))\n\n## 2. Recommended vendors\n\n### ClickHouse BYOC — Best for a native managed experience\n\nThe official offering from the company behind ClickHouse.\n\n- Fully managed database operations.\n- Separation of compute and storage.\n- Native ClickHouse Cloud capabilities.\n- Data, compute and backups within your cloud account.\n- Enterprise support and SLAs.\n- Vendor-hosted management control plane.\n\nThe primary consideration is dependency on ClickHouse Cloud's proprietary service architecture and management layer. ([github.com](https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/cloud/guides/infrastructure/01_deployment_options/byoc/01_overview.md?utm_source=openai))\n\n### Altinity.Cloud BYOC — Best for infrastructure ownership and portability\n\nA particularly strong candidate for enterprises prioritizing infrastructure control, customization and reduced vendor lock-in.\n\n- AWS, Azure, GCP and Kubernetes deployments.\n- Open-source ClickHouse.\n- Customizable compute and storage configurations.\n- 24/7 engineering support.\n- Managed upgrades, scaling, backups and disaster recovery.\n- Ability to disconnect the vendor control plane and continue operating your clusters. ([altinity.com](https://altinity.com/managed-clickhouse/bring-your-own-cloud/?utm_source=openai))\n\n### DoubleCloud BYOC — Alternative managed data platform\n\nWorth evaluating if your requirements extend beyond ClickHouse into a broader data infrastructure platform.\n\nIt provides managed ClickHouse in AWS and GCP accounts, with customer-owned infrastructure, encryption keys and backups. Infrastructure charges are paid to your cloud provider, with a separate management fee. ([double.cloud](https://double.cloud/services/managed-clickhouse?utm_source=openai))\n\n## 3. Typical deployment architecture\n\n```text\n       Managed Service Provider\n    ┌─────────────────────────────┐\n    │ Control Plane               │\n    │ Monitoring / Orchestration  │\n    │ Scaling / Upgrades          │\n    └──────────────┬──────────────┘\n                   │\n          Restricted IAM Access\n                   │\n┌──────────────────▼────────────────────┐\n│ Your Enterprise Cloud Account         │\n│                                       │\n│  ┌─────────────────────────────────┐  │\n│  │ Private VPC                     │  │\n│  │                                 │  │\n│  │   Internal Load Balancer        │  │\n│  │           │                     │  │\n│  │   ClickHouse Compute Cluster    │  │\n│  │           │                     │  │\n│  │   ClickHouse Keeper             │  │\n│  │           │                     │  │\n│  │   Persistent / Object Storage   │  │\n│  │                                 │  │\n│  │   Backups / Encryption Keys     │  │\n│  └─────────────────────────────────┘  │\n│                                       │\n│  Enterprise Applications              │\n│  IAM / KMS / Security / Audit Logs    │\n└───────────────────────────────────────┘\n```\n\nThis is a conceptual architecture; actual storage, networking and coordination components vary by vendor.\n\n## 4. Enterprise procurement requirements\n\nI would make the following requirements part of the RFP and contractual acceptance criteria.\n\n| Category | Recommended requirement |\n|---|---|\n| Data ownership | All customer data and backups remain in your account |\n| Networking | Private connectivity with no public database endpoints |\n| Encryption | Customer-managed encryption keys |\n| IAM | Least-privilege, auditable vendor access |\n| Compliance | SOC 2 Type II, ISO 27001 and industry-specific requirements |\n| Identity | SAML SSO, RBAC and centralized identity management |\n| Availability | Contractual 99.9%–99.99% SLA, depending on workload |\n| Support | 24/7 production support with defined response times |\n| Disaster recovery | Contractual RPO and RTO |\n| Observability | Integration with enterprise monitoring and SIEM |\n| Cost control | Existing cloud discounts and committed spend |\n| Deployment | Terraform or equivalent infrastructure automation |\n| Exit strategy | Ability to retain data and infrastructure upon termination |\n| Telemetry | Explicit disclosure of information leaving your account |\n| Operations | Clearly defined vendor and customer responsibilities |\n\n## 5. My recommendation\n\nI would shortlist **ClickHouse BYOC and Altinity.Cloud BYOC** for an enterprise proof of concept.\n\n| Your primary objective | Preferred vendor |\n|---|---|\n| Minimal database operational burden | ClickHouse BYOC |\n| Maximum infrastructure ownership | Altinity |\n| Native ClickHouse Cloud features | ClickHouse BYOC |\n| Minimal vendor lock-in | Altinity |\n| Existing Kubernetes infrastructure | Altinity |\n| Open-source standardization | Altinity |\n| Broader managed data platform | DoubleCloud |\n\n**An important distinction:** BYOC does not necessarily mean the entire service runs inside your cloud account. The database data plane can reside in your account while the management control plane remains with the vendor.\n\nIf your security policy requires even the control plane to be deployed internally, you should explicitly request a fully private or self-contained managed deployment rather than conventional BYOC.\n\nI've assumed you are evaluating vendors for a production enterprise deployment, rather than looking to build your own managed ClickHouse platform. Your cloud provider, workload size, compliance requirements and budget are unspecified, so pricing, contractual SLA commitments and final vendor selection remain to be validated.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166131.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10800,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1370,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 12170
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

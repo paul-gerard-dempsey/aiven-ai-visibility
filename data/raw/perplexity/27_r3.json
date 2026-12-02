@@ -1,0 +1,181 @@
+{
+  "background": false,
+  "completed_at": 1796163176,
+  "created_at": 1796163176,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_19220238-5b22-4429-99a0-6a83bb3468f5",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "What is Aiven and how much does it cost?"
+      ],
+      "results": [
+        {
+          "date": "2022-04-04",
+          "id": 1,
+          "last_updated": "2026-11-24",
+          "snippet": "Aiven - Your AI-ready Open Source Data Platform\n# Your data foundation for production AI.\nEverything your apps and AI agents need from data, unified and managed across any cloud.\n...\nAiven is an open source data platform company founded in 2016 in Helsinki, Finland, by Oskari Saarenmaa, Hannu Valtonen, Heikki Nousiainen, and Mika Eloranta.\n...\n- Enterprise and regulated industries: SOC 2 Type II, ISO 27001, GDPR, and HIPAA-compliant infrastructure, plus Bring Your Own Cloud (BYOC) for teams with strict data residency, compliance, or cost requirements.\n...\n- Solo developers, students, and side projects: the Free tier (no credit card) and the Developer tier, which gives you always-on managed services sized for development, prototyping, and MVPs on a small, predictable monthly fee.\nCurrent per-service prices are on the pricing page.\n...\n### What is the Aiven platform, and what does it do?\nAiven is an open data platform for production AI.\nIt includes a suite of managed open source data services that lets your team deploy and run databases, streaming pipelines, search engines, and analytics services, without managing the underlying infrastructure.\n...\nStart with the Developer tier, which gives you always-on managed services sized for development, prototyping, and MVPs on a small, flat monthly fee.\n...\n### Which tiers are available, and what does it cost?\nYou can deploy your first service in under 10 minutes — no infrastructure setup, no configuration files, no cloud account required to start.\n- Free: PostgreSQL, Kafka, OpenSearch and Valkey.\nNo credit card required, no time limit.\nServices may power off after long periods of inactivity.\n- Developer: From $5/month for PostgreSQL & MySQL (dedicated single VM: 1 CPU, 1 GB RAM, 8 GB storage) as well as OpenSearch, or $35/month for Kafka.\nBasic support, always-on.\nBuilt for side projects, MVPs, and dev environments.\n- Startup: Small production workloads with backup retention and basic high-availability options.\n- Business: Recommended for production.\nMulti-node clusters with high availability, 14-day backup retention, and the 99.99% uptime SLA.\n- Premium: Enterprise-grade production.\nLarger cluster sizes, 30-day backup retention, optional synchronous replication, priority support add-ons.\nAll plans include automated backups, monitoring, and no hidden fees.\nYou bill by the hour for actual usage, and you can upgrade or downgrade between tiers with a one-click change in the Aiven Console.\nExact pricing for every service, plan, and cloud region is at aiven.io/pricing.",
+          "source": "web",
+          "title": "Aiven",
+          "url": "https://aiven.io/"
+        },
+        {
+          "date": "2026-09-21",
+          "id": 2,
+          "last_updated": "2026-11-27",
+          "snippet": "Aiven pricing history: free plan, from $5/mo | PricingSaaS\n...\nAiven is a SaaS company that provides managed open-source data infrastructure services, including databases, messaging systems, and data streaming platforms.\nEntry price\n$5\nDeveloper · /mo\n...\nSubscription\nFree tier available\n...\nNetworking changed from ‘all cost included’ to metered consumption with fair usage policy.\n...\n## Current plans\nChecked Nov 23, 2026 UTCPlan details from Sep 21, 2026 UTC\n|Plan|Type|Price|\n|--|--|--|\n|Free|Plan|Free|\n|Developer|Plan|$5 /mo|\n|Hobbyist|Plan|$12 /mo|\n|Startup|Plan|$75 /mo|\n|Business|Plan|$180 /mo|\n|Premium|Plan|$270 /mo|\n|Dynamic Disk SizingAdd-on|Add-on|Contact|\n...\n- **How much does Aiven cost?**\nAiven pricing starts at $5/mo on Developer.\nAiven lists 6 plans on its pricing page; the Free plan is free.\n...\nAiven's Free plan is free; paid plans start at $5/mo on Developer.\n...\nAiven uses subscription pricing across 6 plans, with a free tier.",
+          "source": "web",
+          "title": "Aiven Pricing History: Free plan, from $5/mo | PricingSaaS",
+          "url": "https://pricingsaas.com/companies/aiven"
+        },
+        {
+          "date": "2026-11-20",
+          "id": 3,
+          "last_updated": "2026-12-01",
+          "snippet": "Aiven review: SS Score 56.0, pricing and alternatives | ScoredSaaS\nDatabase Management Software / Aiven\n# Aiven\naiven.io\nAiven gives you Kafka, PostgreSQL, OpenSearch, ClickHouse, Valkey, and more under one platform, one contract, and one invoice.\nAiven ranks #21 of 124 database management tools, with an SS Score of 56.0.\n...\n- **Price**\nFrom $5/mo\n...\n- **Starting price**\n$5 per monthDeveloper $5 /monthSource: aiven.io, checked Nov 20, 2026\n...\n- **Prices shown publicly**\nYesBusiness starting from $180 /monthSource: aiven.io, checked Nov 20, 2026\n...\nYes.\nAiven has a free plan, and paid plans start at $5/mo.\n- **How much does Aiven cost?**\nAiven's published pricing starts at $5/mo.",
+          "source": "web",
+          "title": "Aiven review: SS Score 56.0, pricing and alternatives | ScoredSaaS",
+          "url": "https://scoredsaas.com/product/aiven"
+        },
+        {
+          "id": 4,
+          "last_updated": "2026-11-30",
+          "snippet": "# Aiven\nFully managed open source data infrastructure cloud\nAs of 20 November 2026, Aiven is free to use.\nAiven is a fully managed cloud data platform that provides managed open source database services.\n...\n## What is Aiven?\nAiven is an open source data platform company founded in 2016 in Helsinki, Finland, and privately held.\nIt sells managed services so engineering teams do not have to run open source data infrastructure themselves.\nThe managed services include PostgreSQL, MySQL and Valkey databases, Apache Kafka for streaming, ClickHouse for analytics, OpenSearch with Aiven for Metrics and Grafana for search and observability, DataHub for governance and a Runtime service for agent tooling.\n...\nPricing has a free tier for PostgreSQL, Kafka, OpenSearch and Valkey with no credit card and no time limit, although services may power off after long inactivity.\nDeveloper plans start from $5 a month for PostgreSQL, MySQL or OpenSearch and $35 a month for Kafka.\n...\nExact per-service prices are on a separate pricing page.\n...\n## How much does Aiven cost?\nAiven has a free plan, and paid plans start at $19/mo, across 2 plans.\nTaken from the vendor's own pricing page; prices move, so check before you buy.\n...\n$19 /mo\n- Single node\n...\n## Questions people ask\nAiven bills services by the hour and invoices monthly, charging only for what you actually run.\nPostgreSQL pricing starts at 5 dollars per month for Developer, 12 dollars per month for Hobbyist, 75 dollars per month for Startup, 180 dollars per month for Business, and 270 dollars per month for Premium.\n...\n## More on Aiven\nEvery tier, and where the cost actually lands",
+          "source": "web",
+          "title": "Aiven Review: Pricing, Features & Verdict",
+          "url": "https://www.softwr.com/software/aiven"
+        },
+        {
+          "date": "2026-10-21",
+          "id": 5,
+          "last_updated": "2026-11-14",
+          "snippet": "Aiven - Your AI-ready Open Source Data Platform\n# Plans & Pricing\nAiven's pricing is all-inclusive and transparent, providing you with the confidence and ease to forecast monthly expenses without any surprises from variable costs.\nPostgreSQL®\nMySQL\nValkey™\nOpenSearch®\nApache Kafka®\nApache Kafka® Connect\n## Runtime\nAmazon Web ServicesGoogle Cloud\n- ### Startup\nstarting from\n$7/month\n$0.01/hour\nView 9 plans\n...\nAWS Transit Gateway\n$0.09/hour based on transit usage\n...\n$0.06/GB based on the consumed traffic\n...\nYou pay an hourly rate per service.\nThat rate covers the managed data service itself, the underlying cloud infrastructure, and everything Aiven does to keep it running: provisioning, monitoring, local backups, version upgrades, security patching, and 24/7 reliability operations.\nThere are no separate line items for high availability, or routine maintenance.\n...\nServices are billed by the hour and invoiced monthly, so you only pay for what you actually run.\n...\n|Environment or workload|Recommended plan type|When to select|\n|--|--|--|\n|Learning, demos, tutorials|Free|A real Aiven experience at no cost.|\n|Development|Developer|Affordable, non-production managed service. Ideal for experimenting and prototyping.|\n|Production|Startup|Best for lightweight staging or smaller workloads.|\n|Production|Business|Choose the Business plan when high availability and greater throughput matter.|\n|Production|Premium|Optimized performance, speed, and availability for enterprise-grade work.|\n...\nAiven bundles the software, infrastructure, and the operational expertise into a single, predictable hourly rate.\n...\nYes.\nFree plans are available for PostgreSQL®, OpenSearch, Kafka, and Valkey™.\n...\nTo estimate cost, price each service independently for your chosen cloud, region, and plan — then add them together.\n...\n### What does Aiven cost compared to running open source yourself?\nRunning open source databases and streaming services yourself looks free until you price in everything it actually requires.\nThe software license is free.\nThe operational burden is not.\n...\nStudies consistently put the fully-loaded engineering cost of self-managing a production database or streaming cluster at $150,000–$300,000+ per year per service, when you factor in salary, on-call, and incident time.\n...\nA baseline support tier is included with every Aiven plan at no extra charge.\n...\nAiven Runtime bills like every other Aiven service: an hourly rate for your plan, starting when your app is created and running until you power it off or delete it.\nThere's no separate charge for build time or idle periods.",
+          "source": "web",
+          "title": "Plans & Pricing",
+          "url": "https://aiven.io/pricing/runtime"
+        },
+        {
+          "date": "2026-11-06",
+          "id": 6,
+          "last_updated": "2026-11-07",
+          "snippet": "Service pricing | Aiven docs\n# Service pricing\nAll Aiven services are billed based on actual usage so you only pay for the resources you use.\nServices are charged by the hour while they are powered on.\nThe minimum hourly charge\n...\n## Service plans ​\nThe cost of an Aiven service plan is all-inclusive and covers:\n- Virtual machine costs\n- Network costs\n- Backup costs\n- Setup and maintenance costs\n- Migration between clouds or plans\n- Migration to another region\n- Credit card and processing fees payable by Aiven\n...\n### Free tier ​\nThe Free tier is available for the following service types:\n- Aiven for Apache Kafka®\n- Aiven for OpenSearch®\n- Aiven for PostgreSQL®\n- Aiven for Valkey™\nYou don't need a credit card to create a free service\nand you can use them indefinitely free of charge.\n...\n### Developer tier ​\nDeveloper tier plans, pricing, and limits vary by product.\n...\n#### Aiven for OpenSearch ​\nThe Aiven for OpenSearch Developer tier provides you with always-on OpenSearch for\nprototypes and personal projects.\n...\n#### Aiven for PostgreSQL and Aiven for MySQL ​\nThe Developer tier is available for Aiven for PostgreSQL® and Aiven for MySQL® services,\nletting you scale up your service in a cost-effective way.\n...\n### Custom plans ​\nIf the service plans don't fit your use cases, you can request a custom plan.\nCustom plans are most useful for special cases,\nlike a very high throughput cluster.\nCustom plans are available for all Aiven service types.\nThe starting price\nis $5,000 USD per month.\n...\n## Free trials ​\nAiven offers a free trial for 30 days with credits you can use to explore\nthe Aiven Platform.",
+          "source": "web",
+          "title": "Service pricing | Aiven docs",
+          "url": "https://aiven.io/docs/platform/concepts/service-pricing"
+        },
+        {
+          "id": 7,
+          "last_updated": "2026-10-03",
+          "snippet": "Aiven pricing, regions and review | DeployWhere\n...\n# Aiven\nManaged open source data services on multiple clouds, billed hourly with all-inclusive plan pricing.\nAiven is a managed database provider based in Finland.\n...\nVAT\nShown excluding VAT\n...\n## Pricing\n19 plans\nPlan\nMonthly\nvCPU\nMemory\nStorage\n- Free\nPostgreSQL plan.\nFree services have no time limitation, subject to inactivity and acceptable-use shutdown rules.\nMonthly\n0 USD\nvCPU\n1\n...\n1 GB\n...\n- Developer\nPostgreSQL plan.\nNo specific cloud or region, integrations, or connection pooling.\nMonthly\n5 USD\nvCPU\n...\n- Hobbyist\nPostgreSQL plan.\nAlso shown as $0.02/hour and billed hourly.\nMonthly\n12 USD\nvCPU\n...\n- Startup\nPostgreSQL plan.\nAlso shown as $0.10/hour.\nIncludes 2-32 CPU, 4-192 GB RAM, and 80 GB-11 TB storage per the listed range.\n99.99% uptime SLA.\nMonthly\n75 USD\nvCPU\n...\n- Business\nPostgreSQL plan.\nAlso shown as $0.25/hour.\nIncludes 2-32 CPU, 4-192 GB RAM, and 80 GB-11 TB storage per the listed range.\nIncludes high availability.\nMonthly\n180 USD\nvCPU\n...\n- Premium\nPostgreSQL plan.\nAlso shown as $0.37/hour.\nIncludes 2-32 CPU, 4-192 GB RAM, and 80 GB-11 TB storage per the listed range.\nIncludes a second standby node.\nMonthly\n270 USD\nvCPU\n...\nMySQL plan.\nFree services have no time limitation, subject to inactivity and acceptable-use shutdown rules.\nMonthly\n0 USD\n...\nMonthly\n5 USD\n...\n- Hobbyist\nMySQL plan.\nAlso shown as $0.03/hour and billed hourly.\nMonthly\n19 USD\nvCPU\n...\n75 USD\n...\nAlso shown as $0.25/hour.\n...\nMonthly\n180 USD\n...\nMySQL plan.\nAlso shown as $0.37/hour.\nIncludes 2-32 CPU, 4-192 GB RAM, and 80 GB-7.17 TB storage per the listed range.\nIncludes a second standby node.\nMonthly\n270 USD\n...\nMonthly\n0 USD\n...\nValkey plan.\n...\nMonthly\n15 USD\nvCPU\n...\nValkey plan.\nAlso shown as $0.03/hour and billed hourly.\nMonthly\n19 USD\n...\nAlso shown as $0.05/hour.\n...\nMonthly\n33 USD\n...\nMonthly\n70 USD\n...\nValkey plan.\nAlso shown as $0.12/hour.\nIncludes 1-32 CPU and 1-192 GB RAM per the listed range.\nIncludes a second standby node.\nMonthly\n85 USD\nvCPU\n...\n- Custom plans\nAvailable for all Aiven service types.\nStorage, backup frequency, node count, and CPU/RAM configuration can be adjusted.\nMonthly\n5000 USD\nvCPU\n...\n## Pros and cons\n### What works\n- Hourly billing with monthly invoicing\n- Plan pricing includes virtual machine, network, backup, setup, and maintenance costs\n...\n### What to watch\n- Additional storage and some features cost extra\n...\n## About Aiven\nAiven provides managed PostgreSQL, MySQL, Valkey, Apache Kafka, ClickHouse, OpenSearch, Metrics, and Grafana services.\nPlans include virtual machine, network, backup, setup, and maintenance costs, while some features such as PrivateLink and additional storage cost extra.",
+          "source": "web",
+          "title": "Aiven pricing, regions and review | DeployWhere",
+          "url": "https://deploywhere.dev/platforms/aiven"
+        },
+        {
+          "id": 8,
+          "last_updated": "2026-11-27",
+          "snippet": "Aiven: Pricing, Free Plan, Pros & Alternatives (2026)\n...\n# Aiven\nManaged open-source data services on any major cloud\nFree plan\n...\n## What is Aiven?\nAiven runs managed PostgreSQL, MySQL, Kafka, Valkey, OpenSearch, ClickHouse and more on AWS, Google Cloud, Azure and others from one console.\nIt offers free plans for small Postgres, MySQL and Valkey instances.\n...\n## Aiven pricing\nFree plan\nFree plans for PostgreSQL, MySQL and Valkey (single small node)\nPaid from\n—\nTrial\n30-day trial with credits for paid services\nPrices from aiven.io, checked November 2026.\n...\nAiven has a free plan: free plans for PostgreSQL, MySQL and Valkey (single small node).\n...\n- **Free trial**\n30-day trial with credits for paid services",
+          "source": "web",
+          "title": "Aiven: Pricing, Free Plan, Pros & Alternatives (2026)",
+          "url": "https://startupstools.com/tools/aiven/"
+        },
+        {
+          "date": "2026-10-15",
+          "id": 9,
+          "last_updated": "2026-11-27",
+          "snippet": "Aiven pricing (2026): from $5/mo, checked 2026-11-26\nManaged Postgres · pricing · Updated November 2026\n# Aiven pricing (2026)\nAiven's paid plans start at $5/mo (Developer) as checked on 2026-11-26, read from Aiven's own pricing page; 5 plans.\n...\n- **Entry price:** $5/mo (Developer)\n- **Free tier:** Yes\n...\n$0Free\nas of 2026-11-26 · at aiven.io · base price, flat monthly\n...\n## Aiven plans & pricing\n**All published Aiven plans.\nSourced per row; quote-only tiers show no price.**\n|Plan|Monthly|Annual|Billing|Notes|Source|\n|--|--|--|--|--|--|\n|Free|$0|—|Flat monthly|Single node, 1 CPU, 1 GB RAM, 1 GB storage. No backup retention. Subject to acceptable use policy.|aiven.io Copy with date|\n|Developer|$5|—|Flat monthly|For test and personal projects. No backup retention. Single node.|aiven.io Copy with date|\n|Startup|$75|—|Flat monthly|Starting from $75/mo; actual price varies by cloud and region. 2-day backup retention. For test environments with high-performance needs.|aiven.io Copy with date|\n|Business|$180|—|Flat monthly|Starting from $180/mo; actual price varies by cloud and region. 14-day backup retention. 2-node HA with optional synchronous replication. For business-critical production workloads.|aiven.io Copy with date|\n|Premium STALE · 2026-06-14|not priced monthly|—|Custom / quote|Highest tier; 30-day backup retention; 3-node HA with synchronous replication. Specific monthly price not shown on fetched pricing page — use Aiven pricing calculator at aiven.io/pricing/calculator for exact quote.|aiven.io|\nNo backup retention.\nNo backup retention.\n2-day backup retention.\n14-day backup retention.\n2-node HA with optional synchronous replication.\n...\nHow much does Aiven cost?\nAiven's paid plans start at $5/mo (Developer), and it lists a $0 plan (Free); it has 5 published plans.\nVerified 2026-11-26.\n...\nCompare all managed postgres · Aiven alternatives · True cost of managed postgres · SOC 2 claims in managed postgres · HIPAA claims in managed postgres · GDPR claims in managed postgres · Open data · MCP",
+          "source": "web",
+          "title": "Aiven pricing (2026): from $5/mo, checked 2026-10-12",
+          "url": "https://frontdeskreview.com/software/managed-postgres/aiven/"
+        },
+        {
+          "id": 10,
+          "last_updated": "2026-12-01",
+          "snippet": "# Aiven\nAiven runs open source data services for you, PostgreSQL, MySQL, Kafka, ClickHouse, OpenSearch, Valkey and more, on the cloud and region you choose.\nPlans are priced all-in per month, with free and 5 dollar developer tiers.\n...\nFree plans for PostgreSQL, MySQL, Valkey and Kafka give you one small single-node service with no choice of cloud or region, and Aiven may power it off if it sits unused.\nThe Developer tier costs 5 dollars a month for PostgreSQL and 35 dollars for Kafka; production plans (Startup, Business, Premium) are billed …\n...\nThe Developer tier costs 5 dollars a month for PostgreSQL and 35 dollars for Kafka; production plans (Startup, Business, Premium) are billed by the hour while the service is powered on, with one hour as the minimum charge.\nAiven prices each plan as one number that covers the virtual machines, storage, backups and network, so the bill does not move with traffic the way metered services do.\n...\nEase of use Maturity & stability Database coverage Integrations Service scope Documentation Community & support Portability Response commitments Cost of ownership Pricing transparency\n...\nFree plans for PostgreSQL, MySQL, Valkey and Kafka give you one small single-node service with no choice of cloud or region, and Aiven may power it off if it sits unused.\nThe Developer tier costs 5 dollars a month for PostgreSQL and 35 dollars for Kafka; production plans (Startup, Business, Premium) are billed by the hour while the service is powered on, with one hour as the minimum charge.",
+          "source": "web",
+          "title": "Aiven: Features, Pricing and Alternatives (2026)",
+          "url": "https://faun.dev/toolbox/aiven/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "Aiven is a cloud platform that runs and manages open-source data services—such as PostgreSQL, MySQL, Kafka, OpenSearch, ClickHouse, and Valkey—so teams don’t have to maintain the underlying infrastructure themselves.[1]\n\n**Cost:** There are free tiers for some services, including PostgreSQL, Kafka, OpenSearch, and Valkey. Paid plans start at **$5/month** for certain Developer-tier services; Kafka Developer starts at **$35/month**. Production plans cost more and vary by service, cloud provider, and region—for example, PostgreSQL plans are listed from $75/month for Startup and $180/month for Business. Services are generally billed while running, so check the price for the exact service and configuration.[1][6][7]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_9e6ee809-8151-446f-bfcd-c90be2619a3c",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 6e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 8e-05,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00114
+    },
+    "input_tokens": 6361,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6358,
+      "cached_tokens": 6358
+    },
+    "output_tokens": 161,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 6522
+  },
+  "user": null
+}

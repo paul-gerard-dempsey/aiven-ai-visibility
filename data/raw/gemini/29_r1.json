@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:06:20 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=15503",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When choosing between **Confluent Cloud** and **Aiven for Apache Kafka**, you are deciding between two distinct approaches to managed infrastructure: **the Kafka experts with an enterprise ecosystem** (Confluent) versus **a unified, open-source multi-service platform** (Aiven).\n\nHere is a detailed comparison across core philosophy, features, pricing, and key use cases.\n\n---\n\n### Executive Summary\n\n* **Choose Confluent if:** You want the absolute best Kafka performance, cutting-edge features (like Tiered Storage, Confluent Flink, Cluster Linking), certified enterprise connectors, or serverless auto-scaling Kafka. You treat event streaming as a core strategic architecture.\n* **Choose Aiven if:** You want predictable monthly costs, prefer 100% open-source tools without vendor lock-in, or need to manage Kafka alongside other data infrastructure (PostgreSQL, Redis, OpenSearch, ClickHouse) under a single interface and billing account.\n\n---\n\n### Key Comparison Dimensions\n\n#### 1. Core Philosophy & Lock-in\n* **Confluent:** Created by the original authors of Apache Kafka. While the core Kafka is open source, Confluent builds proprietary software around it (Confluent Cloud, enterprise connectors, ksqlDB, Tiered Storage architecture, Schema Registry). It delivers the deepest Kafka capabilities, but introduces vendor lock-in to Confluent’s enterprise features.\n* **Aiven:** Deeply committed to pure open-source software. Aiven uses 100% open-source Apache Kafka. For enterprise capabilities, they use open-source alternatives (for example, **Karapace** instead of Confluent’s proprietary Schema Registry). Moving away from Aiven back to self-hosted open-source Kafka is straightforward.\n\n#### 2. Features & Ecosystem\n* **Confluent:**\n  * **Stream Processing:** Native support for **ksqlDB** and fully managed **Apache Flink**.\n  * **Connectors:** 120+ fully managed connectors, including certified enterprise endpoints (Salesforce, SAP, Oracle CDC, etc.).\n  * **Advanced Data Management:** Features like **Cluster Linking** (seamless multi-region/multi-cloud data replication without MirrorMaker 2) and **Stream Governance** (schema management, data lineage, policy enforcement).\n* **Aiven:**\n  * **Stream Processing:** Managed **Aiven for Apache Flink**.\n  * **Connectors:** Supports essential open-source Kafka Connect integrations (S3, GCS, Elasticsearch, PostgreSQL CDC via Debezium, etc.), but has a smaller library of proprietary enterprise connectors compared to Confluent.\n  * **Integrated Ecosystem:** Aiven allows you to deploy Kafka, OpenSearch, PostgreSQL, Redis, ClickHouse, and Flink from the same UI, seamlessly peered within the same cloud VPC network.\n\n#### 3. Pricing Model & Predictability\n* **Confluent:** \n  * **Model:** Consumption / Usage-based. Offers Serverless (pay per GB processed/partition hour) and Dedicated clusters (Confluent Capacity Units - CKUs).\n  * **Pros:** Serverless starts at $0 base cost—great for low throughput, micro-services, or bursty traffic.\n  * **Cons:** Network egress costs and consumption-based metrics can lead to unpredictable monthly bills at high data volumes without reserved capacity agreements.\n* **Aiven:**\n  * **Model:** Fixed hourly/monthly instance-based pricing plans (e.g., Business, Premium plans based on RAM, CPU, disk size, and node count).\n  * **Pros:** Highly predictable budgeting. Plans generally bundle storage, compute, and generous networking allocations, avoiding surprise egress bills.\n  * **Cons:** You pay for dedicated instances even if traffic drops to near zero.\n\n#### 4. Architecture & Cloud Availability\n* **Both:** Offer managed services on AWS, Google Cloud Platform (GCP), and Microsoft Azure.\n* **Confluent:** Has its own global network mesh and seamless private networking options (AWS PrivateLink, Azure Private Link, GCP Private Service Connect). Offers true serverless Kafka clusters that scale up/down automatically.\n* **Aiven:** Operates across major clouds plus regional providers like DigitalOcean and UpCloud. Infrastructure is provisioned in dedicated VMs in your selected region/provider, giving you consistent control over node topology.\n\n---\n\n### Feature Comparison Table\n\n| Feature | Confluent Cloud | Aiven for Apache Kafka |\n| :--- | :--- | :--- |\n| **Foundational Engine** | Apache Kafka + Confluent Extensions | 100% Open-Source Apache Kafka |\n| **Pricing Structure** | Pay-as-you-go / Serverless / Capacity Units | Predictable Flat Monthly/Hourly Plans |\n| **Schema Registry** | Confluent Schema Registry (Proprietary/BSL) | Karapace (Open Source) |\n| **Connectors** | 120+ Managed (Fully managed Enterprise + OSS) | Core Open-Source Connectors |\n| **Stream Processing** | Apache Flink, ksqlDB | Apache Flink |\n| **Cluster Replication** | Cluster Linking (Native protocol level) | MirrorMaker 2 |\n| **Multi-Service Offering** | Specialized strictly in Kafka / Flink | Kafka + Postgres, OpenSearch, Redis, ClickHouse |\n| **Multi-Cloud/Cross-Cloud**| Native support across AWS, GCP, Azure | Native support across AWS, GCP, Azure, DigitalOcean |\n\n---\n\n### Detailed Recommendations\n\n#### Pick Confluent Cloud if:\n1. **You need advanced enterprise governance:** Data lineage, column-level security, schema checks, and enterprise audit logs are non-negotiable requirements for your compliance team.\n2. **You rely on complex integrations:** You need out-of-the-box managed CDC (Change Data Capture) connectors for legacy systems like Oracle, SAP, or complex mainframes.\n3. **You want Serverless Kafka:** You have unpredictable traffic patterns or want a dev/test environment that costs pennies when not in use.\n4. **You need native multi-region active-active clusters:** Confluent's Cluster Linking makes geo-replication significantly simpler and more robust than traditional MirrorMaker setups.\n\n#### Pick Aiven if:\n1. **Predictable costs are top priority:** You want fixed, transparent monthly bills without complex bandwidth calculation or unexpected usage spikes.\n2. **You want to avoid vendor lock-in:** You want 100% open-source software (Apache Kafka, Karapace, OpenSearch, etc.) so you can self-host or migrate at any point without code rewrites.\n3. **You manage a broad open-source stack:** You don't just need Kafka—you also need PostgreSQL, ClickHouse, Redis, and OpenSearch, and want a single control plane, unified billing, and easy VPC peering between them.\n4. **Operations simplicity over extreme depth:** You want a clean, simple UI/API that lets small DevOps teams run reliable, production-grade Kafka clusters without needing dedicated Kafka administrators.",
+            "thought": null,
+            "thought_signature": "EtYjCtMjAVjVB3tscgUfyOxszEh9LcUsKg-C6hBVh8mBI518pqhE6z9EMlTmeSXwAl1Zhqr2OQvuulh_rsi1UCSS2RBw8P-TkOBMloS3bZjL87EKHV3TzzBgq-r_vvVV6CT4sc7VHlRjbT7Ei0pID7wAW82QreYU6F4Z-2aBL5-5RhOcdg2p19DV9qEKR3hlFS9H5nL8u0-Ou7fwUK7umXQR_xJWPjMSr_voZx8b7VeDdfPxdp3CbMuIwJ3m-D-JgWRzMyT7CZUHc7qXawbLnROwGe4UYHLKYCqrlw1abqo1Jt7Qg_OxJc41ZbtUUOYKELrKGL2FEQ5QZ11_f5e6GHWOd38eb9tII1DbvR14jE4w3Nx9Uaw4SUsPyEgyTFz_kAEWs0Rxa-fwhkoEWQ7d3oexqTWDu4nM8-skpCk3yH1_bQGpYIXgbMGCjvyAT5AqAhxd7n5gq60462GaLVT37zFS6VuLVer2FGJsNhdOn51UfvL9Y_HOeNzDVYj-l60sCuy6XEOwQLMwsBN4iQCf_VGUXzWRkO2m96M-Iu--_g39j5xlp-nrpKKgSRlGWwwL2xKcnESHSNAHyyFT3AgyMmVWRjaITeV4TdKkOjk0SaSfflAS0F2JtJ1eKOFYToMVGnfYBdkjyXigYe67yreLIKXLn-aHY-LppNmhgEEdIc-4xr7cIiGB2mF7Suinue-U11j--TgnhvQznnLP01Ui2PJyFTaYMIQKfGnZRUBGhXfQ3OgOXCCKUNMUpJWtbhnY1AMAeZPgPMQydQAV-fZp4zZdmSr8Xp7UDpm88RMHzlNws4TIH6PPnVNsXV-V2bREgMJkbLSwMcMvgl1Z4PM3KfbHJsl_rnmyRJygJhGB2jm4FCAohg2RaIu2jlol_-yejiJE5nbpvUPJiSmMMMK9TBN0_B7UIDvprojDwzBKCqf1sF8JNZ31kSJB45mf9GPPoyZVyD7InA-TzAnVUme71yPmeqzS0Rl9w7Z1BZRKWod3lExSjCDWUB0yHvYxAQ48kjwd65Z4abrxuRiZv1CacUSNNV_P7wrgKrHhbJusaHYR6RyoPeZYgc7eneIAmpG_cyK1nToyH95GdwI6O4gbE2O3msS6oIDMZQJIZZK8aAjBBND9olq5ssMmUPdhNCrjdDL2WRauP-DkmoSrFMxBtJ-QCupMaO9ZIJxdJZOzXHMovwXGirATIsdbGZwC5NQl1LopaKjqwTSr17rHQpMmmLdOzj3YakKyl_6uxSNWNsK18eJmimCkpdBXR8bLg0WO17wb3SMio8OuPeb3lp4ZITDli8VYm-49UUFfrlk5Zf8JT_cc9FhCzaD-5zu1zxBUCFABIfo7xE1FLCdEMM6MsMwUAvHjB44jSgKpESBaAWoeuLfuY8CMZNm3oAk-Eed88GehdskpJWFEDHSNhlyaAxCjdIEB9UPwFcRs5WZU3xnqmBuTs2fl6JLq_c1pEMS9mUIZEgAzTKSNPGPmj39ZJDn6ThY59VBRZLRmp3BMZ1dfy14zM5yT0Q0Z_Jw8hHgv_nA5-e33j8sFPqKwjaEqe5rPkQ0vNJg5G3WagsUoVBCvZtT_KylS-STsBBXQSP1Qm6zI47CpRgORvE6aie_oh38Nu2pT3QSLjF06Lo749eQy8GdBOxGXg_jnErktyq83PlG6Nl2BOKin95EHgEvQ1Ga90ethH4J757LvPZIIwDDeismjh5OHNZm8iVS6Sfgwqw0taRFVXVwXltbY2b1em6vG_cw7RtgFwH0eZTGzQQo4dxavER_G4r6G3XiHOg3UafAc0lvyih85rXJstUdPbryBb_WfREyxLUWzFHJzGEBoxJTe2k0quIgFLQaUUCIFhraUsnNtpym5kJ6pHaJFcAAME8UKj-ZrhTxDEapWKhL7oh-JcYBfU8O476S3dlw6uJIK0k-rLzuOCD-F_CmmWtjelpNSx550TyLO0F3Xm7KgpxrlIHsrGCTeDRjBQdbheckORjxFfSnDZPTZYr0Q1r69-K5ZzhHNRCwhaUjuQ4mL5BJE2FlS641b6-0cVTQx3R7f1t-39k1nlvJ9g3sp_yFYVjamouf0FFjBx7J1z4kfU5g0m6Ekt7epSvwzzQrP2EPqwMqBRjKLewjht4HEi27WwVSZxjWqZ2cKlIlFOwTmLIj0QZlTtIFm7Io64Fhv3ejHx73e3RQxIXFEWAtPfP9bbFhPyx3Qif-RMiS96lP6W2-77Zd2OQ03_xnjhQMXgsmHD83Q58I_P3g75kR_noibvjWlTWnfp02MpMpSB8596YUSX_gnX1FaQB0WWsGNojwQYUT1w3oScZfjB0p9ZvK_e0dMS2d4XpmqoP4CbDwL8fxL0FFAhx3WL_d5tLXBVnDXb5_dhiA-dvAzD3vz_JOTRbVtmklMdJblBKIV60awWKzuAe9ezOGtR6lWOG7-tJzF4wpyXQCpJc2ADMt8gue9VOuiR6xNaS97fgxEPTC3rZxBTbEQtH3eyOLFGG4rTGLh-GNp2R1Kho-YUWeJwYtPWrO--prWOl_ZZw7gbvkem3nDj_YOTGCOS0L-zOh37Qet3k8hn9jQezbVy3T6Hy2TEQHUakl9ClSi5EoPyV71T2EsYHPANkNXaGGpdgQu9Re8GYLlA-0WwLIbq2bNiJl-q37bBkyGFhvqi_FVlNieb9_BMxL9FhfQG6iYp5kgxkupfQx9h5OScSj_jLe0y4lwYBifsrSU0S2m0Hd5YbEDCYNfqA3dypzzv1xHiGaw8q6txwXeVS32JnJ6nZgaT2HYipNZOm0qtgsj9ftUWDcnVU4zNBB6zhSK-tB967Lu5oHr3NEDt9HFOgrghxXkX5YRViW8VUMjWy9eSDK-9PUK--jf_tk9e4_OMtr-HBKMaqgE55ieKu7IdTZn1UND4iLULXp05DqEzf7_tDA1oST0IFiRO8Km9MGaWWINtp9MLEQ4fF90RkxkocFlOTh_ltb8vxsCFC_JEul_LNEgy1iTuabd0At7Yr3wMQoN3aWa6_vDpa5gx-JWSUlRfvJSB7BGfB85qDgyr0eWt-RKr_6fIsH1Rqu3tRPpmFf28bRC-eZgYE50SvzfVkikvltYVWHSrc9eE7noL2etLD6tohSRm-QyNJbUPx0xjrGQco7zyemN1rcdkzZF6h3msoWKr63xFIi2KG8EvT32C3nE1ds5qxf3LcL8jAuHkGUcHJldHtB1uIEYK2UvykgmukMf8dtNwlsetNzUoQgiJyr6OWwflgHIuVs7eZRxC5YYFCyivoCCk9LDWTvDlLL6h4TxAH3E6NyU48GhoASrUfZ_u9lBqj3VT88Dk0LKPSazOP2TQ8ZdUd3C-ZOASPRC6kPlrVClR9Mhtzd5C5UwCZWSfS6Zs2dWTr-WUCfdYF6XtAfrB_GG8C5s2kbwdZGGNt2aiCVWGhRJ_uuUkB-ec8JbtKCAWsGkYvnPCr1Js5dtbW4PEg8rpmXKRs4CL_sp9OtGfT3nNRREl3xatZ7WBC6FhCNzR1uBaDvFPHsefUZa-EZumHTuZMMj1RMuK_M-h8r0fsHul15f1xOZo5XOjhZ51INDj6KVyZJKBJyzp_2MEPXhJENUQsrzv2zEkLeVC925ZeLlxoZrKtxnhXQ8XuynYuqu3p3hsLWt4PgyyVBkd9IXV6OirwMkBzp4_tlgUfx42tf_pnoaKGVZasdUgJOdUo9_qScZfQe-OVvSKVJaydTL6h0QixqBAH6PwPSkRmn3I4gaZtm5fzU3Pqth0MoY2Mbo4tmUy4_XVXcFz6at4RDfWcdBMlsO1kWyxPvh_Xo1H-aXpuuBWy9TOw2FevRs0SmQaH94szW5-Bc05-66i7OoJOA2RraQGU65RQ4M8MlONM7Zm8iHGiLZ-0J3cjVEG9Erk4rEI72xcTO7_9PKMv_D_w0ujCTNDkFBfawL9eBkkjBRA2tx8moGJAyfHnaPTEcqVTg5ZCY1ygbheTcyZ7RrATOCmFdGl50KiabkIK2rGCj7v2oRawHl0fb2ET5Ldvh356RtZR465vGmz-3EQA-pMLyWNqAiDf3ypdMOLbe3Tw-gW6cW1v29_B9d15-pB3h6YdCJ2jhdlrZ6-m3jC2xCJVFiGk379ZR2wvAMbDVct8wN6D9W5hXFsiyLIVK-n568HMRPbhN4phG30y3rRqXI5JWcBlb96BGrKjXFm91wYFBI4EOQhZ3afN3CLVqZi3O4yEqbuBpq2BYKEYreR4JEpIrNurYWUc--_UM7riJjH8qiaAGuMNhJdkFLSepzyWia4DfCKalJD3e8prvkpqXxI9vGc5xsDB4ayXC6q9SW4IiFqqvRRAfqoJAWsbhC-mYD-Op8WXQUtZ9-82CRkQFpuiLgsBy91LHjn6_UH1YBwCVB4IUdTDhyarigQtZcfhLy1Kj17siFdkuyNAO_guwhTHjw8tETuRkw_i3S-yhs3xfbJ-AZtfnqc1RyjUWdPf6M6AZ0tg6lk3b8f5k1QAgO9A5PUq6cqag7_8b0zKPmW5AhWqF2eO2QcgacIhbOL816dv_1e9E9we_mXohPFmpbdIwBu5oPtDLMRfT9YuVSS2tFQiQo-8EwJuOvBSK6qcHw-FoeGw-dWiJK33N7TVE07T8BGGLPGwTNiNEyTCHr626m41-fKDhNfsvbinuq-gk3vL5jzwIM2YeNBcsSGH5m7soL5V8_1D9go6VTicNNSewgOeQcULd9GpB-0SKPVao0py_UL9wZARTUv0cwptZy7P_RvIf1kLNuJmbwn5QDsoKNVcuC0g-MT2D3lIAMi_kMM-f2driNZRip8jeanqXVK9cM1jnFQTP15Vy9mjhY65jv2kutFCXCeKU3lj3SQMGIkFkMLg6wxcmoXfYJhLlxYWYQ8Ch2nPYnZx9uHBPVdcyJq79ZombyGavICFgn0QmY2inKHbhX9liwrjgmTbxU922N1L2-FJ059Cw7s2T6C8GcRnz1Fqj5zSmslluA1YUdnaflOd0xIUFbSYoFuLgO24Vdaf8NaFGB9DwxyclnX6gxQBvMatvifgedHCbwD5g5_q83IkwWMRCSMx0FN1gOg6uXhtLbURdtI9HKjV0dflwW_Sn6XxY05A4P04G6sGKOohEWipXMWXjRcq-ofh91HtjWiLJaFwZqbbYbl4jBmdq9vBxooj2wbyed9chQBklf54t3vLkoW2ZNvcZDTSIzBe1z3Ik25Ow1n3_olc7cVwKGBDj1iW9gUlvKbn6JbBLjtp7aLAS3NFdTWsPuty7QP2ixVmlBXsy9ZIGwaY6pC1E8-fi6LXxT8gL14rxABEwtYDhlonMXJ8GQ4cci14_d09VYhXUSkTH0HvWVHE1a78gywcQTPmyYZveMbW_BEJ_iXFi3nlOuiSK4AlR21A4sBAu09MpbBe8qyhqlrbuFRmybR12ZTMZeywy90O51bcSCcPMbzaQVj8lJoMLpq_D3rTS9BZzLway-6QXjHfpRNjcPcTBiyQBplryjZ6kOXeC0owGc4mUeJlfDJz4dCDqRGge0aU_EivMAuggBdKE426Bfq4ANX8liwDh0T699eNyDmtXIEwHfajaoqNIQG3DKHuufwP6pWu3wr9Nc144JmfN8dF2PWbpSR9KR8JY0titYcE8gbzMPrBU-w4PvzCIFLZ7iHwbAl2o85_fWjIwi-NXH4shmhU9kW1ejXg-84yJ-9dXeRLCwQkNTiyJ2YFO5gOcLNjU785Vi9FHgVFXK3In9AcRKJOdkRgiroWUnlKjycWNvaSSckqq_yexByCo_edVXW73DorHmYbJGQ5s36Y88vOI9uC-xdTQNRij4SweHZS4yQiytfSoUtNq46QYwgdYUyxyrHkCduhLmB7-YZcwHcioOy7OE3iwSWh-V4sucqcm5qoojnnRE7vqKabUl4k4msMiXlCon75VMtKcNLEuwpejUmWPpdXuLbGZlh2Hp7EEX_R2FcX0FV_LlDlpcF9tVhUgd2YkQdcD9XMx5V7LchTCUAJlwdNm4r-qJ6Mq0aQoqIS7yJl7gYxLICEcZ2V4iXvBtIfcbiv3pXNwRhk7Tzicd9Zlhk8pGidbQDKxSDe0xSHHp-ZBN0gNrfO80neuZPmWVM45U",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "zUQPa_umGojikdUPmZexyAQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1479,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 9,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 9
+      }
+    ],
+    "thoughts_token_count": 1034,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2522,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

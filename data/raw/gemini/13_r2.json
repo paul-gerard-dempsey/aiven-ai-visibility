@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:51:10 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=17777",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "The best PostgreSQL hosting for a Django application depends on your project’s scale, budget, latency requirements, and how much infrastructure management you want to handle yourself. \n\nHere is a breakdown of the top Postgres hosts for Django, categorized by use case.\n\n---\n\n### Quick Recommendation Summary\n\n| Use Case | Recommended Host | Why |\n| :--- | :--- | :--- |\n| **Best Overall / Serverless Postgres** | **Neon** | Serverless scaling, DB branching (great for staging), generous free tier. |\n| **Best All-in-One PaaS (App + DB)** | **Render** or **Railway** | Easiest setup, hosted right next to your Django app (low latency). |\n| **Best Dedicated Postgres Specialist** | **Crunchy Bridge** | Built by Postgres experts; best-in-class support, tuning, and connection pooling. |\n| **Best Budget-to-Performance Ratio** | **DigitalOcean Managed DB** | Simple pricing, built-in PgBouncer pooling, reliable for mid-sized apps. |\n| **Best for Enterprise / High Scale** | **AWS RDS / Aurora** | Industry standard, robust VPC networking, high availability, infinite scale. |\n\n---\n\n### 1. Dedicated & Serverless Postgres Hosts (Database Only)\n\nIf you host your Django app separately (e.g., on AWS, VPS, or Docker) or want advanced database features like branching and autoscaling:\n\n#### **Neon** *(Best Modern Serverless Postgres)*\n* **Why it’s great for Django:** Neon separates storage and compute. It scales down to zero when idle (saving costs) and scales up during traffic bursts. Its **database branching** feature allows you to clone production data instantly for local development, migrations, or testing PRs without copying gigabytes of data.\n* **Pros:** Generous free tier, branching workflows, instant provisioning, native integration with vector extensions (`pgvector`).\n* **Cons:** Latency can spike on cold starts if compute scales down to zero.\n* **Best for:** Solopreneurs, startups, and teams who want modern CI/CD database branching workflows.\n\n#### **Crunchy Bridge** *(Best for Serious Production / Postgres Experts)*\n* **Why it’s great for Django:** Managed by Crunchy Data (major contributors to open-source PostgreSQL). It offers enterprise-grade reliability, performance tuning, and deep control without cloud lock-in.\n* **Pros:** Built-in connection pooling (PgBouncer), automatic backups, excellent performance, top-tier database support.\n* **Cons:** No free tier; minimum pricing starts around $15–$35/month.\n* **Best for:** Mid-to-large production apps where uptime, query optimization, and expert support are critical.\n\n#### **Supabase** *(Best Open-Source Postgres Ecosystem)*\n* **Why it’s great for Django:** While Supabase offers a full Firebase alternative (Auth, Storage, APIs), at its core is pure managed PostgreSQL. You can ignore the extra APIs and connect to it directly as a standard Postgres database using Django's standard connection string.\n* **Pros:** Great dashboard, built-in vector search (`pgvector`), automatic connection pooling via Supavisor.\n* **Cons:** IPv6 default (requires connection pooler for IPv4 environments).\n* **Best for:** Developers who want a great Postgres instance with optional admin tools out of the box.\n\n---\n\n### 2. All-in-One PaaS Providers (Hosting App + Database Together)\n\nHosting your Django application and your PostgreSQL database within the same provider minimizes network latency—which is crucial because Django's ORM can generate multiple SQL queries per HTTP request.\n\n#### **Render**\n* **Why it’s great for Django:** Render has emerged as the spiritual successor to Heroku. It offers one-click PostgreSQL deployment alongside Django web services.\n* **Pros:** Dead-simple setup, automatic SSL, native environment variable binding for `DATABASE_URL`, managed backups.\n* **Cons:** Free tier databases expire after 90 days (paid tiers start at ~$7/mo for DBs).\n* **Best for:** Small-to-medium Django apps that need simple deployment without managing infrastructure.\n\n#### **Railway**\n* **Why it’s great for Django:** Modern developer experience with usage-based, pay-as-you-go pricing. You can deploy Django via GitHub and add a Postgres database with a single click.\n* **Pros:** Fast setup, great UI/CLI, reasonable pricing based on actual RAM/CPU usage.\n* **Cons:** Pay-as-you-go can make monthly bills slightly variable.\n* **Best for:** Hackathons, side projects, and fast-growing MVPs.\n\n---\n\n### 3. Cloud & Infrastructure Providers (Standard Enterprise)\n\n#### **DigitalOcean Managed Databases**\n* **Why it’s great for Django:** Offers a middle ground between PaaS simplicity and raw cloud control. Pairs seamlessly with DigitalOcean App Platform or Droplets.\n* **Pros:** Includes **built-in PgBouncer** (connection pooling) configurable with one click, transparent pricing, automated failover.\n* **Cons:** Less granular controls than AWS RDS.\n* **Best for:** Production Django apps that need predictable billing and high reliability without enterprise complexity.\n\n#### **AWS RDS / AWS Aurora PostgreSQL**\n* **Why it’s great for Django:** The gold standard for enterprise apps. AWS RDS handles backups, replication, multi-AZ deployment, and point-in-time recovery.\n* **Pros:** Extremely reliable, highly secure, integrates with AWS IAM and VPCs, handles massive scale.\n* **Cons:** Complex configuration, bandwith transfer costs, expensive at high specs.\n* **Best for:** Large enterprise apps, teams already using AWS infrastructure (EC2, ECS, Lambda).\n\n---\n\n### Key Technical Considerations for Django + Postgres\n\nWhen choosing and configuring your host for Django, keep these specific points in mind:\n\n1. **Network Latency (Critical):** \n   Always deploy your Django app and Postgres database in the **same cloud region** (e.g., `us-east-1` for both). Django’s ORM can execute dozens of queries per request if not heavily optimized with `select_related()` or `prefetch_related()`. High network latency between your app and database will severely slow down response times.\n\n2. **Connection Pooling (PgBouncer):**\n   Django opens a database connection per request/thread by default. Under heavy concurrency, Django can quickly exhaust PostgreSQL’s max connection limits. \n   * Use Django’s `CONN_MAX_AGE` setting for basic connection re-use.\n   * For higher traffic, choose a host that provides an external connection pooler like **PgBouncer** or **Supavisor** (included out of the box in DigitalOcean, Crunchy Bridge, Neon, and Supabase).\n\n3. **GeoDjango / PostGIS Extensions:**\n   If you plan to use `django.contrib.gis` (GeoDjango), ensure your host supports the **PostGIS** extension.\n   * *Supported out-of-the-box:* AWS RDS, DigitalOcean, Crunchy Bridge, Neon, Supabase.\n\n4. **Database Configuration in Django:**\n   Use the Python package `dj-database-url` or `django-db-connection-pool` to easily parse the `DATABASE_URL` connection strings provided by hosts like Render, Neon, and Railway into Django’s `settings.py`:\n   ```python\n   import dj_database_url\n\n   DATABASES = {\n       'default': dj_database_url.config(\n           default='postgres://user:password@localhost:5432/dbname',\n           conn_max_age=600,\n           ssl_require=True\n       )\n   }\n   ```",
+            "thought": null,
+            "thought_signature": "Et0nCtonAVjVB3sq8H4VO3bWDCAIzDT-8BBVxa7GjoLzKe9O59bCjKZ__qft2FkM2zQSh0zyvAICId4VE23PaaWrHf-sQieL4HPXk4YI-VdQ_vMBc12ngOOkgBiFE5g43TtCOMaQrNqftszycvCa7Fzn8o6Ic8TGwKM4PFGa8DsVBZSTww3XM7wp_V_qytQo5lpl8P3A3ZmysU7HSRsBohGTT40AS9TJb1FL5_C3_k3aNUJNc4dIXbL88JijY95avlIo51J6ke7wNBTnh80l0ufi8NX7dR696HZq8M2JqRElROMLfeYUx7zKUHXiS0ChG1SmcF-Pt0C8Mhn0hZGe2iKYcB8UWZCwpqfdDJgfvE3aQWuLtbIoQ_-anUuKB3fZt2AIW4zZ7m5HIcCFLGzQUIQBpE4jNB_rioZoK6WKgmiiGQhA8i7SQl1U3e1aG4A7j98dqGObO-EXQrg48vFg_jwmxj_7p6m-w-iJaHoN3TC58NcJzsfRxNXpph3JzhBrZ63usRPYdUyH_IzGgySWyfDciTiZGMdOgqzNfdYS2KW_X4ijAfBLR8wZsKUuftk0M1jlyLgWzoIQ_Qng0hxxlrO9uILF45aQJfu-UVVGarq7ot0ybbHkWa4sonpkghLQUnwbyx_eOFgrhFGCKrfwPr5nh8q_76eDBSJUp-RUBQHR7ifFoaUISYmeuaVkZTvH-GRKvsETWYA1ZrZsEKA8lT6nBNFgC15x6u90ifI9LKAbDiFKPmJNZlWEJTg8qkAw2JS9ZJBzSbvRpLT0hw1hBATChfqmOpsXAJ1-DknfIACWtpFLI4g5hNlqotlHRGj-CdmsU4juwgAKYYtCc6QvjZmUlsFs8OJ1zH9usvt9t4jmm0QOe9Reknvrx4paL02adSwHauFRtZkDFxIm-EAx_JcxokJmL41mW54xwAhy-s44CtgfDsb0Xcn_nPfsZ2_OsVwYNxuMA2eJVIACsXFpTd1hFEN1Qv5UeuijdAj13Diw8q2xalaYXq9DIY_xtlYj83bds4AVf6ksIt2zpc-4CJNdjaxjPlxC-a1MaaihNUbwjeqsiiD3oBGi6ZPpAQfRRxVecMUZu3vyw-rRfJ5go733rTIpqITdUD2CyVl1zZpW6A2uD94W1xU5pVPwqT39dTp7uFd7yfRMAWx8Fn-lZfogQu9huVifGvKL7sdHysHsGt3mWo88EDumF7tlgFJyshc-ADZYv5-gr6mzsZ9rjdFLkbgW6Pk9bzqLkwgqBCCVSKEFEN9mycaV8SC8dV1uOnxyPvwkdqgeNiw5sEwjJitcaWWwmnc8CsY3D7N64eDysE1I6O1SXXB34aHBPywLgDa_4AAzpWE2u9C6DYMMYKGPRMwVWKbSTCeBikaqt-tUgzRg3aojDjIASFSBzQyROSpKMCNftuu4afqLHNLQrJAmL66ioxa5JRvWANeQ11y07MGp47w230eCnq9SwaAlw4ZflZ0TrdStdYwAFq9sGSfZKgsuEvDmuyiuzdZi7PJNtWK9yYh6iEpTW3UKM-uKxAKXWr3kCGo3lrkfvT7WgiYDr2gyhhG6lnctnUapflLfo06hDpqrIJWhfme6OPcwP7V4yNuUj_4KdoMDEwbRNy48S0W2NuA54XtZRdzChcKY07wD-rJ-akN0YqgZCR2pgfwaOppOX7e-ag4qiJ9ibc60ZdgDxot9Ppd9LrschEYTJC2ZWpZ_G8Gaild63rXuXWdd0Sy3D0Z1TyQY6vTN_Rs7in91ZZE4R2t34leJbRdJ4veYgvb4O6WjgPVpeDdmm955WiOlq6LUvG9uF0nkyTEK0WMoGtrPW6Zx_VZw7e709Myo-gFQzWPEM5u9YNXufCLwS9uwftJK9ntwgEL2Z1a69jmlf7ntGf7kcXd39hxwPfJ5IKoskWbYW2payWozOVcDAYT-cmk43kTs76hx7z9jS12VXPAt1vV__kLVzayfjYLVD4ktUcz7JKax_wmhutG-9Z8P5gcMRtIfSS953mZkU-3LUVXLIbSHdzkIzyytoHrbdhdylj-ryIzMJ5BkGPAdTO2ZnQzh4P4VW6oC0vML5btudm-9JEuKZe51s50PiHUFOxN55YEaZd9XA8rBmWeCEPcialvk_RJclB0BixU1q_1kJ1uf2Wv5TJONiLE3Ml8L9CN775Mx5f4-uJKn-0VF_1X1a-4Zf-3wb0_tXHXu-8PUHWGFzbyxmVmXeU4rkqZzTCOsBu8rDwktD16DUQqDegnfIH54AEySQn_qtZIToP5BUuklL9cnry-UOLecge0iGiRqm-4DVxCo1d9GrG-k9MyP4ofJjOB3ejWQP0RhHJln-SEJQRXhJCxQenMGzjhYNr8Y-adXAxpx8UPcs4X4ID1Ihmb46ZJcIKOtcF-eMUAJLKhoYVkNTDJ0yuboGTPkXdBdDVlPtMjNF5nrGp4G-Dn2LXz7FAXBu47i5VJaSAkwE-h8XGLqFZ99ptQ62kE6uvY3r-A4gcQxm1l1oIOI65JnRsrXa6uy7pDC0QQN6Be_lZM76fTSoNE38Pi7bdcRqYFuhN_pQgul_ScIXb9Ew1Oz3SYjKsqmtQmrVSjWaKH41z9uqoyKa52ApHz650yOg7DcRtGzCVeTzmVtlwB2LltYocwwF8g7KvREhhuYirJV7X8yF_u0JY-Dvv0fIMmKkwUchzTkM85QewDtSAMcflCVD2DCFVuu8elmKjVXnlbKNw-0t9jCtXa08pIM1uc-gDThCqDlKNC1CaV3l73ESrO8AS3CgNTBXRBB6Ei0u_Zqi36OgmHfvxcPk9_TzL3aaB2sUpxFrVXQcxX_OF78l1dVlUswJjq6coMBpcyRKzvALNW-nrBR7tYWnCg9ZEaJssDJOuJ9bBgfGyZHWdrfYg2HMUj__Rug72MmYEzp32LbbpkYozTlaGy4Bk_9Xkgv3X98dVVvwkVyJSMYY0557tTl3UIEVhxyLqVmvDpIQHVG95-LndU2jeZT8yLUezd0H2lCvLSg31_jPMlaSYhVuwqh9e8DEzG_a3hTABLIrwYoAYXEmgxuNsfcWoKBO4Z9A1U3RA97aeBS9F0RyEgLb9jMqaYLtRKjfEgecWt2Bq88_OZSyEhSnbia13YIXzoy1HEGhWFJkcGd-rjP-atamfmwRu1fF4zl1sqnS36Bzn551jHUOxgR1-8xt0HHpH4kHSCEHulYYKCXNBZ8P617tkIqnRV6aRZ4Fm5MKY5GtUFWZBkuDc0MnswI4LoYOwCrI2OFqcUnD80nRnvvpNEkXb1CAKSdcHnziSeBkl76ElBQXaO7uXjPBkuTOUbradQcJJSvb-tJWLYsr3_MtpgG7wtAROzqR9P-RusnKBx1BOtCGikcMh7_PVdSauGoyljt1LRJIygYRwgulQrxrNrBb5bilHkk2cUeNCrj1W6--oZiEq8p473L1ZZo_vs7Qou1uFVWX6_lkajDEZl8ax59i0HEdowVgSAR5ZPaYOzz1odnR6Se1fvUnPWWwo5-8Tv82IW4RulYUGmA_-5JywxcXqofg9NH_8wJXPP67xURUIFag4lNMkFRFvTvuXjGugFhKaSK7PmtqN4R0-YhwL0qIT0U1dfvf0hlLGlAofiNVkDDDBwUCe0SmuOgiRO9XejYXU8POEDCQd-IuHcIsnDUvTMYKhbS5DverpaQsQtJUTi5QsplsmbLyb01jJsjrsI4jwGCxLAJwDbVLHwSwWbzLmTBImeDCHyk2YDhzrAk8dfyhqw5oec2BxghR7vDTNfBW0V5s7b5AruTd8LEW-nSgQXLPwqHr6VBA3wNfntgLpnHwcKe0jJtnOl3yJAfv5bZQH2Ml0fKmETAJ_DPv7rr2SsIkLaH0h_vaWxm8M0wq0IHz18KxDk2JIJ9Tnorg-4fkickiSkZkRPQUjiIZsWulFakfue9CO1HfQKqujncvKvH_Gzk6hjz4R82kvyNDMVwLZ_eZQPStx9rSVel2gszUOGVYVKxETHcmwpvaN_1PqnlCf8A1-CwMxbdEUM-tYs99iYBHm5LBoXhPN2yISAZQEw7Q-qnzXTwPh7h28QrLGxYjfRw9BqZnWSyfuPUh_MmVbeNoNXO0geNFQVaEkn4KCq3e-S-9NAcpi3uGb1iph5kNXbynzhYfY4wA8MXlgig72h3TGs4mLkWRnpx4DMHVMmy-9nBCqRMrs1gKxSF28xip8-XSsplBfEWUW25tx9MgKRIClfyGgrDZ3FJF_qoycI9zF6pOXSTJTVCYcu1y6xy5vTfmoE4OU2N1UHE7Rvd1jf1EPcBEIPDPeBFR0rV6S9316F2WblUq1-R300iHFuwrydFmYWF77NYIpxkOKSxVRKISVqVWpKft0RsKzmXkKLkQGG3AQim8tZb5YCOmaDs3lec4okexRnDWlY-BEm_F1Hbp_qPA-9zS7QC7-Ji1B_OtFF0k1fuQFKu7aFzty0pd_PMP5ggOquM6fF0GnJL7X6Ot5ySBebDatKoNO7OojF5wj3tuJaKgxaMq8LxAU-xpjHSCO2ITaweFXPJhy-YTC5U0z8kpblSCs36AugRFRynr1yI6YtrmchibEKBj_vdwSViEbbzWTogjF1DsfuFwXnEDz9uFNW88PJkJON37cTOE36pycVQ2SiqtjEby3Y15aZ5az6rCkRYMzCNUMPjWPSfPMdKGNKEkeSQa_QJ3NNz7fwxTArICOKkpqZoKpHtveu8eqepUeiOYjcqHYd3qiVrDKKSUlTsVCZH54w36uOjNlnecbA6D7b-XiKHTtw9Y9LUozuw7iiO-sZ2pbmtoM1z9vdodavA_LO7Htzkcu76PndAK2vjjwTJMknkYN6SyBB7ZCralctDTEraOQAu3sdHEkNqNohbABUzukGIZJiOU3yE_eQjtspEoy8xiIe0V4zDPSio2EChKllQcrmB6g69hq-m6YkMmdbmirOdkpS-uGi29bOftS5PiNu-LmxQYTFVPucRvLvYYTsHFYdKaZsdj6Aso4cK4Ir4wW5y9LGLYcFtsTKz1mdVg02S__iwOUZukwCBhQ8JI0s65q5QOI04CS34545xTaO4ifdA4RixJrfJZTXfAXM8cLnXsL0yV4EsUq-_Q7NQsplXv9ND5TxXb_Ha5T957eUfOU307hf_KYIrP-FEbT9W5d8_cpTNahSwOlLy0DXSVY_dH-LFZySzBMNLlKQHiRYn1fl8pX3fWO77IaNLhGb7XTEjb2_YMDk_LelbIRBRpVkPOLdDnVbSWoMPpEanAaYPvcdbhoWRUzh7Fscii1yXIGZxGKYmfhbq1P8EwwzHBlE87r0InwvsamLyVjwggwRg-Xj22LqgAu166JhoputvJEe3Arq9VZi7UMiV5Y6uMIciJ3xZ0yFySe6b-wuqZsrxTurbdFUh1zO-cGiLqXywT9_tSh257jRskjQ_fWhlwEoWdjJsjwc068oef55ABbkKwh4rRmYb2ATDjqBlUB2vai7kUDLNxvANrmWxHL43n0N70snAkSKGAZ6q3qQFZDtWXm1ptUYQ4J4pQQh_HPWgUOvWRYnUTvNXZWat3KEr3ICKuy21aQk8wl7BuldC9JViXrXEhLE1khMkMB-8z-_UIQ-qA2iGDdESMIE29O273Anz9WAqaZ2IN6E6OOb9vkw1B91AbyGXDrLaeKvj-Mzg1HSHtgK3jIN7E20eI3308VcUw38AigKpc6RNDOS1YexLI8fIAhOOhlqVYwZXVJggFD4XIlu9EK6Hj0wdYnEishQ9y_L0B2HP7JVwz0l_gd3FbJuZ5zp9m9zgfoyRLQfSy8-tSeX9Bs93dPd1ZgKSvbtwxlYZOSe7pF_owKzTY_F3yAulrhILy9NBSSdK_mkSZvTJOQWTZ9ybn-jKECp_qnViWLNiwXoWDN0YsjBddF67W1lynnTC6dhk4GwNuywIa8N4VWvdoXM0BrgKyA2R0w9RY1xBsE57Z5elcrLcB0cvFPd2uZ-5VTzLs3jFAY-MTJt93JhsUC7yd9WY5wdyCLiXz6llJVMZOYF9E4fCSAokhtwFug8UEeXJ4MUwOONzzNSnBrVAv6tYzybffiUN9WCx_IrIBODnqqlOo3NtJmcqsCtOl1pW8o0z807i_ED2ZL8krept6D2R0aKmDV5FuUshFt4R0iG-uuRwEU7T3ToA62ztumS1fLZWuclu1UFgofnlMtdkF7znXkQ3KLtMjR2su1wfv1Xhw_wMo7SvNGJqvAAN32cilixQjQKXyAkUML6pM5NasbmJr-RmV6TYzsGjkrPKGziik9WkS-RQsRwdmoo9WkzftlNL89hwdvsaQu6-8wgEKAYbbUHJucVotXC4D_7PP7OyK60gNFUbU-x4cxrlbH8YsGlbP9C0dj8PiLqgeQpUToLIBlHr5jJiNOoBonDnbCTUOwpv_gWES7i-Ie8YORI0e6R5jDrMi7o8CVcH0_kkFRiKGa-VWiGfEOhtrgmYANCsS3iokRkTwKhA3PsZWKXAEHXmAD_LByeMQvTrlpHqGtwqOyPOREkDLdFjCzTFuuKHqLFUmtSs7VglnY9UziTezoAWWrWOBCmWyIHVqt78XZ12YvJXmcB_JBeMJ8pLyrnb9WpcLy9UGklGSWgafvSHHeNSd9aGoGh88lgpaGRsdZDWvvW6eCzthlqQMfh-pet9ii38MI6VyyypNTPZPLD47nBRWkyG4WCUMkoeCPLbfUS6XHXN02RiMaxi1SaBj95DgPVgPO7EfSy9noWbBhMbkj1BGis8HIFTqbQKtxJRWYCHxHsePG6D71R-h9297hXQhJDmrNNi6V8I",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "PEEPa-HaKteHxs0PvaCk8AQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1669,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 8,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 8
+      }
+    ],
+    "thoughts_token_count": 1150,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2827,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

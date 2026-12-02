@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:47:51 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=16138",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Cutting managed Kafka costs—without taking on the operational burden of self-hosting—requires tackling three main cost drivers: **network data transfer**, **storage**, and **vendor pricing/cluster sizing**.\n\nHere is a comprehensive breakdown of actionable strategies to optimize your managed Kafka setup (whether you use AWS MSK, Confluent Cloud, Aiven, Redpanda Cloud, etc.) while keeping the infrastructure fully managed.\n\n---\n\n### 1. Optimize Data Payloads & Serialization (Immediate Quick Wins)\n\nReducing payload size directly lowers network throughput charges, storage costs, and API request costs.\n\n* **Switch to Binary Serialization (Avro, Protobuf, or Schema Registry):**\n  * If you are sending raw JSON or XML, you are paying for redundant keys in every message.\n  * Moving to **Protobuf or Avro** typically reduces message sizes by **50% to 80%**.\n* **Enable Strong Compression:**\n  * Ensure compression is enabled on the producer side (`compression.type`).\n  * Use **`zstd`** or **`snappy`**. `zstd` offers significantly better compression ratios than `gzip` or `snappy` with minimal CPU overhead on modern hardware.\n* **Tune Producer Batching:**\n  * Increase `linger.ms` (e.g., 10–50ms) and `batch.size` (e.g., 64KB–128KB).\n  * Larger batches mean better compression efficiency and fewer I/O operations/requests per second, which reduces compute overhead on provisioned clusters or request costs on serverless offerings.\n\n---\n\n### 2. Cut Network & Data Transfer Fees (The Hidden Bill)\n\nData Transfer Out (DTO) and Cross-AZ (Availability Zone) traffic often account for 30–50% of total managed Kafka costs on cloud providers.\n\n* **Enable Rack-Aware Consumer Fetching (`client.rack`):**\n  * By default, consumers fetch data from the partition leader, which might be in a different AZ, triggering cross-AZ data transfer fees ($0.01–$0.02/GB each way).\n  * Enable **Fetch from Nearest Replica** by setting `client.rack` in your consumer applications. Consumers will read from the replica in their local AZ, eliminating cross-AZ fetch charges.\n* **Bypass NAT Gateways:**\n  * If your applications connect to Kafka across VPCs or from private subnets via NAT Gateways, NAT Gateway data processing fees ($0.045/GB on AWS) will crush your budget.\n  * Use **VPC Endpoints / AWS PrivateLink** or **VPC Peering** directly to the managed Kafka provider to eliminate NAT processing costs.\n\n---\n\n### 3. Smart Storage & Retention Strategies\n\nManaged providers charge heavily for high-performance block storage (EBS/NVMe).\n\n* **Enable Tiered Storage / Hierarchical Storage:**\n  * Providers like Confluent Cloud, AWS MSK, and Redpanda offer **Tiered Storage**.\n  * Keep only recent data (e.g., 2–6 hours) on fast SSD storage, and automatically offload older data to cheap cloud object storage (S3/GCS/Azure Blob). Object storage is ~80% cheaper per GB.\n* **Audit and Lower Data Retention Policies:**\n  * Audit your topics: Do all topics need 7-day retention? Default retention to 24 hours (or less) for ephemeral or intermediate transformation streams.\n* **Use Log Compaction for State Topics:**\n  * For key-value streams (e.g., user profiles, CDC tables), set `cleanup.policy=compact`. Kafka will retain only the latest key-value state, saving massive amounts of storage over time.\n\n---\n\n### 4. Right-Size Topology & Partitions\n\n* **Consolidate Over-Partitioned Topics:**\n  * Excess partitions consume broker CPU, memory, and metadata overhead, forcing you into larger cluster sizes.\n  * Audit partition counts: aim for partition throughput of 1–5 MB/s per partition rather than creating dozens of low-traffic partitions.\n* **Consolidate Underutilized Managed Clusters:**\n  * Instead of maintaining dedicated managed clusters for every minor environment (dev, QA, test, staging), consolidate them into a single multi-tenant development cluster using strong RBAC and prefixing/ACLs.\n\n---\n\n### 5. Re-evaluate Pricing Models & Alternative Managed Architecture\n\nIf you are locked into standard managed dedicated clusters, you may be paying for idle capacity.\n\n* **Serverless vs. Dedicated:**\n  * **Switch to Serverless** (e.g., Confluent Serverless, Upstash Kafka) if your workload is highly variable, spiky, or has long idle periods. You stop paying for idle capacity.\n  * **Switch to Dedicated/Provisioned** if your throughput is high, consistent, and predictable. Serverless pay-per-GB pricing becomes significantly more expensive than provisioned capacity at high continuous volumes.\n* **Leverage BYOC (Bring Your Own Cloud) / Agent Models:**\n  * Managed BYOC providers manage the control plane, but the data plane runs in your cloud account. This allows you to leverage your existing cloud provider committed spend discounts (e.g., AWS EDP / GCP Committed Use).\n  * **Consider Zero-Disk / Stateless Managed Alternatives:**\n    * **WarpStream:** A fully managed Kafka-compatible service that runs stateless agents inside your cloud while writing data directly to S3. It eliminates disk replication and reduces costs by up to 80% while remaining fully managed.\n    * **Redpanda Cloud (BYOC):** Uses C++ engine architecture that requires up to 3x fewer instances than traditional JVM-based Kafka clusters for the same throughput.\n* **Commitment Discounts:**\n  * If you must stay with your current vendor (e.g., AWS MSK or Confluent), negotiate 1- to 3-year annual commitments or committed-spend tiers for 20% to 40% discounts.\n\n---\n\n### Recommended Next Steps Checklist\n\n1. **Audit Network Traffic:** Check your AWS/GCP bill for cross-AZ data transfer and NAT Gateway processing fees related to Kafka. Implement `client.rack` and PrivateLink first.\n2. **Compress Payload:** Change `compression.type` to `zstd` on producers.\n3. **Turn on Tiered Storage:** Reduce retention on local NVMe/SSD disks to the bare minimum required for real-time consumers.",
+            "thought": null,
+            "thought_signature": "EpsuCpguAVjVB3v-5BArLgxmT7aolheUcvDNWpAYYGem9-rvRZSJy7j-R8KKVBrH_KJ3YNAozk5nyo-OjQUpgDg1o9BYnXPwyImk0RDnR5e9OtW54biWw9B38edxP9EnlmVvbZWa4jj0KmkaDyITPipw5uv1RePvpR_U4naN0h4w-Ob6J8vvfIqGwlyza3fqPJcxSHRTvyD4pS52X-IoA1_h4FUTTilP3GVkXJUIV8RaQW_mxm0uK4NlrNnDjCuZVI950uJ1XLara0LgVnir0D2sktbdGYUO7pdsgA2equJAXowM40e4VzmT6-Vx2MZagBGS5TOieYJxggVBlfWeL_RKvTe6u_Pz5hFYmdl1FM4H7yIzGILP-Y53wzgoLlAiOywWBpmHmHLcS9HsoD-pezwXE1L1vEz8buoLCPkLAFeqwJlykVlQr8TaNFPkLJcsk0tlYA62ZQq1FoKL054SV5x1R5NnNycNmDx9T-ShlAmn8sOAF1m62eBiJlmFBWdmzI8LB1liFLjM1St3-_EavjybkkfVbwhnHKJGD1BnsuY5cB-sIx_0geuUc0JSaJ2Vy8uAYKhrN2nsuMC7sdl3IkwC07doTDukHjjsdrmrvAP5EtvbpC8PZrnZZcHLE-mQPAupsS2KoCk__SXATUR-SNzpIfKC4CaGwwHDB8YSXErGJZA5guij8blTr3jHRKGHmeMzR-Ikmsi5GmxTZxe7FzwZhnQ7ttZh7-QycfjEa1Dh46A8a2J7M8TxGBEoS2Ach9cavjGExw1XYM3nEHRG5pULeviVfeN9PI4h15Rg_MV6MELohB9gXt3U6goec7IiBzDVILl2biqo3nuS4vti49etC_XVHdOvUMl_jibDR4QtBtj4kraD7hr1TPc6SHKm8c5bEiYfh33TlsMsBFoPHFZFQILufsjgo2f0WJcxvqABJ5sMszTUGeNzalpXT6Shf3fqAGrt-1AoO9UdY-t5LqYySUGsVBDk2C10ZxCtouG8xvoL0gd7vGa2LVDwwFESDfk8_ce26e1jpEYJC045g6kaaeDFBfVGKdxkUNlrWszQxKxSa9EuQT10DFbDB0S4gPj1ndHNAi2-cXwq617sN1S68RHWPhEzrrurXAiB_3CbggGjwRDzn2ZUMjKC9AsN7NixpIxEUQYEWjMdzapjRCyy2nvO7IuiAGLGb96Rmf_F58ICe2hxdrU7Gsp9lNEx0pMvoZWic-VdXDVRztaP6zPpkQ0AD-wlpyyihnqeuskatB6snqBXRm4MimoeVOWE37m7cKW41wrrKLH1lzoKF1AnVEh4U7e6Fbs0paL-NvEHgJT9F1IhhJbes9OZ2sKUphwJH80qtjB1Fo7bQ-vcNpb5ykoJAGkGEzeyli8_A9e-pEezJU0TvSUaeNhfAKgKxWqVtLy_pxOASsMt0GU6EhUDs30BAiz9SAvXB2Hk6ydOP_8t8MjU9y02szIL8-8zXU6bdnida3S4bJzWGZjv9oPNfFfIprHACxLTvKzQXxJWjtQS8qi9mXwRhkJvlKacSQnrlln1a1NU2NTUcZhWgEWVYM0RifS4yaVDInvUB6w-3t92lq_-wbXoTytxoR8Q4nBRIE7Odd9IJtZtDtboWYzesR4kV19IVGOqWGjT8VKh_EopyBQT0Hn6TjqhNDRYB_DRj9H-42kY_0g2zcWTmcBOyuX4dZtA8znr9-_EYnCIZokGI2l8Bkzts_XqVfQ4hQVXPzMUe_F-aVIOUIfjy-t_xbQ43F2v2TeGb4S4bbUjzG41ATCxSWBC0TcpS25Ku_uveBNfOVXj1F6EM07FIoHhfPF2Eykr_ytjNVMHaLm4CwzT8RumKBHMgfR9VJCTfALXTKqwsyUO_QJ4z_Gqfj-UVL7I60eX6lastKCjHXQDcSb70YJQ72MhDrQC19ikZ216H710UJzr28VIDPhE5DobFDAuxxF0YZPpoaiOwo5yFOsHlp2prEkYCoYAyWwQNpUQkv87h3-KLjKAz9um6ivHCxozJhroSYihUML9MJLByZVhpOk0hvnc9K59tIZRmzuB8rfgRVM_fHrfGV3XJEtyYSNhP-aUvUijPOp9dNEv0FmB6NJ-m5KbrF_cWbaV4Pn3MpQAuAPyuU8GtKDc-sidjjnUnEbHLSRu5J-Fnbxe2u7-VWlE5VEGxtWrA1Ym-rPNCTmld9N0auyzaaqnZ3soT-iqi2OLDHemBTV-JdKh7RW6y54xNkQ3qLpx5vfoiNQn5btIiy8yiU7hDdBH18qpKzhae3O5QWnR_1lvoPGLpeLP8vicBCNpiQcqlVqirSSVnR-1WCx8l8_Jv1Fs7Ae26tEwk0lkOI1CmT81L4A1pS0-vlRrzz7PMAyFstQAxFYYSPzVatcBF6ULAHILrErIUnw2451zN8kUSb9BG5-DEKW37MfgH1aKS5MVmqqixYBrU2viXAWGckHJDvZGLTSm_BUShjKFaIlSZS8S7eqSXkfQI0Y94KI5wOJaFZfFjAKVNrzeXCXFTEJO_8eTFvSqWSLq2v0odr7DrQso_z5rIizI6z7AxmVmXBn-A5BYX2RErlAk9z-VHRmK8_SYu-o_2HqRzUGPcbDzkRwvQ8QI4fccl0YCQi14r5G42ffPR3nDk3vR36vNAweW7EMDxh81855_V2aLknHw-aQHf8itiKOFKUz81-rADHlFZQ1oikZmSfK_7qGLqduhQL3N1HQDfTn4pSWkz07UObbtdZKp91DStfx63kHM0EF8vH8quFdaJAFpKAo46LRAFDcfKbMCKp8twLNhQ7zw0BmPY9mCAhhZun1Pi4Wyp6qDq69gbXuDZImvS4J3EKSdOVUkJioJvRUXuaX2WSAPpirwiFr-bA2Srsa3jOUADI1I2q8LZJ_QeKh0oeubeREAza_jkqw5QREfsqkTj1ZL0ZnzkI7tLTGMEw-S4rJE9Ma9Hj4CUyhFxvhj-BJEYX_qgQaqEc1wwxU5DW7UOA3N9KmFx8s6xc-k80Iv0ukk_l8kp6PsnfNZIwPb1BPfbW2OIDK5GDHWXqeCbA4Y9rvAH_THCiHF-9bZATzsNjo5Qk2ZKIpjGbXZKSaA9bINn6UC4waizir4X_hluwoNFyvhLa5Lcon_7tviLIzykfbRzMAzvrj4LOXVpkGEMp-8LpeY5HKLqtlD35XWw3-UH94NdR7WQrwCk26-brXT5akew7SNiPU7FZ0vOLPO7KGZEmdoZoVp8agp_yqH6_TEJKErdIR-Lth52KqGrNeOoQ2AO40ea7CbWNbI3EkvPUPX7S9RaLlHBe-hG4KgJxclYj4sNXyoe1ubda7RozakT-QVAxHxYxiUl7T5KDPdBEhDMv4fSG3UJ1acntCs4iauUeDJ9EjjxxzktD34v3AE6zK3NvpkwSS8-EF9Q87VkETuCfPjdWWkdkdKHkPZQOyEjgTZjesGlqw84-3peeKQ1objaG9_oWmQy5130tCPFFNnXufMMKd0zDa5faiFHJu0KUrDLsWthd0SYoNDtphSYGQUGEkWUikIVH6RmqqSdpt_EURNvddwsZ6SpZG01st4ngSEj-CsjlNz-nValTCxSr1sT39bUjfh9k_0-FgFsuqY8SD8ufkKztQ-nFGzoDgAihKf-iNsQrj36fUx0WFbqk21tc0a3swqp3XsE9w7WUBFv1MAmbF6zRHr1sLwDV-GFGHT6pCMzg28uku5_LgELoOlZdB4IrgVq-QpfkOCa6oNfad25Mvm9X76epQIkeKzyobfZFoLw80ofA7OLg2GRVcf29hkFkdh0-GfpIQA7XOadS5Gk2veLiC0qGpZZe6HUh_7INWxO0BepKfA8gnXn1rLj7BJzPQAJ8Csr0FZ5RSeBt-4FglJ6ZmE1YXqYl5RYqxO-KysNZTrQm4tFFp8ol_R2YHWEGVSgakRfaiHG-B1d4P9JVfj_BYAr-oOOAu8LG3WIZBhwwEyyFQeq-SYEtPAni5aLierCMc-8NezJXI3ZffopzyY2_bLrX5Fe3-yQxmFzlo1itvTtVQraG-u8cu1_qjerXtLRpirsz5uum3baz3NbVx8yzA1V2NgUej-HdtZQKBGJYBYT-yCZ-n6_EXlXGEFx86jYt5lgPV5NIDRokv6QjKedAYxpGF2DuFtjrG0aoGw-NFE9VVP8M7UpR34u-w_sQgnzcfbepo-_nxLmdDu2xPj3SLfMVgh6HvDG661GT6xfekx_NgsuF2QfSOOsvVHcJgQvG5zQeWpxcf58IaovxJ85WD8jXU_7xINs1vmTIjcF0JQpBj5SBb73R55Yrjlwgb7-pGRpO1wJK6PKvOz3hP2VPSEdMuMPak1gxNcLBQ9kSNywKH9j4C1Ve9NlijxYtUU7PdVEsyiqqV5UYUI1_wpJrx7-INDQf_NKv8mCgz0Tp8lw6nKEDVypTiB0q7hcO2dQi8-h-WTSZKV2rSpSb6e0T3Q98MvXcxdIbsxM0E0fTV_KvuADaeRADJiGzQWLjTceXaphw842SDmVTEUEvPGXuLFrYvgJBWYtsOj4lGbp5AVyCFNPT8hAMh5AC4JkjUoDtnLM-PoIxbYggUUZVQlvI-v3sJgBlaXbmIM1_F_0QdzbSeqxuY24ZVFBt8_Mi8lxSVXMtdygWyyb9NiNhXMn6IXBZaWKENdcFB3Xw4Ie7wEHva3cLcfr--YzyDtxJJYG7-Y-n9c99y3EYEk0DAm8cBRatM0CXWzwQONCEGgg_h2mKqtETvQGH3F3yh0HMruQ2F1A61i_76MGGkkzZX7b4T8GWotn0Qd1RAOOQ6Xf5X6hrKZHJf5bIQv3sIXdEauvGg2JayuHD5VWs8jqrc5JkDeJg7t_yyTE-wpAb8PzGAWI9ggwI-IsqLt7-czMPgZpOSE5RJLJIVbhIMBm7s98E2d2qdI-32HGUkXShcXnFW7Z7AxLJB13wZqmsEHcY5fX5tiC7tbnz_IgV5HYOo135muPHTWprnfNqjSkxHvOGNO48fEqKVhN_dzcRU45cn5e10rwnIelY5CJe2RiYObPY7D5EPB--IHngPC4wXKEsPAI-s-ZJwWhp_QWfeNRCLOFxWcj_QfclvAg5J3sYB_9Hlm7e53mb7CCYj-kanOA9WUQ6HSiKG2lvtBUJeTeCSBCnLZcMt4AVh0_3GF5crc3CrZSgiexX9WEPvE1mhSTf4mlNlVNtLnGNeS5oNxBLMrmK5AXt9VRCKhtgMS6SmY3oa7CeMzTmwrNf-u_tHMyYaniudNod1TGOgVb1FiuYbXdmnSfT091Kuv6n5_lNth2Jsax7Q3kfAhA7m3Y-OjMMJTHx5TUjC7Hk6zrePvcJPxAop6zaiT6z5Zx0RF4agIwDflh6N8qbCdCu9fmfweYrI-gxIj25JO065kfyuzk-iXprXjLGbg0c5bQY9m-EA5kI359oJx_4a5-OAJXNNlgmpff0B-5pCgqd2gyvU5P0vWRXzs8Fb7cv8sClq4cZUI_z1Md7jiYzc-JYlUbuXj9EKgMI6d44QlEJWujxAhgF2uHOEqSky4Z0Qo_nDE-iJELPPU23_un_C03pJy7gb1VOwq506EiQPzkmhcyv5yUJeLuXNeJm7hKPIRBWZCXUI-rIe5S93WqbNjlExt-rCHkLgK-3vC56q6rkf3aihB6CRqqVBEGox2jiEyXhRlOCm1SN4h70AZmMTojZgoOnBQ73HLx-o9pIbRajnuLk6bBBi4jmldDKIQbCeOixk55xJqLGUnl0W91AfyXR_unOJwZYHKKED1-Zo9ueYHRsC0umRgQnkFG7NifgIUh3yfT-lZWbdOIj5Os4WfjZy0HVQ_4HlIK4RuhAvlKsopJgAxlKaHpUxedfLM-VSTk0dWlXJit-86EL5eRDNVUXPwQDF6MzPg5mKD2DUlGkYHNqwl0nll6Hs0Hbxf6QsOezXbcG2eZVS6OZL8dNR0-_uKpzSCEIOZlTyFOyp3Sl0VQeZ370WkTn9WYQxeBOQdxaoqH8Em1XUEtH1lmS3MG89W_F_ioylY0FXnLXcZBFwPRGKfXEV3E6XFjnJ0nySk3Lix8jhoPq85h26z2aYjBybLy8a_RcIbFA4pS0NvDMzXY5sv8CI2d9DQx5K2t-tXUUDogcUSRwAjUtxgIROK4J96FDFDXI-c2A77NmGajKYQB10AEUGNVZV0TkEsya3uQTahDZ1RLCcH6j5583FVbSegk7FQe-Bzhs9F1thELoCZM3lwK4wjZuHcHeHI6o5EoefP2bRkZrcu4fLlK-cVGkknLeRS5WWgJVyKFUkRPJVAURKXX4hEVOCRS1fzomwfsq2EfaoZh8p11_RdTqsJYhNSDS_b0Q773pxFwtzBrKM3iBsip-Ew2ev0AkCrv4Lw-qvNKvQFR6AJGhj44C3j41mdeqYav-tJIDPEFg7Sggwg6gwaXKJK6lswB5zT1DHCjoUnmW_pdausIT_93Ii1TFi9dGxNxIx5f3Q26YF1GvoZJ8cFPw1eWZNRoEUD5mJUDFRz3HFxgs1eRiQ1keIQXy9b2-pOBt511pRIrtVvHx4AhLbkHD126LXtjxd5aTJzFvDvkEZjnsJYJka804beYii7mytvbVie5vNt9jpy6KFTuVAooOFdqT5OzQnqqsLcbkKmGT-NZVGfOgVcQa-b83L1j95jiAV9cGRgvI0185KPulguO3mrq6h8tJ_xFkjz-8sooKpFqUCbUTp95B8XwCsLRdMvUwA5D5iikAsIKBeBT8bK5hlMi0tCgzMYsRbO1fsr7PrSKfnH9OaInT0r6ZzKG_1aNcjrP6oo95VcRqlNf1LgTO9ej3lM6B9DC8FUSJ79dwF3c1nHvyyHH9QyE1lMPTw18IoXgU3IfRpuL3Hw8bHQESQNgHuCK4WIN0uDFpCvAKSR4l72riHj4dASm_o6aCFWNkk81NyiHvRJIyNIj810mThmP7QXOfbgGz-AvvjNgzFAYi3Aymq3q2qw4rNIcgCUITEnDqC35A7w3JG6LWxLonLEPGmR9JIrgsRIqGdJtxybDmVlJYUuKwvyLAO7t_zaYlV39BW-UDxmfYcIyORndmtCNALs26JK1HQQN05HwmeGzhtuaQbkd1BUlpzf0dzJsrqyp7GlaThgYE2hZxVuUPFxi-2NI22g1IBUtnfXdB7jJh2K2f-AT_K583NpzmeUQmFsWL9cR1K_DXUxAMZAhSJ83D0Imwi3N4Zdf4ZDup4D-a0z9NiL774_O_L8uNsdGPSZ8jvW8RJcQE50-ABRO5uzzyQmaPEsEcfhkLA4b8Foa8ZxUJtihPenTqpb1cKhMEmJcOozrBFbkeFaOtXR1OdxNUyM2pdUt0hEiH_E09wUvNJ1az9nAuJ5SJ3ov20hPmzHaw3AziY8-UYuhWBlxwr5FNqpFNIknSonhHTGg3sowo2aLHyqn7LQpar9D8IsedR7GdknWLbWb4DCqfJL6uLEB0qpbitbhbV8EWRx7e7UEn_qaND666VhwDWWndEQMjeRk-la_KN7nzrPvdPJv-IWwujPNoITO-6xOIIAB8-nHGKIRjpuHpnSbBgO9cI7UsB34WimeiI0HLOoBWtY65peNiXarf8VwnfhHUW6te8K7jk0HQLgLr8ttcqJAOtHb76jGIbGALMN2-PTtO6YFoN9m7ck3uh_XPiYkU-WPtHpoOWYu5RPDx6Z3Mv9rkHDhJiSWgGhCaA5Zdx6XY5jYIIbzfh77_Rw-T4qFHZsZ0ZZ99fh4_huz8Xffd_a8KvU89-k7zDy4QZIO9sOzPv87M6HbH-og4bVkNovKZTFXIZqJe7JMYW8_HXlWbat0xxuRHFY0Wf3IhSq44HkRXgYF9NFJ2UVc5B20Am_SaVwWel2eTaXLolFICFheeD1-WDsfNEWYxbVvYNwEfUcoRI_FxOTmaDbGF8Y2lJ6Ii9W48k=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "d0APa9PDMMySvdIP882s2AY",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1386,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 14,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 14
+      }
+    ],
+    "thoughts_token_count": 1374,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2774,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:02:22 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=12568",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "If you are looking for a **single vendor** that provides fully managed services for **both open-source databases and streaming/event-driven platforms**, there are two main categories of providers to consider: **Specialized Multi-Cloud Open-Source Managed Services** and **Hyperscale Cloud Providers**.\n\n---\n\n### 1. Specialized Multi-Cloud Managed Providers (Best for avoiding cloud lock-in)\n\nThese vendors specialize exclusively in running 100% open-source software (or true open-source forks) as a managed service across AWS, Google Cloud, and Azure.\n\n#### **A. Aiven** (Top Recommendation)\n* **What it is:** Aiven is the market leader for unified managed open-source data infrastructure.\n* **Databases Offered:**\n  * Relational: PostgreSQL, MySQL\n  * NoSQL / Cache: Apache Cassandra®, Redis® / Valkey\n  * Analytics / Search: ClickHouse®, OpenSearch®\n* **Streaming & Event Processing:**\n  * Apache Kafka® (plus Kafka Connect and Kafka MirrorMaker 2)\n  * Apache Flink® (stream processing)\n* **Why choose Aiven:** Single control plane, single bill, zero cloud vendor lock-in, and native integrations (e.g., easy Change Data Capture from Postgres into Kafka using Kafka Connect).\n\n#### **B. Instacustr (by NetApp)**\n* **What it is:** A managed platform specifically tailored for open-source data stack operations.\n* **Databases Offered:**\n  * PostgreSQL\n  * Apache Cassandra®\n  * OpenSearch®\n  * Redis® / Valkey\n* **Streaming:**\n  * Apache Kafka® (with Kafka Connect)\n  * Apache Flink®\n* **Why choose Instacustr:** Deep expertise in scale-out open-source tech (Cassandra + Kafka combination) with unified SLAs and multi-cloud options.\n\n#### **C. DoubleCloud**\n* **What it is:** A newer managed data platform focusing on real-time analytics and streaming.\n* **Databases Offered:** ClickHouse®, PostgreSQL\n* **Streaming:** Apache Kafka®, Apache Flink®\n* **Why choose DoubleCloud:** Optimized specifically for high-throughput real-time data pipelines and analytics.\n\n---\n\n### 2. Hyperscale Cloud Providers (Best if you are already heavily invested in one cloud)\n\nIf you prefer to consolidate everything under your existing AWS, GCP, or Azure account, all major cloud providers offer managed versions of open-source engines.\n\n#### **Amazon Web Services (AWS)**\n* **Databases (Open-Source Engines):** Amazon RDS (PostgreSQL, MySQL, MariaDB), Amazon ElastiCache (Redis, Memcached), Amazon Keyspaces (Cassandra API).\n* **Streaming:** Amazon MSK (Managed Streaming for Apache Kafka), Amazon EMR / Managed Service for Apache Flink.\n* **Trade-off:** Strong integrations within AWS, but migrating off AWS later can be complex.\n\n#### **Google Cloud Platform (GCP)**\n* **Databases:** Cloud SQL (PostgreSQL, MySQL), Managed Service for open-source NoSQL/Redis.\n* **Streaming:** Managed Service for Apache Kafka, Google Cloud Dataflow (Apache Beam).\n\n---\n\n### Summary Recommendation\n\n| Need | Recommended Vendor |\n| :--- | :--- |\n| **Pure Open Source + Multi-Cloud Freedom** | **Aiven** |\n| **Heavy Cassandra + Kafka Workloads** | **Instacustr** |\n| **All-in-One Cloud Ecosystem** | **AWS / GCP** |\n\nIf you want a **single dashboard, single bill, and pure open-source software** that can run on AWS, GCP, or Azure interchangeably, **Aiven** is the strongest choice.",
+            "thought": null,
+            "thought_signature": "EowgCokgAVjVB3uL1pH2OMC9qNem6i4nbBP9SJozAuOdfCV1H_vfY9z9wyir9hu5xtYXdgfUkkAz7OJZp9hI-saRgbV6UACLJVrrKcf3yVVFJJr-MkxLXW1MGxFaQ0V56KX77ucU1_b2b45WG4TXQOscSEMzsWzSdTMYy6aG2o9LEThHOn84EXkbOfIeObvRAoTkVM650b8hgujHhcK8OqgumrXBSmK8lE75ZLaAgB-uTjFA-M9SdMm2lmo_l_HV6wK2QpZmCA60ooN3UhzDMRPtLX8Ov83Kmzy6YpyE6owEyx2SmZCjJNf3-4ygQC_ommDMnfPngX8-NooH240NEIy4D02jUXq_8Dmhv1icL8NeLWe_dfvBfsiaU_wsJyCqG7Jd9zQq45huVrmhif9cFBHlOvIhj26zEI5WF5zJtM8aklHEHaur3SHzM_IAKq-tHAPpUWQJgXHDz9jO5necFhFpE-VYBo-E_3omPHpUxVj7ZaHyAXk0YoZVDufaHXIM9uQaq0tTa8uyCcTHmVSMboiRUIZCd2J6XShBF3F0Jdjz40vUQyjYCzVnZWnnQJ2gU6uuFm5Otg5r4YyQlNQq5KPcF_szdXnf16ck9m4u6FoNsWTWDlWnCXhUPOI4cpN_NLKE2VpZo-w0Bo4K0EHhdt6A0kgTTsh139df6PeNnI0Eipi39RSioB6F6OkaD2XC9nobODOWsbbLirKhNEqgBX_73LWop9gE8IUqV3i9Rz98JG2JzT82aUL2MXWDbeDBTlOpNIetOZyiUPkmwCB6JCdd90AvP2155RBJUCgQh8ZHtQXwjfd0kpOecO30I-riIihsc_9PH1HZm7dl_h14fGrjb3J6n2i2ARav1QL_T35sqA1EXy_7Fc20f0n-AhZ9E-3tON6-FYXnVExHMyZqOU12N43aPK7S4z_bUy1elMBBlm-Gm_sCz2dywf2hl25c3BqZEgs2xkHBlc4DufrSU2kFgmB-DWB799hwCjAX4f77ravX5OaAFCCRNw5XjZcY06sv47xOcJikh5daD14-WP1DEGsVTCrcyR-6HkfLxjvDeAYTg87hGKOv9MfTx7SqEZvSt8GJ3G3dN7EXe8PiNSUwH7YOdz7-Ozm-l94iG99-jCR4EsWgu4QGzp42YbsyTJPI8yrTEh-eLJ4fc6etz2kSu7yp-1Y9wQcHOgeMBRkuz7iwo2goaNIVJe2_l6Q0KybVTEZqicXADLb5IeoI-Hw42B8o8qjrUzvEYjb81D1pNFnl4bkZfnIe33ijm9uZUP5QhggA37NYDU6AgFlcZR53EMy4DpnsWrjAKgGptq2c_HGX0dU9fq_RvPxl88araBPU2SwPiL6ERJv8RKr1eNeumgAl1DY-7OplfXYT5CXzr31oHjLXZTdCiSW_r1W5GzJJTpT6W8U9EbfwxljWJTV1vhUKZvEqiPkXLYYOKgbTv7nXlt1lmlK8IXvrBBqupnoom-PoPCrUzcRMj7ShAo1vQhqKbI0znLOxenY-lEJZOSXRxiSrle0FYU41_WdCnG93JnYOCk8xm92vR07WERII9S-9cgC9js203MjBbtTlUt9XSDZa0rFaXcB-lrdBhovxGeM7AS7hc07EJ7u799JCGrhTFzZ9oicSNFr0isDXnvTLreHHyrUPbOB-KuI4zXeAAwh3ybIvvu2dqlbHogOEe6Omkhfzqk6Y97BzNn0tuGNuFdzG0Qu1EejWt8Q0PDOeMJN0h6_nBXMoqlC3jRL1wxuyujcwVURnlCdU9ia__-vsQtFtiziJXWh8cMyyxZXuqTZ_Ow1Mx1u7yOo14Hrmh0bJ5OVuLiy7cGKBm97S0XciEMA4N0bzi9Q2HwqQGMFTdQNsCq5nCWftTCrPB-uJtIvFzMCN1vi4nm3DyTECnBpeAQhPpJQbU2VvTHw9hp5Ewc4mk0-2cM8f8oktxaOkrnDShePrnAPdfwhHi-GTH0J2EqECh6ah-4zm1w7dzjQcjMdypsqg5PnjVB3lzJHbEesXcpweoPOUjCaciT4YPbNjMvYELXI4RPmMncVP8PwR0CvS2Q5MykPR-FJEmEjY2k5jbUmUniPoAgK3RGmg7lEnsngq_6K32DfPqHDe2cX2rm5gN8_eRreAeOd6a4MTrmm8S9wMVLsZhsBNiBneHI2xIAnIGi5BlZJ6PzyhXKXeIPF3sxwHW0qP5da0aJYNrUnsZHDaqxCxEhRfC1kWyTgKEEQizW3UvymuIvvrU-SVHU4cK-_R4KJcO9-AhGb-bK-CfahJfx2N7SFXuBOl1j5m7Ov8SbZlUb1jZljoZrqSf9AXndA9L0qbgdG-O_QkQg9w1VBKWzkIJnomIdyT3NTEosyJ8F0VIoC4HuZ-B1CE7wnGKRcQXZsZ-Dv3OON8jpiWuBIIPipZVnRe4ji9TUn7tlr-DDs2bwsk8WRW2TaZj5UAK43CiivLxoCyr2_scG6HKjYMkkuyRSo2CUO3ee6cglkAMiBe7iDmMoDDkzDFXnweZXUVVA0Fednv-d_QqGLGpDt5_ud1zJIJuuTmMeOHz4eop_WRssI0jHqvJxvzJn_5SdGGi2orYpVlZYR3o7SyRQGTgt9ToH146tL6tIoBwhF_vDafwk_bBxQGwUbfQumrhrvOXlhJNA6tkOabDrF526MLa0Q-y9aEExsPQQ-YW-1pVaG95M5Wti7i6ndhejvJd4vj3mb5nX9MAOmov7oaGQ3Hodi_LtIfI0dMtppaXJ5KgeJRJWCsOiBg9vphc9KPDDRfX40q7AlvXQXdH-wY8wfA46c3nob1D3ATaMAFrKTXwFAg0D2MbcIId5svKlMVVV_ysALc5Zfrdt8C6Sj8hsn__gOvs1P9pn8h-qiYByctvXAWSfSMvMnvTAYpRuOOxYStgVGXG-m-rZVAz-WSqVPOv5l7YoSvOOb0c1CR9z75z18F595ZpbV4XUMuGFzSQ5XXMNQ4rZk70kJRMYDs97sYPovN16I_pbuITBtNsttybA-K-St6IhcrmmXwLqeVzzs7qYHpTlptRrCK2sHuUBGHPbMoVbtUJRc4iG1Sy56FOedM1G9ngIYkJ66rPgpt56gxmHvIKK-ahMnvBg2PF9N6itsLUaACAx_0EiqqstcSfsvJILHIcY2MyGwpzjQHh8QmsnN7PiVO8NcnYKNZxLw9okhIQnV6sAD3DRD72qVjTsm5E0bycG74Uct6yt4ejUOsMPoLah-Nroegy1QX_pb-fQ_NiAaUQz4AGiwZLcr2T6T0jUhKdginZTi7-NejHWI2Lng952i4mx-_E-cSC0M3GMeVUF56IcT5WHf2WxIxxM7C-BdrN-mLSO3ckMR--6QAzWa1sJP9bia_ksSyTjiDVR6LoVhyY7vvyu4k4b-RCjb7OpocOmoLpH1z430z39Bs8Ex-P3LdnC1Mp-Jo_Db8IFgGkZgp5exgBwWyrWiKEP-EaMr9kIphkl2DBMOrIv_Js3_Q4xQtzIRfQEJhzJXnzTVMFpT0qYQznyAAHRU7rF3wZuzbP7ABQH38CoaiUVzYwP3nmbt_qubioQFlnLUSvRu9oJ4X9EGTk5ldstTL3UEuK1UMg57FHVcISjBCCo3ND8aNwA9LB0XMD87t33KBLeUoy0Jb_VixV1XQXyuuclezS-iEAqPEGR209vBgDxL-yVl84RgNwLnZfv9_fvko0uGcjTDQamL6ozbA9YuUB0RmCDPRM5-cyjsLJdRm2UmdkzKFoQuY2XhIDN96E3UWBBY_bkYBy9idYRvsppYmmKya5MH8wZdSmHtNkl-2EamWgefhJxBy1NaYEy-B0fLU4_XVwQoFRyyHvVQo-ZEOfX9A5NuD0aQ882kJmSNuQ-1s8ZvdZlXYb2ZfRjAbVniYpjP5aPiX6inuXG1OKGy4m6laFhYeF-xmI2fFoE191T3283DPOHCdThFEgT8_VGzO4AotH22MrJly22vFRKbfbrlngUY8cRv1cpVGphakubRvM-Ub-5-tEpOxJtpjXYQDWA0TqUk7mtJfW_8nMbr3c_EkDHEHPJzZdfDsGytHxuefF0zr7Q2g1o_F7fKTDWyqToICu_lf2NtAXbq4WqzdQoha_dSL-EJKwsthoQE0dSCAW68yDwXbfLfeuDTAhIRuSM4n9ThwQOXsdHsUQ0nkmc4n9kymfUdPOrNj5pojrU2hEBiv6QArBZBdhz_SKs6xoI-ihxfyftW6TADnTMiyoUsvK0BCEwugdwgju19gld1fdDgaelEmkp72bOUJ5PQmCMi2HZK0URG0q2EMw1XIyRvzdCTyYJYPC5m6J8G0T-rfmqwvU0pKVZloCc6_KMRaaKxw5izqG_nZqE59o2WRIecCKQr6RXh2tR1e3jqzP1rnlD8reAgoV6d4l9g_gKPqM8zIpT_OkKWMiwrAQ5B-JvePjAl464I-JYc_gc5WEPEcR7RkvucYj7k2sD4EuzhY6UhNk-JkCRUeHHla_XKsaCrqEA4ZGmqtNFzWXHLU6SvAQwHCT_L3vcxVxRyqfBfA22uLmGIphNQLVklRPoIkk020BttA4Y9REkIZb0Rt-jnQozggUR-MSgIUVBfxpXY0YToC8GkYshQ1A7X4CeWCUaNNtpuHqI6Ya9xZGAPV2hYn1qG2aRewvoEPHc3rZw6WxvkzXFZLSRzZWOq9_VgTEjdq8we6l3b_DHCPAWKsnPzqdLv7orOPWUtdCnbexgLuhG9uVrB-iyXAmbSuA6gibi9lWy9DKvL0sGSK7iJS3JBH6Yqcmrg13YqHLkMwY2oPRhuo12xt-pf1MLC7w-phUMIYHGUJJLJiFSJBAK6C-h425uidLGk-P09FFlJ5MBo9h52b1PE9AlpWel3M8GbbLWTpn4UncFqmmSWwYiyK5ICMJArbEhzNj0-7y0ufnohNU4yQKfQycHJ_iKcNz3fjKRJKbNTMlqs8vecG88JkLnwHcvxjlxcGnJUSMhNDLHqCy1l_wfNP3Iyq02QtCeu1EMFAkxTELR1BryjIEdZb76Uyo8vGoxa4UBTZad4WyjQCB8gsV9twJmYtKiz0KbV392Cqf_wXmbbP7Tz7twUZnjGjcJ1M6dv5HzWryO9cFvubahA-EtBxvn2Hzb-k6GRKhqK1FlN-bwGIwhyC3e7yAwVhnii8E7y93FiIaSuJ6V-KAXxPRK-hXSHANJc6AVkl6myAYu3Q5UPf3xA7gwXwqXnrY54jJ-fnOLN37tj-kihgRvjkLKl87wBObmAlNoDyHskDlxRNh-9veM_Q5VhwwB6dT4OXe4He8VkycrqerRyiSojG3lm4oiaL6grAVMP50LuUx218by2WYFhYPRIG48ihOjaRqZKc2dGpRLYIcH5YImj59UXOsLNDd_NlN7AABsYxfpRuBx_jq7ZNGu6ThcG10_cT5XlfBtg8aaknwlVSRs0kx9VSuCwISpXlyiVK_QkKDicK5xV8dCT9tQxPWPsMk4VDN_cGgkgWvgJUrtfnwHmnNUmqSA==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "4UMPa-vWNafjkdUPg4LriAg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 795,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 11,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 11
+      }
+    ],
+    "thoughts_token_count": 1001,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1807,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

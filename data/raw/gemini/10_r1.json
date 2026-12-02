@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:48:05 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=13017",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "For a side project requiring PostgreSQL with **`pgvector`**, the top recommendations depend on whether you want a **pure serverless database** or an **all-in-one backend platform**. \n\nHere are the best options ranked for side projects based on cost, ease of use, free tier generosity, and `pgvector` support.\n\n---\n\n### 1. **Neon** (Best Overall for Pure Database & Developer Experience)\nNeon is a serverless Postgres provider that separates compute and storage. It is arguably the best modern Postgres developer experience available today.\n\n* **Free Tier:** \n  * Generous free tier (up to 0.5 GiB storage, 1 project, 10 branch limit).\n  * Auto-suspend / Scale-to-zero when idle (saves compute costs).\n* **`pgvector` Support:** Excellent. Fully supported and updated regularly to the latest versions.\n* **Why it’s great for side projects:**\n  * **Database Branching:** Works like Git for your database. You can branch your production DB, test schema changes or vector migrations locally/in preview environments, and merge safely.\n  * Instant provisioning (creates a DB in ~1 second).\n  * Native integrations with Vercel, Prisma, Drizzle, and LangChain.\n\n---\n\n### 2. **Supabase** (Best if you want a full Backend-as-a-Service)\nSupabase is an open-source Firebase alternative built entirely on top of standard PostgreSQL.\n\n* **Free Tier:** \n  * Free plan includes 2 projects, 500 MB database storage, and 50,000 monthly active users.\n* **`pgvector` Support:** Top tier. Supabase has embraced vector search heavily, offering dedicated helper libraries (`vecs` Python client), tutorials, and LangChain/LlamaIndex integrations.\n* **Why it’s great for side projects:**\n  * If you need **Authentication, File Storage, Edge Functions, or Realtime subscriptions** alongside vector search, Supabase handles all of it out of the box.\n  * Excellent web UI for viewing database tables, running SQL queries, and managing vector indexes.\n\n---\n\n### 3. **Railway** (Best if you need to host code + database together)\nRailway is a Platform-as-a-Service (PaaS) similar to Heroku, making it easy to deploy both your app code and your database in one place.\n\n* **Pricing:** Pay-as-you-go based on resource consumption (includes $5 monthly free credit/usage for new accounts/trial). Very cheap for low-traffic side projects (usually $1–$3/month).\n* **`pgvector` Support:** Supported natively in their standard Postgres plugin template.\n* **Why it’s great for side projects:**\n  * Zero-config setup: Spin up Postgres + an API/web app in the same dashboard with private internal networking (no egress costs between your app and DB).\n\n---\n\n### 4. **Crunchy Bridge** (Best if you want a dedicated, production-pure Postgres experience)\nCrunchy Data is famous for being deep Postgres experts. Their managed service, Crunchy Bridge, offers high-end Postgres features without complex cloud settings.\n\n* **Pricing:** Starts at around $10/month (Hobby/Developer plan). No free tier.\n* **`pgvector` Support:** First-class support; Crunchy Data contributes directly to the open-source Postgres ecosystem.\n* **Why it’s great for side projects:**\n  * If you know your project will outgrow simple free tiers and you want rock-solid, production-grade Postgres performance without managing AWS RDS, this is a great choice.\n\n---\n\n### Summary Comparison Table\n\n| Platform | Free Tier? | Scale-to-Zero? | Key Feature | Best Used For |\n| :--- | :--- | :--- | :--- | :--- |\n| **Neon** | Yes (0.5 GB) | Yes | Git-like DB branching | Quick setups, Next.js / Serverless apps |\n| **Supabase** | Yes (500 MB) | No (pauses after inactivity) | Built-in Auth, APIs, & Storage | Full-stack apps needing an all-in-one backend |\n| **Railway** | Usage credits | No | App + DB combined hosting | Simple apps where you want DB + backend together |\n| **Crunchy Bridge** | No ($10/mo) | No | Pure Postgres expertise | Production-ready projects willing to pay ~$10/mo |\n\n---\n\n### Quick Recommendation: How to Choose\n\n1. **Choose Neon if:** You are building a frontend-heavy app (e.g., Next.js, Remix, Astro) hosted on Vercel/Netlify, using an ORM like Drizzle or Prisma, and just need a fast, zero-maintenance Postgres instance with a great free tier.\n2. **Choose Supabase if:** You need user login/auth, file storage (e.g., storing original PDF documents before generating vector embeddings), or REST/GraphQL APIs automatically generated from your schema.\n3. **Choose Railway if:** You want to run a custom Python script, FastAPI, or Node backend container alongside your database without managing infrastructure.\n\n---\n\n### Getting started with `pgvector` on Neon or Supabase\nOnce you create your database on either platform, enabling vector search takes just one SQL command:\n\n```sql\n-- Enable the extension\nCREATE EXTENSION IF NOT EXISTS vector;\n\n-- Create a table with vector embeddings (e.g., OpenAI text-embedding-3-small has 1536 dimensions)\nCREATE TABLE documents (\n    id SERIAL PRIMARY KEY,\n    content TEXT,\n    embedding vector(1536)\n);\n\n-- Create an HNSW index for fast similarity search\nCREATE INDEX ON documents USING hnsw (embedding vector_cosine_ops);\n```",
+            "thought": null,
+            "thought_signature": "EqQlCqElAVjVB3t9-n9oLgcguscQQPjfdDTohP6o8FrYrI3dDOmB1tnxkoW4HcC-OTnT4pE92boLkbJErXciJxGrXAa638bKQStPd-l-iRAUdFqVOrto4Anx3c7vGnWtJiFRMoyjT5wls07gXzAmiBU51yrfdJ-FyZPt_od7pq5UgG_xPonsoj9dHS2uveY_hmoiTp5Duo8dx0xec79HK3xGwocUaBh1joGfHgwJg_tjPUlEcwteWbN_eovJmXFkEEBId77WQstgP3T4tUM9Jg6B3UrgpwmXwkXg-BMSsbW0Ek-fQI2BBDH62cRGWYmvyrNotsVeLAzk8n7en7wYEPKVHjQE-lzSDBdqazlp2FO60WucIZcjP3fMYaPgZOZXzZK0GsORpaJBPFrl5DtNleU7FHCaWir1eyhbGJVBVuZKo1mTN2n93I0U3JGe0HGwju9ypiNJ6wA0HnAv9S5lZQDawHaOwmyAD9bMD7Z5WwsVAiprEeZZR8YldrqWIvHDL8hi9fuXH3cB-s13UoTx4Ol6KwC9Ydnfbd7igchH8MtYKiersSDL7a80vEpVq870m4IZwUK4qE8y9ozKQnyjLMRKJYotk--oODirEZLOzUyPoJy-Z6Sm4XzC5bsWVC_BsAo8wTF9EDjDPeRshv5WNJKJITmU99r3sQcVelppoSVCbvloJMtS8LGgycKjcVmnJ62ZKTQeAV8rTx4R9U00gBG15pbqwCzWEVsxILMy9J5-k9O-BJ6PZbuZXsIfq4FpWR25ynhfW56n8ai_TURlxHBofRnSzgJLmQAuykkPEBCxv5aZEMql31Wm57UuaimWZoLmpFqmOG4oReEbL8R1ms_WlBAJ-LFZ-z06YBP5tWKuIgEp2itJqM7F5MRAXN8mnJ4qjqNTWd8QPqvMugac5xBXMXkfImFSj_BigRN0KXKg1rBOllN4wrGTc-z9GDwko4uU4vBH5huvlGfjV-GTo1dGiIoo4FpV7CQOcx_jx0IHOkSZMBkM3fQgkhsXRxRVN1gyzSVfcrN7JESKz6u-5j068O9tesbc4pBafaFn5zdn6qcebQLE429eOX-cGUuOvAc3CTUW9T2cHhFdZ3vCicmSGT0wO97iNOCv3LCdpvoX2w9DM3p8vmGXQ8di4Y5O-LrYzxNmzq15kxB3dhWeTOyCgLt9SRJ12SSgimtYXm91d2BSx7K1WzcS75mf4u6PnM9szk5e9kvPjtanuj6uE9R0u-D1-BafirgCsdwA1HfImgE3c7yEE5UxwlyHIrmFq1Tl5X1OW1dU8Dn3IW47mLUKTdtIhuqXR79z1wbFcja5YjiRLdmncPs5Qoyj7hrCxgR3DQbKJzhxW8t2tGKEnpq3zgxB6wA61BG9K7oIVd4JLppcZVcl3Yb4Pa4qC15ny4JsZIcCbVpGlp4foLdOoBR5l1gH3PEhLHSj3zshv8raaiKGQ0YgIhcqsKsPEM3yK3MDR2msZwXLAjOO6jIwYufRUaFYOVsrp_6PoJI2PY0tIzg1D9GGX-idGdOWv0c0O_MmUbnRN8-ikdv5iuGwz7MDJOAcXBNo-CyRbiFP5rAgPeQkXXAeWHk9suFqlBNSpzBoLFamBh9wQkas471lAIJeYI7WRsIqoMMuyfvxUJ1yjVgEHynLXKeMcRxqr2OGCEUP60tagvdLnapGPM_5Nhy35_hJwEEj3ZY8svyDmlQeeW6xnXRrGO5ZoYu9M1QOEtjFrn1ExXxgCVUAZaFLJxM3U4_ihDRNpKEey4yNc9SpggFnwmjXQ8FJEp4kfv7Kf4fNcHThye-I7OJOwxnbbV_MKmHnnsXb5ehjhrReq-QZThkQYux9tAyL_wEF7Yn_fUCD0FhMVBd6U3lnB7smeJ6McusWS4UpdCaoOgKWbr0N2uWdoD1UqqKw2JCJhT7HVRuVkNxAHi4bkUrrYDhw06cvO1s3N_zTvZNxbUfeg459opPrjD-0fEPwjxTtrwFt3sqWBpK-UJZbz2pb41iIjSjzYntD2F_i5fOddeuzgct5vohD3UmbdBTSLQcG29TMwKQOV32KhmJYtUcml4LghyqOqJlPeVT7LZhuVUudSSpLeHNtWIiYpU1Cg2Iwxbll_GXq7ymnm1swDmVjp5j1YY0eCYWTQWgMDtMEapDhvmj0AK490xtwgrgmBCSrgsBBfAkIIGeZZBr-h2Lo3FMMovfIC16uhu7flSFWGS1WR9CCG8laiJrF5ucuTMFZRVx3LqxJXZBAp_uq7BC0slqCI6ZWU8QGIjAB8t1qD-IQ-GI6f5S_NJAGhXrLYd4jhCTiSsPYx7cNAW3meKMTn7M7jqLcIDP2pZURzKIg-CBoHb2Fn_3t36ak5FTdgM8-P_7FusBX0tv_8hzk11bMT3Ymya3_aH5l7ZI_vMIwwWNjadWYwI_kPXrh0MSNgZBX8B6ceQarTyD7lZ_duhJkqkcuVN_uaCmXuFJ29r3mRHX22sSLv0jiq9clZuXpXc-wlINLUMMqrOJ9fhBxp7VCPpsp_ee02EyhNU2SHVQBsLatzd6PR_SgAvvZl1KGWrmza0rAURGIap8zoW148lmGJknz4POx495B9Y-2QfVCZG8HEN1_DPc6V6ngf9hPJOFt0fsBSQycKbEpGO3i8srdPo0Zui02jHpgcIYHgDEApy_VehGQxoe2sgTMn0NzSJDdtvQDziP_vji7pbTWrPfYXfebHSNs9v9ZeGjVq0b_2shAsirX2gUFJBzKHljfLmmN_iaVYx2HpIm_jIORkK2-_VKbKar_jTTTNd7KJmLbTQqQyO_3_mThxH5fOsetNr_gUmoCXJYBID17b6XepC-mPSbTYsa1RQ5VscZE_9bOvMPU7JHO3CzcnusPxsEsyl8-ApCVmZqXJnJ-3_KGMx7j2wKw8IxURwdzyip0McQH_2hl5_r7xmSYwJTv8M_VDbA62AEDh0sbLd2DILuuZbGuBI_Bsvy_TeaFbmnxA9BraCUorn9OYUs5Hz7blGZUyTC3y8Ak_1iMXRf0z2MEYU5THYI18JLrM2twRrlQ48stF-1gjqTFbbZawMum6XjWTZFgezZjpJ9XLD5I1bQdXFa9uhi_UYjjLa3EZLJPO6m23rHsXog3-d4K-Oxv64bPxuUGf2y8_tQddT-oVZwcRSjEiomjVQObc6ckYpzRG0qAso6gz7gvF3VO6Par-fwLskQ_OpdRq3WLikWCunKfXdvQn0Iwtmc9CZMzYCFmoHHT-SqNcJN7UVkJqK0pYKt593qywj12SbpOD4Y4K4Kl23eo66hwWgRBLRhn7cWy4ZVd8_drvGmkqMNPe0znOeFv_ZYR-InWxoxJmI7c1jP3uFrBrmTwKnRrlg1sNMdshThrGwmuP7AECYno5-QuY3zObfSK89c1bUTEJw6vxMqokpyTtIA9ZDDEwFimk5KDYE7r79Axlp2CQ767CpGVED0JFYEDpSONCoy-odRQkb-figvKAB427nU6PDd3Be1mSOlgwAI-8YfhunW42W6zxc20i_pxg6_I7hT03wMeJHZDebI8fHIUPa6jTf3i3euy-3BTKwTPK5vwlfDBFvQ9NbXhxWRJkLx_yyRcPwcZjx8vqKkDFjvnjQ59wyDTPEI52OsgxGehdSziX-CxMYHUIzY72Ul5dnGmAcsWs8NrKeoa1WJ4gzzah4nEPeRV1KXAsCCEpaXjkYJWmSdMLju4lWH1i9JI8aMMk4tcrYgvKVLvMhBISTyJZ_31zLi4AHks_tQsD_SOH4aInywDFex_pCbX3e6biKPQHZlq2ZU7Vft0n27AiEtc0JbtgI0yuNkAqEYcOIIkI6gtuLxrOSuM1eLvxvaSI9uPJAUyFF4kbHVWlA4Fmyzf5WoPgUS38extOjGccHomL8CmAHPp-RNF4AmEM-I88jTqw-mkmWiGN1oLF29ANRiJDi1xO9gcLyYxf7tyQ_YhtPcUh94iaOsZEiey82k-Ug-0WG87muHP4zUENQfmQyW-yXxeuSlRT0K4vf6Q3rXXusKsq5EEg06pIwzfQ4Ggg4W8xmxR-F_xItAa_-5iRlAryAD6LMH_KONx1a_L5ruYI_5dDh9dxNedSRFsHF07A5WdURG8dD06cSEDQIgs3qxahed8T6imuC9uUsrux1Itz1X0LKVxWj9ab2d09hhaWsySbxvybYJkXkCMeEYGaeq6Hu6KeA7hagQ-67O554h-GIHrFQ9KrEN-LDjvXMNp0tQ2PhA56mLLfYywGDf8Zp9tfdaL6fvpmQmE-D-6Ld0xPRyNI2fU_MdAmmhsUEZlfgHcEE5PfSRviSDBGwws9Vi6y5jIJXI2G9tuDKsi2F7cUFVMI1oYN327JpNx2CPNaUfg7xNyNxvZWOxpkRXzBiVTQXujekOThdy4jZL7UWZ8CmalyOqIHXiDYET81jDOgw24QBsuPS7jtucj_cxbGkDXelKFWTZOKGzfx1PzrMb3edq-j4M4HoG0GoVRs2eawxi001ld0-joW0dSRRDamFuh0ftmS9CyLPvOB3O1px2Iqnh-TDL8cG_lOYMhz3_o0d8akJqOdi2pjtsFfGCadHzcVGKiD1xpEg7powwwlr56vIVS45j0BEaM7LEuY9YUL7pxre1LgDq1wL-GFG9DVoylvJVPF93hf8llfX0LDj6eEQziEl9i67ezEXJOEOx5Ogn1S9u372P1ELHN7yrtD4KPlHqwUtg7aMw6o4I88SjHP0X9YlpUJjS_WMzF8DnsshJXWQC6ZVftXI1ywIo8b5G_jlZlLEC0yDjhkX5HNt8tMmqRM9EPkyzQ1pQUYfRn6hypFjDF8DTfLVOTVkDB-xvHqZSIq-sEIHJDD0qN2VHydBevPtwKCEK5N9Ebvs3XBE4onaFYY69incVeoShkz8BTZ4WVw6r1lAIRBTuvEFBJrEpD0OROVfjDdkHe_aFGQ9Mhxe1O4zGszQbXjo2yL72tfbQc6eyY-uBoEYTsDc6VrVZqVNdnfl2ejA4ueoM6RKj0xt40hdtdJU_tMV2hFVPeAAAHUZzfIQPjv44DUTZGklZnT0nhFN7TjwAYNa2OVOb55m56ZByAzQM1fYhvD_MnGh5GjtMz-jh81k-hnpAZfH-d2mVMzjwhnDUGG5NU2jskFDmrpUzQwLXxWY6guHCsEhp9pc7XyKVXTd2QbTi77wLAE_-8jivbQtEajFPclcQqjxcqhTKvJi_F1j9IA-t_p4Lrxt-4-wWWc8VFGDU4NQ1ejpKg6fVH7GN9z8u4Y4p8pbPVJrUgHjDGO1qLaZfb6x5K7HRvVEl8nLYryDX1TVtJzjCdQfEbaR9PgJ_9VW1Ci9JQBJ5hucO5UxworH1I5vUas1-6Cfm2lcP7Oz-NkfmyJnAOB_e71zCd3bYvozMPPnKRTssyzPQa46s51L1XhImjorHxKmOEU-jLrz7vVAm9thUIWJB3sevFZvpmxuBkHaedKyFXusfaw9wJSnmI2qYBZDND3knO56m8mXu6MH96KJ0dcMevoia37Jq7n2iCaRI9jqYVtEJkS5zWQiV3bOodWgiXkI_5VoAd_wj12MhU-7LSr2W4lLNyjP3RRzq6ORD7NSpZzRmJX-QphLUhaXeDmGdPiW8IhScXPO25pv8BBuVj6cmoZ8UqKcqlE1HV6ljSoJS5MJdSPC4rFl45zTj7Xcobmf4DfF4Sa_Db7LgAXg5gB-EO1oB-owfTHZKR7hY58fY5tjj8Y_33m0IaPcQFoLMAh-40pKT_dSNgmKQr0kKa6Rys-5foZWi5IHyFPco6sln4mFifhecY2rdiyQJXWNm4_4YyToSJhgCQc5f_s7SyHMk_TgBq9u6d-KRILxlSWMun3ir79Dqv1nDT-Hfeb46XGDZuM7_pIPRfc5Zf2Se5gu1MPb4-3P68oDAvO5di7msArOHOXw13KlKymkA6fNoA1OY2m5yN8Oy5k3WdYO54U69DbrKenzPsZZUjkMFcdzNeYyJpM_zEzRZArpSy4_8qHisWEFiFOUCFzmF_rqflW76mbqOSvcpqTVyzjuFniomwidDSx3dPJXKJ-1AHk8SRsr8abnsJK27jGSAQeYzBa9A5hCep4vDjY4cbnUscvUan6CV81ZAZpORptPxM9CKkry_cWl5jUiZDf2q-xIs_Gu06TQFOuRvzdS4uUod5qeyem1QbcBqaZJuXl70rX0VQuFEIv2XmzI9fZRyBl7WkiC7U69ebzvoAv7z6xqVO7tz6GsBby4An0fuxYnAOdebkJA1B91eZKjWpnLaL8iU3PGEATubHLmPCs8fpweJm8HLXCQuJWCLfIJfMhgat18qLh6f0-BpAAw68SYgR1CzSPSDa_TZbY9F3tgAh0tV6Ec2O1kkjwNfo5ChwwRmvbPSOatM=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "iUAPa5yFA7ayvdIPtZawwQ0",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1265,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 11,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 11
+      }
+    ],
+    "thoughts_token_count": 1175,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2451,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

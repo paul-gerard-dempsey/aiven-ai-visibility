@@ -1,0 +1,293 @@
+{
+  "id": "msg_011ChbhtJJpqbkHszD7sHLRP",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSzwgKEAgUGAI4AUIIdGhpbmtpbmcSDHKM+sddjy+MiOxwSBoMPp4zjRGK0oelfxjAIjCSXDaZ82aM8DsJ2m/oxuFy301FryJOE2ZxQiqLU0W1aO8MSxth9z5hscQu6tPj1hIq7AcLxIv9RSpO695rQW5kTO383KXLTFNEfj1x+CeZOVIp5hAfkNuvRMzG6MPlqEH/s3X/n5QyCMiKJ4rLPgVD8Hnm/AwxBwPiNIGm/YEX1KWxcvrK5AF4zjNRJkQRWkQV7Pxbn6V34FnwZNgBMV4lm+B/+acmBOMh8RXwGVFxp9S3zA8J6ZlDoRFpRYJzLeJdVgeeEeDrEw/paLRfWiIs4dekUVlDwr7cKf79ySrQ/khbyIhdy7Y8gpUoOnFOvsXhpjbsvmLj/X0J5e/4dFydw1YwPJz+8HynVKfL4pCPQN5s4mNOf/Xq+I4BxMQb82UT0Yxe0ZfgukhUO1lVsxaUOR3G6rskBdK1Iw02JDd7Q6SH4AyfFW9iMqS/ajsbV7wQRyJpoQueRCnRd4Az9pr8QXF95K4zLSs1JQ1IAijYlNRV2GD2eGhI8htnP3bAIdKdePTDwETqJHXO5vi+5uylgeRjJJ/HtQDImJs6Pc1y66Na3qip3PJ/Kqp6ASArEFyT7ohH8aYZZ7qP6H3vHaX9Iv6mz8YYisS60Ejm9cxm0RsnXrp0Am8ZmU/vfgs9J138L598mFUY3gTgGNppftLeKKGSo0pGCqTS/IwEEdft2boUNHwZyfybMffLZEWTT6CUxD7JiBnU8StNWwrEKcrpzk36w4Murfbl0PsI/gzie+mT96O3EC3B3XiHTRcF8NQEkPWT1Wd+PVekda3EZELyj6y9crAW2AEVYDCuTkfnQdOwmSZkTE2ksYIfdzucN/Ikpl7EVV8+5PxcNF5dVeldvXVGneXk1xnZoIm2sP8zxjCM4flKTxhunDE0F0pYfIJTTsBCNkbFHDIrfPRd9grLE0ZQPFLTKAdvDND5oqGJDqSnm/toNlCJupkWDzERRGXDdkx2qrCsTXLBggsQYoMoe0DN/BFjpT8MagWFmtvIgAxS3x7CCnep3HpaR3zTk/jzT6Y9tyAOWzeMs7V3BjjHqhK+Yhrtbw8DT7QJlnynZ6Kx/35a2vIYIMdahXR+pfVxlCUiq4QsW81nsya+mSieAVXc0TzoQJ2u8paQdZt+Wv7Loh9Upj8D5/zZ7/JUGXCVjxW2eqlZfInxGUhCcxBBktJde8iSJGkRbd9LaT1ZN2YuiBGuDtWZ3GPDuNoIOBh3Dg8Fc2cvpiaL3vGDmIWl8PGOJT/6AUM1egSXWavji1VH8d1jgcxkvH5r0UstfVUKXzIEMOk5BsiRIh1RN+mBhtmC9GJzvq8pA1b+D9KNqfHB/28lI/jClApNXs/JbkgdF59vtUye9LmcnDH1qfmBwBKUSN+DyF6nTJJRgnaTfRSEH7RMXG6Pb0VGCCTTnRgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_017VqVAxwPkhorMC4hJynibd",
+      "caller": null,
+      "input": {
+        "query": "managed Kafka services comparison 2026 Confluent Cloud MSK Aiven"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "216 days ago",
+          "title": "Kafka Alternatives Compared (2026): AutoMQ vs Confluent Cloud vs WarpStream vs Redpanda vs MSK and More",
+          "type": "web_search_result",
+          "url": "https://www.automq.com/blog/kafka-alternatives-compared-2026"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "107 days ago",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "30 days ago",
+          "title": "Self-Hosted vs Managed Kafka: Confluent, MSK, More",
+          "type": "web_search_result",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "14 days ago",
+          "title": "Kafka Pricing 2026: Confluent vs MSK vs Aiven vs Self-Hosted",
+          "type": "web_search_result",
+          "url": "https://acemq.com/compare/kafka-pricing/"
+        },
+        {
+          "encrypted_content": "ErcJCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMaf1Nm7Z5nDfron8hoM/vyJpZVJ6yYKcsWZIjAhQThjzaTOK7ca0+VwThK1jFD38RsnTZgKBggxgUSUvZwmSrf8PdQ95l534qIasbMqugjh8PN4gOa+S6DfDgN9Kdm8iPRqqUfZ/sQeyzVt7cdczDXeeH9NoycADxDH7WNPrmn09odbp9yxuAZOZ3QbAufwA4Vxrdz2txMnMJibez9XagCpfsArnYb4euThPzrzHiVQzLqbHbu6aw7NpoeDcJHhMSEj1Rk4sbQ+cuKWFZuCc28uCYezf6uuDpROIdOK+iAmgtJmuZpBoEfCBu7d514UHAF0r6gAJWZEFXD1majsboJ19HVS1xlHR5rQqYJbucHMXomNGIcBEE1ZELsovayYHM65XLbCgju85qGcvAdEikBiYLHEdV0xEPg1dNS9ViEXohoZPpazqVVJjOcN5ntALem1FOFwnJCPtt84hhjglPcYj/hFa+HFqjuz/NzmQTEmXyBoAJfo8WhoA8ek2B01iHejVWsSihgQcnkLEWKvYptVxMrrMBy6yoUmImK1SmqMYPLev1pbaYaajA6Kk16tpqgtf3wCGhuQ3KXFl/GutEFwBq6fnguLQ2zEjIo6Wi0jZUtvSO9XrbKcSNbFcBKPO3FI5CdELVtgLc4+ZLWf+GBIXmxhr5rJ+nZM+4//KLO42JDiCLhygbU7IoE6nQOdG60Oyk4bMOfDbepYqiMFTHU7oyoP/Z3kPgyNuUSfrW2WH+t0JNz0Z+eMh7m20Y+F/bhMN7r7auQishJlTIbOxL8RTnFR264+Cgtxoww74chZrpdNp2BfHVP60m3iTXgIU1JSdEzZZ6lHm9RuYFyfCxAt1NbGKMCshUYP0Toc+D3QVjiKjP/Z3D7RQ5aTW3Xe0/bTjtw7+aBcGR5F+9IAbNEj3gRTEmguuJ0i/Zy/hyUOCoRvcGoxhpn+INpbligW9VcemaQfBkQHu8aXyg5T8TUA2KeVOzaQqa/be1Xfs60YKoKk7afQJ0aJI5Lwj9s70n1L80bTOZPk+glpDyeinkFSCwoUcHx6V6YJbMdaD9n2dDAHYJHUuHV4L9YRkxkrpnry2guAr9n85AgHj+jTDwrTGcBFgRbO0GgtfRxtqU0gwsyQlu0Ojq5ImV4DeLdypCZ8IVCCJuHw2qMwp7GHehmv7cJkY1wHRqz9k5Nx3ViOEccHJ0gZCzgglyP2E+93pcLkuNuKbCywsnTJzO9Z4HKSL1gHAqtj8ED5WqFD8nD8Z+hVTn2tbd4RgAm/d1Ocz+qANb6OLxBg54RUY+tf8h1xKjMzT5IMz5vjR8J6mt7g8fj1WIikc0bnR72tzrlUuduGLkh/YvlIkj6xomhe8CcUeATiRxjIlgTi8K45k75CwgYsQvAAH3kock7rUiy3civs8DXQgRSMVrwKQsWVM+EDo1+Oagsa71icE8Jj8iAoB8i2lc0ari+4Fu05Tx4c1BHmkOy5KuRcUvsFR5KQCWlaWHc1gJDZgX3bA5yuQpF6KmfVYaWwtaWbC4ZJmpaG8tRUX31iI1ulFBgD",
+          "page_age": "22 days ago",
+          "title": "Top 5 Managed Apache Kafka Services in 2026 - Inteca",
+          "type": "web_search_result",
+          "url": "https://inteca.com/business-insights/top-5-managed-kafka-services-in-2025/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "40 days ago",
+          "title": "Confluent Alternatives and Competitors: 5 Compared (2026)",
+          "type": "web_search_result",
+          "url": "https://acemq.com/compare/confluent-alternatives/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "208 days ago",
+          "title": "7 Best Alternatives to AWS MSK (Managed Kafka) in 2026 · cloudpicker",
+          "type": "web_search_result",
+          "url": "https://cloudpicker.dev/aws-msk/alternatives"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "49 days ago",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        },
+        {
+          "encrypted_content": "EogKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKQ9eH1uwLDcGwCC4RoMC+irnneLD1HYUkQMIjCC9guqHff23qqDraIeoNbxi+XXRkrSrH4UUbOXdg/ZYNI49PzYM+RZtEPGxHqISp8qiwngfRFCNONcViQ8LCRoPhJObsgdgQF+3L2HglsWaK2Qn/QAAZObxLLA2q5lhxLe1JXEFA7Y8QdXpds0DfBWKEdd/vgbgV0iWYaYtg8c/GPvmnWf7zc9KArWYLJj5VGtTNt30mUEd/uVGNkyMxiTtivz/jhA/vCJ8CW8bjY+sAe6Rurp8zB18gZfMCt9XH+7Kd8lG/O3VLaxD59H65zqXdYwQpEoBTcpLhF33JJLJdsPeJCzB0J4kb8wb2KpTR4DnPECmPa/VIdi/TDadYN513UNImw+Fy1vCWyrDWD1ZIiRwr7IxH6MJOnO9n29zWoA3DOtq90ebqAQbx4Wr7I1so8LbXKmh0JuHUef6ooXDLmqxpkWjkowqw8PbnLA1DphxbEZPTCfsfUtKLyvQ7D1LBTQ2ZBHFg26sa8VHAZKrV0Sz4PzfRP6wINwZxBE9zSrIcq9nuem5y+Dxco6eDToaRd0q6dlSVaBsY06nikBMRfgkxvRKMXPsBPviUE6zOE24v1L75oysbrzqzLpLH1wWa7Yt9L1cWe2FgDMZRoHBIks0GvzilX6Z3bE+80VTpCh1vw4SxjUlurYGQt0KQnTwQh708QnxmACvuVQPVYt5F2bkb1cnIx9K8pS9UQ8fh1knu/EA013cZlPvTmBg+MuhqgcCdYzEz1X7l4XxMqiTomb5kZy/OMNSqpyPtBOygpnuJ1DiN7ax6x7Fhbztq6b5Cy9xBHQ0J6Js92P1xI9/KIQxXGX3+rXCKnj4YJfgoXDIeGdr8ohXsbi+nqAbK+JazM3KDbwqd5aEz+IZ+mhA4ST3Tbn1aslRUowCskoGUZ8aZ33RvlSkqOzpGWe1qVDXHYHgJBB5GWWm4ZTxc3473yr/1j0CwPNJOqzN9C2ictZJykXsV+2PBukfpX7a6q1mV8KQSeyVfZS21o6/cnrl9cp7chJhOjokjCh9VOM1uIOekwrmzT7e+FPxB+H/l2TlTBBgJ6AT8t6nRL/FP10FfrVmfOhAetxZxGWTgAdfYozvLQL4oSenRL3luybzpv98glXVxl67eS7aKMALCX4TIu7oy7q4mXH3FsyPIjnxV6uywMQoRg5KnASM1sxmzVxCh1XyYYxoW6gz0pqsiA8sbV6M/1N7unTiu1Moaaa/PFEzlylmG4u52c9iinZNzdYIOcZpXjiuOYDCltSa9RSFCc+urNM4s7OsChCOGZ1F6I6/CmBnnupB6tvxGGFM5pvg5ebgilFvbdnwZIR485LSzoF11uNfjp0G3SQx30S4J+XHGsV2mBWs1jeKWgl83lU1V77Rk78ZP6DlZMLbYX5bsOCecpmU1ThV/AWWWinvRTvDtiRH9yS8UITySWHaOyWjqse8Wm/9POHBdcmhrkI3q31wONYwA62B2zNil5yc/NpmuhqCQ2QwXlzjoC+i+GC4uyN34wHy8cHNYrCDdKMJpP6m9Aw4T1cZu735m3PclzB82fk/jn9f2KJC3rOS98ck//w5cSZDSolMoB9uXZlKkzVdNRCTKwQ4rF2e9H4K9HRqu6VtFXgpvJHdKBiWBgD",
+          "page_age": "50 days ago",
+          "title": "Event Streaming Platforms in 2026: Confluent Cloud vs Redpanda vs Aiven for Apache Kafka vs Amazon MSK vs Azure Event Hubs - StackBriefly",
+          "type": "web_search_result",
+          "url": "https://stackbriefly.com/blog/event-streaming-platforms-2026-confluent-redpanda-aiven-amazon-msk-azure-event-hubs"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "94 days ago",
+          "title": "Best Managed Kafka and Event Streaming Platforms for Node.js SaaS Apps in 2026",
+          "type": "web_search_result",
+          "url": "https://nodejs.tech/posts/best-managed-kafka-event-streaming-platforms-nodejs-saas-2026/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_017VqVAxwPkhorMC4hJynibd",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "Setting this up has two parts: choose a provider, then work through a standard setup sequence.\n\n## 1. Pick a provider\n\n- **Confluent Cloud** suits teams that want connectors, governance and stream processing in one service. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Confluent Cloud suits teams that want connectors, governance and stream processing in one service. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPx4qgW/+8KZtQ26BxoMaUR918nuWkTJNXPeIjA3rIyG8ZiXfiF7zRh8KCczsSxFJ0Bh5Z7ptM35u5S/jPdxrVyp+u0d4fpiMhbTgDYqE0WZjmcCcwS7glA7pS5MxHzgEeAYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "It's the usual pick for that.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Confluent Cloud | Organizations wanting a broad streaming platform beyond core Kafka | Serverless autoscaling, 120+ connectors, Flink stream processin...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDI0ETAvXHoOKJd6LaxoMijN4c7TjGh8uGwUKIjBs1y7wY4Md8ryJ6fw22PZ2n4KYhocgc3BWdVMSQQm03Byu5HEBxHtjb+xgH/AB0yAqE8uthtYZjN1FdEXaOYsKHx5O7ogYBA==",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        }
+      ],
+      "text": "It offers serverless autoscaling, 120+ connectors and Flink stream processing.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Note that ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Owned by IBM since 17 March 2026.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAlYQ/bx6L1Cj7zphRoMZayO9/sHzUQLBQNoIjAnz0J4nvcFwam90CW9oCO5Z7+aneR6aTPIkNpwLzG/zExKUc9ZwgcviCRXHfjLygYqE+F2K+JWMAtmTPnHGWpH7BA6zDcYBA==",
+          "title": "Confluent Alternatives and Competitors: 5 Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/confluent-alternatives/"
+        }
+      ],
+      "text": "IBM has owned Confluent since 17 March 2026.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Amazon MSK** suits teams already on AWS. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Managed extras |\n\n| Confluent Cloud | Confluent’s Kafka service | AWS, Azure, Google Cloud | Via WarpStream BYOC | Connectors, Schema Registry, five...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIJIoBJPmBTDXu4v0RoM0i6nG0RV1OkaSE6SIjC+wO5LO0s/EmYP2qbjqIihqtY+03sZst0YMO7hSKuBcLaOje2wr+Em5EaP7F9kkaEqE3gRq/zcBWl1xtGm3zlSG2C/f2wYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "It runs only on AWS, and offers Serverless, Express brokers and MSK Connect.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Aiven or Instaclustr** run open-source Kafka across several clouds. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Aiven for Apache Kafka\n- **Summary:** Aiven delivers a multi-cloud, open-source-based Kafka service with transparent pricing and flexible deployments ...",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPxNYL5kczGasp5wsBoMvGDlZLYpcEUr0dDZIjCGzwR8R0lsPT/2K905SygpjvsH650t7ReXXuS3fLJ+57TStJPIV2VBHYJxmEPRbR8qFSLBnVC1K3BI2ztJQg3HTJoo1Mpk+RgE",
+          "title": "Top 5 Managed Apache Kafka Services in 2026 - Inteca",
+          "type": "web_search_result_location",
+          "url": "https://inteca.com/business-insights/top-5-managed-kafka-services-in-2025/"
+        }
+      ],
+      "text": "Aiven runs on AWS, GCP and Azure, and includes Kafka Connect and Schema Registry (Karapace).",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Azure Event Hubs** is worth considering ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Consider Azure Event Hubs when Azure-native ingestion matters more than reproducing a Kafka broker environment.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDC8NawOoHmr30MfYHhoMWZZquC1jZF5T9d8EIjDSa5YXReQyO/tpVH4iVW43b9vK0eCKQSi7qip8WBVpK7v1cV0WQHF6tjw7i3wTS7QqEwlrPtjKFXQ4NYWdR70jC5ep31oYBA==",
+          "title": "Event Streaming Platforms in 2026: Confluent Cloud vs Redpanda vs Aiven for Apache Kafka vs Amazon MSK vs Azure Event Hubs - StackBriefly",
+          "type": "web_search_result_location",
+          "url": "https://stackbriefly.com/blog/event-streaming-platforms-2026-confluent-redpanda-aiven-amazon-msk-azure-event-hubs"
+        }
+      ],
+      "text": "when Azure-native ingestion matters more than reproducing a Kafka broker environment.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Redpanda Cloud** is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| A Kafka API-compatible streaming engine, self-managed, in Redpanda Cloud or as BYOC.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCszHOLnoCx7suEpsBoMI6ZhRkAURbvvumY8IjAMbb/iinfHQfqoIKbdBr9HELFOabgWrCKG5lYpxiGIPbqyEDE5sHWiZbkkz+3urRoqE5kwzkN/pi2T1EnN+YcIrKF4iscYBA==",
+          "title": "Confluent Alternatives and Competitors: 5 Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/confluent-alternatives/"
+        }
+      ],
+      "text": "a Kafka API-compatible streaming engine.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\nPricing models differ a lot. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "On list prices checked 26 October 2026, Confluent Cloud and MSK Serverless charge for every GB in and out, MSK Express charges $0.408 per broker-hour ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMv1hARg6aFsNJ93nRoMQJe/7U++HkDDf8q3IjAigeBg/pIzMGjv21lRweptWN7NMwoBaKbsFU9OX4jXx1qXOYuVAgWSD/TMaOeEfXoqE+zh2r0X43gHVAXvGYLjejFj0BkYBA==",
+          "title": "Kafka Pricing 2026: Confluent vs MSK vs Aiven vs Self-Hosted",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/kafka-pricing/"
+        }
+      ],
+      "text": "Confluent Cloud and MSK Serverless charge for every GB in and out. MSK Express charges $0.408 per broker-hour plus $0.01 per GB ingested.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Price your expected throughput and retention before you commit.\n\n## 2. Setup sequence (the same on any provider)\n\n1. **Create the cluster.** Choose the cloud and region closest to your app, the cluster type (serverless or dedicated), and multi-AZ for production. For a first build, use the serverless or smallest tier.\n2. **Set up networking.** Public endpoints with TLS are fine for development. For production, use private networking such as VPC peering, PrivateLink or private endpoints.\n3. **Set up authentication.** Create a separate API key, SASL credential or IAM role for each service, and give each only the topic permissions it needs (ACLs). Don't share one admin credential.\n4. **Create topics.** Name them by domain event, for example `orders.created`.\n   - Choose the partition count based on the consumer parallelism you want. It's hard to reduce later.\n   - Use replication factor 3, or whatever the provider enforces.\n   - Set retention to match how long consumers might need to replay events.\n5. **Choose message keys.** Key by the entity ID, such as `order_id`. This keeps events for one entity in order within a partition.\n6. **Add a Schema Registry.** Use Avro, Protobuf or JSON Schema with compatibility rules (usually BACKWARD). This stops producers from breaking consumers.\n7. **Write the producer.**\n   - Set `acks=all` and enable idempotence.\n   - Handle retries and errors.\n   - Consider the outbox pattern if you write to a database and publish an event in the same operation.\n8. **Write the consumer.**\n   - Use a consumer group, and commit offsets only after processing succeeds.\n   - Make handlers idempotent, because delivery is at-least-once.\n   - Add a dead-letter topic for messages that repeatedly fail.\n9. **Add integrations if needed.** Use managed connectors, such as Kafka Connect or MSK Connect, to move data to and from databases, S3 or a warehouse.\n10. **Set up monitoring.** Watch consumer lag, under-replicated partitions, throughput and error rates, and set alerts.\n11. **Manage it as code.** Use Terraform or the provider's CLI for clusters, topics and ACLs, so environments are reproducible.\n\n## 3. Minimal client example (Node.js)\n\n```js\nimport { Kafka } from \"kafkajs\";\n\nconst kafka = new Kafka({\n  brokers: [process.env.KAFKA_BROKER],\n  ssl: true,\n  sasl: { mechanism: \"plain\", username: process.env.KEY, password: process.env.SECRET },\n});\n\nconst producer = kafka.producer({ idempotent: true });\nawait producer.connect();\nawait producer.send({\n  topic: \"orders.created\",\n  messages: [{ key: order.id, value: JSON.stringify(order) }],\n});\n\nconst consumer = kafka.consumer({ groupId: \"billing-service\" });\nawait consumer.connect();\nawait consumer.subscribe({ topic: \"orders.created\" });\nawait consumer.run({ eachMessage: async ({ message }) => { /* handle idempotently */ } });\n```\n\nProviders have their own recommended clients. For example, Confluent maintains ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## 2026 Comparison Table\n\n| Confluent Cloud | Full streaming platform, largest ecosystem | Serverless, dedicated, multicloud | Basic $0; Standard \\~$3...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHM5eJkuifuoov0kDBoMBZ/RVw/l3mIT1yhWIjBjCmjoDqtHNLYMUrRdu5K7lf5XO99wPhtFfuzLvPvvca4u+nDn+MIzleb1sOXL8zUqFI/RVQOUi4YxcnMkWv2tEQC+G8q8GAQ=",
+          "title": "Best Managed Kafka and Event Streaming Platforms for Node.js SaaS Apps in 2026",
+          "type": "web_search_result_location",
+          "url": "https://nodejs.tech/posts/best-managed-kafka-event-streaming-platforms-nodejs-saas-2026/"
+        }
+      ],
+      "text": "an official `@confluentinc/kafka-javascript` client.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\nIf you tell me your cloud, language and expected volume, I can recommend one provider and give you more specific setup steps or Terraform.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 15254,
+    "output_tokens": 1946,
+    "output_tokens_details": {
+      "thinking_tokens": 176
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

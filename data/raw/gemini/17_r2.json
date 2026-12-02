@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:55:24 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=16020",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When looking for alternatives to native cloud provider managed PostgreSQL services (such as AWS RDS/Aurora, GCP Cloud SQL, or Azure Database for PostgreSQL), the right choice depends on your primary motivation—whether it is **reducing cost**, **avoiding vendor lock-in**, **gaining modern developer features (like database branching or serverless scaling)**, or **achieving horizontal scale**.\n\nHere is a breakdown of the best alternatives categorized by use case:\n\n---\n\n### 1. Modern & Serverless DBaaS (Developer Experience & Auto-scaling)\nThese managed services build on top of standard Postgres but offer modern capabilities like instant database branching, serverless autoscaling down to zero, and rich extensions.\n\n* **[Neon](https://neon.tech):** Fully managed, serverless Postgres with separation of storage and compute. \n  * *Best for:* Autoscaling workloads, branch-based workflows (like Git for your database), CI/CD pipelines, and cost efficiency for variable traffic.\n* **[Supabase](https://supabase.com):** Provides a managed Postgres instance alongside built-in APIs (REST/GraphQL), authentication, storage, and vector extensions (`pgvector`).\n  * *Best for:* Full-stack apps, rapid prototyping, or replacing Firebase while staying on standard Postgres.\n* **[Tembo](https://tembo.io):** A managed Postgres platform designed to run specialized workloads (search, analytics, messaging, vector storage) via optimized stacks and extensions.\n  * *Best for:* Running heavy extensions or specialized workloads on standard Postgres without needing separate database engines.\n\n---\n\n### 2. Multi-Cloud & Specialist DBaaS (Enterprise & Deep Postgres Expertise)\nIf you want a dedicated managed database provider that can run across any major cloud (AWS, GCP, Azure) and provides deep PostgreSQL-native support.\n\n* **[Crunchy Bridge](https://www.crunchydata.com/products/crunchy-bridge):** Managed Postgres from Crunchy Data, built by core PostgreSQL contributors. \n  * *Best for:* High-performance requirements, specialized extension support, and enterprise support from PostgreSQL core experts.\n* **[Aiven for PostgreSQL](https://aiven.io/postgresql):** A multi-cloud DBaaS platform that lets you deploy managed Postgres across AWS, GCP, Azure, and DigitalOcean under a single platform interface.\n  * *Best for:* Multi-cloud strategies, unified management across multiple open-source technologies (Kafka, Redis, ClickHouse, etc.), and no vendor lock-in.\n* **[Timescale Cloud](https://www.timescale.com/):** Cloud Postgres built on the TimescaleDB extension.\n  * *Best for:* Time-series data, event data, IoT, real-time analytics, and high-volume ingest while retaining full SQL capabilities.\n\n---\n\n### 3. Distributed / Globally Scalable Postgres-Compatible Databases\nIf your app outgrows a single-node Postgres primary and requires multi-region active-active deployment or massive horizontal write scalability.\n\n* **[YugabyteDB Managed](https://www.yugabyte.com/):** A distributed SQL database that uses the actual PostgreSQL native query layer for near-100% PostgreSQL feature compatibility.\n  * *Best for:* Horizontally scalable reads/writes, multi-region resilience, and microservices requiring standard Postgres features.\n* **[CockroachDB Dedicated / Serverless](https://www.cockroachlabs.com/):** A cloud-native, distributed SQL database compatible with the PostgreSQL wire protocol.\n  * *Best for:* High availability, multi-region compliance, and global transaction processing (though with slight syntax differences from vanilla Postgres).\n\n---\n\n### 4. PaaS & Alternative Cloud Providers (Simpler & Lower Cost)\nIf you want managed databases without the complexity or high bandwidth/compute billing of the \"Big Three\" cloud providers.\n\n* **[DigitalOcean Managed Databases](https://www.digitalocean.com/products/managed-databases):** Simple, predictable pricing and easy set-up.\n* **[Linode / Akamai Managed Databases](https://www.linode.com/products/databases/):** Straightforward managed Postgres hosting.\n* **[Render](https://render.com) / [Railway](https://railway.app) / [Fly.io](https://fly.io):** Platform-as-a-Service providers offering managed Postgres natively integrated with app hosting environments. Excellent for small-to-medium teams.\n\n---\n\n### 5. Self-Hosting via Kubernetes Operators (Maximum Control & Cost Savings)\nIf your engineering team runs Kubernetes (EKS, GKE, AKS, or bare metal) and wants to eliminate managed service premiums entirely while maintaining automated backups, failover, and scaling.\n\n* **[CloudNativePG (CNPG)](https://cloudnative-pg.io/):** The leading open-source Kubernetes operator designed specifically for PostgreSQL. It provides automated HA, failover, backup/restore (via Barman), and zero-downtime updates.\n* **[Crunchy PGO](https://access.crunchydata.com/documentation/postgres-operator/):** Enterprise-ready Kubernetes operator for Postgres.\n* **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator):** A battle-tested operator for running large-scale Postgres fleets on Kubernetes.\n\n---\n\n### Summary Recommendation Matrix\n\n| Primary Need | Recommended Option |\n| :--- | :--- |\n| **Serverless / Dev-friendly / Branching** | **Neon** |\n| **Backend-as-a-Service + PG Extensions** | **Supabase** |\n| **Multi-cloud / Deep PG Support** | **Crunchy Bridge** or **Aiven** |\n| **Time-series / Heavy Analytics** | **Timescale Cloud** |\n| **Horizontal Scale / Multi-Region** | **YugabyteDB** or **CockroachDB** |\n| **Cost Reduction via K8s** | **CloudNativePG** (Self-hosted on your K8s cluster) |",
+            "thought": null,
+            "thought_signature": "EuQjCuEjAVjVB3sIww4wbhubANUWMzlLz3TDnOWoQGmbwOv3wSvYw4Kn_rDonvHt4fnIj7jNeKCQ8JWnNJ7lFakLMa0tBZk99l1ujAGz4ldx61S0WIwRdGr12rhBExC7_U4emR0Rb3Yozh_oBjZAAYyCgcwkAiR4XqgjlXa9J8G9tbSr_cWhM8K-ed9Esx6zBafgXdNmPEqzFJlSKZ0SGhtI6tizFmvN6-mutiG7N-6ALwwmzELObNJZsBQCRN1nKk4CRVE7I57saS9yFqCVZx0ksIHN2F1Xqsh9VHmz0x9BgpcMmAzloA_yI440T1eyj_DqbSMTkHs-HRTZmB6hntuEmaP7NltgD13KLoTfji6Vxqom8EyVvgendFXYmqwt2AvRpYlCFnV1Q2NOSlYsQqdZkNaKXPUOvIUUUBmvUWQ2IxtC77dasXP39LmWVSLTw3tPfKWJQq4_CZ8F5FDR1li_mFmDn2FiAFEWz94a-g1ALM5EVN8aEXV6Z0G-773twREgF8sPKeqUot94Jv2H2ChN4ON89OQMydbZRYBdcK9xoqWuq6WpYd7a6MqkHKbIOp7DAoug5PTTiqIuR9hcCkcITdN3uOrUnto0xxgcyU9iTXsnb039B-78qRs5Nkbrb4nniOm_QyUlo5OMTjW648Llu93Som7xU9Gf2gzMhLJLasf93JFLZUpYqFvb-ocxeOMWxImb45QnjnDV3E-gDETwc_OXTCvE5Zf2NcdKIuFRNv4TLQja3WT0mHlrXnOPsj4nh0zfnoLoj5vuaN4nNvF1WHzA0gCgKiPW4RvjDScxX97waWa-cpxp4oY_hg7e0GvPpB1WJKjgjhO0yhlwg0302mG88c0EJiNIsCMts4sj6y428MOloyNwyDOSCPrxJXpk7cdUvugVaWXGM-0us8avZugU6enxGn1XskOEy-XsXzr5Y1SRrNApB1dg_i3BwSCvZzJBevSjSp4XzLj8Nn_NUgb3ZlH6CzEIFp_7MS_1Q662n8R4HoHcrO817__uu6hG_dL5TDXhf4saR5Ms9KWPtlP65N0ILz-TcKz_wVUrogOZdRgll3N_Hoo47Mq1Rwxxmg7EqQyHwV-PgrrQZhlg2Ta5VZ-wSaF25RQAbfkNYBCGI2depjk7Rzz2WFAX_9f9W5sMnO4XBwO4BWJBG2sdQzUN3Z6FJWiDRYAWSOBdPoOGyKAy6eScGAeV5_6aoWh9nmZgYL4cT1xe5K9Klv6gU17xtvRCLDKUcGIBRRAb8MYjCy8CnOHyGKwcDihOQjV2kRfkU9ZPVpiIO2u3Icel06K0p-WzLytQckZDSqdjBfhKmo1tLarqAd12yJOUDwVPqEvKlFTbbnq7jLdEejyrWEknBJbBrh0PCeqyNXLiJO2AYgCsynvjzZWC9dxAEowX-fLgiWiFf_fATDl4xfY3vxt8oq7xzgfxWfCmjffMyVaYO05ejAF82ZszTjvSP-yWQYC_CV9-UNUGQdm-X-L5GiG5ChBh-zc375ehCaSqmxHvMODCKxzoTH7whwanuOBhsMuQKO3JwPSwT9hx36larcO60XK8YwOVWql0WthriqYMNDmlT1RU0xHKnvl3bdy84ZdCI1t05ZPjfXqv45UqZTOWjBg9mLl2SHSjD1sDMR1x-YP-uN-au4G_yP-xhRXOkbmZlChAioI18t4REdHK_YV_mGGK_aASOs1j152TkSII8n_uMdeGPmy82JISAY188U_IfE8de6iMeCGAq40c69rjAOOP_0Je97_Q8UwjcuGoRBqeZyDsPX_cmm7DPv-3VLYz6ciEwSgq3K2UTv6TL7ofBAKhypMCesdQB9AShRLLakgWPEKPAsNi2VCDUiVlTgy_ji9xyXg1J6R4D7LgnTxHa0bwJ9qU9hHVCJH5KPH9NG_GesBsfusPLiELlcnZwKeLnpymqjqWb-pvYx8xMaGEtuRXe47JtHuebxUYREdy80HXMx6SQdjFccDsKA4MUhHAtYVT-rYhjNl_abQ_EweZ_OdKysvkY16EpQ0qInG8AQBXx3kk1MVU1MidaAvy4mUxiJ1NxjewHVJNzgBGxKoAGRzgUHzROk7MhjT9M-gC_clxRjpCjm4k3g_DRY5dZZCHRGvYDMVdsTn9FmG5KZnxlLHPiCb6lBobOlbhkqkLGoP7o4K8cvSYz6XbaXwiyuC_OskS7mwgD2qImAGQTcKR2i2X49e-WTFfuqHTAMVVnfKu9P49W_GOSbh-UvyRC2EYqSAZIEajLlHZAKqeBE8AUcyQHcfKPjtw0Rtpue2WPPqKERMbLyM0-AO5hzkfdDoQpXqxqI9D50zHfssKMjS7J6zqlDV6Tk2EcPeQW1X1xDEDezXA8wWPO7_tPjX5TqF_--2U-gmafceXAnYVygMb-KFykgL9XActgMAKkcU01u1jLdAGxFK7FNeiKM6O8hd-xQr36cWBsfg9U4g3H7tIhfeMMMZ0xq6rADfJM99bzr6CWsPkoC32Im1PrzrmP7WgHQpQ_wSzWQiW-S9hALV-yir9TA6ArmGFRM5hJNEugmv608nz-NdVNcr7pqPpJMHTw33a7FcpcwHBtSPXxCeZk0jT7ofJhk0QbnLyY4K_s99jBfTBxVjPByMaUOmSsljWGOyohZHEas8GzD08gg4PbMw_U7TGY_NUYHb0hKegZHT2mwWm7KX_d8uWxTyj0Gfu6asRipL0l0hiCn4z141XKrhSmMp8faTSGiKyE1_xpDXFT16fi7uKOWaQMPAoLv1z7EU6XK6p7XGeBMeCah42UJN-n4DJ3nL7pFWw4dszhoVZlzKMDQTB-sCQXTkXgiFwteE4tWnJ97xC6pgkwTXfW54UVV8yM3r5tAXw7lDnbbw2sBGG8WMobnIaMaCdAlKLzTPI2SMhIgpZFYmWD_VxP3P0MJO1YF-fGsUP9cRAInN2hvaVa-4rnoy96eL2fmEL4o4YvQ3fBSUkUftj3VUYkECbzIps9oVozB7CQ73N9aTyTvmmk1g13hdehcX4PLeLijVKZVFpJ-fHB7JTy3zwEOys7haKBuW8PULksZcbm10UqYrFfK1Ys6m00Vkkp4LUqkdgSfFgf7f55adkQibA39oM1hib4aXw8aa6mbOqA9qdzpjYJrF1D8908KntZmaT9x6oUoQRM5M_m1ZsCkSkRzP7vYah38TEB97uBeYUOJ5qNqA-x76X1EH-hTndn42U5oXPoixg9YOBeBs5LGBfvMTjoCGBf7JAtMm9PZKV-zGLlAyB9B32VRH0NNTarcf489SxeRma0VCQ66LNOde1Sh2JySXTudTxyvkndvig90PAyzJUDmQSlCjLDNJ0SXP25UKbLC6AsYJmQ5Tjje6p9j22dxH_gJmnqpbOZDrRpfEN3C_Q24eKk0_vf7iMGEfkPRvEk-eZeSiSkVHUGramVji_zMt2Yu64wbCZ7uhi0TFga05r5o5pSvmLTmw5cpvegL-0aM5IB5buaUdyPWMOaSM0veU76ypRmt3m8gsqhXpyjoAGnB1AM2sTM2QszkbNY1jUzkUp5wBGGK4SHhFiI7HR5Zw9o2c0HFqVUXodFdxWGdFPEkfrJXWPBjiw2uky6Xe46xzozmWiSJIKiiOei7hcz_O9PbVdCkMtJ5QQQh_NP0bj5KdYGYW0Q1NEYrNmdtTjjosaDtMhxkT4LH7tJW1G_kr7wB8mrxgTuLYltJ7LtP1c3Dz7VLvAtf0lDVyP1YWWJ2dnHM64KOtoMa31To1N7GiiCNgqJhivafhd1Qp1FDipDt_I3dzFw4xCxbQ4Ocr1AI2ExevK21-AkBPkx4YLnFY1VKqL11q_w6JEd8QybxGlJGPKRQhu_WK95f3wamPOFROYGrc-3E2qJj-cfFDqkhcuiY8Vfv0qaS9BqddVHieRmWvbq4UY2eKOXPWl6p5OpE9Gs6G-jrZXOtrlWaqWKwnJEs8W4hlUe8iF_5hEufyX7qYXET4TQxVcA6yCawAI52l9OKDiEPv4R-q052z-Dd9_-NZ5T8Zwj-TudzTMccvtZ_XmziLawAtnNsuuVfyLnQwv7bVmzZ0QccyznTehwX-tt-OhsKio3SnYLhfDrRnbe3E9zDDiL3NUsgYNRj0UAoRsN5cVTPShRQ8elQOKINF5eF5IeGDET-cTT_tKhuiPTrU-cT8wJvJkAc16UjEylFPXasq9DfLa2TtyRB2GUFBZpFyBAT7T3IeLtbAckm-JuGDj9EkdP5zfn5vzZ7mKETs7XihUmvgYghg0-3OJwUjS1ohjcN7GlfQnVl3QbwIWCxO8Nw0m0cgb3-zrPE1TMseHLSGFB48fG1kOeBu969BpotHdmSy0KwHGCXAPmvgewhBr52wla_yCpJrjA-62qSmxodyhn1RXC1YWV2HcOl-PuUiHN_5VWxfjMTLp_d8Kb0wRwUUYdnD8Upnpyd063FuADmj2jHlHZwWY0AeYsFsocq1LDwMp6Y05vEVuPcKiWfn56YHq95di9SyB4Kf-qMSE9Q82FQKk9Zz0Q05pyeP_9GFcilRG3UY5joECZegilegY7yiESd6nBSC9XSCTHsaGF-aawXz0BQHLVvhrEgIYj0jtE40qOmExgAmzuy0KWMW9_D97hcz6Z_4H73AAJQgvKSzH4u9jxVSeYdZduK7udo9JZ1Ra_PYg6xga0_jBPEjeUnWtX-kQ5AAorYEYvnlAeEWPMYyKZvNYy5_sqZQjaiuA5zjj0Yfp1MC-prME2ryUVswLWwK0QIvx-QkMsCULvnSSayyqnc7NZp3znVit-QIdlH1M8sI0KGLAIgFUwFAbdcq1N-BcB-qEB8Dzf-YEA2zY8UM3EjaE_YV-6oqH6g-9xhXSJBZjMnHYbo8uTmpPcF1s_DErgcgggkrDqTiujDGrP80F8y1MImhl-iyWyHiw2h0UfkDh1x5M1QUr8ahVRkxXomwAaOv0SISx-SZ-fDUd5sVvvS-Bxn92zrOxPXO5bZC6EWbCloRVWnLtKEN4-5UGjL-zcDJ4WCpLVs5EGjRO9vL5kVG5jOifBlyjWjzqXbAFer5eLAmELXbmcl76jz2EnEEIWM-zjva5e9HN12NFkWnjbI72sAjObIgLaBkKPr5TtpUPr4aFFNEeoeRUfxe39b_ZZ2cjMLTzdMEiAawlmafmG8AhfgfG-JzxqDVIOmJD-r9W8TkMvutZOCKRzzGRC_4sqnbBWMYNYEyrQdpiIcYLevGik74gBLerVSA3BdhjogMfgGN8OVLqup0L1f2OEbjioYkx8b3lTfDSITHPB7ET5uu_57C6MboeHJh1HrBVMI9B1V7UOvL2qUtXgMq2UGqru9pzMryw_DWTN2CxrpyMYgfqTiZ1nkiTjrBOEQhZJ-MP9I-p3EJ9Y3GEVweu_5jyJHzV1z1HCDIC8oQDvt3q02Rc7iJG8QJBgi2534ZYoHATwCLXccMzBdREz988xjja0xPt6V7G2OWCL-QDamr2HwMRZDHW9NY5gILw6TvZSTZBhc8wIT73BER44xfrU5_NC-QLxaEUpIhHu47h7TPjakYTDsBkjs83DfWqtKyeRrGaqA0WVpCr0oJNwWJAITGqliXuEawKmrgjrdNlsHzYxp9aGmibGP2XDqa8oV_d1SGe0_5y6tPRKfdENAPO8eNev2oeZisUAef5kQR4bacrUGl992UvynX1xT5HBvkTgj-QBaOCN3n0QFXX5tpyfdasvA6j83knvv3jUSYQsZpUwKEzohboaYFI0GuyA8Rhji2PCw5UI5et0eiyV9qRuTc9uKcdho0RT6JdXn9RoiiMtiFJMakG8lnrasRe_2yZ7m7p_TCz9wIbSCRDAhqtA9x_gQnqc1pGc_3v04pY_76RdB8X9CM7-Pki4_P1VXwXJmEXC3GLWite6nDcCabboUXzAyzsAjE08EIH8wD34DlmsVJRUTiVzTttQbOR-fqvkgRKABwz1DPzMPpscRPQeUvQihB2EXuDkb7vIOnxEjFyZb5MjAFTAdEEY0cGMrWF-oFWtxqYkYAE64yJyxtqOqpXQ6fNxEFE--s3kJkj4rkP8y90eRO0UdNdp7lbxNxC9cdYiq5cpGPX9TRzUokG5eVHkEBmmv9U0S166AVVGGdQw0jjjqk=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "PEIPa-OMMpDp7M8P-aTGoQg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1297,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 15,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 15
+      }
+    ],
+    "thoughts_token_count": 1068,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2380,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

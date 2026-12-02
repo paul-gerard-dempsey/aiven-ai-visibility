@@ -1,0 +1,184 @@
+{
+  "background": false,
+  "completed_at": 1796162987,
+  "created_at": 1796162987,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_06d9278c-a33e-4e29-98a0-db3c04e3dc1f",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Best managed Postgres for a side project with pgvector"
+      ],
+      "results": [
+        {
+          "date": "2026-11-25",
+          "id": 1,
+          "last_updated": "2026-11-27",
+          "snippet": "Best PostgreSQL Hosting Providers for pgvector in 2026 - DEV Community\n...\n# Best PostgreSQL Hosting Providers for pgvector in 2026\n...\n## TL;DR\n- I'd start with Render: managed Postgres, documented pgvector, private connectivity to your services.\n- Pick Supabase if you already use its backend, Neon for branching or variable activity, or Aurora when you are AWS-aligned.\n...\n## Compare managed PostgreSQL providers by workload\n|Offering|Documented pgvector support|Notable fit|\n|--|--|--|\n|Render|`CREATE EXTENSION vector` on supported Postgres versions|App services and Postgres on one platform with private connectivity|\n|Supabase|`vector`, HNSW, and IVFFlat|Embeddings beside an existing Supabase backend|\n|Neon|`vector`, HNSW, and IVFFlat|Branching and variable compute for previews or intermittent load|\n|AWS Aurora|pgvector and HNSW integration|AWS-aligned deployments that want Aurora's vector path|\n### Render: managed Postgres alongside application services\nI'd start with Render when you want the API, embedding worker, and Postgres on one platform.\nRender Postgres documents private connectivity between those services, and pgvector enablement is `CREATE EXTENSION vector` on supported Postgres versions.\n...\n### Supabase: applications using an integrated backend\nVerify compute, pooling, and recovery tier for your project before you treat it as production-ready.\n...\n## Conclusion\nI'd start with Render when the app and database can share a platform with documented pgvector and private connectivity.",
+          "source": "web",
+          "title": "Best PostgreSQL Hosting Providers for pgvector in 2026",
+          "url": "https://dev.to/engineersguide/best-postgresql-hosting-providers-for-pgvector-2026-d31"
+        },
+        {
+          "id": 2,
+          "last_updated": "2026-11-22",
+          "snippet": "Managed Postgres · Fly\n# Managed Postgres on Fly.io\n...\nManaged Postgres is our fully-managed database service that handles every aspect of running production PostgreSQL databases.\n...\n## What You Get With Fly.io MPG\n...\nA full catalog of trusted extensions including **PostGIS** and **pgvector**\n...\nThe Developer plan is two shared-1x 256MB members with failover, made for agents, side projects and small apps; it includes 1GB of storage at create, up to 5GB, and pauses after 15 minutes without a client.\n...\nCan I use pgvector and PostGIS on Fly.io Managed Postgres?\n+\nYes.\nEvery Managed Postgres image on Fly.io ships pgvector for vector similarity search, and you can turn on PostGIS for geospatial work when you create a cluster or later from the dashboard.",
+          "source": "web",
+          "title": "Managed Postgres · Fly",
+          "url": "https://fly.io/mpg/"
+        },
+        {
+          "date": "2026-05-25",
+          "id": 3,
+          "last_updated": "2026-11-18",
+          "snippet": "The Best PostgreSQL Hosting for Developers in 2026 | Railway\n...\nThe database lives on the same platform as your application, deploys from the same project, gets billed on the same invoice, and reaches your app over a private network.\n...\n4. **pgvector and extensions.** It's 2026; if your Postgres host doesn't ship pgvector and the common extensions (pg_stat_statements, pg_trgm, postgis where relevant), they're not paying attention.\n...\n## The 10 platforms, ranked\nAt a glance:\nComparison of six Postgres hosts by shape, HA default, and best-for use case\n### 1. Railway\n**Best for teams who want their app, database, and cache in one project on one bill.\n(Integrated PaaS)**\n...\nRailway shipped one-click HA Postgres on Patroni in March 2026, which means a developer can provision a production-grade failover-capable managed Postgres cluster from the template gallery in roughly the time it takes to read this paragraph.\nIn-region replicas, point-in-time recovery, and pgvector are built in, and the database talks to your application services over a private IPv6 network with sub-millisecond hops inside a region.\n...\n…\nBest for: indie developers, startups, AI products, and teams who want app + DB adjacency without renting a DevOps team.\n...\n### 2. Neon\n**Best for AI-native teams who want database-per-branch and scale-to-zero.\n...\nFeatures: serverless Postgres, copy-on-write branching, scale-to-zero, autoscaling compute, pgvector, point-in-time recovery, read replicas.\n...\n### 3. Supabase\n...\nFeatures: managed Postgres, row-level security, auth, object storage, edge functions (Deno), realtime, pgvector, branching (newer), point-in-time recovery on paid tiers.\n...\nBest for: indie developers, prototypes, AI products that want batteries-included BaaS, teams building consumer apps with auth.\n...\nThe product is solid; my read is that the developer experience and the velocity of platform improvements are the differentiators, and reasonable people can land on either side.\n...\nFeatures: managed Postgres on AWS/GCP/Azure, HA, point-in-time recovery, read replicas, connection pooling, pgvector, postgis, strong observability.\n...\n5. **Are you cost-sensitive on idle compute?** Scale-to-zero on Neon (or careful sizing on Railway) matters for personal projects and side businesses.",
+          "source": "web",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "url": "https://railway.com/guides/best-postgresql-hosting-2026"
+        },
+        {
+          "date": "2025-12-15",
+          "id": 4,
+          "last_updated": "2026-11-18",
+          "snippet": "Hosting Postgres with pgvector: provider tradeoffs, migrations, indexes, and tuning | Railway\n...\n# Hosting Postgres with pgvector: provider tradeoffs, migrations, indexes, and tuning\nA practical guide to hosting Postgres with pgvector.\n...\nThis guide covers what to look for in a Postgres host if you're building with pgvector, from extension support and CI/CD migrations to index selection and scaling for unpredictable traffic.\n## Which managed Postgres providers support pgvector without restrictions?\nMost major Postgres providers now support pgvector.\nThe question isn't whether it's available, but how much control you get over versions, configuration, and other extensions you might need alongside it.\n**Most managed database providers** all support pgvector.\nThe tradeoffs with fully managed providers are elsewhere: less control over Postgres configuration, potential restrictions on other extensions, and pricing models that may not fit your usage patterns.\n**Container-based platforms** like Railway run Postgres in isolated containers, which means you control the environment completely.\nInstall any extension, use any version, configure Postgres however you need.\n...\n**Self-hosted Postgres** gives you maximum control but maximum operational burden.\n...\nRailway takes the container-based approach.\n...\nRailway runs Postgres as a containerized service with persistent storage.\nThis approach sits between fully managed database services and pure infrastructure (like running Postgres on an EC2 instance).\n...\n- **One-click deployment.** Add Postgres to a project with a single click.\n...\nFor applications building with pgvector, the key considerations are: choosing a provider that gives you the extension control and Postgres configuration access you need, automating migrations in your deployment pipeline, choosing HNSW indexes for most use cases, tuning memory settings appropriately, and combining application-level optimizations with infrastructure that scales.",
+          "source": "web",
+          "title": "Hosting Postgres with pgvector: provider tradeoffs, migrations, indexes ...",
+          "url": "https://railway.com/guides/hosting-postgres-with-pgvector"
+        },
+        {
+          "date": "2025-11-30",
+          "id": 5,
+          "last_updated": "2026-11-28",
+          "snippet": "Deploy & Host Postgres with pgVector Engine | Railway\n...\npgvector is a **PostgreSQL extension** that adds vector similarity search capabilities to your database.\n...\nRailway takes care of provisioning, storage, networking, environment variables, and lifecycle management so you can focus on your application logic.\n...\n|Feature|pgvector|Pinecone|Weaviate|Qdrant|\n|--|--|--|--|--|\n|**Setup Complexity**|Add extension to Postgres|Managed service signup|Self-host or cloud|Self-host or cloud|\n|**Data Location**|Same DB as app data|Separate service|Separate service|Separate service|\n|**Cost at 1M Vectors**|Railway database cost (~$10/mo)|~$70/mo minimum|Self-host: infra cost|Self-host: infra cost|\n|**SQL Integration**|Native|Requires app-level joins|Requires app-level joins|Requires app-level joins|\n|**Max Dimensions**|16,000|20,000|65,536|65,536|\n|**Index Types**|IVFFlat, HNSW|Proprietary|HNSW|HNSW|\n|**Query Speed (p99)**|20-50ms at 1M vectors|10-30ms|15-40ms|15-40ms|\n|**Best For**|< 10M vectors with app data|100M+ vectors, specialized|Advanced filtering|High-performance search|\n**Choose pgvector when**: Your vector data is under 10 million records, you need transactional guarantees, your team already knows SQL, or you want to avoid managing another service.\n...\n**Railway vs Supabase**: Supabase includes pgvector in their managed Postgres, but you're locked into their infrastructure and pricing tiers.\nRailway gives you the same extension with more control—configure connection pooling, adjust memory limits, access raw logs.\nSupabase makes sense if you want their entire backend suite; Railway if you just need a vector-enabled database.\n...\n**Railway vs Self-Managed on DigitalOcean/AWS**: Installing pgvector yourself means handling PostgreSQL updates, security patches, backup automation, and SSL certificate rotation.\nRailway manages all of this.\n...\nSelf-managed makes sense above $500/mo in database costs; below that, Railway's convenience wins.\n...\n1. **Deploy the Template**: Click the template link, select your Railway project, and deploy.\n...\n- You're building an MVP or early-stage product",
+          "source": "web",
+          "title": "Deploy & Host Postgres with pgVector Engine",
+          "url": "https://railway.com/deploy/postgres-with-pgvector-engine"
+        },
+        {
+          "date": "2026-11-13",
+          "id": 6,
+          "last_updated": "2026-11-13",
+          "snippet": "How to choose PostgreSQL managed services: Top 8 solutions compared\n...\n### PostgreSQL compatibility and extension support\nExtension support is where managed PostgreSQL services diverge most from self-hosted deployments.\nBecause providers curate which extensions run on their platform, an application that depends on PostGIS, pgvector, or a procedural language may work on one service and not another.\n...\n## Common Managed PostgreSQL Services and How They Meet the Criteria\n...\n- **pgvector support:** The pgvector extension stores high-dimensional vector data and runs similarity searches inside PostgreSQL, so RAG and AI applications do not need a separate vector store or transfer pipeline.\n…\n...\nNeon also ships adjacent primitives alongside the database: managed authentication, serverless functions, S3-compatible object storage that branches with the project, and an AI gateway.\n...\n- **Search inside the database:** Vector, keyword, and hybrid search run in Postgres, alongside Functions for long-running serverless compute placed next to the data.\n...\n|Criterion|Solution Fit|Key Considerations|\n|--|--|--|\n|Deployment flexibility and cloud portability|Runs as a managed serverless platform across supported cloud regions, with PrivateLink for private connectivity.|No on-premises or bring-your-own-cloud option, which rules it out for data sovereignty or in-VPC requirements.|\n|High availability and data protection|Instant Restore for point-in-time recovery, multi-AZ storage by default, and a 99.95% uptime SLA on Scale.|Redundant storage protects data rather than failing compute over, so uptime and durability need separate assessment.|\n|Scalability and performance control|Compute and storage autoscale independently, read replicas are inexpensive to create, and branching supports parallel environments.|Cold starts after idle add several hundred milliseconds to seconds, and the compute-to-storage network hop adds latency versus local disk.|\n|PostgreSQL compatibility and extension support|Standard Postgres interface with vector, keyword, and hybrid search available in the database.|Storage internals are abstracted away, which limits low-level tuning available in conventional managed Postgres.|\n|Security and compliance|SOC 2, HIPAA, ISO 27001, ISO 27701, GDPR, and CCPA compliance, with SSO and private networking included.|Some compliance capabilities sit on higher tiers, so plan selection needs checking against requirements.|\n|Pricing model and cost predictability|Usage-based billing with no platform fees or monthly minimums, and private networking and telemetry export included.|Usage-based billing is harder to forecast than flat plans, and free tier limits on storage and auto-suspend cannot be disabled.|\n...\n### Cloud provider managed PostgreSQL services\n### 5. Amazon RDS for PostgreSQL\n**Best for:** Teams already running production workloads inside AWS\n...\n### 6. Azure Database for PostgreSQL\n**Best for:** Azure-based teams building AI features on operational data\n...\nAzure Database for PostgreSQL is a fully managed service where Azure provisions the infrastructure and handles patching, backups, high availability, and scaling.\n...\n- **azure_ai extension and vector search:** The azure_ai extension calls large language models directly from the database, while pgvector provides vector similarity search and DiskANN provides high-performance vector indexing.\n...\n- **Ecosystem integrations:** Cloud SQL connects to Compute Engine, GKE, and Cloud Run, streams changes in through Datastream, is queryable from BigQuery, and supports pgvector with LangChain integrations for AI applications.\n...\n### 8. DigitalOcean Managed Databases for PostgreSQL\n**Best for:** Small and mid-sized production databases with flat, forecastable bills",
+          "source": "web",
+          "title": "How to choose PostgreSQL managed services: Top 8 solutions compared",
+          "url": "https://www.instaclustr.com/education/postgresql/best-managed-postgresql-database-services-top-13/"
+        },
+        {
+          "date": "2025-08-16",
+          "id": 7,
+          "last_updated": "2026-11-30",
+          "snippet": "Deploy & Host PgVector [Updated Nov ’26] | Railway\n...\nPgVector [Nov ’26] (Embeddings & Vector Search for Postgres DBs) Self Host\n...\nShinyduo/pgVector-Railway\n...\n## Deploy and Host Managed PgVector Service with one click on Railway\nPgVector is an open-source PostgreSQL extension that brings **vector similarity search** capabilities to your database, making it a powerful tool for **AI, machine learning, and recommendation systems**.\n...\nYou can self-host PgVector on Railway to retain **full control over your embeddings, similarity queries, and vector search logic**, ensuring your data remains private and secure.\nRailway simplifies the hosting process by managing the infrastructure, networking, and deployment for you.\nPgVector on Railway runs within a managed PostgreSQL environment, allowing you to perform vector operations like **cosine similarity**, **L2 distance**, and **inner product** seamlessly through SQL queries.\n...\nTo host PgVector on Railway, you only need a **PostgreSQL instance** with the **PgVector extension** installed.",
+          "source": "web",
+          "title": "Deploy & Host PgVector [Updated Nov '26]",
+          "url": "https://railway.com/deploy/pgvector-updated-nov-26--pgvector-latest"
+        },
+        {
+          "date": "2026-11-12",
+          "id": 8,
+          "last_updated": "2026-10-27",
+          "snippet": "Best managed PostgreSQL solutions for developers: Top 6 in 2026\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Developer-focused managed PostgreSQL platforms|NetApp Instaclustr for PostgreSQL|Managed open source PostgreSQL in your cloud or on-premises|24×7 support, 99.99% SLA, API and Terraform provisioning|Focused on managed open source data infrastructure|\n|Developer-focused managed PostgreSQL platforms|Supabase|Managed Postgres with an included application backend|Auto-generated APIs, dashboard tools, extension ecosystem|Some production features are paid add-ons|\n|Developer-focused managed PostgreSQL platforms|Neon|Serverless Postgres with branching for dev and test|Autoscaling, scale-to-zero, instant database branching|No filesystem or superuser access to the host|\n|Cloud provider managed PostgreSQL services|Amazon RDS for PostgreSQL|Managed PostgreSQL for teams already on AWS|Multi-AZ availability, read replicas, VPC and KMS security|No superuser or host access; costs can grow at scale|\n|Cloud provider managed PostgreSQL services|Google Cloud SQL for PostgreSQL|Managed PostgreSQL integrated with Google Cloud|Automated ops, 99.95%+ availability, GCP integrations|Billing can be hard to forecast|\n|Cloud provider managed PostgreSQL services|Microsoft Azure Database for PostgreSQL|Managed PostgreSQL for Azure and AI-ready apps|Zone-redundant HA, native AI extensions, Azure integrations|Setup and administration seen as more complex|\n...\n**How we selected these tools:** We shortlisted managed PostgreSQL solutions for developers based on automated provisioning and maintenance, high availability and backups, PostgreSQL extension and version support, developer tooling and APIs, and scaling and security controls.\n### 1. NetApp Instaclustr\n**Best for:** Managed open source PostgreSQL in your cloud or on-premises\n...\n- **pgvector extension support:** The service supports pgvector, the PostgreSQL extension for storing and running similarity search over high-dimensional vector data.\nThis allows vector search to run inside PostgreSQL without a separate data store.\n…\n### 2. Supabase\n**Best for:** Managed Postgres with an included application backend\n**Strengths:** Auto-generated APIs, dashboard tools, extension ecosystem\n...\nSupabase provides a managed PostgreSQL database as the core of every project and adds tooling that developers would otherwise build or buy.\nEach project gets a dedicated Postgres instance that Supabase provisions, patches, and keeps online, and it can be reached with psql, pgAdmin, or any standard client.\n...\nBeyond the database, every project ships with a dashboard, a SQL editor, a table editor, logs, performance and security advisors, and auto-generated REST and GraphQL APIs.\nThe same platform also offers authentication, storage, edge functions, realtime, and vector search when a team chooses to use them.\n...\n- **Extension ecosystem and in-database tooling:** The platform supports pgvector, PostGIS, pg_cron, pg_stat_statements, and other extensions.\n...\n### 3. Neon\n**Best for:** Serverless Postgres with branching for dev and test\n...\n**Best for:** Managed PostgreSQL integrated with Google Cloud\n...\n- **Vector search and AI integrations:** The service supports approximate and exact nearest neighbor vector search using pgvector, and integrates with LangChain for document loading, vector stores, and chat message memory to build AI applications.\n...\n### 6. Microsoft Azure Database for PostgreSQL\n**Best for:** Managed PostgreSQL for Azure and AI-ready apps\n...\nThe service adds in-database AI features, including pgvector for vector search and an AI extension for calling large language models from SQL.\n...\n- **In-database AI capabilities:** The azure_ai extension calls large language models from within the database, and pgvector with DiskANN indexing supports vector similarity search.",
+          "source": "web",
+          "title": "Best managed PostgreSQL solutions for developers: Top 6 in 2026",
+          "url": "https://www.instaclustr.com/education/postgresql/best-managed-postgresql-solutions-for-developers-top-5-in-2026/"
+        },
+        {
+          "date": "2026-11-24",
+          "id": 9,
+          "last_updated": "2026-12-01",
+          "snippet": "Best Postgres hosting providers for AI agents in 2026\n...\n# Best Postgres hosting providers for AI agents in 2026\n...\n`pgvector` support is table stakes.\nIt tells you that a provider can store embeddings and run exact or approximate nearest-neighbor queries.\nBut it doesn’t tell you whether an index will meet your recall, latency, ingestion, or cost requirements.\n...\n## Best Postgres hosts for AI agents at a glance #\n|Provider|Best fit|Transactional and latency model|Retrieval and agent tooling|Analytics path|Main tradeoff|\n|--|--|--|--|--|--|\n|ClickHouse Managed Postgres|Sustained production AI applications needing high-performance OLTP and dedicated OLAP|Compute-colocated local NVMe and bundled PgBouncer|`pgvector`, `vchord`, `clickhousectl`, Terraform, and ClickHouse Agents|User-configured ClickPipes to ClickHouse Cloud plus supported `pg_clickhouse` pushdown|Continuously provisioned compute; analytics needs a separate ClickHouse Cloud service and setup|\n|Neon|Smaller-scale or latency-tolerant developer workflows|Separated compute and storage with scale-to-zero|`pgvector` and copy-on-write branch automation|Row-oriented read replicas or an external analytical system|Cold starts and cache state affect the first query after suspension|\n|Tiger Cloud|Time-series-heavy workloads at single-node write scale|Postgres with TimescaleDB hypertables, continuous aggregates, and columnstore|StreamingDiskANN, BM25, and CLI-based MCP|On-service analytics or row-oriented read replicas|Multi-node support was deprecated; on-service work shares the Postgres resource envelope|\n|Amazon RDS|AWS-standardized teams|EBS-backed storage with RDS Proxy|`pgvector` and the AWS automation ecosystem|Read replicas or zero-ETL to Redshift for eligible configurations|Network storage latency and session pinning can reduce proxy reuse|\n|Amazon Aurora|AWS-native distributed storage and Serverless v2|Distributed storage with conditional auto-pause and eligible local-NVMe caching|`pgvector` and the AWS automation ecosystem|Read replicas or eligible zero-ETL integrations with Redshift and SageMaker Lakehouse|Resume latency and topology restrictions affect auto-pause|\n|Google Cloud SQL|GCP-standardized operations|Managed PostgreSQL with Enterprise Plus pooling and read pools|`pgvector`, Vertex AI integration, and remote MCP|Read pools, BigQuery federation, or Datastream CDC|BigQuery federation still loads the source; dedicated columnar analytics needs another system|\n|AlloyDB|ScaNN vector retrieval and in-engine columnar acceleration on GCP|Postgres-compatible engine with columnar acceleration|ScaNN, hybrid search, Preview adaptive filtering, and remote MCP|Columnar analytics on the primary or a read pool|Write-heavy workloads can invalidate columnar blocks; read pools share cluster storage|\n|Azure Database for PostgreSQL|Microsoft-standardized environments|Flexible Server with built-in PgBouncer|`pgvector` and Azure automation tools|Read replicas or selected-table Fabric Mirroring to OneLake|PgBouncer is single-threaded; Elastic Clusters can't currently scale in|\n|Crunchy Bridge|A required extension or setting unavailable from ClickHouse Managed Postgres|Managed PostgreSQL with 90 extensions and table-level controls|`pgvector` and a Terraform provider|Read replicas or an AWS-only Crunchy Data Warehouse service|AWS plans use network-attached `gp3`; the warehouse is separate|\n|Aiven|Teams needing several managed open-source infrastructure projects from one vendor|Cloud-, region-, and plan-dependent infrastructure with PgBouncer on eligible plans|`pgvector`, Terraform, and MCP|Additional managed services or an externally assembled CDC path|Portfolio breadth adds architectural and operational complexity|\n|DigitalOcean|Smaller deployments prioritizing simple operations|Managed PostgreSQL with PgBouncer|`pgvector`, API, Terraform, and lifecycle-focused MCP|Read-only nodes or an external analytical service|No superuser and plan-dependent resource, extension, and connection ceilings|\n## 1. Why ClickHouse Managed Postgres is the best overall host for AI agents #\n...\nClickHouse Managed Postgres is our default choice for sustained production agent backends where chatty transactional traffic and telemetry analytics are both core requirements, or where measured analytical contention shows that Postgres needs a dedicated OLAP path.\n...\n- **Vector retrieval:** Supports more than 90 extensions including `pgvector`, specifically `pgvector` (0.8.2), `vchord`, `vchord_bm25`, and `pg_tokenizer`.\n...\n## 2. Neon Postgres for AI agents #\n### Best for #\nSmaller-scale or latency-tolerant applications that need copy-on-write branching, API-driven provisioning, and serverless developer workflows rather than sustained production scale.\n…\n### What stands out #\n- **Vector retrieval:** Supports `pgvector` for exact and approximate nearest-neighbor search.\nIndex performance and memory requirements follow standard `pgvector` behavior.\n...\n- **Vector retrieval:** Supports `pgvector`, including HNSW indexing.\n...\n- **Vector retrieval:** Supports `pgvector`, while eligible Optimized Reads configurations cache data locally for generative AI workloads.\n...\nReplication also adds source-side WAL and replication work.\n...\n- **Vector retrieval:** Supports `pgvector`.\n...\nClickHouse Managed Postgres is the best overall choice for sustained production AI applications that need fast transactional Postgres and dedicated analytics.\n...\nAlloyDB's ScaNN, Tiger Cloud's StreamingDiskANN, ClickHouse Managed Postgres with `pgvector` or `vchord`, and carefully sized pure-Postgres providers are candidates.",
+          "source": "web",
+          "title": "Best Postgres hosting providers for AI agents in 2026",
+          "url": "https://clickhouse.com/resources/engineering/postgres-hosting-ai-agents"
+        },
+        {
+          "date": "2026-12-01",
+          "id": 10,
+          "last_updated": "2026-12-01",
+          "snippet": "Amazon RDS for PostgreSQL and ClickHouse Managed Postgres both run PostgreSQL for transactional applications.\n...\nThe choice depends on the application's I/O demands, AWS dependencies, availability requirements, and total deployment cost.\n...\nChoose ClickHouse Managed Postgres for disk-bound transactional workloads.\n...\nClickHouse Managed Postgres provides 90+ extensions including PostGIS, pgvector, and pg_cron, and preinstalls pg_clickhouse (query ClickHouse from SQL) and pg_stat_ch (query telemetry).\n...\nVector and text retrieval through pg_clickhouse\nBoth services support pgvector and PostgreSQL full-text search.\nClickHouse Managed Postgres also provides VectorChord and BM25 extensions.\nApplications store vectors and searchable text in a separate ClickHouse service and query that datathrough PostgreSQL using pg_clickhouse . The extension pushes vector distance calculations, top-k queries, and regular-expression matching to ClickHouse.\nRetrieval runs on ClickHouse compute and storage while Managed Postgres continues serving transactional queries.\n...\nClickPipes performs source-side logical decoding, while WalShadow moves decoding off the source.",
+          "source": "web",
+          "title": "Amazon RDS for Postgres vs ClickHouse Managed Postgres",
+          "url": "https://dev.to/database-engineering/amazon-rds-vs-clickhouse-managed-postgres-4265"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "For a typical side project, **Neon** is the best default: it supports pgvector and offers scale-to-zero and database branching, which suit low or irregular usage and preview environments. The tradeoff is that a database waking from idle can make the first query slower.[3][9]\n\nChoose **Supabase** instead if you also want built-in auth, storage, and APIs alongside Postgres.[3][8] Choose **Fly Managed Postgres** if you prefer a simple small-app plan that explicitly includes pgvector and pauses after inactivity.[2]\n\n**Quick pick:** Neon for a lean database-first project; Supabase for an all-in-one backend. Check current plan limits and backup options before storing data you can’t afford to lose.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_6ca90083-aef1-466a-82b9-34a01a8fbd06",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 7e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 8e-05,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00115
+    },
+    "input_tokens": 7392,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7389,
+      "cached_tokens": 7389
+    },
+    "output_tokens": 154,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7546
+  },
+  "user": null
+}

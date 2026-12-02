@@ -1,0 +1,826 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:54:29 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=26715",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When evaluating **Enterprise Managed PostgreSQL Providers**, organizations generally choose between three distinct categories:\n\n1. **Hyperscaler Native & Cloud-Engine Solutions** (AWS, GCP, Azure) – Deeply integrated into cloud ecosystems with cloud-native distributed storage engines.\n2. **PostgreSQL-Specialized DBaaS** (EDB, Crunchy Data) – Dedicated PostgreSQL experts offering advanced features like Oracle compatibility, deep security compliance, or multi-cloud flexibility.\n3. **Multi-Cloud Data Platforms** (Aiven, NetApp Instaclustr) – Unified management across clouds without cloud lock-in.\n\n---\n\n### 1. The Leading Enterprise Providers Breakdown\n\n#### A. Amazon Web Services (AWS)\n* **Offerings:** **Amazon RDS for PostgreSQL** (Standard) & **Amazon Aurora PostgreSQL** (Cloud-Native Engine).\n* **Architecture:** RDS uses standard EC2/EBS architecture. Aurora decouples compute from a shared, distributed, auto-scaling storage layer replicated 6 ways across 3 Availability Zones (AZs).\n* **Strengths:**\n  * **Aurora Performance:** Up to 3x faster than standard PostgreSQL for heavy OLTP workloads.\n  * **High Availability & Global Database:** Sub-minute failover and cross-region read replicas with low latency.\n  * **Enterprise Features:** Aurora Serverless v2, Zero-ETL integrations, pgvector support.\n* **Considerations:** Vendor lock-in (Aurora's storage layer is AWS-proprietary). RDS IOPS and storage scaling can become expensive for large write-heavy workloads.\n\n#### B. Google Cloud Platform (GCP)\n* **Offerings:** **Cloud SQL for PostgreSQL** (Standard) & **AlloyDB for PostgreSQL** (Cloud-Native Engine).\n* **Architecture:** AlloyDB decouples compute and storage with an integrated hybrid columnar engine.\n* **Strengths:**\n  * **Hybrid OLTP/OLAP Capabilities:** AlloyDB uses machine learning to automatically format data in a columnar format in RAM, accelerating analytical queries up to 100x without changing SQL code.\n  * **Performance:** Up to 4x faster transaction processing than standard open-source PostgreSQL.\n  * **Ecosystem Integration:** Native integration with BigQuery and Vertex AI.\n* **Considerations:** Higher base pricing for AlloyDB compared to Cloud SQL. Proprietary storage engine bounds it to GCP.\n\n#### C. Microsoft Azure\n* **Offering:** **Azure Database for PostgreSQL – Flexible Server**.\n* **Architecture:** Linux-based VM architecture running standard PostgreSQL with zone-redundant High Availability.\n* **Strengths:**\n  * Deep integration with Azure Active Directory (Entra ID) and Microsoft security tooling.\n  * Strong cost optimization options via Burstable compute instances and Reserved Instances.\n  * Native Azure AI extensions and vector search capabilities.\n* **Considerations:** Less performant for ultra-high-throughput OLTP workloads compared to Aurora or AlloyDB.\n\n#### D. EnterpriseDB (EDB / EDB Postgres AI)\n* **Offering:** **EDB Postgres AI** (Cloud & On-Premises DBaaS).\n* **Architecture:** Extended PostgreSQL engine (EDB Postgres Advanced Server) running across AWS, Azure, GCP, or private clouds.\n* **Strengths:**\n  * **Oracle Migration Leader:** Direct compatibility with Oracle PL/SQL, packages, stored procedures, and OCI interfaces, reducing migration costs by 70–90%.\n  * **Extreme Availability:** Supports multi-region, Active-Active (distributed multi-master) deployments.\n  * **Enterprise-Grade Support:** 24/7/365 access to core PostgreSQL committers and dedicated DBAs.\n* **Considerations:** High licensing costs for proprietary enterprise extensions (EPAS).\n\n#### E. Crunchy Data (Crunchy Bridge)\n* **Offering:** **Crunchy Bridge**.\n* **Architecture:** Pure open-source PostgreSQL running on AWS, Azure, or GCP infrastructure.\n* **Strengths:**\n  * **No Vendor Lock-in:** 100% vanilla PostgreSQL standard with zero proprietary storage layer.\n  * **Security & Compliance:** Built by core Postgres contributors with deep expertise in FedRAMP, HIPAA, SOC 2, and defense-grade security standards.\n  * **Custom Extensions & GUC Tweaks:** Greater control over PostgreSQL extensions (like PostGIS, pgvector, TimescaleDB) and server parameters compared to hyperscalers.\n* **Considerations:** Doesn't feature decoupled distributed storage like Aurora or AlloyDB.\n\n#### F. Aiven for PostgreSQL\n* **Offering:** **Aiven DBaaS**.\n* **Architecture:** Cloud-agnostic managed database platform running across AWS, GCP, Azure, and DigitalOcean.\n* **Strengths:**\n  * **Multi-Cloud Operations:** Easily deploy, replicate, or migrate databases between different cloud providers from a single management console.\n  * **Unified Data Platform:** Manage PostgreSQL alongside Kafka, Redis, ClickHouse, and OpenSearch with standard billing.\n* **Considerations:** Runs standard PostgreSQL, so single-instance compute/storage limits apply compared to cloud-native storage engines.\n\n---\n\n### 2. Feature & Capability Matrix\n\n| Feature | AWS Aurora | GCP AlloyDB | Azure Flex Server | EnterpriseDB (EDB) | Crunchy Bridge | Aiven |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **Engine Type** | Enhanced / Decoupled | Enhanced / Decoupled | Standard Postgres | Extended / Oracle Compat | Pure Postgres | Pure Postgres |\n| **Multi-Cloud Deploy** | ❌ AWS Only | ❌ GCP Only | ❌ Azure Only | ✅ AWS, GCP, Azure, On-Prem | ✅ AWS, GCP, Azure | ✅ Multi-Cloud |\n| **Oracle PL/SQL Support**| ❌ (Requires AWS SCT) | ❌ | ❌ | ✅ **Native** | ❌ | ❌ |\n| **Uptime SLA** | 99.99% | 99.99% | 99.99% | Up to 99.999% | 99.99% | 99.99% |\n| **Failover Time** | < 30 seconds | < 60 seconds | 60–120 seconds | Instant (Active-Active) | Sub-minute | Sub-minute |\n| **Analytics Acceleration** | Read Replicas / Zero-ETL | Columnar Engine in RAM | Standard Postgres | EDB Postgres AI OLAP | Custom Extensions | Integrated ClickHouse |\n| **Compliance Focus** | SOC, HIPAA, FedRAMP | SOC, HIPAA, FedRAMP | SOC, HIPAA, FedRAMP | Enterprise / Finance / Gov | Deep FedRAMP / GovCloud | SOC2, ISO 27001, HIPAA |\n\n---\n\n### 3. Selection Guide: Which Provider Should You Choose?\n\n1. **Choose EDB (EnterpriseDB) if:**\n   * You are migrating a massive legacy **Oracle database** to PostgreSQL and need native PL/SQL compatibility.\n   * You require an **Active-Active multi-region architecture** with zero-RPO cross-cloud disaster recovery.\n\n2. **Choose AWS Aurora or GCP AlloyDB if:**\n   * You are deeply committed to **AWS or GCP infrastructure** and need cloud-native scaling.\n   * You suffer from high IOPS bottlenecks on standard PostgreSQL and need auto-scaling storage up to 128TB+.\n   * You need to perform real-time analytical scans on transactional data (AlloyDB Columnar Accelerator).\n\n3. **Choose Crunchy Bridge if:**\n   * You need strict compliance standards (FedRAMP High, DoD IL5) or specialized extensions.\n   * You want direct support from core PostgreSQL developers without hyperscaler support gatekeeping.\n   * You want pure, un-forked open-source PostgreSQL across multiple public clouds without vendor lock-in.\n\n4. **Choose Aiven if:**\n   * You want a single pane of glass to manage Postgres alongside Kafka, Redis, and ClickHouse across AWS, GCP, and Azure.\n   * You prioritize simple cross-cloud data mobility and unified billing.\n\n5. **Choose Standard AWS RDS or Azure Flexible Server if:**\n   * You want standard, reliable, and cost-effective PostgreSQL integrated natively into existing AWS/Azure VPCs, IAM, and infrastructure automation pipelines (Terraform/CloudFormation).",
+            "thought": null,
+            "thought_signature": "EpEaCo4aAVjVB3vDPsjZM6BFOAarjN_zr1oclnvRuST5Xw8_OSoOz6xDlUYgYsbhvizkJ4fyKXAeSk4WH1_5RK2M9lLmaTXha2doPwmerQA7pM1plGyRf0QGnWA0XathOq3if1ydnq1BVSQ8va5Rp-l23lcYRJp54U7rcygOtuM3YpEzAiZEU0hMsn-lXBYP5d6i67497uksvC4lw6Ak5ijkIKaCv8Ncb11yDh-7imL8tYL8hOCJQoSixDVZLW62MR58b06seNQQq5Nx9ZwDpHJsRrtMHY1mLfe5SPkUB_SNO0J4jN8pe-6rOnQ6tAtjEGpf99aRoz6Kkf-dDcaOJp9TdJ3QoPCyC270f4COA1GbEf4vmdt_Qtu7LLN_vWM4du_eDPNeDcLY6nR3HpLFmRY3yA55HU-_sT14zbOvD6cURFNqYD6dw4EhEbYDxP-R_okDRQ3QXM705hmWoogw-Kc69LfJw9UwYxRRYYOY-LYxNANOR5yDPSTb4nq5gwumvFLTOJUXRsgIUeSSIjmdRwnehGU4QtlRLjiapNcWAsOMZKAGIvFBKIT0NctnCAiWDUJSQyB173XzqMYK4CWhIL3HvPzI3O2Ey1ypw_FFx94-bfLIYy6jQSlCIgHtDOjHqKiYBZMTqmMzGs_SgP4eGGwaiane4AlcDrOf3JxtWAGCquYJG10Q6OmDfBD77gcdBcH3xZrfrVOcL8zKO59GTyTnKvnRK_Q7-n5NB6iNldHQc5K2krQZbZjjxkonQ5BhXX_7KQhmxg0T50oxf5EkvjfUcu6YUpQVlyNnZNucTIM6zInNYROMhbh_o-LVmvcKC7s3tPcfSaScOeTvtBEW5_J-eeJR5mFHhhtNZjQ2k6rlmDR5s3_YauW_uBNFti69ylLWWFknvpu7LisliFfoPu87YE6uNHM5kyzV4DpiLaeNQikQJxFWGC_GP5ZVtxkKX5-ct9v8zDu4UzhB5HgfvgCPQhp8dR-cV8RiSYE7KrGjwdR-OpC65fyHqGMBG6iHhn_Ul8bvoKpeL6PRCfdJllhvTagNguSIvgwyIEjLw5RkNpKCEKgD-k-RUR1jPOK6E5COTVVT0fps2g0REvvcBhsJ9KFQqwQwG6bnrI1XA0zgjRBvdWzsTBiHisbQTTWqBd-Fo4Jm_pw7kj8H8Olyv7Qt5mEl66Dw1bTScKJBC7silLOYr575iBWIzgU4KHyYvoTzHMUFlqXEi0C5taZ06oOfSbuF8GCm3NAWbdnsW0G2E3NnzW_PfRt0yxwBpH3r6bME7U6W0b_KEwV6YIzu9zSWnqyQdNpMktAphBAt5RVKgxvCi3XjTXcJhiey0iYFKtlDYXvJOOe-9PwuHoJ-cBY7ZZwpxj35c8_ZcSg8h1A2CCbYqMzMlZNNhxXCZSCHbe8AOXzUFVOMYtqS0gY7uIZybYsbJXAx8m7QiiZvU9edlPMSLgEwBB8XrW7y5hWPhW0svRewJn2IAoZmtBL5qj0aMDHEkNwUkYJkb67FzORq_Y77tiYV_ntEJu8G4dYTNWMJl2PVhjWBDkyXxtbHjDe9XDfO83nESlNBDr4deoYw4q2SaXDcJU0sHHtE91jZ7fSNVyvJX8j5I517Rhl6DreB3fPrqINWtAd-MShweHzxmhLltvNPAoeJJgLXrCMGW6-TMumdjw1AcOBGH0VL3Q0szS-Aoag9EqMBDwyycIbT7rcYsEWmbObng8e8J8tgQ-yTwwLbqqGt2XreKB_U2boe1d4QS5iF0i7B0K19dJ_cz6XTRW-ciAXLKx0Eu3TXkeL2aR-xU5X3_jl8A6IkFZ_9IBflC1WaLMNUxNwrmvxESBvbD2VJ0E1tLXUy4T9T8Z8uViLTMFRZQeCkZ6caBe7HV-gWLfK3ZOg4yLpzu0IHCr86yeoQEMC4vD3GwHX6fhPNN0ehZOWWzOvDx1-ouchUdyUHhoJ_NtQiJkqwcasYt8GbRktuPFD_5pxeIuUwtjTzj10I-vPimDFbgeBFC92SG4nZ2uzdFnRRUpiMmYt--i_yRDpok0Vqk7INmr9wI3Qz22f1BK9-YJAD1OaF6cUPhniryTZhBwZga7MGaQjLorLwRah2UvGqTi3-diF4kV0CUhBUCc3rNuWPwbm4TL1bJFZO2Nwde_ieK-1mmk3gjyUpLx2TeSt5I2NdvODjdpmd-nIDKZq5wCemH71fkC9lJ2HN5LfK28yKmdDKMfg3JRyT4yzugHIG-KhQ6lNys3vF2hcRyJsYpHeUy5NbXygsQD2I66IGP_5i3gqcE2DqJjNU1KXzy8OpaZaNXxlo94SGQ5iiX30vP5P5TwcHUQ83Rlp4sc3z73uo8KZJZlWxndyNQECv_4np-2pHZ8jgyzWKlctp4ZesFvykVZUcwnyOvg-SdPz0ZVOU5aEUMrYbL9U2Bvv3D6XWRgzo5Rm2w4vVBPN-yCbdIVx4e-huEN9CdONZvQurYb2hiaOb3D6IjhZhJRC2wIxW3RIbmSD0Mpx0V2lbRVYUTBLhrw_mOl5tyw9FmVbCsq18_eLmKexjkS0NsP3HL8vUGFG0IN1iCxN8FLTvObJ01CIOyZ0x0dbB1vi3ZG06MZa9SamtWGSuYPcFUpR5hrga_rfD5YfkXFxWQkEzmlpwNe6xIU-qVjQbtFeNrgHit54Iqh7V4iRjaIxt6zWcndRdr0oAdC7QdOLB2GgZGJb2mcisB9lVWEUzjipuNNHJSen7vqyw6fWHiTk3OkB7LjY6HcgD4cWvgREqeGThVAY975AguycCKIQgix0mujX2GiDra6SX4sM2JR_68bA0mO1Xz3atoVkHZr5C3SEJQvmIBzg_biKG1SuBMyN4rQ414fFwRdCKp7pEiGl22-bjRWDY9lfJPpOlGXf5SFlDfhgKtascq9DU0Mnl45K-MbkQ4pms6YIiunA6h1MIb7p_GeXXyIgq4VPmsiJiS0gp_wVIisyvqAc7wXvJgyl5AwL2iCkqUDr0PPEAJZDurxcVAzwtgyHz7HIQz57ykIlwGGFTOm_7pP2A3lHyQhI95vDOP5UMFhygT5on94HSpSsgBMUDA4-FORoeptCZn1sjqy27gnDOclX_1wdSClbZ4HL-UJkCKJWJuNToIZqCsU33G0Ft8lUdPgiKn5GxaTF61cNCG9UkhVhnsI3ofGBG_73HZLxjS3m4X0yyTEKvOWkYSaZ0EKogCHFNcFtAXkEJkFP0q-3ivyHgX4g4Sko-iNXEuk46quS9-I2Q1MfTZoAuvtrIU_JPF6pJ6gDINgrNRawueinvzLf_q3IHKeLdf11yDpQX0Wbx47hy807k8Zlorg8Zfk5dYqNbspw6iAW9N79_3-k9FzsyflWjvpWiKTu1Flw6AQzp3t_6K48YY3c17mvzlW2oTu50nZwAtrUvxEiKLfNrrRAZwjXCmi6Iob2-CJP49tyRq8GjzOmz6ZJgr04LNFCnSPyACiRIOd2fTxczoLU4HtVj4q1fcQmjRb2fhoYumaq2VpldZvbZEMFx27CTwMZzLIypP0a8u5K4bNUF9CcuQwbzf_MhOoDxA72YVgAMSLn50AQ82g4HtksUbhy-zkEjlYhRPgIaTxVtWltWePi13ryIYowcpeiNOjlbXLFu6Agr6vLcJEZQRMeT6ZTRKejJu1AgNJBGFv5bgBGUYy2gJyEJIoOPrrBLtkEAkQhQIeEPN0U-S3UzHAOAC7JiZyhVuMrPilChkV3usSBw8xZMdq8dwNRaEhmO54cR06vX-LvxQ9xFdrMdB7VovLJtZvjh3RoKaaZ-Ni9siqxp3tzzZlXAr7fDxVd-cwXBiRr_qSJ9xTw8QHl7ODdKU4sOyemlkBrDW9tvZbGgDduS9EPyifIxpaHE1RWGMuz3Di0A0vE2oGDEoA_p2HWk9y2Ia8Ejlm-yTn5-UkaFHSytaMP6slFZqwxlQFb1QhtBPHECUKAB3Dru3opxGkiKAT2HubpDBPV9ALS5jv6Al00Aqa9VkdsjzYnMZH6JSixeGjaIgc18Ty_E8JhAqpFykUFKaUXpqxjXk1gM7aJZWdT0dB-khohJcD7OZ7F9LyEp-DuKkpOngv3nfsxzhMvqyz9RMZYWsMD_IyHutJJiR_KguNT0PnuVCA8phyOGPsDMqd4svcfFhTVLXtmPicd2w7Gpn7n1V0n-TC_ZhrNSLWJEGgP5OTdGBBNzZ5mh_oZenq7ULCk-8no1CxR9n9amMUOqX9dx8pIn9PVQvRzyy6ZGdo-hxy9xrpnSbemEHx5ddYvDEIMht1IxRFlVE3Juil6y9QCMzFeOncEa9nWKMedeaCj-dJ9rHZ5uoManXYRrqNLN9zbVhhYuIa5dYhYZFjNsulGiX0qZOU_Cgsamxgx7MKCRXx6G9no8mJgduHWMFElxr_pS4NXIRXr_L0SyC8nT7xVk3jYGhhFZkGhl1553IbH4PU04q1nsp3-lg_3Ri3hKP7jK7ib-hp-c",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtsf1ZLuL_IJPuMKBsw6jTMJfhX4W1NXxnOe7Usvq9p9JM0bQJ_BX0qSj0KVR9H5pTGLgBLTeYX5KrZYhuu8SJVU5b5ua8bUe45DngP0zap01mpHszwJxYAbKc4kucPginnnxcqUxAL1x8V6v7ogJ8IarRc5uBKbv39Gn9OmGVGfQn00A="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "instaclustr.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-uljEN2pwigXDGR9RFdoqCa0Gj9twMeb80ogFNnC3HxPKLc_DRyI_4KqSSGW_kTTQsholqyQzQLKHzIVT-q-ujitUweyn917bkSr68HMvqFEaJSH3GDj3pWFN1TWBvzrUfhL4zRyRvsrBG8XT9Z0MLxB8NxjlMabuThNaYIVu-SAHJvVAvTEwmdrHQ3Ee8h4Gjya6yXq0"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "citehawk.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNDmoqIXFt4PtBKT8IWzDGv_x6AfvjrzsfnLck6TT_1SDBWzmdpeBWtq4osnJxxCRm4Q0fFqdvxtwz7TNGvMhwtxFw5lQLVPUJ02bvpKIoqyvlrr-QmxNLQhpB8e32jBUtHa5PQg3OwOPt_g=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "bytebase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa45LCafGCU0h8_DK8lxLAwwkD6f3RaSoxO0_yYaQ7PbvNuBpnKTQ3yfcxABWgdsWkKHkUbGo1uctm9mowaNpr1BHEa0k7YQ70-etB_Isi_0Ukj4h6VvrE5yy1IXjT85PeBG5NPL2Da_uFfdxwbjEPIzG8BZbz-rwkutTQAhn_"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "encore.dev",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnqQVt2YklzAIpmX1LeYikKU8ZO-Eh3ySpU6fdicUMhp9tbLgee5LYZif7n7CWeDhCw51UEmH7Rgn9IhxVdKbpc6ubl8976rLRs6GDf0YWOaPE5VZNSqounEIRL39yGI1up4j1FIawpA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "definite.app",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEnaa-iUQdfQqHJ8m3tExOw4wifb8H2DlBkaSC78JwiAT51CO6nHBuDe2Z98Dy83ZbbA5Ui32JCIfTe1wNfHMo8McNkNZWzanu4tUhuHN04AkVb_Hp2ID-6Amj5ZZH9KcTiqo9RYNnsoklHcBJDDkRQhQo4I_-"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw7etXEgpPPnwiOZJiuB9U70TfSpb73oVn7e6GReSv8FhVVDleVJER6wDghEFaI7wc2JAJZX2ySgV6AI_slHTOjGwyVhHBpVJI_MUGbIB-QW9oJ_QY7QN9NpMysICZoUR1Tq07UTceu69j8vVjvfFIl8Ls778J"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYet7mshlRWok8S0nbxfA1eZj_BbQyl8HpBrU7UTpsgmGUpsEDY2ClL8n-hcfqZOdo5KH3XZFmFQshmabD8J5v4NXiC1CZA55GAPCn2jLz1hw-pQ-A3gKh5Ojd8hvdpkaPT7nH7q9jsUUn8ny3pqxZ6el3JWQGUGp8ZVCfu9uioA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "enterprisedb.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHjQIfd2Nf-G2aROD1vkwQkAlFhjT5LWBhbcWiEuieHMufTCDZEeTph0akMjHMQjHhXr0bi2h8YTumhyaIjpsoqlC2Rt_LRFqElkkkVKu6nFTyKvVbGtR6rUslGcDMt38LBndRqg1yrzRpAuGl3rafe24k7vBDuACJMgIbzT3jVmw="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dreamlit.ai",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6TAbcTmGhCfecqQqahl-I9QN3XcUW4HFkyn4HQ7ul0-Bnp2LKemp9nLHPse-OaAxldDZcQ4RyBbRmRxny2RCGv2zXKXCOi2eDhWfiUd21f5AeFW5aqe7lFQ6aFuUt7hbJNI--_GMReIvUmp8CyOw="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 870,
+              "end_index": 1001,
+              "part_index": null,
+              "text": "Aurora decouples compute from a shared, distributed, auto-scaling storage layer replicated 6 ways across 3 Availability Zones (AZs)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 1024,
+              "end_index": 1113,
+              "part_index": null,
+              "text": "**Aurora Performance:** Up to 3x faster than standard PostgreSQL for heavy OLTP workloads"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              2
+            ],
+            "segment": {
+              "start_index": 1233,
+              "end_index": 1319,
+              "part_index": null,
+              "text": "**Enterprise Features:** Aurora Serverless v2, Zero-ETL integrations, pgvector support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 1403,
+              "end_index": 1484,
+              "part_index": null,
+              "text": "RDS IOPS and storage scaling can become expensive for large write-heavy workloads"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 1525,
+              "end_index": 1630,
+              "part_index": null,
+              "text": "**Offerings:** **Cloud SQL for PostgreSQL** (Standard) & **AlloyDB for PostgreSQL** (Cloud-Native Engine)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1634,
+              "end_index": 1731,
+              "part_index": null,
+              "text": "**Architecture:** AlloyDB decouples compute and storage with an integrated hybrid columnar engine"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1754,
+              "end_index": 1945,
+              "part_index": null,
+              "text": "**Hybrid OLTP/OLAP Capabilities:** AlloyDB uses machine learning to automatically format data in a columnar format in RAM, accelerating analytical queries up to 100x without changing SQL code"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 1951,
+              "end_index": 2043,
+              "part_index": null,
+              "text": "**Performance:** Up to 4x faster transaction processing than standard open-source PostgreSQL"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              6
+            ],
+            "segment": {
+              "start_index": 2049,
+              "end_index": 2122,
+              "part_index": null,
+              "text": "**Ecosystem Integration:** Native integration with BigQuery and Vertex AI"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2126,
+              "end_index": 2199,
+              "part_index": null,
+              "text": "**Considerations:** Higher base pricing for AlloyDB compared to Cloud SQL"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 2344,
+              "end_index": 2455,
+              "part_index": null,
+              "text": "**Architecture:** Linux-based VM architecture running standard PostgreSQL with zone-redundant High Availability"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2570,
+              "end_index": 2657,
+              "part_index": null,
+              "text": "Strong cost optimization options via Burstable compute instances and Reserved Instances"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 2880,
+              "end_index": 2941,
+              "part_index": null,
+              "text": "**Offering:** **EDB Postgres AI** (Cloud & On-Premises DBaaS)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 2945,
+              "end_index": 3070,
+              "part_index": null,
+              "text": "**Architecture:** Extended PostgreSQL engine (EDB Postgres Advanced Server) running across AWS, Azure, GCP, or private clouds"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 3093,
+              "end_index": 3248,
+              "part_index": null,
+              "text": "**Oracle Migration Leader:** Direct compatibility with Oracle PL/SQL, packages, stored procedures, and OCI interfaces, reducing migration costs by 70–90%"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 3361,
+              "end_index": 3455,
+              "part_index": null,
+              "text": "**Enterprise-Grade Support:** 24/7/365 access to core PostgreSQL committers and dedicated DBAs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 3459,
+              "end_index": 3544,
+              "part_index": null,
+              "text": "**Considerations:** High licensing costs for proprietary enterprise extensions (EPAS)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 3587,
+              "end_index": 3619,
+              "part_index": null,
+              "text": "**Offering:** **Crunchy Bridge**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 3623,
+              "end_index": 3713,
+              "part_index": null,
+              "text": "**Architecture:** Pure open-source PostgreSQL running on AWS, Azure, or GCP infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 3736,
+              "end_index": 3827,
+              "part_index": null,
+              "text": "**No Vendor Lock-in:** 100% vanilla PostgreSQL standard with zero proprietary storage layer"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3984,
+              "end_index": 4147,
+              "part_index": null,
+              "text": "**Custom Extensions & GUC Tweaks:** Greater control over PostgreSQL extensions (like PostGIS, pgvector, TimescaleDB) and server parameters compared to hyperscalers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              2
+            ],
+            "segment": {
+              "start_index": 4273,
+              "end_index": 4302,
+              "part_index": null,
+              "text": "**Offering:** **Aiven DBaaS**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 4583,
+              "end_index": 4700,
+              "part_index": null,
+              "text": "**Unified Data Platform:** Manage PostgreSQL alongside Kafka, Redis, ClickHouse, and OpenSearch with standard billing"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 5038,
+              "end_index": 5078,
+              "part_index": null,
+              "text": "| **Engine Type** | Enhanced / Decoupled"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 5038,
+              "end_index": 5101,
+              "part_index": null,
+              "text": "| **Engine Type** | Enhanced / Decoupled | Enhanced / Decoupled"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 5038,
+              "end_index": 5121,
+              "part_index": null,
+              "text": "| **Engine Type** | Enhanced / Decoupled | Enhanced / Decoupled | Standard Postgres"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5038,
+              "end_index": 5148,
+              "part_index": null,
+              "text": "| **Engine Type** | Enhanced / Decoupled | Enhanced / Decoupled | Standard Postgres | Extended / Oracle Compat"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5038,
+              "end_index": 5164,
+              "part_index": null,
+              "text": "| **Engine Type** | Enhanced / Decoupled | Enhanced / Decoupled | Standard Postgres | Extended / Oracle Compat | Pure Postgres"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 5038,
+              "end_index": 5180,
+              "part_index": null,
+              "text": "| **Engine Type** | Enhanced / Decoupled | Enhanced / Decoupled | Standard Postgres | Extended / Oracle Compat | Pure Postgres | Pure Postgres"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5183,
+              "end_index": 5285,
+              "part_index": null,
+              "text": "| **Multi-Cloud Deploy** | ❌ AWS Only | ❌ GCP Only | ❌ Azure Only | ✅ AWS, GCP, Azure, On-Prem"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5183,
+              "end_index": 5307,
+              "part_index": null,
+              "text": "| **Multi-Cloud Deploy** | ❌ AWS Only | ❌ GCP Only | ❌ Azure Only | ✅ AWS, GCP, Azure, On-Prem | ✅ AWS, GCP, Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 5183,
+              "end_index": 5325,
+              "part_index": null,
+              "text": "| **Multi-Cloud Deploy** | ❌ AWS Only | ❌ GCP Only | ❌ Azure Only | ✅ AWS, GCP, Azure, On-Prem | ✅ AWS, GCP, Azure | ✅ Multi-Cloud"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5328,
+              "end_index": 5408,
+              "part_index": null,
+              "text": "| **Oracle PL/SQL Support**| ❌ (Requires AWS SCT) | ❌ | ❌ | ✅ **Native**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 5423,
+              "end_index": 5448,
+              "part_index": null,
+              "text": "| **Uptime SLA** | 99.99%"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 5503,
+              "end_index": 5537,
+              "part_index": null,
+              "text": "| **Failover Time** | < 30 seconds"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5503,
+              "end_index": 5597,
+              "part_index": null,
+              "text": "| **Failover Time** | < 30 seconds | < 60 seconds | 60–120 seconds | Instant (Active-Active)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 5503,
+              "end_index": 5610,
+              "part_index": null,
+              "text": "| **Failover Time** | < 30 seconds | < 60 seconds | 60–120 seconds | Instant (Active-Active) | Sub-minute"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 5626,
+              "end_index": 5706,
+              "part_index": null,
+              "text": "| **Analytics Acceleration** | Read Replicas / Zero-ETL | Columnar Engine in RAM"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 6074,
+              "end_index": 6179,
+              "part_index": null,
+              "text": "You are migrating a massive legacy **Oracle database** to PostgreSQL and need native PL/SQL compatibility"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 6186,
+              "end_index": 6288,
+              "part_index": null,
+              "text": "You require an **Active-Active multi-region architecture** with zero-RPO cross-cloud disaster recovery"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 6340,
+              "end_index": 6427,
+              "part_index": null,
+              "text": "You are deeply committed to **AWS or GCP infrastructure** and need cloud-native scaling"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              5
+            ],
+            "segment": {
+              "start_index": 6434,
+              "end_index": 6537,
+              "part_index": null,
+              "text": "You suffer from high IOPS bottlenecks on standard PostgreSQL and need auto-scaling storage up to 128TB+"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 6544,
+              "end_index": 6643,
+              "part_index": null,
+              "text": "You need to perform real-time analytical scans on transactional data (AlloyDB Columnar Accelerator)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 6684,
+              "end_index": 6770,
+              "part_index": null,
+              "text": "You need strict compliance standards (FedRAMP High, DoD IL5) or specialized extensions"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 6879,
+              "end_index": 6979,
+              "part_index": null,
+              "text": "You want pure, un-forked open-source PostgreSQL across multiple public clouds without vendor lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 7011,
+              "end_index": 7127,
+              "part_index": null,
+              "text": "You want a single pane of glass to manage Postgres alongside Kafka, Redis, and ClickHouse across AWS, GCP, and Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 7269,
+              "end_index": 7449,
+              "part_index": null,
+              "text": "You want standard, reliable, and cost-effective PostgreSQL integrated natively into existing AWS/Azure VPCs, IAM, and infrastructure automation pipelines (Terraform/CloudFormation)"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=enterprise+managed+postgresql+providers+comparison&client=app-vertex-grounding&safesearch=active\">enterprise managed postgresql providers comparison</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=EDB+Postgres+AI+BigAnimal+Crunchy+Bridge+AlloyDB+Aurora+comparison&client=app-vertex-grounding&safesearch=active\">EDB Postgres AI BigAnimal Crunchy Bridge AlloyDB Aurora comparison</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "enterprise managed postgresql providers comparison",
+          "EDB Postgres AI BigAnimal Crunchy Bridge AlloyDB Aurora comparison"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "-kEPa4OsKbK6kdUPscexsQQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 2183,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1190,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1190
+      }
+    ],
+    "thoughts_token_count": 1891,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 5264,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

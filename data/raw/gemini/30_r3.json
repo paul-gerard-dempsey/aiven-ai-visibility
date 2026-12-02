@@ -1,0 +1,227 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:07:56 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=13351",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "To create an Apache Kafka® topic on Aiven using Terraform, you use the **`aiven/aiven` provider** and the **`aiven_kafka_topic` resource**.\n\n---\n\n### Step 1: Set Up the Terraform Provider\n\nCreate a `main.tf` file (or `provider.tf`) and declare the Aiven provider:\n\n```hcl\nterraform {\n  required_providers {\n    aiven = {\n      source  = \"aiven/aiven\"\n      version = \">= 4.0.0\"\n    }\n  }\n}\n\nprovider \"aiven\" {\n  api_token = var.aiven_api_token\n}\n\nvariable \"aiven_api_token\" {\n  type        = string\n  description = \"Aiven Authentication API Token\"\n  sensitive   = true\n}\n\nvariable \"project_name\" {\n  type        = string\n  description = \"Name of your Aiven Project\"\n  default     = \"my-aiven-project\"\n}\n```\n\n---\n\n### Step 2: Define the Kafka Service and Topic\n\nYou can either create a new Kafka service using Terraform or attach the topic to an existing Kafka service.\n\n#### Option A: Creating a new Kafka Service and Topic together\n\n```hcl\n# 1. Create the Aiven Kafka cluster\nresource \"aiven_kafka\" \"example_kafka\" {\n  project      = var.project_name\n  cloud_name   = \"aws-eu-west-1\"\n  plan         = \"startup-2\" # Make sure plan supports your desired replication factor\n  service_name = \"example-kafka-service\"\n}\n\n# 2. Create the Kafka Topic\nresource \"aiven_kafka_topic\" \"example_topic\" {\n  project      = var.project_name\n  service_name = aiven_kafka.example_kafka.service_name\n  topic_name   = \"my-first-topic\"\n  partitions   = 3\n  replication  = 2 # Replication factor cannot exceed the number of brokers in your plan\n\n  # Advanced configurations (Optional)\n  config {\n    retention_ms        = \"604800000\" # 7 days in milliseconds\n    cleanup_policy      = \"delete\"    # \"delete\" or \"compact\"\n    min_insync_replicas = \"1\"\n    max_message_bytes   = \"1048588\"\n  }\n\n  # Protect against accidental deletion via Terraform\n  termination_protection = true\n}\n```\n\n#### Option B: Adding a Topic to an *existing* Aiven Kafka Service\n\nIf your Kafka service was created manually or in a different Terraform state:\n\n```hcl\nresource \"aiven_kafka_topic\" \"example_topic\" {\n  project      = var.project_name\n  service_name = \"my-existing-kafka-service\" # Existing Aiven service name\n  topic_name   = \"my-second-topic\"\n  partitions   = 6\n  replication  = 3\n\n  config {\n    retention_ms   = \"86400000\" # 24 hours\n    cleanup_policy = \"compact,delete\"\n  }\n}\n```\n\n---\n\n### Step 3: Apply the Configuration\n\n1. **Set your Aiven API token** as an environment variable (or pass it via a `.tfvars` file):\n   ```bash\n   export TF_VAR_aiven_api_token=\"YOUR_AIVEN_API_TOKEN\"\n   ```\n\n2. **Initialize Terraform**:\n   ```bash\n   terraform init\n   ```\n\n3. **Preview changes**:\n   ```bash\n   terraform plan\n   ```\n\n4. **Apply to create the topic**:\n   ```bash\n   terraform apply\n   ```\n\n---\n\n### Key Attributes to Keep in Mind:\n\n* **`replication`**: Must be less than or equal to the number of nodes in your Kafka plan. Single-node plans (like `dev-1`) only support `replication = 1`.\n* **`termination_protection`**: Setting this to `true` prevents Terraform from destroying the topic if `terraform destroy` is executed.\n* **`config` block**: Accepts standard Kafka topic-level parameters (e.g., `retention_ms`, `retention_bytes`, `cleanup_policy`, `min_insync_replicas`, `max_message_bytes`).",
+            "thought": null,
+            "thought_signature": "Eo0XCooXAVjVB3svPlSNJutj79fi3zDC3k0t7ZqnpAK-NKLYTQNsSOyG3IJkEa-iJbtB6i1NVNsWDGJ1e2cD6GDO3EGFz-YszC0AcucD6Hoq7PW55BPkUdbcOK__SA9hOGCBS9q5ZIDueXmW0BKz9i6jRS6kVHaAno_0TvktB6iv1szX2K6BhIupZHK7UZCbxx70dHwdtGJBSwmy6ZzfPsQzxd_rmSwkeVOBAnngoP34f0H-AOPLJwlDQviVlelmUqi3S21L2mlSOJL1stfbNV_Qa2B2chKkGy7TXC-1vy3IdYCSPbIOjwGj9_R8wY7sj9jQBgSGKbyt1C-qEImkFWT1QeP-ilU9BmpaAdRqxVlP2CC8A-cqjV1bllhFiaAol79qyV8RDkidmlY7kCPvV91_6-mh2cddV-TNCd43DM2WiWQXRU6Y3AINn_HOaGJlVFjBEG93HxOJZPnqIOSCyQbJ7-pnw5bpEY4Wbm3G21kauYip67aCD5YhfO9lh_pz8dUWxAFb0TfMQStI0-fUsq6-btrHqkF8WYdmXI6ZQEHuen44hMJJ3SzocI0cHgCd9SYx9sMn2o8PzFkeRV4rN0aGejlRW5GFPYBk0sy3OnTymOQEWUg7IP4cD_1hCh85kRzVVpwSzHfjZ7I0poqGeMh2LNdDZ6PF96SFeNFjzD48gOKaMJzVraF9KKW9s3S-G4l94fv1fh5GMNT3tkGgJCCEuKZ4XF8UDUgGOsizz0Hem8BZN1hTpa6leD5htDealo_HqPDqPbcod7fRU_EnvatecG3Jp8TgsxF3oBFUQs1CECZK4p1cB8xIAvLa5dUqQvPghR6dlUyEOugofejJCCwtGYwKpZ1SFKPXWSfQIF7vpKhSU2Y7p707qQ1qOHGoVA7YsBFXEQ3DuIbwjTHL5wkOOlo8XnDWiY8DM8LKqNSwqHYnyjEKNkJIaQjPg4KO0WEJoql6sByx6d1YOcCOt6dl3FQekyXG2mzd7MQEVcKvBEnFlJUAKnvKP1DRUPnPiUqoXaTcHqIR6NfhjMSCHBJuBFnVhAmkJVkb8bAv9XKdth1pQBtFfLgPaO6fQSd_xdaEsmyRTc0EbxTLowFrou9vwLjOpReAAMeD0ONK_trtMTZZQbBNrvkM4_5D4ebdNOZN20F8UR6NwmstvOStoEA12T8CncTnDhnaYJL__nSWeSSz0emnMKElmYBt-orzZBzV5zIOKLhpwT48K8846nnHQUxq9W_mdzXqk7yqfiCCAdUbp0CVsNAuL4YMTJXOeqLEictt5m8PYZbu97x6-MLu3TMVEQtZCp6Wq-y5sY216q60342w0jhSeuFxfkuLTHamfQ_HTJOqSgqWsDXog5c-T0QmgCN34esqJZbeH7AjDvB-lW0f4-4a9h3JPwSeOb6HChzlIozkfYv1I8UFR019tBS0w3VhWie9aJt0KczhI2VEmy0XPRBegu0f2gBQ3LA0Lpoys28z72dIheL_vmB1eIf4ktrinCRC2hWsMcMiLPSJAVuPIxA7KNN1pKA6ISJjW4M6XvS6-v936DaqBprNi8N0godrYVoo94AlrmvU_v_kzKOYufqR6l-5i6HFG7Snf1jFVbrpeVpdaN2jhnTKqsZxDdfAWjPN5RhTvUsgnFYV187bSCfq20QVj8p0gRxAR_vRuE8HX-ruYpszHTBBRlrKnsUxMlaDRP1JC-4I9TDCoAMrb_D_yP5Ekh4skP-JMt9GbpiIkTqjTA9JQA87di-EaDBEzHQZWvr19c3mf6DBD3UU6xcpVnmqcB7B8rG56bQmYCpAfJCflh0kI-2T8uA0B0mw0wSJ_MQVUaE5XKWZvIf_yaJONJ7HX8_VjRo0-GKMysk80DaHgFVGhxaV_jBx_2mn7UlXBfYIcJ43j4ddPAVXQHohdL3_JttUEns0-7Rwg5eDa8pIYuuapVmREydi2n1AfwVs7_tAuN1XY6-30fcnOCqpd7EtlD8ZCj7rfVd3x4kEzm2xgIJgG2UqcwK0F5ew-Nxil-55443EqpxPCs5XREfS3is1Eu2Ac3Q_ZusFuFGQf1Aa-An3yqxcpYzTO929Ww8VB9I1NE2DNoIQzxwMuQ8T2YKtA-CQdULzRsxC33JnJvQez4GKfJOEeU1gD3aE6SOth-KCtWPk8MF8mAfPFbeMfE5j-FIt8reeJ8-VUHq3LcQYJJoZIF_J_JQaqJxd3Oy_b_9aSQiZVl9UGmDF9c3sR6gVrEKLQzIUpULGrlNybYExaLAa363DiiP1i8uQjqasjU7ljK4DMWluHtHNZ7MYPV74dh7egjhmYxbVAQeRpAK7In-6aAlmBlxQdnbnpmqe2fmHGNYFfYvZMbPLDyKXTg4dhDGgdZW55_WWwuN34PcuEfGri3MnvHRfLEsa3daMPBP2Yhv0yiVN9IOqSshQLm0DNcDilkTAs-Rfnl_LhCytwF29ePDlL6y9ZVUcwh_0MFwlpws1RfVGOZ41oPQ36b2igA7-9dAz2eoW3IwvQojTDQXNRWlfd48IQ7j00JtIht5dn9g7gsgIusTKOIOXlzdv9gaFgxzx6monfOACzH-yif13efsmzpK6lleKUoTaW6G_wwJ2eV-oJGUniJ7Wn4LzfPqwXM-TSswU9H8ZVLbGHiZHALdzc5x9IyL3hN4TUlpOwJIRpjw9WGD7OVdqoo2WK1n3y0WPAcCaS1Q74n_VQDGkoV3wIZv94UDEr3G7YCjEZvTfsknuduoYizgoix0q91cSQOEqrgGc0G9mOugwyGfhi3Q9i3CWopD7kZ8z5j2qML6nVUW1JIp7TNOKu7uccIfR1klR9QQ1eliH_fvHiTZ3wIZw-ptPhfqrtpEDxS1nolHPum0e1kGffr17DoJ2jLB3HwA3pZe4UrTyWI38bF2RwaJ-dq0iKlUhRG0LF9oqClLoeHH6BbEtS0s9B_nGKxFpmkq134ZXH-j3Pg_hUg74IJH0J4l7JCA-A19Pu0RQ3wmPwpyuJI5DEUwK8meVfNDmuB943njMK3aM5uH52rM_tBj7qwQK0teidhKL6xRsruYcr7nKKRJ5q1RxWvB5lHtUZszTNVGCLqD1vlqlk2jDJjOJWMA4Mba_tI5N09LP-9VqzCYohAqzYX9LgtUUabCwsma_7_d_w2X2hEkUqPQL4bqAfB2GIqjQOqPghaamANXOLD8olekBlOe8u0njAJX4xP-t38eeP1tTKIvRivqwrmODJbBF_1avN_YFrqdIl9srKybkPmL5BHW4R_pbMfYBbPcIYRAAO9Kro0vkilFu_XFM4ij6eBMoP3ZdxJgkDIqu1FPa6WTcR6W7CECoMg11vEK9xXhS2Fuc4zbrV5Kf6aTjYgK3hQSQjpaCG-witfpp6b6EUTc91rIv0cPdv8IBSjajnXmoJChqybyi47ADnwqu6e1KJP0Om6xwLR_TYyeYPNvzdmza9O3WbmwP99hdTqyMBgxEJGjwsOlGIWjswa9CsqqlPYoo1xmk-jIs5-REt5vsct42x2s7C9xSlu8QcO8-I0IK39TLDg7_JzOQZCmLpK7yuq_MVUIs1YnXoNZtlPe8jOJy3a_T4HnvlximDWJ11LPZEQtBhAp_P-yChgZKzb327f3MvlJdyjcl4gImj2EYM4w87n7IKZKCs8B7SzanNwk6X_EjHC35C0_KpJcgYXHi8SgttclkRSVblUY6PeyNJX32FHqSDDOGKQhBRhXQrx0UdPVKmwrWO7kp62r99VhL_kzzL9KMaHOxoW2JwDC7OTLYHzO4QmyVq1GzrXmNR5oAXeg5A_w_bslciMd6kPy4rYmFVgaqgjnwlATFuBHVh6YltgTLUOpvlzm3zEQuMUGaQRGKIEYe_Qmw2wm8qIWDCMLPMzsY41f_YoJ1yqWwKEti9jFGKApW231y-qDIIEe1NuWUjlKr0Z4z1_CAPikhbc49w1MJiB9ezqc=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "terraform.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfcNydonMzoGPIXrkzHQFpy67cfBUiPvkWd0V__U0TpSIqGhv2-tvYCyqbdJe2ywHeqI37qGRBzTjJ6WjJVMGh9j6xcJt4USzJIcJz0vOvikjeZi_iQDigakGnabMUH4ZkzH2Jd5BIcLyVr807di_8f-mnmTpFMkdGdey7vd8vMuvmQEs4jnWDiNdO"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1vlfw4xsRdfezW-NrsMcHZ6GwE3U-fivY5-Xesvrm8gqdF8LoVX3w0mg75LsPiGqrHU5zwtsxqLjX4GncTn9kgmV2rE329tKjLskcR9wwkcDk4XvnyFEFrXGQCbYQN5N5hT3GeM1ap7qqomgTq3YshiLHg1A="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "terraform.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF432KeAHfDn-DgPvBKuuma2azMbZTgnzu7GeoHkB_W3qdx94ELAS6QQCR7IMwaGDaWUUofP7-0GdScLeen3zaCOQaytnrfHIvEcfsu8WR5wzJc0mRA-58xKDFuLfNOejbmiNQbtbGqLZWuppU_I3xLfeU9LZuvfRf4L4rq67rTLgK0ob1OgU34e1WY"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 139,
+              "part_index": null,
+              "text": "To create an Apache Kafka® topic on Aiven using Terraform, you use the **`aiven/aiven` provider** and the **`aiven_kafka_topic` resource**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 190,
+              "end_index": 263,
+              "part_index": null,
+              "text": "Create a `main.tf` file (or `provider.tf`) and declare the Aiven provider"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 762,
+              "end_index": 868,
+              "part_index": null,
+              "text": "You can either create a new Kafka service using Terraform or attach the topic to an existing Kafka service"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 2396,
+              "end_index": 2485,
+              "part_index": null,
+              "text": "**Set your Aiven API token** as an environment variable (or pass it via a `.tfvars` file)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              2
+            ],
+            "segment": {
+              "start_index": 2805,
+              "end_index": 2892,
+              "part_index": null,
+              "text": "**`replication`**: Must be less than or equal to the number of nodes in your Kafka plan"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 2961,
+              "end_index": 3093,
+              "part_index": null,
+              "text": "**`termination_protection`**: Setting this to `true` prevents Terraform from destroying the topic if `terraform destroy` is executed"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              2
+            ],
+            "segment": {
+              "start_index": 3097,
+              "end_index": 3266,
+              "part_index": null,
+              "text": "**`config` block**: Accepts standard Kafka topic-level parameters (e.g., `retention_ms`, `retention_bytes`, `cleanup_policy`, `min_insync_replicas`, `max_message_bytes`)"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=aiven+terraform+kafka+topic+resource+example&client=app-vertex-grounding&safesearch=active\">aiven terraform kafka topic resource example</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "aiven terraform kafka topic resource example"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "L0UPa8TjFeCivdIP3YOamAU",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1051,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 360,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 360
+      }
+    ],
+    "thoughts_token_count": 1139,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2550,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

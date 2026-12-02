@@ -1,0 +1,222 @@
+{
+  "id": "resp_01ce4086fdb91cdb006b0f3383527887d2b6588807ffc6f2c3",
+  "access_programs": null,
+  "created_at": 1796158339.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_01ce4086fdb91cdb006b0f3384068487d28927905c16dafe46",
+      "action": {
+        "type": "search",
+        "queries": [
+          "enterprise managed PostgreSQL providers AWS RDS Aurora Azure PostgreSQL Google Cloud SQL AlloyDB enterprise SLA",
+          "managed PostgreSQL enterprise providers Crunchy Bridge Aiven EDB BigAnimal Neon Timescale enterprise SLA PostgreSQL"
+        ],
+        "query": "enterprise managed PostgreSQL providers AWS RDS Aurora Azure PostgreSQL Google Cloud SQL AlloyDB enterprise SLA",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_01ce4086fdb91cdb006b0f3387b65887d2aabffa2f29308a94",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:aws.amazon.com rds sla multi az aurora 99.99 PostgreSQL",
+          "site:cloud.google.com alloydb sla 99.99 cloud sql sla enterprise plus",
+          "site:learn.microsoft.com azure postgresql flexible server high availability 99.99",
+          "Crunchy Bridge SLA Snowflake Neon Databricks enterprise SLA Supabase enterprise Tiger Cloud PostgreSQL official"
+        ],
+        "query": "site:aws.amazon.com rds sla multi az aurora 99.99 PostgreSQL",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_01ce4086fdb91cdb006b0f338c1f5c87d2bce036c603d86dd5",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 2324,
+              "start_index": 2217,
+              "title": "PostgreSQL: Hosting Providers - North America",
+              "type": "url_citation",
+              "url": "https://www.postgresql.org/support/professional_hosting_northamerica/?utm_source=openai"
+            },
+            {
+              "end_index": 3486,
+              "start_index": 3417,
+              "title": "Amazon RDS SLA",
+              "type": "url_citation",
+              "url": "https://aws.amazon.com/rds/sla/?utm_source=openai"
+            },
+            {
+              "end_index": 4729,
+              "start_index": 4660,
+              "title": "Amazon RDS SLA",
+              "type": "url_citation",
+              "url": "https://aws.amazon.com/rds/sla/?utm_source=openai"
+            },
+            {
+              "end_index": 5945,
+              "start_index": 5838,
+              "title": "Cloud SQL editions overview  |  Cloud SQL for PostgreSQL  |  Google Cloud Documentation",
+              "type": "url_citation",
+              "url": "https://docs.cloud.google.com/sql/docs/postgres/editions-intro?utm_source=openai"
+            },
+            {
+              "end_index": 6722,
+              "start_index": 6641,
+              "title": "AlloyDB for PostgreSQL | Google Cloud",
+              "type": "url_citation",
+              "url": "https://cloud.google.com/products/alloydb?utm_source=openai"
+            },
+            {
+              "end_index": 7351,
+              "start_index": 7215,
+              "title": "What Is Azure Database for PostgreSQL flexible server? - Azure Database for PostgreSQL | Microsoft Learn",
+              "type": "url_citation",
+              "url": "https://learn.microsoft.com/azure/postgresql/flexible-server/overview?WT.mc_id=AZ-MVP-5004796&utm_source=openai"
+            },
+            {
+              "end_index": 8563,
+              "start_index": 8504,
+              "title": "Managed PostgreSQL as a service | Aiven",
+              "type": "url_citation",
+              "url": "https://aiven.io/postgresql?utm_source=openai"
+            },
+            {
+              "end_index": 9290,
+              "start_index": 9186,
+              "title": "Real Enterprise Postgres by Real Postgres Experts | EDB",
+              "type": "url_citation",
+              "url": "https://www.enterprisedb.com/solutions/enterprise-grade-postgres?utm_source=openai"
+            },
+            {
+              "end_index": 10796,
+              "start_index": 10689,
+              "title": "PostgreSQL: Hosting Providers - North America",
+              "type": "url_citation",
+              "url": "https://www.postgresql.org/support/professional_hosting_northamerica/?utm_source=openai"
+            }
+          ],
+          "text": "# Enterprise managed PostgreSQL providers compared — December 2026\n\nEnterprise managed PostgreSQL providers fall into four broad categories: hyperscalers, PostgreSQL specialists, serverless platforms, and PostgreSQL-compatible distributed databases.\n\nThe best provider depends on your availability requirements, workload characteristics, regulatory obligations, cloud strategy, and desired level of operational control.\n\n## 1. Enterprise provider comparison\n\n| Provider | Best for | Key differentiator | Relative cost* | Lock-in |\n|---|---|---|---|---|\n| Amazon RDS PostgreSQL | General enterprise workloads | AWS integration and conventional PostgreSQL | $$ | Low–Medium |\n| Amazon Aurora PostgreSQL | High-throughput transactional systems | Distributed storage and read scaling | $$$ | High |\n| Google Cloud SQL | General-purpose GCP workloads | Managed standard PostgreSQL | $$ | Low–Medium |\n| Google AlloyDB | Performance-intensive workloads | Optimized storage and analytical processing | $$$ | Medium–High |\n| Azure PostgreSQL Flexible Server | Microsoft-centric enterprises | Azure and identity integration | $$ | Low–Medium |\n| Crunchy Bridge | PostgreSQL-centric organizations | PostgreSQL expertise and portability | $$ | Low |\n| Aiven | Multi-cloud enterprises | Unified open-source data infrastructure | $$$ | Low–Medium |\n| EDB | Regulated enterprises and Oracle migrations | Enterprise tooling and PostgreSQL expertise | $$$$ | Low–Medium |\n| Neon | Serverless applications and development platforms | Database branching and elastic compute | $–$$$ | Medium |\n| Supabase | Enterprise application development | Integrated database, authentication and APIs | $–$$$ | Medium |\n| Tiger Cloud (Timescale) | Time-series and event data | Specialized PostgreSQL extensions | $$–$$$ | Medium |\n| Instaclustr | Managed open-source infrastructure | Outsourced operational expertise | $$$ | Low–Medium |\n| ScaleGrid | Infrastructure ownership and flexibility | Bring-your-own-cloud deployment | $$–$$$ | Low |\n\nThe major architectural distinction is between conventional PostgreSQL hosting and services such as Aurora and AlloyDB, which introduce proprietary infrastructure to improve performance and scalability. ([postgresql.org](https://www.postgresql.org/support/professional_hosting_northamerica/?utm_source=openai))\n\n*Relative costs and lock-in levels are qualitative assessments, not measured benchmarks or binding vendor quotations.*\n\n## 2. Availability and reliability\n\n| Provider | Published availability SLA | Architecture |\n|---|---:|---|\n| AWS RDS PostgreSQL | Up to 99.99% | Multi-AZ instances or clusters |\n| AWS Aurora PostgreSQL | Up to 99.99% | Distributed storage |\n| Google Cloud SQL Enterprise | 99.95% | Regional high availability |\n| Google Cloud SQL Enterprise Plus | 99.99% | Enhanced high availability |\n| Google AlloyDB | 99.99% in most regions | Distributed storage, multi-zone compute |\n| Azure PostgreSQL | Up to 99.99% | Zone-redundant standby |\n| Aiven | Up to 99.99% | Replicated PostgreSQL |\n| Crunchy Bridge | Confirm contractual SLA | PostgreSQL high availability |\n| EDB | Plan and contract dependent | Enterprise HA options |\n| Neon | Plan and contract dependent | Separated compute and storage |\n| Supabase | Plan and contract dependent | Configuration dependent |\n\nPublished SLAs generally depend on the deployment topology, region, service tier and contractual exclusions. ([aws.amazon.com](https://aws.amazon.com/rds/sla/?utm_source=openai))\n\nTo put these availability figures into perspective:\n\n| Availability | Monthly downtime equivalent (30 days) | Annual downtime equivalent |\n|---|---:|---:|\n| 99.9% | 43.2 minutes | 8.76 hours |\n| 99.95% | 21.6 minutes | 4.38 hours |\n| 99.99% | 4.32 minutes | 52.6 minutes |\n| 99.999% | 25.9 seconds | 5.26 minutes |\n\nAn SLA is not a guarantee of actual recovery time, data durability or application availability. Enterprises should separately negotiate and test recovery time objectives (RTO) and recovery point objectives (RPO).\n\n## 3. Detailed provider assessments\n\n### Amazon RDS for PostgreSQL — Best conventional AWS option\n\n**Strengths:** Established managed database service, native AWS networking and security integration, automated backups, point-in-time recovery and Multi-AZ deployment options.\n\n**Weaknesses:** Restricted administrative access, extension limitations, additional infrastructure charges and primarily vertical write scaling.\n\n**Best suited to:** Enterprise ERP systems, SaaS platforms, financial applications and existing AWS infrastructure.\n\nFor most conventional PostgreSQL applications already running on AWS, this would be my starting point. ([aws.amazon.com](https://aws.amazon.com/rds/sla/?utm_source=openai))\n\n### Amazon Aurora PostgreSQL — Best AWS performance-oriented option\n\n**Strengths:** Distributed storage architecture, read-replica scaling, serverless compute options and high availability.\n\n**Weaknesses:** Greater architectural lock-in, potentially complicated cost modeling, PostgreSQL compatibility differences and more involved migration planning.\n\n**Best suited to:** Large SaaS platforms, e-commerce, high-concurrency transactional applications and read-intensive workloads.\n\nChoose Aurora over RDS when workload testing demonstrates a meaningful performance, availability or scaling benefit—not simply because it is the premium AWS offering.\n\n### Google Cloud SQL — Best conventional GCP option\n\n**Strengths:** Standard PostgreSQL engine, straightforward migration, GCP integration and enhanced availability through Enterprise Plus.\n\n**Weaknesses:** Traditional primary-instance write scaling, restricted administrative access and potential costs from replicas and HA infrastructure.\n\n**Best suited to:** Enterprise applications, microservices and conventional transactional databases hosted on GCP. ([docs.cloud.google.com](https://docs.cloud.google.com/sql/docs/postgres/editions-intro?utm_source=openai))\n\n### Google AlloyDB — Best performance-oriented GCP option\n\n**Strengths:** Optimized database architecture, analytical acceleration, scalable read pools, vector workloads and managed disaster recovery options.\n\n**Weaknesses:** Greater dependence on Google-specific infrastructure and a potentially higher cost floor than conventional PostgreSQL.\n\n**Best suited to:** High-throughput transactional systems, large databases and mixed transactional/analytical workloads.\n\nAlloyDB is particularly interesting when an organization wants to perform more analytical processing directly against its operational database. Vendor performance claims should still be validated against your actual workload. ([cloud.google.com](https://cloud.google.com/products/alloydb?utm_source=openai))\n\n### Azure PostgreSQL Flexible Server — Best Microsoft ecosystem option\n\n**Strengths:** Azure ecosystem integration, configurable maintenance, zone-redundant HA, synchronous standby replication and multiple compute tiers.\n\n**Weaknesses:** Regional feature differences, restricted extensions and increased cost for redundant deployments.\n\n**Best suited to:** Enterprises standardized on Microsoft Azure, hybrid infrastructure and organizations modernizing traditional enterprise applications. ([learn.microsoft.com](https://learn.microsoft.com/azure/postgresql/flexible-server/overview?WT.mc_id=AZ-MVP-5004796&utm_source=openai))\n\n### Crunchy Bridge — Best for PostgreSQL portability\n\n**Strengths:** PostgreSQL-focused engineering expertise, conventional database architecture, extension flexibility and reduced dependence on proprietary database engines.\n\n**Weaknesses:** Smaller surrounding cloud ecosystem than hyperscalers, and enterprise-specific commercial and compliance requirements need individual verification.\n\n**Best suited to:** Engineering-driven organizations, PostgreSQL-heavy SaaS companies and enterprises concerned about database portability.\n\n### Aiven — Best multi-cloud managed data platform\n\n**Strengths:** Multi-cloud strategy, managed PostgreSQL alongside other open-source data services, dedicated infrastructure options, private networking and enterprise security capabilities.\n\n**Weaknesses:** Potential managed-service premium and an additional vendor between the enterprise and its underlying cloud provider.\n\n**Best suited to:** Enterprises operating across multiple clouds or managing PostgreSQL alongside Kafka, OpenSearch and other data infrastructure.\n\nAiven advertises a 99.99% uptime SLA for its PostgreSQL service, subject to applicable terms. ([aiven.io](https://aiven.io/postgresql?utm_source=openai))\n\n### EDB — Best traditional enterprise PostgreSQL specialist\n\n**Strengths:** Deep PostgreSQL expertise, enterprise support, migration services, Oracle compatibility options and enterprise database management tooling.\n\n**Weaknesses:** Potential licensing and support premiums, with additional complexity when adopting proprietary enterprise extensions.\n\n**Best suited to:** Banks, insurance companies, government organizations, large regulated enterprises and Oracle database modernization programs.\n\nEDB is particularly worth evaluating when replacing Oracle rather than simply hosting an existing PostgreSQL application. ([enterprisedb.com](https://www.enterprisedb.com/solutions/enterprise-grade-postgres?utm_source=openai))\n\n### Neon — Best serverless PostgreSQL architecture\n\n**Strengths:** Database branching, compute-storage separation, elastic resource allocation and developer-oriented workflows.\n\n**Weaknesses:** Usage-sensitive economics, potential compute activation latency and a different operational architecture from traditional PostgreSQL.\n\n**Best suited to:** SaaS development platforms, AI applications, ephemeral testing environments, variable workloads and database-per-tenant architectures.\n\n### Supabase — Best integrated application backend\n\n**Strengths:** PostgreSQL combined with authentication, generated APIs, real-time capabilities and application-development infrastructure.\n\n**Weaknesses:** Broader platform dependency if applications rely heavily on its integrated services, and potentially unnecessary components for database-only customers.\n\n**Best suited to:** Product engineering teams that want a managed application backend rather than just a database.\n\n### Tiger Cloud — Best specialized time-series PostgreSQL option\n\n**Strengths:** Time-series processing, compression, continuous aggregates and PostgreSQL-based analytical capabilities.\n\n**Weaknesses:** Specialized extension dependencies and less compelling differentiation for conventional transactional workloads.\n\n**Best suited to:** IoT, financial market data, telemetry, observability, industrial monitoring and event analytics. ([postgresql.org](https://www.postgresql.org/support/professional_hosting_northamerica/?utm_source=openai))\n\n## 4. Qualitative enterprise scorecard\n\nThe following scores represent architectural suitability and my assessment of the providers, not independent performance measurements.\n\nScale: 1 = weak fit, 5 = strong fit.\n\n| Provider | Enterprise operations | Scalability | Portability | Cost predictability | Developer experience | Multi-cloud |\n|---|---:|---:|---:|---:|---:|---:|\n| AWS RDS | 5 | 4 | 4 | 4 | 3 | 1 |\n| AWS Aurora | 5 | 5 | 3 | 3 | 4 | 1 |\n| Google Cloud SQL | 5 | 4 | 4 | 4 | 4 | 1 |\n| Google AlloyDB | 5 | 5 | 3 | 3 | 4 | 2 |\n| Azure PostgreSQL | 5 | 4 | 4 | 4 | 3 | 1 |\n| Crunchy Bridge | 4 | 4 | 5 | 4 | 4 | 5 |\n| Aiven | 5 | 4 | 4 | 4 | 4 | 5 |\n| EDB | 5 | 4 | 4 | 3 | 3 | 5 |\n| Neon | 4 | 5 | 4 | 3 | 5 | 3 |\n| Supabase | 4 | 4 | 3 | 3 | 5 | 2 |\n| Tiger Cloud | 4 | 4 | 3 | 3 | 4 | 3 |\n\nMulti-cloud here refers to deployment flexibility, not necessarily transparent failover or active-active replication across cloud providers.\n\n## 5. Enterprise security and compliance\n\nFor regulated or mission-critical environments, I would treat security and compliance capabilities as mandatory procurement gates rather than optional scoring criteria.\n\n| Requirement | What to verify |\n|---|---|\n| SOC 2 Type II | Actual audit report and service scope |\n| ISO 27001 | Certification scope |\n| HIPAA | Signed BAA and eligible services |\n| PCI DSS | Applicable service and responsibility matrix |\n| FedRAMP | Exact service, region and authorization level |\n| GDPR | DPA, subprocessors and data residency |\n| Private networking | VPC peering, PrivateLink or equivalent |\n| Encryption | Encryption at rest and in transit |\n| Customer-managed keys | BYOK, CMK and key rotation |\n| Identity management | SSO, SAML, RBAC and database authentication |\n| Audit logging | SQL activity and administrative events |\n| Disaster recovery | Cross-region replication and tested recovery |\n| Infrastructure isolation | Dedicated compute and tenancy boundaries |\n| Enterprise support | 24/7 coverage and contractual response times |\n| Exit strategy | Data export and migration capabilities |\n\nCompliance certifications alone do not make an application compliant. Confirm that the specific database service, deployment region and purchased tier fall within the relevant certification scope.\n\n## 6. Enterprise pricing and total cost of ownership\n\nComparing advertised starting prices is rarely useful for enterprise deployments. A production database typically incurs several additional costs.\n\nConsider an illustrative production configuration with 8 vCPUs, 32 GB RAM, 1 TB of storage, multi-zone HA, point-in-time recovery, private networking and enterprise support.\n\n| Configuration | Illustrative monthly budget |\n|---|---:|\n| Conventional managed PostgreSQL, single node | $300–$900 |\n| Conventional managed PostgreSQL, multi-zone HA | $700–$2,000 |\n| Performance-optimized managed PostgreSQL | $1,000–$3,500 |\n| Specialist managed PostgreSQL | $800–$3,000 |\n| Enterprise PostgreSQL with premium support | $1,500–$5,000+ |\n| Multi-region mission-critical deployment | $3,000–$15,000+ |\n\nThese are planning assumptions, not verified December 2026 prices for individual vendors. Actual quotations can fall outside these ranges.\n\nThe total cost model should include:\n\n- Primary compute and memory.\n- Standby servers and read replicas.\n- Storage capacity, IOPS and throughput.\n- Backup storage and retention.\n- Inter-region replication and network egress.\n- Connection pooling and database proxies.\n- Monitoring, logging and observability.\n- Enterprise support and software licensing.\n- Development, testing and staging databases.\n- Internal DBA and infrastructure engineering costs.\n- Migration and eventual vendor exit costs.\n\n**A cheaper database instance does not necessarily translate into a lower total cost of ownership.**\n\n## 7. Distributed PostgreSQL alternatives\n\nIf the requirement is horizontal write scaling, global distribution or multi-region resilience, conventional managed PostgreSQL may not be sufficient.\n\n| Provider | Architecture | Best suited to |\n|---|---|---|\n| YugabyteDB Aeon | Distributed SQL | Horizontally scalable PostgreSQL-compatible applications |\n| CockroachDB Cloud | Distributed SQL | Globally distributed transactional systems |\n| Google Cloud Spanner | Distributed database with PostgreSQL interface | Global consistency and large-scale transactions |\n| Amazon Aurora DSQL | Distributed SQL | AWS-native distributed transactional applications |\n\nThese products should be evaluated separately. PostgreSQL wire-protocol or SQL compatibility does not imply complete PostgreSQL feature, extension or behavioral compatibility.\n\n## 8. Best provider by enterprise use case\n\n| Enterprise requirement | Recommended shortlist |\n|---|---|\n| General enterprise PostgreSQL | AWS RDS, Cloud SQL, Azure |\n| High-performance OLTP | Aurora, AlloyDB |\n| Minimal database vendor lock-in | Crunchy Bridge, Aiven |\n| Multi-cloud deployment | Aiven, Crunchy Bridge, EDB |\n| Oracle migration | EDB |\n| Financial services | EDB, AWS RDS, Azure |\n| Regulated industries | EDB, Azure, AWS RDS, Crunchy Bridge |\n| Large multi-tenant SaaS | Aurora, AlloyDB, Crunchy Bridge |\n| Database-per-tenant SaaS | Neon |\n| Serverless PostgreSQL | Neon, Aurora Serverless |\n| Development and testing | Neon, Supabase |\n| AI and vector search | AlloyDB, Neon, Supabase |\n| Time-series and IoT | Tiger Cloud |\n| Bring-your-own-cloud | ScaleGrid, EDB |\n| Global distributed writes | YugabyteDB, CockroachDB, Spanner |\n\n## 9. Recommended enterprise procurement framework\n\nI would use the following weighted evaluation model for an enterprise RFP:\n\n| Evaluation criterion | Weight |\n|---|---:|\n| Availability and disaster recovery | 20% |\n| Security and compliance | 20% |\n| Performance and scalability | 15% |\n| Three-year total cost of ownership | 15% |\n| PostgreSQL compatibility and portability | 10% |\n| Support and operational expertise | 10% |\n| Cloud and infrastructure integration | 5% |\n| Developer experience and automation | 5% |\n| **Total** | **100%** |\n\nThe proof of concept should test sustained transaction throughput, p95/p99 query latency, failover under load, connection recovery, backup restoration, replication lag, maintenance interruptions and data migration. Test with production-like data volumes rather than relying exclusively on vendor benchmarks.\n\n## Final recommendation\n\nFor a general enterprise procurement exercise, I would start with five candidates:\n\n| Provider | Reason to shortlist |\n|---|---|\n| **Amazon RDS PostgreSQL** | Conventional enterprise-managed PostgreSQL baseline |\n| **Amazon Aurora or Google AlloyDB** | Performance-oriented alternative |\n| **Crunchy Bridge** | PostgreSQL expertise and portability |\n| **Aiven** | Multi-cloud and managed open-source infrastructure |\n| **EDB** | Enterprise support, regulated environments and migration expertise |\n\nFor an Azure-centric enterprise, substitute Azure PostgreSQL Flexible Server for AWS RDS. For a GCP-centric enterprise, substitute Cloud SQL.\n\nMy default recommendation would be conventional managed PostgreSQL unless there is a demonstrated requirement for a specialized architecture. It generally preserves more flexibility and reduces unnecessary migration complexity. Adopt Aurora, AlloyDB, Neon or a distributed SQL platform when the associated architectural benefits justify the trade-offs.\n\n**Scope and limitations:** I have assumed a production-grade enterprise OLTP workload, with high availability and commercial support, rather than a small application or globally distributed database. Published availability figures were checked against available provider documentation, but the qualitative scores, cost estimates and recommendations are not independently benchmarked. Exact pricing, ownership arrangements, compliance coverage, extension support, regional availability and negotiated enterprise SLAs should be confirmed directly with shortlisted vendors before procurement.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158371.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 16897,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 3901,
+    "output_tokens_details": {
+      "reasoning_tokens": 128
+    },
+    "total_tokens": 20798
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

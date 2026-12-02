@@ -1,0 +1,177 @@
+{
+  "background": false,
+  "completed_at": 1796163100,
+  "created_at": 1796163100,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_40fb12d8-6ca2-40cc-8747-4e0c52e515d2",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Where can I run ClickHouse without managing servers?"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "last_updated": "2026-11-20",
+          "snippet": "Deployment modes - ClickHouse Documentation\n...\n# Deployment modes\nClickHouse offers five deployment options that all use the same powerful database engine, just packaged differently to suit your specific needs.\n...\nAt its core, all deployment options **use the same powerful ClickHouse database engine** – what differs is how you interact with it and where it runs.\n...\nThis guide explores the five main ways to deploy and use ClickHouse: - ClickHouse Server for traditional client/server deployments\n- ClickHouse Cloud for fully managed database operations\n- ClickHouse CLI for local development and cloud management\n- clickhouse-local for command-line data processing\n- chDB for embedding ClickHouse directly in applications\n...\n## ClickHouse Server\nWhen it comes to deployment flexibility, ClickHouse Server can be installed on your local machine for development or testing, deployed to major cloud providers like AWS, GCP, or Azure for cloud-based operations, or set up on your own on-premises hardware.\n...\n## ClickHouse Cloud\nClickHouse Cloud is a fully managed version of ClickHouse that removes the operational overhead of running your own deployment.\n...\nClickPipes provides a robust data ingestion framework, allowing you to easily connect and stream data from various sources without managing complex ETL pipelines.\n...\nThe managed nature of the service means you don’t need to worry about updates, backups, scaling, or security patches – these are all handled automatically.\n...\n## ClickHouse CLI\nThe ClickHouse CLI (`clickhousectl`, alias `chctl`) is a command-line tool for local ClickHouse and Postgres development and for ClickHouse Cloud management.\nIt installs ClickHouse versions, launches and manages local servers, and runs queries.\nFor local development, `clickhousectl` installs any ClickHouse version and runs named servers in a project directory marked by `clickhousectl local init`.\nConnect with `clickhousectl local client`, which runs that version’s `clickhouse-client`.\n...\nWith Docker running, `clickhousectl local postgres` starts local Postgres servers the same way.\n...\n## clickhouse-local\nclickhouse-local is a powerful command-line tool that provides the complete functionality of ClickHouse in a standalone executable.\nIt’s essentially the same database as ClickHouse Server, but packaged in a way that lets you harness all of ClickHouse’s capabilities directly from the command line without running a server instance.\n...\n## chDB\nThis deployment option brings ClickHouse’s powerful OLAP capabilities directly into your application’s process, eliminating the need for a separate database installation.",
+          "source": "web",
+          "title": "Deployment modes - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/get-started/about/deployment-modes"
+        },
+        {
+          "id": 2,
+          "last_updated": "2026-11-14",
+          "snippet": "Deployment options - ClickHouse Documentation\n1. Services and infrastructure\n2. Plan and deploy\n# Deployment options\nDeployment options available for ClickHouse customers\nClickHouse provides a range of deployment options to cater to diverse customer requirements, offering varying degrees of control, compliance, and operational overhead.\n...\n## ClickHouse Cloud\nClickHouse Cloud is a fully managed, cloud-native service that delivers the power and speed of ClickHouse without the operational complexities of self-management.\nThis option is ideal if you prioritize rapid deployment, scalability, and minimal administrative overhead.\nClickHouse Cloud handles provisioning, scaling, maintenance, and updates so users can focus entirely on data analysis and application development.\n...\nIt is available across AWS, GCP, and Azure, with direct marketplace billing options.\n...\n## Bring Your Own Cloud\nClickHouse Bring Your Own Cloud (BYOC) allows organizations to deploy and manage ClickHouse within their own cloud environment while leveraging a managed service layer.\nThis option bridges the gap between the fully managed experience of ClickHouse Cloud and the complete control of self-managed deployments.\nWith ClickHouse BYOC, users retain control over data, infrastructure, and security policies to meet specific compliance and regulatory requirements, while offloading operational tasks like patching, monitoring, and scaling to ClickHouse.\n...\n## ClickHouse Private\nClickHouse Private is a self-deployed version of ClickHouse, leveraging the same proprietary technology that powers ClickHouse Cloud.\nThis option delivers the highest degree of control, making it ideal for organizations with stringent compliance, networking, and security requirements, as well as for teams that possess the operational expertise to manage their own infrastructure.\n...\n## ClickHouse Government\nClickHouse Government is a self-deployed version of ClickHouse designed to meet the unique and rigorous demands of government agencies and public sector organizations that need isolated and accredited environments.",
+          "source": "web",
+          "title": "Deployment options - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/products/cloud/features/infrastructure/deployment-options"
+        },
+        {
+          "id": 3,
+          "last_updated": "2026-12-01",
+          "snippet": "ClickHouse Cloud - Fast, Efficient, Effortless | ClickHouse\n...\n# Fast. Efficient. Effortless.\nClickHouse Cloud: the fastest, most cost-efficient way to build real-time analytics, observability, and AI-powered data applications.\nFully managed, with sub-second query performance at any scale.\nAvailable on all three major cloud marketplaces.\n...\n## Lower infra costs with ClickHouse Cloud\nWith cloud-native architecture, your infrastructure costs are lower than self-managed ClickHouse at scale.\n...\n#### Additional compute without resizing\nOn-Demand Compute gives eligible select queries access to additional ClickHouse workers through your existing service, without resizing it or provisioning another one.\n...\n## A look under the hood\nSelf managed architectureCloud architecture\nClickHouse Cloud removes the operational complexity of managing shards, replicas, and infrastructure.\nYour team focuses on queries, not clusters.\n...\n## Why teams move from open source to ClickHouse Cloud\n### Scale without guesswork\nPick a region and service tier.\nThe platform handles provisioning, right-sizing, and rebalancing behind the scenes so you don't need to be a hardware expert.\n### Don't manage shards and replicas\nNo need to design, scale, or rebalance shards and replicas by hand.\n...\n### Upgrade without anxiety\nHardening an open source deployment means managing TLS, network isolation, access control, auditability, and regulatory requirements on your own stack.\n...\nClickHouse Cloud streamlines data loading with ClickPipes, a fully managed ingestion layer that makes it easy to ingest large volumes of data from a wide range of sources without operating your own infrastructure.\n...\nWith ClickHouse Cloud, you create a service, load data, and start querying in minutes.\n...\n## Built-in capabilities\n### Automate with ease\nUse our Terraform provider and infrastructure APIs to effortlessly automate your setup and configuration.\n- Ensure consistency of configurations\n- Reuse custom settings for all your deployments\n...\n## Global availability of ClickHouse Cloud\n...\n- AWS\n- GCP\n- Azure\n- BYOC only",
+          "source": "web",
+          "title": "ClickHouse Cloud",
+          "url": "https://clickhouse.com/cloud"
+        },
+        {
+          "id": 4,
+          "last_updated": "2026-11-14",
+          "snippet": "Installation instructions - ClickHouse Documentation\n...\n# Installation instructions\nInstall ClickHouse\nRecommended\nClickHouse Cloud\nStart building instantly without having to size and scale your cluster.\nClickHouse Cloud takes care of sizing, scaling, security, reliability and upgrades.\nIf you prefer to self-manage, select one of the open-source ClickHouse options below.\nUse the quick install script or the `clickhousectl` CLI for a local setup, or install\nClickHouse Server from packages or binaries for a production deployment.\n### Local development\nRun ClickHouse on your own machine to build, test, and experiment.\nQuick install downloads a single binary (and installs clickhousectl), or use clickhousectl to install and manage local versions and servers.\n...\n## Source build\n### Production server\nInstall ClickHouse Server from packages or binaries for a long-running deployment on your own infrastructure.",
+          "source": "web",
+          "title": "Install",
+          "url": "https://clickhouse.com/docs/get-started/setup/install"
+        },
+        {
+          "date": "2025-03-03",
+          "id": 5,
+          "last_updated": "2026-12-01",
+          "snippet": "Unlike traditional closed-source databases, ClickHouse runs in every environment, whether it’s on your machine or in the cloud.\n### ClickHouse Cloud\nThe best way to use ClickHouse.\nAvailable on AWS, GCP, Azure and, on their respective marketplaces.\n### ClickHouse\nSpin up a database server with open-source ClickHouse.\nAlways free.\n### ClickHouse Local\nRun fast queries on local files (CSV, TSV, Parquet, and many more) without a server.\n...\n### Or run ClickHouse yourself\nInstall for Windows, Docker or see other install options.\nOr try without installing in our playground.\n```\n$ curl https://clickhouse.com/ | sh\n```",
+          "source": "web",
+          "title": "ClickHouse | Built for Data-Intensive Workloads",
+          "url": "https://clickhouse.com/"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-11-30",
+          "snippet": "ClickHouse Cloud on Google Cloud | ClickHouse\n...\nGoogle Cloud + ClickHouse\n...\n# ClickHouse Cloud on Google Cloud\nExperience ClickHouse, the leading database for AI, as a fully managed service on GCP.\nSub-second queries on terabytes of data, with no servers to manage or tuning required.",
+          "source": "web",
+          "title": "ClickHouse Cloud on Google Cloud | ClickHouse",
+          "url": "https://clickhouse.com/partners/gcp"
+        },
+        {
+          "date": "2026-07-10",
+          "id": 7,
+          "last_updated": "2026-11-30",
+          "snippet": "ClickHouse on Docker Hardened Images | ClickHouse\n...\n# ClickHouse on Docker Hardened Images\n...\n*ClickHouse is now available on Docker Hardened Images: stripped-down, security-hardened builds of the ClickHouse stack, including the server image, ClickHouse Keeper, the Kubernetes Operator and its Helm chart, and the metrics exporter, all built to pass enterprise security scans by shipping only what each component needs to run.\n...\nFor millions of developers, the fastest way to try ClickHouse is a single command:\n```\n1docker run -d --name my-clickhouse-server \\\n2 --ulimit nofile=262144:262144 \\\n3 clickhouse/clickhouse-server\n```\n...\n6docker run -d --ulimit nofile=262144:262144 \\\n7 -e CLICKHOUSE_PASSWORD=mysecretpassword \\\n8 dhi.io/clickhouse-server:26.2-debian13\n```\n...\nDocker Hardened Images (DHI) are a hardened build of the open-source clickhouse-server image, for teams that self-manage ClickHouse and secure the container themselves.\nIf you run on Kubernetes, the ClickHouse Kubernetes Operator automates deployment and management, and it ships as a hardened image and Helm chart in the DHI catalog too, alongside ClickHouse Keeper and the metrics exporter.\nIf you'd rather not run your own infrastructure, ClickHouse also offers managed and self-deployed options: ClickHouse Cloud runs everything for you, Bring Your Own Cloud puts that managed service inside your own cloud account, and ClickHouse Private and ClickHouse Government are self-deployed builds with FIPS 140-3 and further hardening for the strictest compliance environments.\nWhichever you pick, it's ClickHouse underneath.\nWhat differs is how much of the operational work you keep and how much you hand off.\n...\nAnd if you'd rather skip image decisions entirely, ClickHouse Cloud runs everything for you.",
+          "source": "web",
+          "title": "ClickHouse on Docker Hardened Images",
+          "url": "https://clickhouse.com/blog/docker-hardened-images"
+        },
+        {
+          "id": 8,
+          "last_updated": "2026-11-22",
+          "snippet": "clickhouse-local - ClickHouse Documentation\n1. ClickHouse concepts\n2. Tools and utilities\n# clickhouse-local\nGuide to using clickhouse-local for processing data without a server\n## When to use clickhouse-local vs. ClickHouse\n`clickhouse-local` is an easy-to-use version of ClickHouse that is ideal for developers who need to perform fast processing on local and remote files using SQL without having to install a full database server.\nWith `clickhouse-local`, developers can use SQL commands (using the ClickHouse SQL dialect directly from the command line, providing a simple and efficient way to access ClickHouse features without the need for a full ClickHouse installation.\nOne of the main benefits of `clickhouse-local` is that it is already included when installing clickhouse-client.\nThis means that developers can get started with `clickhouse-local` quickly, without the need for a complex installation process.\nWhile `clickhouse-local` is a great tool for development and testing purposes, and for processing files, it is not suitable for serving end users or applications.\nIn these scenarios, it is recommended to use the open-source ClickHouse.\n...\nIf you need to handle larger datasets or serve end users or applications, we recommend using open-source ClickHouse instead of `clickhouse-local`.\n...\n## Download clickhouse-local\n`clickhouse-local` is executed using the same `clickhouse` binary that runs the ClickHouse server and `clickhouse-client`.\nThe easiest way to download the latest version is with the following command:\n...\ncurl https://clickhouse.com/ | sh\n...\nThe binary you just downloaded can run all sorts of ClickHouse tools and utilities.\nIf you want to run ClickHouse as a database server, check out the Quick Start.\n## Query data in a file using SQL\nIf the file is sitting on the same machine as `clickhouse-local`, you can simply specify the file to load.\n...\n## Query data in a Parquet file in AWS S3\nWhen you are ready to insert your files into ClickHouse, startup a ClickHouse server and insert the results of your `file` and `s3` table functions into a `MergeTree` table.\n...\n## Usage\nBy default `clickhouse-local` has access to data of a ClickHouse server on the same host, and it does not depend on the server’s configuration.\n...\nThe data is stored in a designated directory for application data inside the home directory (`$XDG_DATA_HOME/clickhouse-local` or `~/.local/share/clickhouse-local` on Linux, `~/Library/Application Support/clickhouse-local` on macOS), so it survives between runs.\n...\n## Starting TCP and HTTP Listeners\n`clickhouse-local` can be transformed into a lightweight server that accepts TCP (native protocol) and HTTP connections.\nThis is useful when you want to give other ClickHouse tools or applications access to the databases and tables of a running `clickhouse-local` instance.",
+          "source": "web",
+          "title": "clickhouse-local - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/concepts/features/tools-and-utilities/clickhouse-local"
+        },
+        {
+          "id": 9,
+          "last_updated": "2026-10-28",
+          "snippet": "> ClickHouse offers five deployment options that all use the same powerful database engine, just packaged differently to suit your specific needs.\n...\nAt its core, all deployment options **use the same powerful ClickHouse database engine** – what differs is how you interact with it and where it runs.\n...\nThis guide explores the five main ways to deploy and use ClickHouse:\n* ClickHouse Server for traditional client/server deployments\n* ClickHouse Cloud for fully managed database operations\n* ClickHouse CLI for local development and cloud management\n* clickhouse-local for command-line data processing\n* chDB for embedding ClickHouse directly in applications\n...\nWhen it comes to deployment flexibility, ClickHouse Server can be installed on your local machine for development or testing, deployed to major cloud providers like AWS, GCP, or Azure for cloud-based operations, or set up on your own on-premises hardware.\n...\n## ClickHouse Cloud\n[ClickHouse Cloud](https://clickhouse.com/docs/products/cloud/getting-started/intro.md) is a fully managed version of ClickHouse that removes the operational overhead of running your own deployment.\n...\n[ClickPipes](https://clickhouse.com/docs/get-started/setup/cloud.md#clickpipes) provides a robust data ingestion framework, allowing you to easily connect and stream data from various sources without managing complex ETL pipelines.\n...\nThe managed nature of the service means you don't need to worry about updates, backups, scaling, or security patches – these are all handled automatically.\n...\n## ClickHouse CLI\nThe [ClickHouse CLI](https://clickhouse.com/docs/concepts/features/interfaces/cli.md) (`clickhousectl`, alias `chctl`) is a command-line tool for local ClickHouse and Postgres development and for ClickHouse Cloud management.\nIt installs ClickHouse versions, launches and manages local servers, and runs queries.\nFor local development, `clickhousectl` installs any ClickHouse version and runs named servers.\nConnect with `clickhousectl local client`, which runs that version's `clickhouse-client`.\n...\nWith Docker running, `clickhousectl local postgres` starts local Postgres servers the same way.\n...\nclickhousectl local server start\n...\n## clickhouse-local\n[clickhouse-local](https://clickhouse.com/docs/concepts/features/tools-and-utilities/clickhouse-local.md) is a powerful command-line tool that provides the complete functionality of ClickHouse in a standalone executable.\nIt's essentially the same database as ClickHouse Server, but packaged in a way that lets you harness all of ClickHouse's capabilities directly from the command line without running a server instance.\n...\n[chDB](https://clickhouse.com/docs/chdb/index.md) is ClickHouse embedded as an in-process database engine, with Python being the primary implementation, though it's also available for Go, Rust, NodeJS, and Bun.\nThis deployment option brings ClickHouse's powerful OLAP capabilities directly into your application's process, eliminating the need for a separate database installation.",
+          "source": "web",
+          "title": "Deployment modes",
+          "url": "https://clickhouse.com/docs/get-started/about/deployment-modes.md"
+        },
+        {
+          "id": 10,
+          "last_updated": "2026-11-13",
+          "snippet": "# Introduction\nLearn what ClickHouse Cloud is, its benefits over open-source, and key features of the fully managed analytics platform\n## What is ClickHouse Cloud?\nClickHouse Cloud is a fully managed cloud service created by the original creators of ClickHouse, the fastest and most popular open-source columnar online analytical processing database.\nWith Cloud, infrastructure, maintenance, scaling, and operations are taken care of for you, so that you can focus on what matters most to you, which is building value for your organization and your customers faster.\n...\n## Benefits of ClickHouse Cloud\nClickHouse Cloud offers several major benefits over the open-source version: - **Fast time to value**: Start building instantly without having to size and scale your cluster.\n...\n- **Serverless operations**: Sit back while we take care of sizing, scaling, security, reliability, and upgrades.\n...\n## Comparison of self-managed ClickHouse and ClickHouse Cloud\n|Feature|Benefits|OSS ClickHouse|ClickHouse Cloud|\n|--|--|--|--|\n|**Deployment modes**|ClickHouse provides the flexibility to self-manage with open-source or deploy in the cloud. Use ClickHouse local for local files without a server or chDB to embed ClickHouse directly into your application.|✅|✅|\n|**Storage**|As an open-source and cloud-hosted product, ClickHouse can be deployed in both shared-disk and shared-nothing architectures.|✅|✅|\n|**Monitoring and alerting**|Monitoring and alerting about the status of your services is critical to ensuring optimal performance and a proactive approach to detect and triage potential issues.|✅|✅|\n|**ClickPipes**|ClickPipes is ClickHouse’s managed ingestion pipeline that allows you to seamlessly connect your external data sources like databases, APIs, and streaming services into ClickHouse Cloud, eliminating the need for managing pipelines, custom jobs, or ETL processes. It supports workloads of all sizes.|❌|✅|\n|**Pre-built integrations**|ClickHouse provides pre-built integrations that connect ClickHouse to popular tools and services such as data lakes, SQL and language clients, visualization libraries, and more.|❌|✅|\n|**SQL console**|The SQL console offers a fast, intuitive way to connect, explore, and query ClickHouse databases, featuring a slick caption, query interface, data import tools, visualizations, collaboration features, and GenAI-powered SQL assistance.|❌|✅|\n|**ClickHouse CLI**|The ClickHouse CLI (`clickhousectl`) installs and runs local ClickHouse versions and runs queries. In ClickHouse Cloud it also manages ClickHouse services, Managed Postgres services, ClickPipes and other resources from a terminal or a coding agent.|✅|✅|\n|**Compliance**|ClickHouse Cloud compliance includes CCPA, EU-US DPF, GDPR, HIPAA, ISO 27001, ISO 27001 SoA, PCI DSS, SOC2. ClickHouse Cloud’s security, availability, processing integrity, and confidentiality processes are all independently audited. Details: trust.clickhouse.com.|❌|✅|\n|**Enterprise-grade security**|Support for advanced security features such as SSO, multi-factor authentication, role-based access control (RBAC), private and secure connections with support for Private Link and Private Service Connect, IP filtering, customer-managed encryption keys (CMEK), and more.|❌|✅|\n|**Scaling and optimization**|Seamlessly scales up or down based on workload, supporting both horizontal and vertical scaling. With automated backups, replication, and high availability, ClickHouse Cloud provides users with optimal resource allocation.|❌|✅|\n|**Support services**|Our best-in-class support services and open-source community resources provide coverage for whichever deployment model you choose.|❌|✅|\n|**Database upgrades**|Regular database upgrades are essential to establish a strong security posture and access the latest features and performance improvements.|❌|✅|\n|**Backups**|Backups and restore functionality ensures data durability and supports graceful recovery in the event of outages or other disruptions.|❌|✅|\n|**Compute-compute separation**|You can scale compute resources independently of storage, so teams and workloads can share the same storage and maintain dedicated compute resources. This ensures that the performance of one workload doesn’t interfere with another, enhancing flexibility, performance, and cost-efficiency.|❌|✅|\n|**On-Demand Compute**|Run eligible `SELECT` queries on additional workers through your existing ClickHouse Cloud service and endpoint, without resizing the service or provisioning another one. Available in private preview.|❌|✅ Private preview|\n|**Managed services**|With a cloud-managed service, teams can focus on business outcomes and accelerate time-to-market without having to worry about the operational overhead of sizing, setup, and maintenance of ClickHouse.|❌|✅|",
+          "source": "web",
+          "title": "Introduction - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/products/cloud/getting-started/intro"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "Use **ClickHouse Cloud** for a managed ClickHouse database. It’s available on **AWS, Google Cloud, and Azure**; ClickHouse handles provisioning, scaling, maintenance, backups, and updates, so you don’t manage servers.[1][2]\n\nIf you need ClickHouse to run inside your own cloud account for tighter control over data and infrastructure, consider **ClickHouse BYOC**—it’s managed, but deployed in your environment.[2]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_08c1983a-011c-47fe-bef6-a4320db43c98",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 6e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 5e-05,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00111
+    },
+    "input_tokens": 6415,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6412,
+      "cached_tokens": 6412
+    },
+    "output_tokens": 96,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 6511
+  },
+  "user": null
+}

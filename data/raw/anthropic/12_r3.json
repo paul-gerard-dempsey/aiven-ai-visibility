@@ -1,0 +1,340 @@
+{
+  "id": "msg_011ChbiTCsKABMwXqYSRgY1h",
+  "container": null,
+  "content": [
+    {
+      "id": "srvtoolu_01FhE6tTkAseiWeStwiJJEWc",
+      "caller": null,
+      "input": {
+        "query": "cheapest managed PostgreSQL hosting pricing 2026"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "152 days ago",
+          "title": "5 Cheap Managed Postgres Providers in 2026",
+          "type": "web_search_result",
+          "url": "https://sliplane.io/blog/cheap-managed-postgres-providers"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "38 days ago",
+          "title": "Managed Postgres pricing in 2026: eight providers compared - DEV Community",
+          "type": "web_search_result",
+          "url": "https://dev.to/abhijais1/managed-postgres-pricing-in-2026-eight-providers-compared-3do1"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "20 days ago",
+          "title": "10 Best Managed Postgres Providers Compared (2026)",
+          "type": "web_search_result",
+          "url": "https://dreamlit.ai/blog/top-10-managed-postgres-providers"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "70 days ago",
+          "title": "10 Best Cheap PostgreSQL Hosting Providers (Oct 2026)",
+          "type": "web_search_result",
+          "url": "https://hostadvice.com/postgresql-hosting/cheap/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "26 days ago",
+          "title": "Managed PostgreSQL Comparison (2026) : $0 to $674/month",
+          "type": "web_search_result",
+          "url": "https://selfhost.dev/blog/managed-postgresql-comparison-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "126 days ago",
+          "title": "Best PostgreSQL Hosting in 2026: 16 Providers Reviewed",
+          "type": "web_search_result",
+          "url": "https://nearbase.dev/blog/best-postgres-hosting/"
+        },
+        {
+          "encrypted_content": "EtwMCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDA7JtERarwbnlThVbRoM9XLTaNsHjppeNO95IjBR8zEar0IUjlB5Ln4BGSmbukPTHjqNfzlQC+9gxj8A6KiM5NVQZlIdiLaeCXQo0gIq3wsFYHu/XPRDM9u4u71EEyu39pTQ0uLqiemLgQTBsqV8MmwsuzN0lzIJMHkRsr1VxxJf044kIuwEknBq8KAcGeoDyI8FJx+MWA4Xb/D9F6lSs+2nS/DzRG+t5hVxGRLWs+Sys7PQN11ukHOfzDjxhjYDCqZu/IzkXxjIcKN1QyOJ7m+YQqDw2wn5jnRL65fPkvfKKvt07UqWKeAqGrpFTwgJU6f/2k+PbOj93vlfN9Mco6JAnpA6Z5xP7ux4CeUjgSwZfu2YrCfYuFBka2vJy3nVZx+r3jVkuMIHww6Iuu1Hqy3yd9rHEOMhbbhw/jV6iqaG5Ad7F+tM/NiOccmH13gBizBLo/9H8lOatAJm454xzz1Zqv7EiPJAACZwIMPf1i1BCx2IE9PK8mWzOjGy04BiVnWHd0jimf/4Yzmt/4ptzna/lkn4yJ5Z98bI1HD49SdKFtCuvmqDyO2b2OwDIdAwdL+hGPiKNo/xtQ2xHe4jHWs8UoTqtWsxtS/sqM8HhJbS6kjdXi4bUZSqhZHfz8ZS7tQTSkookHYgDca5HUctm54je+z5agSbV3LaynAKh6vlfyk3cR1JPShwGmsY+/X5uk75MJtxSUcVtuLShcGyTq2/X/SrYOuQSs8bm5Oh72B5RUHTTE73GeZqvOG5NJnWQMIJ0RwDuXkjNloND4I5GdLdAcZDl9kmBGRVgQEJ/YdLwi69gMsg65ccbWG5KSu5uEsH5Duo6qAno7+AJBKDZPlqYvA8ZkLNmPfKGr7tmhDpK18RZKabM4uQzNTWoricKKNLWAydX73zI1y9xw6p1okLavIqYdeJPf0WL2PeKlmflFUERP53auL013uWMFPexFtjkbXwkA8F0hdFAHx0++cloQCiSrazvheNKIqR1qDS4EM5x2gUtABsQ2zsbh1awA6M+Avh+fBMrBNGvMWwsCpMyrKML9++TyoGNRZ5lYctq+3Wr9DUME2HNiXmfCpQx9ae/wHYwJR/hFhH1xalLPQGx0Bb8GLQ6Q6Oruk3nrjLaHXlZVSLaUsXN9wQieyI7Wc3/QpceqG/Ck+V2Tc9ulIB4Y/cMhR6Jh/UiGwilmqU4306Qst/5BTICimn8l0O3Rwocj41H4WPdjF1JT/JFLfn+/MJ0zIiwvF1CtUZOu/FkuDiir/jMAmPKz8BszzIJpC5olmgWwmleDwl/mdnqjCe+o2YGtgIAd3Rj67Ar7ArVrURXTsefTxJ6aeVjHZ6yRoQXQs1Ogkll2kxZ0/ClUIna6gIqe1u9VcPxyhpUEjOmz4G+NIs4VnREWAB+nPAQBVn5GOPeQcSisNvucLkb9cwII4iR8wHvR1pmhE4laEhn+D2rMZv0oAbd9276vABTVik7jUUzWEUaVDJLE54NzuAnINNMMIhsN7lbXpUKQeJCc+MCHqxK2Nvku9cakNA0W7Ui1oUjLRYK/DnbKSHolSbKjZCpuYUUv5141b/BLglXkWZRUMvsqMCoJOS+Q6CKzUg+0rsKUhb5IVktQlQRCeybNh20b/ZvNZ12Cugc3hLIlSNAv7zpoX8wVTIqZKmLDJwQLYETQdb3IaFsHDKS3Koo5NffQKdhk/BkB6fcIBRpzMOW3phWAC6MFYniWMqCa8erNkHNQDji1a3b2dmwfdBc2+YB3YI/9SJckRwKzM/uZ6W/c9a6T+p4TFMOAH9HQjbuyWqNijh/1USK5IqXA6T0WzFKUhiACTifj71tvuJQm9Q/V48cp/16MqWXiCxSM7EvDnMGQQkuNXzW+K9U5m5hLICiGcryhs8YOZCjFcXPfraof0ryWaN6WhVkiRqp27qNInYsJ7Sst61pkCI7NcDNqgSMEcceN5xTiABFO0+lRN1kGqGxT26vJuc1/4L7qG6EpSeu5gYAziZ1mo98T4LFVvXMxMSCtswfIMZD8w8n3gjfAnZfWLb4dv4nt8/ZtDZhQ0Y/obyLZBtl1kOaiLFOwzRhfn8kr4MqDIhqASxLvTFpbN5a9IINMvxcsEYAw==",
+          "page_age": "132 days ago",
+          "title": "Cheapest PostgreSQL Hosting: Free Tiers, VPS, Flat Plans",
+          "type": "web_search_result",
+          "url": "https://swyftstack.com/blog/cheapest-postgresql-hosting-options"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Best Managed Postgres (2026): top picks + real pricing",
+          "type": "web_search_result",
+          "url": "https://frontdeskreview.com/best/managed-postgres/"
+        },
+        {
+          "encrypted_content": "EpIKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPkHiRRTOZHLtRw9kxoMrX3mNvDCEAFkZ0kmIjAGHVWwBLKbuo7xJzMit5q9fzZvTskEtdIb9IOmJnoBYvPK3Li50sVPN9hG5ryNmUwqlQkf6G5do2QwPNphc9U/svErBiv/8HP2udgWClMS4uFDu4QPzwgcEv39RlTPoiYX+QxZIC0pHG969NW/AohK4LJ5Btm02rKTTxuP6zx88hpJPgZJujGf01G2jUSEwuqdVJV2t1xI8q5R5FotjiXP7ZtxauATdksPjbhWZOPC2z/0qxX0gNaMH5OemlWkOfD25o+lKIAq+G2BWS5sPKnpXCteDpA/0l+cN2nRlJ+mE7hYIn1p26L8DDnvIoHZTO60jpxq5xCrQb/AGm3Au49u+YrSPLI1oCmeyr6gbYcAswGW1tE1K/MK732XXG57bD5QBMdPMNQv/LjqRjhAKPY/pTs9KA36JbNvtdNJrPCyXJYvXZE7QzZP2VpBO4cQOGmMIJr8lTXhWMSe8p6ROmcljGsB12Mz5FP0h6zWSrFwkkyuwgiEq6L9LmHhpaRIs/JkOSArRBrxWp7TwlfLZF3Z5z3wbiuJ5oGiiJXfJr2b4Hux3i135lXlfQbaIgtSSO3scEKQe53KFbMfLpydu2p/SBYpdBtrrYy5R6/OhYsUg9l3RXDJTXpMbtAoJZJjslzjfnCuJnI91kHXlV47HPOj7fbiFoJUZhsWigjbI+qYE8LQzZtpVXVHICOIYONhVKRVaZcb7RGOBDXthToiwE4Z786hyWQgSqMRnEoCnoYofNSb1BedUJbpy+/2oBfELpGVVsZxO6yLm3C0Onmp88P7yk23zJAGqCeRWuRUKzjRNPwRq8gOZR+18vD7kCBTrCOyZaPUiYXv5JmzoYoHD+qhj3+nAhxjmAKLE/UDQ7yoJ8V+h0eoWqTyCZznSMhGHPZmiARlmfnv3mle8NGnZsQsq7DFZDgMmhB9Hqcy/GPAMSrK3/vS4rXZj+OB3uVnz0+9t6JK0nskpMvZtIN2qXydrjp9St1dC7cKziBhBHOPjLEh8lEh33aG9KZX7u3lRwITA7LvJmXy7OBZ8gJmA1B475Fzd6oLTeCwW7ceC+vv1XxQRTOX9JLDP2w7Mm7V2zEStsYZmZCSxdHtzP+JfPZu5SH7veV+P6WGDzfmHfiDCwyX4/lNDb2PfzaO5rhs3oF9YWyU23foR2/RFQ3RiLcJQ1oGum0XWdSQVsTFfOXhIMq8toeFMm8KNMZ5Ok7szLSuRL/97O0EKyhmn7sXwVBw0q94O4pAzaxV7mb/uibJsp8DRdIkPFFEiEpeX7ybDpyKdFR5M9Sz3TDe38t3Z/G+qbM3rZ9rK2jxUNeo5HWAoQcPvYK2RA2dN5Q77Rm3IKqjOewBzzbUJmevk7WBCPctlRS9nENSCUVJ50+kmPtUnrAAEWGztjIlt+gzj4tSMTUqY9QZaJ8BBIU20Kzs8LyH0JTv6TNYdPmH+o6mXxbqkjvOaGWm10w10oHKAkyoBaAJ3Aw2K/Gvyt0Mnld/pEQFrghDMfszSyunwZIxL1UfRiSRc7AzjSVH+m8AAN61mS089lCGo2g10dxP6MTM7yu0CZK6hItScSFGqKDWlIVleuGhStw8mvFnCMLErGLZb1Y9T3k0nGw3fmUzqRu63YNH7ZPc/4y6NWYYAw==",
+          "page_age": "193 days ago",
+          "title": "Cost of running a small Postgres on each provider in 2026 — cloudprice",
+          "type": "web_search_result",
+          "url": "https://cloudprice.app/blog/cost-of-small-postgres-each-provider-2026"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01FhE6tTkAseiWeStwiJJEWc",
+      "type": "web_search_tool_result"
+    },
+    {
+      "signature": "CAQSsQUKEAgUGAI4AUIIdGhpbmtpbmcSDBAMZMjkxnPt+dtg4BoMTktaE/0vjhRiowXeIjD3h2rVPrhEBF5NQZzE93xcjUaj1lBDsHK9UR9Ln+/kX6Qa9EF04wGY5Hy0HaFcS+8qzgR/MLNsWeiMXZrq6cWDdhmRBnxQewWNSQbhFOt4qP4lFmMl6k5LorSKv4qI540Ywok7KX0PgKrs2DqUoHve6a+QCQXzijnKo6qCkThglttueyiNeDFeWvW52NFH12qKdAuuc/Cnuxh7/gDiTER2VkRXisQt/cA1Lu8RNKLcdw4mnQ+VqHDDImJBBc+OWNs8CjWkTx6+DUyA8Y5Ueb+5rUZhfgz9Cdm9qbN01sjZXeJT+5WVrSd7346aNfMsEy+ILxcTjfsa5iNnLCokI5L3cSrHEQuGGsH85zuCkkaHC8rFt8xbAlMivjvLwbnw/AsfkhQQMp6zb4iv2ORzRyN7Rm1K4uqMTPgTFMl8ilhWPhntw81BSHe2TIZS7tSktWvAp7pqFGfOdfQ/spO4AKcDPP1hSTcBrtkXVzC/ZzRaN61o3brzLrUx89J6EHDq7+mjzd/swO7TxJ6v3QbDPNCdEW9TNmvK3192trWZ0WXoNfdGNjFoAyWe/gneogF3cItDtRowgjO/6gJxyGsD2G0ZmITrZ3Vlt2yHE81sJyMjTJ8kgdkXa07NxLBxht3oqSaQY+R9gATl1lmwDL1auk8XZhRlri6RnD2MQabkxwzmtxdTqnc9KzZjKA6i3H3yy0vIgMs+NIL+u2K8epZIW/eoLCBFY87yGYfaqS9jTEm9DF7Du8SLs6HmhOgTbOLPWT6JnPhmfeIxyGlYK46pVd0/XzUBH8XO1ItlJjYAQRBfIpCEmOEGPAd9WnY/pMgkVzFM+06zLzAOERo3dckEv/q81BgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "citations": null,
+      "text": "**Short answer:** for a database you'd actually trust in production, expect to pay about $15–25/month. Cheaper plans exist, but they usually give up reliability.\n\n## Cheapest options (and the trade-offs)\n\n| Tier | Provider | Price | Catch |\n|---|---|---|---|\n| Free | Neon | $0 | ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "For the absolute cheapest entry point, Neon offers an always-free, scale-to-zero tier. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEVbwi+SsqPkKO3kUxoMGRMxcI1+dVkgbY3MIjAHseJRgvtFDs+IiYFzb5MMnVzeOXqXBHam7JAalbPIMKoA68uV9mUX5rZ5AYgdlQYqE/K8wZh2Ea1DUsQAA76jab+7bFEYBA==",
+          "title": "Managed PostgreSQL Comparison (2026) : $0 to $674/month",
+          "type": "web_search_result_location",
+          "url": "https://selfhost.dev/blog/managed-postgresql-comparison-2026/"
+        }
+      ],
+      "text": "An always-free, scale-to-zero tier",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", which suits hobby projects better than production. |\n| Lowest paid | PlanetScale, Railway | $5/mo | ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "### Managed Postgres: entry price\nDreamlit\n\nRailway $5/mo PlanetScale $5/mo Cloud SQL ~$8/mo Neon ~$15/mo (typical) Supabase $25/mo YugabyteDB Aeon $1...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGDkIP5T7qj4GdC0GBoM0tnKqp9p2SU5bTX/IjAoERG4shEtGLgqyNb7po6VqJPdiX8Zddz9z3DaGKaYGm73ChTDMNIlydbyJuSzJPMqE8xGux+PcWveK7W4HZykSJWg0pkYBA==",
+          "title": "10 Best Managed Postgres Providers Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://dreamlit.ai/blog/top-10-managed-postgres-providers"
+        }
+      ],
+      "text": "PlanetScale's $5 plan is single-node, with no replicas or SLA; HA starts from $15/mo.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**Pricing:** Free trial, then Hobby at $5/month (includes $5 of usage) or Pro at $20/month (includes $20 of usage).\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDOExCojR+fALFgVgnhoMrW3C5+0tv0osEfltIjB+ZvCHbnSx+lSt4MZ1swkNOVgtCxKmpdW9H+5lzkvsFD1UfM4L1wm7ViqPdtgFHnwqE3c+PfQV7xA0R4hQ6bCqD1dCPP0YBA==",
+          "title": "10 Best Managed Postgres Providers Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://dreamlit.ai/blog/top-10-managed-postgres-providers"
+        }
+      ],
+      "text": "Railway's Hobby plan is $5/month and includes $5 of usage",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", so real cost depends on usage. |\n| Small and cheap | Heroku Essential-1 | $9/mo | ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Heroku's Essential plans are the cheapest small option, with shared memory and a hard 10 GB storage cap on Essential-1.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCfSdR+6qRXvbFQvwhoM25B8caaS79vB3ubiIjBorMPGrruFm4rOE5BaXUH0ylqncFUr4pkGunn4aA714yfyTp8SQTp1MjSL/tQ1SYcqE1OgwyMf5pGtzZXs5EZsGwkCg4QYBA==",
+          "title": "Managed Postgres pricing in 2026: eight providers compared - DEV Community",
+          "type": "web_search_result_location",
+          "url": "https://dev.to/abhijais1/managed-postgres-pricing-in-2026-eight-providers-compared-3do1"
+        }
+      ],
+      "text": "Shared memory and a hard 10 GB storage cap.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " |\n| Reliable baseline | DigitalOcean Managed PostgreSQL | ~$15/mo | ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "For the cheapest paid option, PlanetScale starts at $5/month (single-node) and DigitalOcean at $15/month with flat pricing.",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKUpVGHogE1hFoT7/xoMSWa4wG9krIdUvay2IjB9LHCeWKGpksEmYGaweghimfDaLpAmEM0R7QBUIFNDZXO4bewLpalKFFOfyaMTujgqFD8x2HOmnh2MQAt2OHsYLWIGjXdAGAQ=",
+          "title": "Managed PostgreSQL Comparison (2026) : $0 to $674/month",
+          "type": "web_search_result_location",
+          "url": "https://selfhost.dev/blog/managed-postgresql-comparison-2026/"
+        }
+      ],
+      "text": "Flat pricing",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDP5IZcgAsX3/9hkdkBoMv3p+V8vH3nphsUhXIjBFIDhxYicydkcgcICvf/+fCIs7FT56CIBj42TbeBRBAvhQnHvioFqfq3zGYYoGUX0qEw7cvuwHtMjJCJxqj17Po4U8SasYBA==",
+          "title": "5 Cheap Managed Postgres Providers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://sliplane.io/blog/cheap-managed-postgres-providers"
+        }
+      ],
+      "text": "Includes PITR (point-in-time recovery).",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " |\n| Reliable baseline | Sliplane | €19/mo | ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# 5 Cheap Managed Postgres Providers in 2026\n## Quick comparison\n| Provider | Region angle | Pricing shape | Best for | Watch out for |\n| --- | --- | ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEOEYN+oTUDdH66iQhoMg0wRtWrIR6py9Q0BIjBBDas27DrUP4gGHYc33gmEuWlR+VRH2yeOwJXzZk4Ibqn0KJVyOftp/6z0ImWp/hMqE059GZb91GPOxiOU87hg/S1tEPoYBA==",
+          "title": "5 Cheap Managed Postgres Providers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://sliplane.io/blog/cheap-managed-postgres-providers"
+        }
+      ],
+      "text": "10 GB included",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", but no built-in auth or serverless branching. |\n| Reliable baseline | Supabase Pro | $25/mo | ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "### Platform plan plus compute\nSupabase Pro costs $25 a month and includes $10 of compute credit and 8 GB of disk.\n\n ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDL/YusP1UkAyOyxPjRoM3v7gY1t7y4/Dsc3wIjAp782rDLulmWS/MTnfaUN3mG3ludsLqjgkcJYKc1O4kEBLaKKuRtmpqjeIQrgfhsYqE/3ZAgKxj3FExR+M/DBbP4DUkLkYBA==",
+          "title": "Managed Postgres pricing in 2026: eight providers compared - DEV Community",
+          "type": "web_search_result_location",
+          "url": "https://dev.to/abhijais1/managed-postgres-pricing-in-2026-eight-providers-compared-3do1"
+        }
+      ],
+      "text": "Includes $10 of compute credit and 8 GB of disk.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Worth it if you also want auth, storage and APIs. |\n\n## Which I'd pick\n\n- **Production with a minimal budget:** DigitalOcean at about $15/month. One comparison puts a ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Provider | 1 GB memory, 10 GB storage | 4 GB memory, 50 GB storage |\n| --- | --- | --- |\n| Ownkube | $10.50 (DB 1) | $40.50 (DB 4) |\n| Heroku | $9.0...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDDH/xUD+5ZDVZIvMiBoMkoarF732QcnfUfz6IjDLcmE8pIC+YZNDZsyQJSNyHXeIU8b6e6TlAoqNjIs38TKkoweY7IdI5kau2PuEBMwqFBtn74/PlTjqV0waWk2oGc0Vy2WpGAQ=",
+          "title": "Managed Postgres pricing in 2026: eight providers compared - DEV Community",
+          "type": "web_search_result_location",
+          "url": "https://dev.to/abhijais1/managed-postgres-pricing-in-2026-eight-providers-compared-3do1"
+        }
+      ],
+      "text": "1 GB memory, 10 GB storage database at $15.15",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". It has backups and PITR and is a simple, predictable choice.\n- **Hobby or side project:** Neon's free tier, or Railway at about $5.\n- **Cheapest overall:** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Raw dollars: a small VPS running Postgres yourself (a few dollars monthly) - if you price your setup time, patching, and backup discipline at zero. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBvAPRh/aIRZTa129RoMUzamVYb/B96BnRlPIjAY2q0aIocx3GuLIpT8quLf10VOPsKrID59+NXxKPdK/EyuY1nAq7kMz7Ps0IYP6/kqE4gbexNXKH7mlPN0aUuBBZZAqMYYBA==",
+          "title": "Cheapest PostgreSQL Hosting: Free Tiers, VPS, Flat Plans",
+          "type": "web_search_result_location",
+          "url": "https://swyftstack.com/blog/cheapest-postgresql-hosting-options"
+        }
+      ],
+      "text": "A small VPS running Postgres yourself costs a few dollars a month",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", but only if you don't count your own time for setup, patching and backups.\n- **Larger databases:** Ownkube came out cheapest in one comparison. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "For a 4 GB database with 50 GB of storage, Ownkube is cheapest at $40.50, followed by Railway at about $49.50 and Heroku Standard-0 at $50.",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDI4bL+k+1lUgpEMwoRoMyyAFT/Mlii3N8Z+BIjCwu7EkMKSmV/km1NHszQMBDik8Es/HzqlgWIfkh+MxxFLUId4KTTzjhsJh2/+P4vIqFEFjnEALMxBMmllUjKouDDbdth1yGAQ=",
+          "title": "Managed Postgres pricing in 2026: eight providers compared - DEV Community",
+          "type": "web_search_result_location",
+          "url": "https://dev.to/abhijais1/managed-postgres-pricing-in-2026-eight-providers-compared-3do1"
+        }
+      ],
+      "text": "For 4 GB of memory and 50 GB of storage, it was $40.50, then Railway at about $49.50 and Heroku Standard-0 at $50.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " I don't know much about Ownkube's track record, so check it before relying on it.\n\n## Caveats\n\n- Several of these comparisons are written by competing vendors, such as Sliplane, Selfhost.dev and Swyftstack, so check each price on the provider's own pricing page.\n- Usage-based pricing (Neon, Railway) can be cheaper or more expensive than flat plans depending on your load. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "### Managed PostgreSQL Pricing Comparison (2026)\n\n### What this pricing comparison shows\n- The same PostgreSQL workload ranges from **$0 to ~$674/mont...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEi9SrtrkFD050lznRoMSSz60Z3aZnF5J+90IjBhf+S157uzuhE6OJ9yBD9OeCKV0CVMjrlwsqqmLWOSIa2mO5i/5SZBp4Oyfw/kYRIqE+2PL24rgu6YDwbK+VgC/R1H1hgYBA==",
+          "title": "Managed PostgreSQL Comparison (2026) : $0 to $674/month",
+          "type": "web_search_result_location",
+          "url": "https://selfhost.dev/blog/managed-postgresql-comparison-2026/"
+        }
+      ],
+      "text": "Serverless providers like Neon can be cheapest or most expensive depending on usage patterns.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- Check whether the plan covers backups with PITR, failover or HA, and an SLA. The $5 tiers often lack some of these.\n\nIf you tell me your database size, traffic and whether you need HA, I can narrow it to one or two options.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 14202,
+    "output_tokens": 1268,
+    "output_tokens_details": {
+      "thinking_tokens": 35
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

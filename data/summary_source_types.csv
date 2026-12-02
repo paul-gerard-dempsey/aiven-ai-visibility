@@ -1,0 +1,37 @@
+group,owner,citations,pct
+All,Aiven,150,7.0
+All,Tracked competitors,665,30.9
+All,Other vendors and consultancies,737,34.2
+All,Third-party publishers,252,11.7
+All,Community and reference,135,6.3
+All,Other sites,214,9.9
+Kafka,Aiven,34,4.6
+Kafka,Tracked competitors,251,33.8
+Kafka,Other vendors and consultancies,296,39.8
+Kafka,Third-party publishers,67,9.0
+Kafka,Community and reference,43,5.8
+Kafka,Other sites,52,7.0
+Postgres: developers,Aiven,22,5.2
+Postgres: developers,Tracked competitors,83,19.4
+Postgres: developers,Other vendors and consultancies,158,37.0
+Postgres: developers,Third-party publishers,90,21.1
+Postgres: developers,Community and reference,32,7.5
+Postgres: developers,Other sites,42,9.8
+Postgres: decision makers,Aiven,23,6.3
+Postgres: decision makers,Tracked competitors,111,30.5
+Postgres: decision makers,Other vendors and consultancies,110,30.2
+Postgres: decision makers,Third-party publishers,60,16.5
+Postgres: decision makers,Community and reference,16,4.4
+Postgres: decision makers,Other sites,44,12.1
+ClickHouse,Aiven,8,2.3
+ClickHouse,Tracked competitors,166,47.8
+ClickHouse,Other vendors and consultancies,117,33.7
+ClickHouse,Third-party publishers,18,5.2
+ClickHouse,Community and reference,20,5.8
+ClickHouse,Other sites,18,5.2
+Platform,Aiven,63,23.2
+Platform,Tracked competitors,54,19.9
+Platform,Other vendors and consultancies,56,20.6
+Platform,Third-party publishers,17,6.2
+Platform,Community and reference,24,8.8
+Platform,Other sites,58,21.3

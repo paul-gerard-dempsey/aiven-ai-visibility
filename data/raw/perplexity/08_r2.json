@@ -1,0 +1,182 @@
+{
+  "background": false,
+  "completed_at": 1796162957,
+  "created_at": 1796162957,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_e6c33427-1f46-4dfd-b8c0-a0c59f74c4a2",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Managed Kafka that runs on AWS, Azure and GCP for a multi-cloud strategy"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "last_updated": "2026-11-13",
+          "snippet": "Redpanda Cloud: No-Compromise Kafka Cloud | Redpanda\n##### Redpanda Cloud\n# Cost-effectiveness, performance and data sovereignty together\n## Fully managed Redpanda clusters in your cloud or ours\nRedpanda Cloud is a complete streaming data platform delivered as a fully managed service, with automated upgrades and patching, data and partition balancing, built-in connectors, and 24x7 support.\n...\n### Dedicated clusters\nDedicated clusters are hosted on our cloud infrastructure in AWS, GCP, or Azure and managed, monitored, and maintained for you by Redpanda, so you can focus on building your Kafka applications and data pipelines.\n- Single-tenant Redpanda clusters hosted on our cloud resources\n- Configurable instance types across AWS and GCP\n...\n## A powerfully simple streaming data cloud for Kafka workloads\n### Multi-cloud\nRedpanda Cloud is available on AWS, GCP, and Azure.\nDeploy clusters on multiple clouds using the same Redpanda account.",
+          "source": "web",
+          "title": "Redpanda Cloud: No-Compromise Kafka Cloud | Redpanda",
+          "url": "https://www.redpanda.com/redpanda-cloud"
+        },
+        {
+          "id": 2,
+          "last_updated": "2026-10-30",
+          "snippet": "Bring Your Own Cloud (BYOC) Streaming | Redpanda\n...\n# Redpanda Bring Your Own Cloud Deployment: Fully Managed Enterprise Data Streaming\n...\n## Deploy Redpanda Streaming in your own cloud environment\nBYOC (bring your own cloud) provides a fully managed Kafka API compatible streaming environment:\n- Redpanda Streaming clusters run in your own Cloud environment (AWS, GCP, Azure)\n- We manage provisioning, 24/7 monitoring, and maintenance (security patches and fixes)\n...\n## BYOC: Built for enterprise-grade streaming\n### Multicloud Flexibility\nDeploy on AWS, GCP, or Azure.\n...\n## How does BYOC compare to Serverless?\n| |Multi-tenant SaaSRedpanda Serverless|Private SaaSRedpanda BYOC|\n|--|--|--|\n| |Multi-tenant serverless offering with no infrastructure to manage. Get started quickly with zero operational overhead.|Fully-managed Redpanda Streaming clusters run in your VPC (AWS, Azure, GCP), with no data leaving your environment.|\n|Cloud Environment|Multi-tenant (AWS, GCP)|Customer’s Cloud (AWS, Azure, GCP)|\n|Write Throughput|100 MB/s|2 GB/s|\n|Partitions|5,000|112,500|\n|Networking|Public/Private|Public/Private|\n|SLA|99.9%|99.99%|\n|Support|Enterprise (with annual commitment)|Enterprise|\n| | |Try BYOC|\n...\n## BYOC frequently asked questions\n**Redpanda BYOC (Bring Your Own Cloud)** is a fully managed, Kafka-compatible streaming data platform that runs *inside your own cloud account (AWS, GCP, Azure)*.\n...\nAs a trusted provider, Redpanda is a **drop-in replacement for Kafka**, supporting the Kafka API out of the box.",
+          "source": "web",
+          "title": "Bring Your Own Cloud (BYOC) Streaming",
+          "url": "https://www.redpanda.com/data-streaming/bring-your-own-cloud-byoc"
+        },
+        {
+          "id": 3,
+          "last_updated": "2026-12-01",
+          "snippet": "Managed Apache Kafka Hosting | ManageStacks\n...\n# Managed Apache Kafka Hosting: production-ready from $16 a month\nDistributed event streaming platform.\nDeployed on your own dedicated instance in AWS, Azure, or GCP, kept patched, backed up, and monitored by ManageStacks.\n...\nDaily backups includedAWS · Azure · GCPData export any time24×7 SRE available\n...\n## What does Apache Kafka do, and why do teams deploy it?\n> Kafka on ManageStacks is production-grade Apache Kafka (KRaft-mode, no ZooKeeper) or Redpanda (Kafka-API-compatible C++ rewrite) deployed to your own AWS, Azure, or GCP region, priced per cluster from $16 a month regardless of throughput, with a 3-broker cluster, Schema Registry, Kafka Connect for 100+ connectors, and Grafana dashboards for consumer lag and throughput.\n...\n## Self-hosting Apache Kafka vs managed: what does it really cost?\n### On ManageStacks\n- Subscribe through your AWS, Azure, or GCP marketplace\n...\n- Rolling upgrades handled by us; MirrorMaker 2 configured on request for multi-region\n...\n## Apache Kafka on ManageStacks vs the alternatives\n| |Kafka on ManageStacksUs|Confluent Cloud|AWS MSK|Self-hosted on your VM|\n|--|--|--|--|--|\n|Deployment|Managed on your AWS, Azure, or GCP|Vendor-hosted (multi-cloud)|AWS-managed|You provision + operate|\n|Data residency|Your cloud region|Vendor region choice|AWS region|Your cloud region|\n|Pricing basis|Flat per cluster|Per throughput + storage + connectors|Per broker-hour + storage + I/O|Your compute cost|\n|Engine|Apache Kafka or Redpanda|Apache Kafka + Confluent add-ons|Apache Kafka|You choose|\n|Open source|Yes (Apache 2.0 / BSL for Redpanda)|Yes (Apache, Confluent-hosted)|Yes (Apache 2.0, AWS-hosted)|Yes (Apache 2.0)|\n|Connect + Schema Reg|Included|Included (extensive)|MSK Connect available (extra cost)|You install|\n...\n## Which cloud should Apache Kafka run on: AWS, Azure or GCP?\nAny of the three, on every plan.\nPut Apache Kafka in the cloud and region where the systems it talks to already run.\n...\n## Run Apache Kafka without carrying the pager\nSubscribe through your AWS, Azure, or GCP marketplace.\nWe handle provisioning, SSL, monitoring, backups, updates, and security.",
+          "source": "web",
+          "title": "Managed Apache Kafka Hosting | ManageStacks",
+          "url": "https://perimattic.com/products/managestacks/applications/apache-kafka/"
+        },
+        {
+          "date": "2026-10-05",
+          "id": 4,
+          "last_updated": "2026-11-26",
+          "snippet": "Managed Kafka Services: Your Cloud or Ours | AceMQ\n...\n# Managed Kafka Services: On Your Infrastructure or Hosted on Ours\n...\nA fully managed Kafka service, on your own infrastructure or hosted on ours.\nAceMQ operates every Kafka cluster the way your platform team would: we own monitoring, patching, upgrades, partition and capacity planning, and the pager.\n...\nRun it in your own cloud account or data centre, or let us host a dedicated cluster for you.\n...\n## What you get that you don't get elsewhere\nOr have AceMQ host a dedicated cluster on our infrastructure (Tier 4) when you want endpoints and no cloud account, Kubernetes or on-call rota to run.\n...\nWe work on your Kafka clients and applications alongside the brokers, because that is where lag and duplicates usually come from.\n...\n### We run Kafka wherever it's deployed\nCloud, Kubernetes, bare metal, hybrid, and air-gapped — including environments where you can't give us outbound network access.\n- Your AWS, Azure or Google Cloud (GCP) account\n- Strimzi on Kubernetes (EKS, AKS, GKE, OpenShift)\n...\n## Four tiers of Kafka operations outsourcing\n|Tier|Who holds the pager|What AceMQ does|\n|--|--|--|\n|Tier 1: Reactive support|You|A senior Kafka engineer responds to your tickets under the contracted SLA, with escalation, health checks and CVE alerts. Access to your environment is on request, while a ticket is worked.|\n|Tier 2: Proactive support|You, with AceMQ raising problems early|Tier 1, plus monitoring and alerting through AceMQ's observability setup, so lag, under-replicated partitions and capacity trends reach an engineer and then you before users notice.|\n|Tier 3: Managed on your infrastructure|AceMQ|AceMQ operates Kafka in your cloud account, Kubernetes cluster or data centre: monitoring, patching, upgrades, capacity, change execution and on-call. You keep the account, the data and the cloud bill.|\n|Tier 4: Managed on AceMQ infrastructure|AceMQ|AceMQ hosts and operates a dedicated Kafka cluster on its own infrastructure. You get bootstrap endpoints, not a cluster, a cloud account or an on-call rota to run.|\n...\n## Amazon MSK support\nAceMQ supports Amazon MSK, including MSK Serverless, under its 24/7 Kafka support contract, with response targets from 15 minutes, by plan.\nAWS runs the managed service itself.\n...\nThe managed Kafka service on this page operates Apache Kafka in your own AWS account, on virtual machines or Kubernetes, or on a dedicated cluster.\n...\n## Kafka problems we've already solved\n### Kafka CVE Patching and Compliance Strategy for Global Enterprise\nAceMQ developed a multi-technology compliance strategy covering CVE patching for Kafka alongside RabbitMQ and IBM MQ deployments, creating a unified vulnerability management approach across the entire enterprise messaging stack.\n...\n## Four tiers of Kafka support.\n### Managed Kafka on Your Infrastructure\nWe run it in your cloud or data centre\n- AceMQ runs day-2 operations and holds the pager\n- Strimzi on Kubernetes, VMs, bare metal or air-gapped sites\n...\n## Kafka managed services questions\n### How is this different from Amazon MSK or Confluent Cloud?\nConfluent Cloud offers a fully managed Kafka service across the major clouds.\n...\n### Can you run managed Kafka on Google Cloud or Azure?\nYes.\nWe operate Apache Kafka in your own Google Cloud project, Azure subscription or AWS account, on virtual machines or Kubernetes, and on premises.\nThe hosted alternatives are Google Cloud Managed Service for Apache Kafka and Confluent Cloud on Google Cloud, and Amazon MSK on AWS.\nWe help teams compare those with running Kafka in their own account or on a dedicated cluster hosted by AceMQ, and we support clusters on any of them.",
+          "source": "web",
+          "title": "Managed Kafka Services: On Your Infrastructure or Hosted on Ours",
+          "url": "https://acemq.com/kafka/managed-services/"
+        },
+        {
+          "date": "2026-10-13",
+          "id": 5,
+          "last_updated": "2026-11-22",
+          "snippet": "Best Managed Apache Kafka Services Compared - OSO\n...\nThere is no single best managed Kafka service.\nConfluent Cloud suits teams that want connectors, governance and stream processing in one service.\nAmazon MSK suits AWS-first teams.\nAiven and NetApp Instaclustr run open-source Kafka on several clouds.\n...\n**Confluent Cloud.** Confluent’s fully managed service runs on AWS, Microsoft Azure and Google Cloud.\n...\n**Aiven.** Aiven for Apache Kafka runs on AWS, Google Cloud and Azure.\n...\nIt supports AWS, Azure and Google Cloud, plus managed mirroring with MirrorMaker 2.\n...\nDedicated and BYOC run on AWS, Google Cloud and Azure.\n...\n|Provider|Engine|Clouds|Runs in your account?|Managed extras|\n|--|--|--|--|--|\n|Confluent Cloud|Confluent’s Kafka service|AWS, Azure, Google Cloud|Via WarpStream BYOC|Connectors, Schema Registry, five cluster types|\n|Amazon MSK|Apache Kafka|AWS only|AWS-run, attached to your VPC|Serverless, Express brokers, MSK Connect|\n|Aiven|Apache Kafka|AWS, Google Cloud, Azure|Yes, BYOC|Karapace, Kafka Connect, diskless topics|\n|NetApp Instaclustr|Open-source Apache Kafka|AWS, Azure, Google Cloud|Yes, BYOC|MirrorMaker 2 mirroring, 24×7 support|\n|Axual|Apache Kafka on Strimzi|Axual Cloud, private cloud, on-premises|Yes, private cloud or on-premises|Self-service, governance, Apicurio|\n|Redpanda Cloud|Kafka API-compatible engine|AWS, Google Cloud, Azure|Yes, BYOC|Serverless tier, Redpanda Connect|",
+          "source": "web",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        },
+        {
+          "date": "2026-04-01",
+          "id": 6,
+          "last_updated": "2026-11-24",
+          "snippet": "# Confluent Cloud vs. Self-Hosted Kafka: Which Is Right for You?\nThe right choice depends on your team's Kafka expertise, your infrastructure strategy, your compliance requirements, and how much operational responsibility you are willing to take on.\n...\n## What is managed streaming for Kafka?\nConfluent Cloud is the most prominent managed Kafka offering, built by the original creators of Apache Kafka.\nOther options include AWS Managed Streaming for Apache Kafka (MSK) and cloud marketplace deployments.\n...\n## Confluent Cloud: overview and key features\n### Fully managed infrastructure\nClusters deploy across AWS, Azure, and Google Cloud, with billing available through cloud provider marketplaces.\n...\n## Confluent Cloud vs. self-hosted Kafka: head-to-head\n### Cost and pricing model\n|Factor|Confluent Cloud|Self-hosted Kafka|\n|--|--|--|\n|**Pricing model**|Pay-per-use (partitions, data, CKUs)|Fixed infrastructure + personnel costs|\n|**Infrastructure**|Fully managed, elastic|You provision and manage servers|\n|**Storage**|Unlimited, scale-to-zero|Per-broker limits, manual expansion|\n|**Upgrades**|Automatic, non-disruptive rolling updates|Manual, you ensure availability|\n|**Rebalancing**|Self-balancing clusters|Manual rebalancing after expansion|\n|**Connectors**|120+ fully managed|Community connectors, self-managed|\n|**Schema Registry**|Included, fully managed|Separate deployment required|\n|**Stream processing**|ksqlDB and Flink included|Separate Flink/Spark deployment|\n|**Monitoring**|Pre-aggregated metrics included|Custom setup (Prometheus, Grafana)|\n|**Security**|Encryption, RBAC, SSO, PrivateLink|Configurable SSL/TLS, SASL, your responsibility|\n|**Multi-cloud**|AWS, Azure, GCP natively|Requires separate clusters per cloud|\n|**Control**|Limited to platform capabilities|Full control over configuration|\n...\n## When to choose Confluent Cloud\nIt also fits well for multi-cloud strategies, since it deploys natively across AWS, Azure, and Google Cloud from a single platform.",
+          "source": "web",
+          "title": "Confluent Cloud vs. Self-Hosted Kafka: Which Is Right for You?",
+          "url": "https://www.mimacom.com/learning-hub/confluent-cloud-vs-self-hosted-kafka"
+        },
+        {
+          "date": "2025-11-09",
+          "id": 7,
+          "last_updated": "2026-11-23",
+          "snippet": "Kafka Multi-Cloud: AWS, Azure, and GCP | Conduktor\n# Kafka Multi-Cloud: AWS, Azure, and GCP\n...\nIt's a consequence of acquisitions, compliance, and vendor strategy.\n...\nSuddenly, \"we're an AWS shop\" becomes \"we run Kafka across three cloud providers.\"\n...\nThe challenge is: different network topologies (VPCs, VNets, VPCs), different managed services (MSK, Event Hubs, Confluent Cloud), different monitoring tools (CloudWatch, Azure Monitor, Stackdriver), and different operational patterns.\n...\n## Why Multi-Cloud Happens\n\"We're considering AWS, Azure, and GCP\" gets better pricing than \"we're an AWS shop and can't move.\"\n...\n## The Multi-Cloud Challenge\n**Managed Kafka variations** differ significantly:\n- **AWS MSK**: Kafka-compatible, tight AWS integration, limited configuration control\n- **Azure Event Hubs**: Kafka protocol compatible but not actual Kafka (different ops model)\n- **GCP managed Kafka**: Limited availability, organizations often self-host on GCP\n- **Confluent Cloud**: Multi-cloud abstraction layer, consistent operations, higher cost\n...\n## Unified Management Across Clouds\n**Single control plane** for all clusters regardless of provider.\nCreate topics through same API whether cluster runs on AWS MSK, Azure self-hosted, or GCP Compute Engine.\n...\nAbstraction layer translates generic operations to provider-specific implementations automatically.\n**Unified monitoring** aggregates metrics across providers.\nSingle dashboard shows: all clusters health, total throughput (AWS + Azure + GCP), worst-performing cluster regardless of provider.\n...\n## The Path Forward\nKafka multi-cloud management requires unified control plane (consistent operations across providers), centralized monitoring (single view of health), cross-cloud networking (low-latency, high-bandwidth connections), and cost optimization (provider arbitrage for efficiency).\nConduktor provides multi-cloud unified management, provider-agnostic APIs (via Terraform and CLI), centralized monitoring across AWS/Azure/GCP, and cross-cloud replication monitoring.\nTeams operate Kafka across multiple clouds without operational overhead scaling linearly with provider count.",
+          "source": "web",
+          "title": "Kafka Multi-Cloud: AWS, Azure, and GCP",
+          "url": "https://www.conduktor.io/blog/kafka-multi-cloud-management"
+        },
+        {
+          "date": "2026-11-12",
+          "id": 8,
+          "last_updated": "2026-11-12",
+          "snippet": "Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming\n...\n# Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming\n## What are managed Kafka solutions?\n**TL;DR:** Managed Kafka solutions run and scale Apache Kafka clusters for you, so teams can focus on real-time streaming applications instead of brokers.\nInstaclustr for Apache Kafka is best for open source, multi-cloud deployments; Confluent Cloud for a full streaming platform; Amazon MSK for AWS-native stacks; WarpStream for high-volume, cost-sensitive streams.\n...\n## Managed Kafka Solutions at a Glance\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Managed Apache Kafka services|1. Instaclustr for Apache Kafka|Open source Kafka on any cloud, on-prem, or hybrid|Up to 99.999% availability SLA, managed mirroring, 24×7 support|Platform and upstream Kafka docs don’t always line up|\n|Managed Apache Kafka services|2. Confluent Cloud|Kafka plus governance, Flink, and managed connectors|Autoscaling tiers, Cluster Linking, 120+ connectors|Costs climb with volume; some features are edition-gated|\n|Managed Apache Kafka services|3. Aiven for Apache Kafka|Upstream Kafka with diskless topics and cloud choice|99.99% SLA, tiered storage, Karapace schema registry|Costs rise at scale; deep broker tuning is restricted|\n|Managed Apache Kafka services|4. Amazon MSK|AWS-centric teams running Kafka beside native services|Express brokers, multi-AZ recovery, no-code AWS integrations|Dedicated brokers cost more for small or bursty loads|\n|Managed Apache Kafka services|5. Google Cloud Managed Service for Apache Kafka|GCP teams streaming into BigQuery and Cloud Storage|Automatic broker sizing, IAM, CMEK, VPC, HA by default|Three-zone clusters only; schema registry in Preview|\n|Kafka-compatible managed streaming platforms|6. Azure Event Hubs|Azure teams ingesting streams with Kafka clients|Kafka endpoint, Capture, geo-replication, elastic scale|Not open source Kafka; strongest inside Azure|\n|Kafka-compatible managed streaming platforms|7. Redpanda Cloud|Kafka API workloads needing low latency or sovereignty|Brokers, proxy, and registry in one service; BYOC; 99.99% SLA|Console gaps push advanced tasks to the CLI|\n|Kafka-compatible managed streaming platforms|8. WarpStream|High-volume logging and observability event streams|Diskless stateless agents, no inter-AZ fees, RPO=0 multi-region|Higher default latency; low-latency modes cost more|\n...\n## Notable managed Kafka solutions\n### 1. Instaclustr for Apache Kafka\nDeployment covers public cloud, on-premises, and hybrid environments.\n...\n### 2. Confluent Cloud\nConfluent Cloud is the fully managed deployment of Confluent’s data streaming platform, built on Kora, a cloud-native Kafka engine.\nIt runs across more than 100 regions on Amazon Web Services, Microsoft Azure, and Google Cloud, with pay-as-you-go consumption pricing and a 99.99% uptime SLA for multi-AZ clusters.\n...\n### 3. Amazon Managed Streaming for Apache Kafka (Amazon MSK)\n**Best for:** AWS-centric teams running Kafka beside native services\n...\nAmazon MSK is AWS’s streaming data service that operates, maintains, and scales Apache Kafka clusters.\n...\n### 4. Google Cloud Managed Service for Apache Kafka\n**Best for:** GCP teams streaming into BigQuery and Cloud Storage\n...\nGoogle Cloud Managed Service for Apache Kafka runs open source Apache Kafka clusters on Google Cloud.\n...\n### 5. Azure Event Hubs for Apache Kafka\n**Best for:** Azure teams ingesting streams with Kafka clients\n...\nAzure Event Hubs is Microsoft’s fully managed real-time data ingestion service.\n...\n### 6. Redpanda Cloud\nDedicated clusters are single-tenant and hosted on Redpanda’s infrastructure in AWS, GCP, or Azure, with configurable instance types on AWS and GCP.\n...\n- **Multi-cloud deployment:** Clusters can be deployed on AWS, GCP, and Azure from the same Redpanda account, with BYOC and Dedicated offers on the AWS and GCP marketplaces and Dedicated only on Azure.",
+          "source": "web",
+          "title": "Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/"
+        },
+        {
+          "date": "2026-01-24",
+          "id": 9,
+          "last_updated": "2026-11-27",
+          "snippet": "# Introduction to Confluent Cloud\nConfluent Cloud addresses this by providing a fully managed, cloud-native Kafka service that handles operational overhead while delivering enterprise-grade features.\n...\n## What is Confluent Cloud?\nConfluent Cloud is a fully managed Apache Kafka service developed by Confluent, the company founded by the original creators of Apache Kafka.\nIt provides a complete data streaming platform that runs across multiple cloud providers including AWS, Google Cloud, and Microsoft Azure.\n...\n## Core Capabilities and Features\nConfluent Cloud provides several key capabilities that distinguish it from self-managed Kafka deployments.\n- **Multi-Cloud and Multi-Region Support**: Organizations can deploy clusters across AWS, GCP, and Azure in different regions worldwide.\nThis enables data locality compliance, disaster recovery strategies, and global data distribution patterns.\n...\n## Confluent Cloud or self-managed Kafka\nConfluent Cloud provides a fully managed Apache Kafka 4.0+ platform running on KRaft architecture that eliminates infrastructure management while delivering enterprise features across multiple clouds.",
+          "source": "web",
+          "title": "Introduction to Confluent Cloud",
+          "url": "https://www.conduktor.io/glossary/introduction-to-confluent-cloud"
+        },
+        {
+          "date": "2026-09-26",
+          "id": 10,
+          "last_updated": "2026-10-02",
+          "snippet": "The Most Scalable Managed Apache Kafka Services: Top 7 in 2026\n...\n**TL;DR:** Managed Apache Kafka services run and maintain Kafka clusters for you, with a focus on high scalability.\nInstaclustr for Apache Kafka is best for teams scaling open source Kafka on any cloud or on-prem, Confluent Cloud suits GBps+ elastic workloads, Aiven for Apache Kafka separates compute from storage, and Amazon MSK fits AWS-centric pipelines.\n...\n|Category|Solution|Best For|Scalability Features|Things to Consider|\n|--|--|--|--|--|\n|Data streaming specialists|Instaclustr for Apache Kafka|Scaling open source Kafka across cloud, on-prem, and hybrid|Horizontal and vertical scaling, up to 99.999% availability SLA, managed mirroring|Limited workload-pattern auto-scaling policies|\n|Data streaming specialists|Confluent Cloud|Elastic Kafka scaling with GBps+ throughput across three clouds|Autoscaling Kora engine, Cluster Linking, 120+ connectors|Costs rise with data volume; some features are Enterprise-only|\n|Data streaming specialists|Redpanda Cloud|Kafka API workloads needing throughput on fewer compute nodes|Tiered storage, automatic partition balancing, BYOC and serverless|Smaller ecosystem than Kafka; documentation gaps at depth|\n|Cloud infrastructure providers|Amazon MSK|Kafka workloads scaling inside the AWS ecosystem|Express brokers scale 20x faster with 3x more throughput|Cost adds up on small workloads; sizing needs Kafka skill|\n|Cloud infrastructure providers|Google Cloud Managed Service for Apache Kafka|Teams sizing Kafka by vCPU and RAM instead of broker counts|Automatic broker sizing and rebalancing, high availability by default|Three-zone layout is fixed; local storage is not configurable|\n|Cloud infrastructure providers|Azure Event Hubs|Kafka clients streaming into Azure without running brokers|Dynamic throughput adjustment, geo-replication, Kafka endpoint|Not open source Kafka; long retention needs Capture to storage|\n|Cloud infrastructure providers|DigitalOcean Managed Kafka|Smaller teams scaling Kafka on flat, predictable pricing|3 to 15 brokers, storage autoscaling, dedicated vCPU option|15-node ceiling; no backups, migration, or PITR support|\n...\nManaged Kafka platforms can automate parts of monitoring and scaling, but workload design and partition strategy still affect cluster performance.\n...\n**Best for:** Scaling open source Kafka across cloud, on-prem, and hybrid\n...\n**Best for:** Elastic Kafka scaling with GBps+ throughput across three clouds\n...\nConfluent Cloud is the fully managed deployment of Confluent’s data streaming platform, now part of IBM.\nIt runs on a cloud-native Kafka engine called Kora, which was rebuilt to autoscale rather than run on statically provisioned brokers.\nClusters are available in Basic, Standard, Enterprise, Freight, and Dedicated tiers, spanning more than 100 regions across AWS, Microsoft Azure, and Google Cloud.\n...\n- **Cluster Linking for multi-region and multicloud:** Data can be replicated, synced, and shared directly between Confluent Cloud clusters in different regions, public clouds, or organizations, forming a single global data plane instead of point-to-point connections.\n...\nRedpanda Cloud is a Kafka API compatible streaming platform delivered as a fully managed service.\nIt covers automated upgrades and patching, data and partition balancing, built-in connectors, and 24×7 support, and carries a 99.99% uptime SLA.\nThe service is offered in three cluster models that trade off infrastructure control against operational simplicity, and it runs on AWS, GCP, and Azure from a single Redpanda account.\n...\nAmazon MSK is a streaming data service that manages Apache Kafka infrastructure and operations on AWS.\n...\n**Best for:** Kafka clients streaming into Azure without running brokers",
+          "source": "web",
+          "title": "The Most Scalable Managed Apache Kafka Services: Top 7 in 2026",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-apache-kafka-services-top-5-options-in-2025/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "For a managed Kafka service spanning AWS, Azure, and GCP, shortlist **Confluent Cloud**, **Redpanda Cloud**, **Aiven**, and **NetApp Instaclustr**. All offer multi-cloud deployment; the best fit depends on whether you prioritize a full streaming platform, running clusters in your own cloud accounts, or upstream Apache Kafka.[5][8]\n\n| Option | Best fit | Multi-cloud notes |\n|---|---|---|\n| **Confluent Cloud** | A managed streaming platform with connectors, governance, and stream processing | Runs on AWS, Azure, and GCP; supports deployments across clouds and regions.[6][8] |\n| **Redpanda Cloud** | Kafka-API compatibility with a choice of vendor-hosted or BYOC deployment | Available on all three clouds; BYOC puts clusters in your own cloud environment.[1][2] |\n| **Aiven for Apache Kafka** | Managed upstream Apache Kafka with cloud choice | Available across AWS, Azure, and GCP; BYOC is also listed as an option.[5] |\n| **NetApp Instaclustr** | Managed open-source Kafka across cloud, hybrid, or on-prem environments | Supports AWS, Azure, and GCP, with managed mirroring options.[5][8] |\n\n**Practical recommendation:** Start with **Confluent Cloud** if you want a broader managed data-streaming platform; evaluate **Redpanda BYOC** if keeping clusters within your cloud accounts is important; and compare **Aiven** or **Instaclustr** if upstream Kafka and provider choice are priorities.[2][5][6][8]\n\nOne distinction matters: AWS MSK is AWS-only, and Azure Event Hubs offers a Kafka-compatible endpoint rather than an Apache Kafka cluster, so neither alone gives you the same Kafka service across all three clouds.[5][8]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_81997821-c717-4002-847b-8881100c5019",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 7e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00019,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00126
+    },
+    "input_tokens": 7405,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7402,
+      "cached_tokens": 7402
+    },
+    "output_tokens": 384,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7789
+  },
+  "user": null
+}

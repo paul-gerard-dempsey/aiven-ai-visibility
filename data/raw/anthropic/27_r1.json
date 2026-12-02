@@ -1,0 +1,245 @@
+{
+  "id": "msg_011ChbjAyGvpMDgii8Q6QqcN",
+  "container": null,
+  "content": [
+    {
+      "id": "srvtoolu_013MSTmduE6p1X2RGG7CsuUX",
+      "caller": null,
+      "input": {
+        "query": "Aiven pricing plans"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "EvYMCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJ6rMRtsNE9zpfLTXBoMIHubb2lmqsg227X6IjADsLut4HBOH/E5lnq9eA938jczxC6x0G71aLIAahs6EOtvSaLaUmDNFl72ikmq4Twq+Qvv7wEvc8wKFiFxAOrn05QodsP3151pWlwc/MT8Lq4djuI5uedpdck/FVOVSgWzieEF2TkwJU/YTsrza25h7p8dbb8OP7zO1EQLfYaLbu9KxF9n95tqbAzMH4hNAKMZafVkTPaIjO5xaQDvKwzH0NGTrAPedyxGnV0jLcQE3+/gaq5N97CWGMcc+kpPaD5nA0G5o26CPOLgwe/pXpwAn9nZg1ViH2F7vyjzsIJy/pQ15uCbzO0NHt+9Rm/DEY9NIBUzNRsgvYxL+CzrkhtM3GLVsSmoHnHvPkRKqByqhzTAtLY4mlmgYF9bVUWmO1geXrgvMwA9xY2WhqIN6PXT+D/3xp+PUmfXN84rT8BhhZrloSvxfnUIazXTDVHl6wxUF/nAIMghH7Qo2aPYAOzrorn0+3U+ksq/VHtCn9P4JxTNlNEN7HbZ1HwIEFO/luouGGUdL1VtBzrt7wBsnMOR4pVTT+UOSh6EjnATYVQ1mZmUE+gaBc5/Av51/A747UR7Nfyn+iNlbDne45MLPnNL81ByyEZUeWN7kS3rY3NJklHKvPMpU5fhc9P98ZctvNP9ZtJ4JI264MEbcuc63ES+bLWgRJ0VV1y5rZN4gRR4lQCofMFXPU7DmcxqayKGDAtDizY4kReoOMTTQl/MXo8c3prf5CbjuyG0qT+4JRDs6Gi5fYg0NhWDmDY+jZkTDlz4d+X22CgyJ82lJIn8rfTs56wunR17UpGtD8pmsek01yuxakBBeBW5yASBo6hRr6PMVSpdvqxJpVVL/xOsQ2GWNIJGPi7pVYhFTtM84VSUSHRpGmkMknHKEa7qDvmOt13YibdP+IqkyvU68Tv3LZSuXwQ9ih5Ol5KMpu5CMkSxyifV+431CzwHCmk1nf3BrO8tcj0EcmuaeZvItIgOUCW7bAnos2ZLLyrEzfR8hw1+uQSo5FkiPxZ8xfAZAvyDO0ha/aEy7i+wO7TyTjIlYl8DLCONNgUdKXUoE1K9c6slmR3yt0Ake8bh4Jv/+N9EWcU/8mlPXAkTbqQVxFwwvmIXbDVcm3NjlaQAr8V9LHEWJWanh+jJBQhTFfeMl6FpdcHTx2V34VKvQ8R/kw82/F0Co/O2tTrKeNJMo0My8Hi+oKhV/jqf/dcMr9kjkqIaViS7W9i6WNJLp/NhX9MlOz5wPbz04cgOBhE4vf3NShUr4ReN1D4PJVdewrOGvf3fSwD94pOOljKa8QgPQjf69cgCKgikIzZLneGwlHhgx9iuibW5YgIVW+fMfopdAoG7n+G7vebEXs61ZCrmESdio8/vhi0fDRUDjict1/wzPhwtln7LiStXaihAo2q8jAe4KIzOx8+fA6GE2HPsUM0qZj6QUd0IsIqxgRFsw572AW3J8xtI8C4cWnsUpjCbOMyaDwn+oHTAHwAUTnPdPsF4B3TXXiGncY1J04m7FSENiKov9JUuHVMzi5iY14LgJg8cerHiSrtYFDUX++YeU6taHP16/ECKpe9gHNMrf+msCf6Kd727kKqJTTYvRpYxq1OiNnpEDZyJjkQ1IVU+ExFAAitIyZCUIW8ohZkNwr2cdNM35h/mouu8/mklHxG65QuABus4uv2EtASp9Yiou/2QVobqL7bvtpqRDFvMJiSxxy6X0i4+Nz+t1gnj+zl4hSntq76lT4cejH6f4cEA0vVkh6IP5tf9u4xglZ84dkgW/yvQJXY97qHcxNS6r9N8ow2CDVc52ObYqtN+1SP/5NKAXIkN8ggXcUmO0cGQoS5mS2/Hbl7FOwq2fwBKeCSLwVr53mvty//R2NTafRn3eyBQl8Eo3fLDcqcG8hUNV0ssUffdgfhPm+s3V5AjQxZ1KPxUCmWurptHwa7veAL80U4EKgFMBwywpxZfn+/ViMRT5qe4bUrFVrGeDDWXdBucVWt8RGygynpaLxdleQYT4T1LKo0GkeJqQhz9THI0RjhRnHxDVFDwQM37fL9/pmww+DYrJREA1w5WYcz+bIA8noLhzDjuLg4Y0sG+PRsIrN+rBJj1kU0YSiBkgwgDLHr1GBgD",
+          "page_age": null,
+          "title": "Aiven Plans and Pricing",
+          "type": "web_search_result",
+          "url": "https://blog.aiven.io/pricing"
+        },
+        {
+          "encrypted_content": "EtwICioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIcUnTYrV0Bf3rNtlBoMs4hKBjSbp+gcksDqIjA1a1mH4gs5ITE4fxGfC1YRcF6RAXoTUwm5omy6aZzUoownu+5fvC1EC3Lbb6A4/Ccq3wdG3JpxPiW9C597cIiCi+tOpi8KWkSp4j6Ymvex4q+pu5yoVmHtgB5yyiY51IAjfK2klVDIhPC3FrLNwQROFo5qsolyCKFDRaTxReRgIZhgH/wJpI1QNPr8pbv5K84kk0YuE9jvk7bWHVlJiftOPCCkHhYBH+an/tIM2lMFXWpsw7h+amURdkc0bDMVsKXj9OZBdBdUxnCtsFw839aMPHeNdzQMwLThgrRZcfWBqBnN8pNMT3phDJF5QBYLbGbmgaJZjyXjI/LNOhlbU/swCbFOPHiheudepBMvF4mQJBC1jZ9K14/0MWhK/CnzW+6x1Qsb7+QX8oWUFVRDrhHKi3x5IsHuYT2jVwt9pNbh8L+RGtH35al867IcbiuTSRd2xGNauBRN0KaNVHG2Kax3dJqLjlVNOejAOkVJ81QIIGcwOZU7o+H5ugQMZc9j3kQ9tSV+MHA0HUtfywAJOvabVjOkLveQzWHdarsYp7C50S9qXaVEROcUf3GrmagsTS6WvqqjCsDA+UWL52uKdhFE/D3/aGwHM3w3XActzaXFTjJAlgasyC7MCKIUbklKyKbZIAs/IaYquP3ks07z4oxQCdtjx2tq6udHdVFfH2n7zR6bwvm3aanoFl09/YOMJgezOgXb9yfMwYKLFUa7FLKMow8GE/LWhJI7Juocf78LaWOsR0clgap3ckw0fFGE4xFeyGc89akS7BR8IUc9dK/lgySOuDOWoAtsYYqV6qy4zZOvDii2VFca0azTY/MobMT+opFNZrYdDFEloW8dU9RZ1ffZVJmdeEj+s++9MqtgW5unct4L1ii6WxLmT8j+4r3+Kypmfs8XiyTmf0vgRijBSj7i4XPYYM/8gL77szd1m97GtcsfIF6zzPLS1sqE7/PKk44GUrVTc86MWgWGzxFlbQHDyARmHTQTI+JE2FRyyD6FC/4jeA5elXJhQLDf05hzR/gxB2Ppj2jmMhofbS14UX3NmdMQKA/bQH87MUK1nnFskUtble0H1+iK+S0ahuZJqGIz3K9/mzrjUcWtiWT2LdoGYVzlD/SXZvbAacA+u9OPU2I2ropiDdhtv5Ln3bh7IAmEoSp/JJA285gLHjtwujln9aGdVegAI7Gu4vT1xAIui3O74koNxX7AxU2znAXjCRBN9rSSUbs6vLC12cwmxdXiI2/TsFkGUGRLfkKNOigfIszCU61QWRzm1yjPKruOS8z4qoRfBsqXQh01K8XJ2VdwziKRsXMUYpwcwPH3xnKCHTIz0IjkQxrwXzoiny0pS3iAn/2wiHU9Ln18nOra461aHaLebpnENU9om7hbHIqzGAM=",
+          "page_age": null,
+          "title": "Aiven for PostgreSQL Pricing 2026",
+          "type": "web_search_result",
+          "url": "https://www.capterra.com/p/168136/PostgreSQL/pricing/"
+        },
+        {
+          "encrypted_content": "EtEKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKY6qB0MYS1BAUOUehoMHLsiPTLGZVpY+4tcIjAuGiQX5VhrL7XVd2otyaXI0VpX5stka907riPZVwnb8O+J8Nk5glkeb8uDb2jS6XIq1AnkM6WUP2iHbrVk0JZ8bC+3iWZxd1E39ZsemE+eFTn8OcNCR/v2pVUjNLEQZmZKo7EjKmWDXbZABO/bFAidQaFUVKn/0gQroNg7znEyk0f0PS+2082jlti5sJPkaCQXd0Ct+QfAfepwRP1ZArUUlwmeOCKMFTOLjRhFi1aSJ93db58BNlYueJ1+TrZzEfttptXFep1j8vhMA9P47zGfG/nHDJqQuwbJfXFfWiama3PA5FW+SgsHeMFCMJCr7O0n0mXLqsAHRIlVoo/BKxTNunJaxibEk5KgFCFPmHX10jc/2NLvCS+YquBDGl2R86mBiCWa+aOIgmywfb7SHsrRnYsOBWuQzbMaqEfMTnXY6qiUd4Cm4jJWLVAxg/jvYS1X0xlnFywjiJa/RfFHxcbq/0yLdzUHex3lEp/LjYdqXSjK3PGZYSGdxgRPKxzjRXnbyynoqaWxuXwXxkEEhyIkNCBog2IEMPE0lkM+7fE6DFh7bwe1LPlVqtJkklrB6aB0w1DeTlUqKkgNkB6ig/FiiVk41xJnrObSQGsS+eNN8vZbo/0koSLUlvpscjQAWUGldHu0nnwWAzWeyOqRnqyuxdJcfPFFK0Bvo4G0hwnDfXbgJ5Jw/2N7XLCTqkJRL8aBiybKp66o6GmTFmLsRE9F7xE2UTtyoR7bHuj7PLR3QwtSojmLTJVHThW4IyLbZJK1sbA9N4TEJ3nwIMEo0htNVl5GEJSL0SxmtgSj7toM819SOs2/SyTY6HfJgaEkO98rW9Fuvz2akyfK6vaunnlj62p5SPpJSF9x3R2B0WZvq9vIyyyqcdd2TGS405NicfvZWMNiNO6AWWXH441087t16oLO93TFseJG8tZkHCmj6K1mTImlAvGjB73p0CuYfeE3lZspmBo3E9Gh1Xsiy2Uwp9VsGtydBGNz891Jf5pgcqXjKjlou7yweCK7foGwRaVb/SOpnB9n0N3AXIucVL1tDgrgwaRiG1hPbDPu4taXO5ObCokHrSMjnlKqUnzr2zguT2Ex1RF4YhYskbti/o1S2WPxun3JNy7QHYYmjRiojfb2HEshv0/zGRCalXqBweUcr3jKCaYA713uaopvt71OvLUu63BZ5sYhB3z5hMDfGzbjVu6TQH2cGmihkCFdizkHXj8MMnLOQTzjJsv4/LTqMhMBTt01wXoS6y3qmKI4VBa9aNsDNxlTL/FvwgE0LsckGtAyGLLe+3tGuE3ITQWkt/RDK28mCCjBxbuDsreR4E6YDffNc/e77CbNwuGUoZOqJnk4VDjbEnoc8ZsdJ+iFG7MIaNX34ix47v/3dza7lajJjLN53/h21gVcRYno6Cb+fB8oq0NeCyGkdf+sFxjIjGHTFI9q6Zat1wDSDTjMW7U1IUOKAEatMNDui+3ZG52jCpmpKpryXdoUIEVnogl5dIBAGbOcp2Y8KWn2SancKf0WYPddP1JUvExpLmMNYopTK2yoBggwMRXyHTOMwQ6JcLFZXZ69Hy1PwA/OFj2z09EwM9PbQoApl2gTgS6VIdSjehHBhGYqK0aj9LL50yRvLMYIfyW4hK/x3SMc93QdAPTmaovXn/K7Y+Odvhxm5zgXXRF42nPixh9q3toEEHN/Y1CZO8n4K33CKB5UB3wh5ej6NL6TjIYYAw==",
+          "page_age": null,
+          "title": "Aiven - Your AI-ready Open Source Data Platform",
+          "type": "web_search_result",
+          "url": "https://aiven.io/pricing/mysql"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Aiven Pricing & API Plans",
+          "type": "web_search_result",
+          "url": "https://apis.io/plans/aiven/aiven-plans-pricing/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "120 days ago",
+          "title": "Aiven Pricing 2026: Enterprise Custom Quotes",
+          "type": "web_search_result",
+          "url": "https://costbench.com/software/database-as-service/aiven/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "120 days ago",
+          "title": "Aiven Discounts 2026: Free Trial Credit, Volume, and Negotiated Savings",
+          "type": "web_search_result",
+          "url": "https://costbench.com/software/database-as-service/aiven/discounts/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "10 days ago",
+          "title": "Aiven pricing, plans and features (November 2026)",
+          "type": "web_search_result",
+          "url": "https://rankedsoft.com/software/aiven/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Aiven pricing (2026): from $5/mo, checked 2026-09-02",
+          "type": "web_search_result",
+          "url": "https://frontdeskreview.com/software/managed-postgres/aiven/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "DEV Community",
+          "type": "web_search_result",
+          "url": "https://dev.to/ftisiot/introducing-developer-tier-for-aiven-for-postgresqlr-services-1ik7"
+        }
+      ],
+      "tool_use_id": "srvtoolu_013MSTmduE6p1X2RGG7CsuUX",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "## What Aiven is\n\n",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "{\"name\":\"Aiven\",\"description\":\"Aiven is a multi-cloud managed-database platform covering PostgreSQL, MySQL, Kafka, Redis, OpenSearch, ClickHouse, and ...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCaX6xwU+E5RQ/Wj+BoMbcUNlYqbFZv8xGwjIjAYONNrYBMoWbCO5r9HFS5vR2AtFwB4NukijAmJ1BvJgv7CLgdqJKMY9zsqjZVWVPAqFLWI5+KuEcv1HFpuD7m0+v0Dkb9pGAQ=",
+          "title": "Aiven Discounts 2026: Free Trial Credit, Volume, and Negotiated Savings",
+          "type": "web_search_result_location",
+          "url": "https://costbench.com/software/database-as-service/aiven/discounts/"
+        }
+      ],
+      "text": "Aiven is a multi-cloud managed-database platform covering PostgreSQL, MySQL, Kafka, Redis, OpenSearch, ClickHouse, and more.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It runs these open-source data services for you on the cloud providers you choose, so you don't have to operate the infrastructure yourself.\n\n## What it costs\n\nPricing is per service (for example, one PostgreSQL or Kafka instance) and depends on the service type, plan tier, and size. The figures below are for managed databases such as MySQL and PostgreSQL:\n\n| Plan | Approx. price |\n|---|---|\n| Free | $0/month |\n| Developer | $5/month |\n| Hobbyist | from about $12/month |\n| Startup | from $75/month |\n| Business | from $180/month |\n| Premium | from $270/month |\n| Enterprise / BYOC | custom quote |\n\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**6** Plans Prices the **product** Basis: **tiered subscription** Delivered: **managed + licensed**\n\n| Plan | Price | Includes | Overage |\n| --- | ---...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKm1m1W95OMdoDCtAhoMTWsa9ksq50RMVlnLIjDEv0PH/HemyYj8n27MGxb9a5U9KU25jJPfOiitqLPq9TVf7bgwGyLCLgrrWrwX2OEqE4Bpn1dtTn5R0RdCD88oHLHYJfQYBA==",
+          "title": "Aiven Pricing & API Plans",
+          "type": "web_search_result_location",
+          "url": "https://apis.io/plans/aiven/aiven-plans-pricing/"
+        }
+      ],
+      "text": "The Free plan gives you 1 dedicated VM, 1 CPU, 1 GB RAM and 1 GB of storage. You can't pick a specific cloud or region, and it has no integrations or connection pooling.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**Startup starting from $75/month $0.10/hour** Get building · 1 dedicated VM … MySQL: 4-192 GB RAM per VM · 80 GB-7.17 TB total storage · 99.99% uptim...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDO8dNHJ93eY7iKSdphoMlwj2Do6pRL0IUnS/IjDoXhyQv6hdJsaFEDyh1jz7awIq4cYgEqhKvZVlf43KOmzeHN0uU1/cBqLRx98/aeMqE8/S/Nlbxsv/h7aIVzQ4BupVXkAYBA==",
+          "title": "Aiven - Your AI-ready Open Source Data Platform",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/pricing/mysql"
+        }
+      ],
+      "text": "Startup is a single VM with a 99.99% uptime SLA. Business adds a second VM and high availability. Premium adds a second standby node.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Aiven Pricing 2026\n## All Aiven Plans & Pricing\n| Plan | Monthly | Annual | Best For |\n\n| Verified on Aiven's pricing page · checked Oct 20, 2026 Fr...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEmXqyvRE6GnzexJfhoMfJdAcRIQne1EY6yCIjCgeejWnssiGI5q+aso0rS3/BAQqrOxgZTjxM0RKbGHxEOoSEJS1SnyGt5nFWdKZXcqEzN37JWqobh5bFTuzgslbuBZHMMYBA==",
+          "title": "Aiven Pricing 2026: Enterprise Custom Quotes",
+          "type": "web_search_result_location",
+          "url": "https://costbench.com/software/database-as-service/aiven/"
+        }
+      ],
+      "text": "Enterprise pricing is custom and available on request.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- Other services cost more. For example, Aiven's pricing page lists ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Service: **Startup starting from $290/month $0.40/hour** · 3 dedicated VMs · 2 CPU per VM · 2-4 GB RAM per VM · 90 GB total cluster storage Add-ons St...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGfU/uinX2FA6zvTuRoMgb4/EWc0nB4HHMBhIjBjxjDazlm7Vyt0VfHdSIC1jGc5Mj2v0FoevdkUWqlfgoMXxgEZ+azsAMty0PPoLXAqE1U6gJERvtiSV7SwhFRotOoAp0wYBA==",
+          "title": "Aiven Plans and Pricing",
+          "type": "web_search_result_location",
+          "url": "https://blog.aiven.io/pricing"
+        }
+      ],
+      "text": "Kafka-style plans starting from $290/month for Startup and $725/month for Business",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". Those plans use three dedicated VMs, and Premium starts at ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Service: **Startup starting from $290/month $0.40/hour** · 3 dedicated VMs · 2 CPU per VM · 2-4 GB RAM per VM · 90 GB total cluster storage Add-ons St...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDH9cSWT5fxmnBk1HARoM33I8i7Z4LcLQncF1IjBud+U7S15qtucx//a9a2b8F/nAGmQs0jyvonyhOTyUGXZ4Adh5yz0Y5DNH1GimgxwqE6ZIFRo669IDLDWGkXNfT7ZzzW8YBA==",
+          "title": "Aiven Plans and Pricing",
+          "type": "web_search_result_location",
+          "url": "https://blog.aiven.io/pricing"
+        }
+      ],
+      "text": "$2,800/month",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n\n**Free options:** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "\",\"acceptedAnswer\":{\"text\":\"The free plans are limited in size but can be run indefinitely free of charge.\\nThe full platform free trial gives you $30...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLMKI2HKGrx46yKPJhoMYTBYbVRduf1sjgmzIjDEANPM4Ai2bTqfGMaftruHG4LDV4mlyKiLpDW2IUNOY13N559MC7G8EcoASQbItEMqE5E81FQcZnoQLXXwFv7n34FdAugYBA==",
+          "title": "Aiven Plans and Pricing",
+          "type": "web_search_result_location",
+          "url": "https://blog.aiven.io/pricing"
+        }
+      ],
+      "text": "The free plans are limited in size but can run indefinitely at no charge. There is also a full-platform free trial with $300 of credit for 30 days, usable on any service type and size.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\nThird-party sites list slightly different numbers for some tiers, such as Hobbyist at $12 versus $19, which suggests Aiven has changed its prices over time. Check <https://aiven.io/pricing> or Aiven's pricing calculator for exact current figures for the service you need.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 13710,
+    "output_tokens": 854,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

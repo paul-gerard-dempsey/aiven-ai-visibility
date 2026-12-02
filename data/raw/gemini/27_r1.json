@@ -1,0 +1,695 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:04:49 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=16101",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "### What is Aiven?\n\n**Aiven** is a fully managed cloud data platform that hosts and manages popular open-source data infrastructure across major cloud providers (including AWS, Google Cloud, Microsoft Azure, and DigitalOcean).\n\nInstead of teams having to manually set up, secure, patch, back up, and scale databases or streaming platforms on their own virtual machines, Aiven automates the entire lifecycle. \n\n#### Core Managed Services\n* **Relational & NoSQL Databases:** PostgreSQL, MySQL, Apache Cassandra, ClickHouse.\n* **Event Streaming & Data Pipelines:** Apache Kafka, Apache Flink, Kafka Connect, MirrorMaker.\n* **Search & Analytics:** OpenSearch.\n* **In-Memory Datastores:** Valkey (Redis-compatible) and M3DB.\n* **Observability:** Grafana.\n\n#### Key Benefits\n* **Multi-Cloud Portability:** Avoids vendor lock-in by letting you run identical open-source instances across any cloud or region via a single control plane.\n* **Fully Managed Operations:** Handles zero-downtime maintenance, automatic failover, OS patching, and backups.\n* **Enterprise Security & SLAs:** Offers up to 99.99% uptime SLAs alongside SOC 2, ISO 27001, HIPAA, and PCI DSS compliance.\n\n---\n\n### How Much Does Aiven Cost?\n\nAiven uses an **all-inclusive pricing model**. Pricing covers the underlying virtual machine compute, network data egress/ingress (for standard usage), automated backups, and 24/7 infrastructure maintenance in a single flat rate. \n\nServices are billed **hourly** based on actual usage, allowing you to turn off test environments when not in use to stop incurring charges.\n\n#### Pricing Tiers Overview\n\n1. **Free Tier (Always Free)**\n   * **Cost:** $0 / month (no credit card required).\n   * **Best for:** Learning, side projects, and small prototypes.\n   * **Includes:**\n     * **PostgreSQL:** 1 vCPU, 1 GB RAM, 1 GB storage.\n     * **Valkey (Redis-compatible):** 1 GB RAM.\n     * **OpenSearch:** 4 GB RAM, 20 GB storage.\n     * **Apache Kafka:** Capped throughput (up to 250 KB/s).\n\n2. **Developer Tier**\n   * **Cost:** Starts around **$5 to $45 / month** depending on the database.\n   * **Best for:** Single-instance workloads, side projects, and light production app backends.\n   * **Example Entry Rates:**\n     * *PostgreSQL:* ~$5 / month\n     * *Valkey:* ~$15 / month\n     * *Apache Kafka:* ~$35 / month\n     * *OpenSearch:* ~$40 / month\n     * *ClickHouse:* ~$43 / month\n\n3. **Startup Tier**\n   * **Cost:** Starts around **$200 to $300 / month**.\n   * **Best for:** Small production applications requiring dedicated resources, larger memory footprints, and initial scale.\n   * *Example:* Kafka Startup starts around ~$290/month (3 dedicated VMs).\n\n4. **Business & Premium Tiers (High Availability)**\n   * **Cost:** Ranges from **$500 to several thousand dollars per month** depending on nodes, RAM, and storage needs.\n   * **Best for:** Enterprise production workloads requiring Multi-AZ redundancy, high availability with automatic failover, and zero-downtime upgrades.\n   * *Example:* Kafka Business starts around ~$725/month; Kafka Premium (multi-node clusters) ranges from ~$2,800+/month.\n\n#### What Affects the Final Price?\n* **Cloud Provider & Region:** Hosting on AWS, Google Cloud, Azure, or DigitalOcean varies slightly in price depending on the cloud region selected.\n* **Resource Allocation:** Node count, dedicated vCPUs, RAM, and storage size.\n* **Add-ons:** Features like AWS PrivateLink connections, custom VPC peering, or additional storage beyond base plan allocations.\n\n*Note: Aiven also offers a **$300 free trial credit** for new accounts to test paid services, as well as dedicated startup programs offering up to $100,000 in credits for eligible startups.*",
+            "thought": null,
+            "thought_signature": "EooeCoceAVjVB3sl2PJNc233fNK-e2_lgl3u3hH-xCXtj4kLnPcDM2XLmT-CSyWRs8H3FxovbrGzYRvjQA-u1-Nm3iwvOWANNKFXLfMC6JNm5ysW76HETMlVs9CqjccNM5RIFaMP49Gw41o2wXVO0nBE9d32Bin-TxhF2xbmrVEXrhWoxfxtojq_vMGCUPeUAGr8NVLbuCrN4Zu6wXWyFCeLOlN-hrd84_NbE7uIr-IRCGTG7atF21BcCQaYW-hjnH4Zx2DM0YY_71OngZZRQZPP49W2zYMDs-sgjQ5bD5lLfUlpzDKxeIJJujtnRLhRqTzJsefFgCCUwh29srkWqqzuv0xKXTctXEj5D44blolNpRkoYSgz1f8Qhg2_RL4Mgg51XkIgChNRUg93GWmEmFU6xeoUwT50dEN27W8twWspsx7CNG7fusQRHSipbF-qR7I_4jKxG2MDd67zkp1t8Uyy85gKRWc52peqH2K1KyMAwoxPhnDaR57xyXY6CVTbh1hrfiML1nnewISrtqWBRporp_DrYrDpYlkLEevBF2QyMvtgUbq7bEA7kaACRq64NekGZop2a8QzrmS4uO2Y1eHmsOkAOfJ70_V4D5BcENa7fcSzTwWd5kXozKNc9QIQI3YE39dzxwx0EMurVWqyzxrN74-VeRO8HoHEaFgq-BzjJsIR5imH0kHmccTxxGd7QBiR0t5Wigldvc6cPKzbxJzG7ydSv4o7h3f2sl-pw9ZY-IertN70bJ30ZIDpgcf7Q0PRxKc2eRV3QfFlSkK8wslA2qALPhEIg5MGBDbPTzBEgA7WYgq4Meo4zVNFWAp8Fa-FcUhdduucImu8M9AOd77ESBhQQVf6EqPmb_T3hw9uFoGSnalD2qxvTzvuXixA_1eYpUg5v4P4X4lO1JAbT5H78z9zc8-eQwP3cpD-l8VJ7srWzEKBR-jgFKiYKeTsExjTwGGH9BPRFAQsis3qCp4WcoeLX3WbbGFTzQNL98w_P4mc8eATY-rnQ_ZbsBIiVzZBfe5fw3gwwBLF9xR6Ulp5dimNEDT3DuF42TkTf_UvF9cwcCZ-6RJPBc6qPIcZ8u8Yey0PiaSgo5U3kUy6zWb7Kv8cfAIRzDm8XFJEi2fEFmpMG63POup6UtXiknXy94j899bl8paAvGyKzIb5VUbnXiZ5NwDuckjpuPWRMmB0TjmGVQcrPoJyXUOPaCC__6AaY-O9EwyFgiJDbJ8PAHQzKFMtkEPwJBbJ7tKJzxiz8zUVG6rK7iYUFpSk94uSGDVEL6t0JVaiT42bymX0w7-T32W08uGnMIolW0AAZLNSAQwKBvNrqVTZkjeXuhLIs3S_VPm2KfxbSQKSCu3ajqp47fv-zPlJxUFs2ybI0no6ls5wrYg3e8Un_OMn_rxWv1Ioi5Wsr3ueFShNU7IELthrZ97kI0TWJnsO6DuVmjVosWKN8QI5E48Hkn1YW5FukegbYW_diyThhS5pI0T4EX8lbF0_cPrHH6NhO7eLdsqJlYUhvM_dnDpbHsAQqZRxt5N6rLXpDqNatGcpWe4KgbnMP-syY4DywHvmwICdELZlojovfsYeBf_33JWVAMeAe8n1V2IkFqk2iweHrsPC6FlfbOK5u9uYr8PvgB_gqnUmB8rQL1GpQLq4SJ-vDBTjDF-DtXIzQM2MIA5PbMg13SNY8nxSTmZ42w1YgDjnVvN72DBLtmRKtkq8scKkb6SUAc2Y4PDSmpA40kC_FB1nK1mn4VGNogFfOZHrAHc50n0jLCX4t0wAEuH9swMRNoVXPszKx6hNThKx2nhtrXdo2B7CXg0jAfJx_j2N9C5XCC4NRvbEWPUuWzB40JjF2B0UqYMvBCpfC_r3jzxU3_kit4i1wn7AXjbylDkMyu26fiTsN6xFELgNFUeluANwtGy8Dv1BppGoqAa7uUSgO0wM0UA82PtfqE7SXraDwlltJ8y1JgzRFl5OzhRzBMf2GKxnN42_ofBX7nEWSHixrLNf51A_RJLyTojMBaQ3cbnJJC0tKo5qAbr4VZMvRlA-C-E20vx4cabfMid_F0wXhDHQy7jWdYxxh9JjjjdbKrVXb1SeJSqaYFNFx69oNX0DdLcG1BE8dC_Ky9E3UeH4NZaD5tAlBHAgos-D8174QNbgMNO9_dSLrFe4c2NhcC89XyneDF2LUDW58X7AlzTK-CLEIksHen3Kx-uIZ_ERpxFzato5wbV1S4amrR0g0OAemJX8c7t1wJf127MCbXk5bgmTBhcDdze2WDgjlvMtGNsroiZ86Vz6iu2Fw6T9m5Zy0CGQQ0AnQkT-RMjIVFtORtOsCI3u01xBxHhwydktCIqxQnNPgV0lvIpK2Tl6koBjpdXfGo-ftbazq4V2Qz6shUrJFNyjN65Xi_1EBPYwJVUBj7OPspU3LQW4FIh1srZm4dvSTlxyu8fso7Qms0CPyfx06aaxkJ6fZj5woOZjDcB_4KHKxyqOL7bFF-v9lrzzQvrOO9kG5W43BjvALaah85FGxhBVR6GyJy30LxT6qQfAg6Ch34Z1JNPEaKePCR63XBVXVZM8V7xj05XEEPfAcKvh0WzRl5CWCuymbaJkMBqsr274DpR_8AW9cpWt4gACUfFgCGGRyOBmwUoTa9ZEgJOYxAT2N9SVyOPprk6v6T2nHQIFJXhzZVpqhTAgR8BYNz9F7SnI0sSLchz_4_GgSSikZqJ5xAPrGWkEX42pBNNfFHwbJCva6t9L1uucu5wHTl-Bl6abmxMMgc-3Z1i91rVn781C4pFiPrehYqC4A_JvwY44QT6dWbTml28ouaB54ab92IrOPNmFYga4jgWaaR5UfgkyLwNM9tFtUDY6f9Wbww_194R9Lio2v_Pad9hz_P-ZgBA48aKnxXilHZAMEfcQPdifZywxynwRQ9q0EgcmED7cSv7W71llBuStBKpk15DKXKiTDD0STMoDhokE-GSDst1M1N_T8lGyz3KgUhlclcA7PRMAKmZXaaO79CNjKRxseJeU-hILlonRb2LP8a6e_jEBmVls9moHyBnzWTVEmHbvrH1jKtCiCsrWXG-WvWl0Oc879_SBPHt-y5UZ7iHO0pwos3CAzJU4xQVTQyAfqxp-HZuPmmJwYDzWPMLrgRSwEWkNlAMIVI7tH71m7kL9xiZBqRXhhdSYxFUUEZWhSz-cfGfYe8DtIYPOemkSME4-cQIrAV0YLtOvGMzSTDnqmtHXZK00d8MEzDELpyl7jQPMq9YPA4lNIUe8MVNsFRmK3iVTn7UnJcoJqy5yXX42kd6PEVWphlQfh5H4-rYrz_9H0Cm-i6mhIBFA2CP1UIVTHpbiSVpWkfPutoi4uiWyR5gLy-qw9pB6Ui0nTdMCLAiuZzmoSIVg_LpH3N7b754ZK0PGKIkJGUYyQOdjd0z3SzmNYt0v_8q4T0_mEI5fC2aDcO3PBhGy3toyQE59LosWM6uh4FpO6IzbZymE28VyogdA5cBMsaF-1gJmcpEfEXhZ0DQ5l76yq4mU7U_M5tS-Vh4ecb6FLUta39qyLyJin8EqSDakf_rPQQebJ7KmYbvm4CoGPTDLzdhnYuL4r1-iG9PPJqM-SG67Y79rEmEFHjkaYeEzI_AVSE2zLih3ovVS18eqqrfiShwbAzK_AU_oieRPgW9dV__9MTZEFJGyCe3svDy17qU5NnpeJdoQj1VBR3PZ1PfU_wlY-Z_wYKQiVbHLPRRO-5_rB1tlveeG097xHBJFFuyGX7PUKxTEaFsKZ8LMlYBvHI2CgBdyWJcPc2mMwjGIMWbHtaObu_AeIvmWvB6nqtEQ54eEHgqOeGvd6bWTjNqoM50VZBcH-EVfkTeL2BSlk6lFeaqDk_5xw5LcrJCO21AIeRnyq7gKabUUQa2H50jGe2-H3mqqqlECwN5_5tcDU4WDreBQ2Isp5crU-wybpY_kJc-2iaKf8qTs2QhwJAO-WRGIXpzI4smUzun1mtiHw0OZIZR_93oZOqP34iNMNnR8Wabn2dvI4ItJWPv8J2sAoVGiZ8FFVNiCeka1zk92dCCW82SEqUlanIp-6OVP0WHe7bEkP8Cke9Wecb4FFSjU4EyHGiSHi5UVh-l8e4IFgU5BCsgP9QuR4n31oBtLHOEhFQkB5ZgHEqmx1fQt1fSAqyGVdSx-xPWTkJqdTjoVZCvAzqkNZAJXdbjT8WTp_uEHIdp0Sm9HBCai2qywqci6r0dcf_bLrj_u34kei4L1JVV2C1CPs2Hx4je67KDqrihPV5KOfMSBAcIsaNXxEgAbem8Jtsl6lUR4rkCzB-A1QXsg2vywssr8rZ99m7cpp2SL0c1RW2XjoMPTs0wPk74sLBeelluPSMAi-Vq_Max8JsVWkmVpLYv_tRptOBnTxev2BjPIuxyy9E8mXK3hP_U5yadsAnc2F-AOihVDydYrExnAeZbvxf3Fnlm3rG5p1WLbero4t_XfQYIkH9QFJ_uRASSyUhEvlQ15AKxdw2VabsdQxgEgh0gY59MjmuBGsfzWTClvKOyDwJa1kYEsXU7wXUgu1fVwQqLO0iWqbmEMqbbaFdFtekv_RnP9q9kJsVbIEHN9UIdx1FscI31PzjgR8vnDFQ4t9sxpvbExmsvVZzKaGyIx-6L8g_-P0aV0SAlrOE6ZWLX93g-p_S3Sj4UAPcl8SI0q4uHc8rv4C4ig_ciCd1esXEQUc6dUylJPyR6mFiKo2j2YXJRYsJTcpPp8yMQE647Kj6ltKMz-zs7Jr86I5IMqw1UP3Mz78bf6SoCZl9J6qDiofJpKYPOMUqPSAj9W6_lFTUdzy-HS1GhGgvWU0G2DClZoC_y7wDD3JB9iGkLY7-grK7l-kZu3U1BhYOPThfKqNzXZuc78s7nY8ZsSxzYV5RVB2v5wAcY1L9_8cFY_LEtCeGO5bqdgklPUoR8oNCHw8od7aFAwHYlUpury48NrBOkQ8LK4-gxps_JEqcVtrk7LDJONNV6ucVrcDhWxs95YfJm-L1dTDMbvt8S7ytbrcVpnKTU0vYm4hw953c3HXU6I8p03agfamp6wQBhPnObTD92LcB_XGBhI9yPpaKaZUNGiD6NHMSdPsw8TPo2IS8qMzR5ikgFiL7LnK3IXBOKIiGGN7U2yQxNFqfpUdaDobA==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV0utUysa8aknXSvqxvSui6IMnP8rDK6mE1bUlwk2ILugGKG5xDHe5uZLlpgdzIL5Nr3qDUl5-ORKWFjs5X4rXDASon4UyP4hT9100txs="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "microsoft.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9lk4lta2q_mrGzweyNWY1EsRx5XNjP7QgV5LyE5hd2ZLhRCrtPFcrdepMgUu1jxMS-2_Ng-Lmp6JWqkxf8qgnEWNvBdE1YXAuDzbQhIhUKcnTBGStEownXKWNP5_1Ww5LOB5Wsz_nZenRvjv4q8zgEOOaSxlFv1qVzQlgnEaiIlfioxvcziz0vDcwTtEyWA5Hel01Ya-DZdl3"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dev.to",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXcG97YB-1c1LusBbJaLWWPHFAygJLJL09JFqoLBdwcnP1dzFyIfdGhPST_eY6LaNbTj_mWQIuSs00nsWlcDcFj2OsCbP2IUEroFofv9Hs3Eo7CxNn_Ks5z0lpn_ubrkPz2Ps_ju4LBfHB0AufUpanga4Vjlr0s6yPFYTrduVebQIAJ_Yi8COJNuPsmSdR68p8ajw2jNeahf_LHKxzT7sUciJqv0D69KpARw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "datastorage.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5qoMyeRdo4K9GEK97Q42Pbo2Is1CLt4QgiIHXOGgE0g8JJonl8GJUxSA0vBr_vsOmvOZr-EV6TdOb4QghMc3S3tORYbySS65Q-9TJsiEFGC0qkoYr7a0ufK-3i9LdMChvLPM="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjSPdOkqKqwbDShS0fgKrHJdxyI9_ez10EoJ6_vTwAm86UIt8uvhSXAhIYwePqcc68H-BUg6xa6uTc3BZnaUUu_bpF-rPTvoiNdxiWq7z0lL68TChFkhCuZJAAbTZfibLOX_ZYt3dk4ZgPSEU="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIGT96KGn4QeprjvM1NuGizSSggpTBUlcOWlWQgdU_mTvUg4Bb6GicxeKiv2jAqKj1m1yMzYlfqDAa7Mjp6SZF2MIzLVzZiFxP9u5IaJn63UCmfOQ="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8ks01rS7FQF8y4kfA_yvCQfC_VINONA29pSCl2PDAYtndWne8bTkcKXaQaJdT2LZ9Jt__RIjtjBUrvR9OEmmKvBHgo5kftHmn6qJun_GX"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dev.to",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6ILiHZERW7XsV6brnS73dEY_GRaQQwDupAQieyR2cZRl9hrJ8ik0-FeMVVDpkU_0jm-xwOiF3NZi8VCqGoEDQfcgpkrd2pyURHwnPF_gUrQGM7tEaLl8p4OmMDyOb-F0g-LY_tdcp5Ckdy44NAdRvFHxm29rmbRASY0_BszW5TcYKzcVmn37dX4wJ0eSiAcbKA_25Tlmp"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdUXue4ro1HegrrkkbGawSnvOhpQMUtY6R6dNuUMFSVdT0vSVf5m9sfZkXiVivmmg-XvpL-qXtgOwBJPjebllXKchupqth0tqp-ZQ81M7x1P7PDHrXBs_6_-R-koA-yt9mtlgUskOGe5qsE92K_Q=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2a_Lz78pvTaCn1LWLamTgkmk7_A5E8qhfCcPXreD_xnTnkCTWcWK9088DHmqTTLaQpwbyO7sVMi9erV_TfcUGnsTUuBdkXPyMnBIu76Jq_OgCvViSdbeBF21R2D1-qeky0Tj-6p8Sr1MNkGmHMT01FbpNAHZ2OH_o6VBX"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 20,
+              "end_index": 225,
+              "part_index": null,
+              "text": "**Aiven** is a fully managed cloud data platform that hosts and manages popular open-source data infrastructure across major cloud providers (including AWS, Google Cloud, Microsoft Azure, and DigitalOcean)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 228,
+              "end_index": 406,
+              "part_index": null,
+              "text": "Instead of teams having to manually set up, secure, patch, back up, and scale databases or streaming platforms on their own virtual machines, Aiven automates the entire lifecycle"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 439,
+              "end_index": 520,
+              "part_index": null,
+              "text": "**Relational & NoSQL Databases:** PostgreSQL, MySQL, Apache Cassandra, ClickHouse"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 524,
+              "end_index": 616,
+              "part_index": null,
+              "text": "**Event Streaming & Data Pipelines:** Apache Kafka, Apache Flink, Kafka Connect, MirrorMaker"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 620,
+              "end_index": 654,
+              "part_index": null,
+              "text": "**Search & Analytics:** OpenSearch"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 658,
+              "end_index": 718,
+              "part_index": null,
+              "text": "**In-Memory Datastores:** Valkey (Redis-compatible) and M3DB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 722,
+              "end_index": 748,
+              "part_index": null,
+              "text": "**Observability:** Grafana"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              2
+            ],
+            "segment": {
+              "start_index": 771,
+              "end_index": 926,
+              "part_index": null,
+              "text": "**Multi-Cloud Portability:** Avoids vendor lock-in by letting you run identical open-source instances across any cloud or region via a single control plane"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 930,
+              "end_index": 1039,
+              "part_index": null,
+              "text": "**Fully Managed Operations:** Handles zero-downtime maintenance, automatic failover, OS patching, and backups"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              3
+            ],
+            "segment": {
+              "start_index": 1043,
+              "end_index": 1164,
+              "part_index": null,
+              "text": "**Enterprise Security & SLAs:** Offers up to 99.99% uptime SLAs alongside SOC 2, ISO 27001, HIPAA, and PCI DSS compliance"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              3
+            ],
+            "segment": {
+              "start_index": 1203,
+              "end_index": 1248,
+              "part_index": null,
+              "text": "Aiven uses an **all-inclusive pricing model**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              3,
+              5
+            ],
+            "segment": {
+              "start_index": 1250,
+              "end_index": 1431,
+              "part_index": null,
+              "text": "Pricing covers the underlying virtual machine compute, network data egress/ingress (for standard usage), automated backups, and 24/7 infrastructure maintenance in a single flat rate"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              3
+            ],
+            "segment": {
+              "start_index": 1435,
+              "end_index": 1573,
+              "part_index": null,
+              "text": "Services are billed **hourly** based on actual usage, allowing you to turn off test environments when not in use to stop incurring charges"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              4
+            ],
+            "segment": {
+              "start_index": 1641,
+              "end_index": 1687,
+              "part_index": null,
+              "text": "**Cost:** $0 / month (no credit card required)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              7
+            ],
+            "segment": {
+              "start_index": 1694,
+              "end_index": 1753,
+              "part_index": null,
+              "text": "**Best for:** Learning, side projects, and small prototypes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              8
+            ],
+            "segment": {
+              "start_index": 1781,
+              "end_index": 1827,
+              "part_index": null,
+              "text": "**PostgreSQL:** 1 vCPU, 1 GB RAM, 1 GB storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1836,
+              "end_index": 1875,
+              "part_index": null,
+              "text": "**Valkey (Redis-compatible):** 1 GB RAM"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              9
+            ],
+            "segment": {
+              "start_index": 1884,
+              "end_index": 1923,
+              "part_index": null,
+              "text": "**OpenSearch:** 4 GB RAM, 20 GB storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1932,
+              "end_index": 1984,
+              "part_index": null,
+              "text": "**Apache Kafka:** Capped throughput (up to 250 KB/s)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              5
+            ],
+            "segment": {
+              "start_index": 2014,
+              "end_index": 2085,
+              "part_index": null,
+              "text": "**Cost:** Starts around **$5 to $45 / month** depending on the database"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              5
+            ],
+            "segment": {
+              "start_index": 2092,
+              "end_index": 2181,
+              "part_index": null,
+              "text": "**Best for:** Single-instance workloads, side projects, and light production app backends"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 2220,
+              "end_index": 2245,
+              "part_index": null,
+              "text": "*PostgreSQL:* ~$5 / month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 2253,
+              "end_index": 2275,
+              "part_index": null,
+              "text": "*Valkey:* ~$15 / month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 2283,
+              "end_index": 2311,
+              "part_index": null,
+              "text": "*Apache Kafka:* ~$35 / month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 2319,
+              "end_index": 2345,
+              "part_index": null,
+              "text": "*OpenSearch:* ~$40 / month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 2353,
+              "end_index": 2379,
+              "part_index": null,
+              "text": "*ClickHouse:* ~$43 / month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2406,
+              "end_index": 2454,
+              "part_index": null,
+              "text": "**Cost:** Starts around **$200 to $300 / month**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              5
+            ],
+            "segment": {
+              "start_index": 2461,
+              "end_index": 2579,
+              "part_index": null,
+              "text": "**Best for:** Small production applications requiring dedicated resources, larger memory footprints, and initial scale"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2586,
+              "end_index": 2654,
+              "part_index": null,
+              "text": "*Example:* Kafka Startup starts around ~$290/month (3 dedicated VMs)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2714,
+              "end_index": 2825,
+              "part_index": null,
+              "text": "**Cost:** Ranges from **$500 to several thousand dollars per month** depending on nodes, RAM, and storage needs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              3,
+              8
+            ],
+            "segment": {
+              "start_index": 2832,
+              "end_index": 2978,
+              "part_index": null,
+              "text": "**Best for:** Enterprise production workloads requiring Multi-AZ redundancy, high availability with automatic failover, and zero-downtime upgrades"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2985,
+              "end_index": 3100,
+              "part_index": null,
+              "text": "*Example:* Kafka Business starts around ~$725/month; Kafka Premium (multi-node clusters) ranges from ~$2,800+/month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              3
+            ],
+            "segment": {
+              "start_index": 3140,
+              "end_index": 3285,
+              "part_index": null,
+              "text": "**Cloud Provider & Region:** Hosting on AWS, Google Cloud, Azure, or DigitalOcean varies slightly in price depending on the cloud region selected"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 3289,
+              "end_index": 3364,
+              "part_index": null,
+              "text": "**Resource Allocation:** Node count, dedicated vCPUs, RAM, and storage size"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 3368,
+              "end_index": 3494,
+              "part_index": null,
+              "text": "**Add-ons:** Features like AWS PrivateLink connections, custom VPC peering, or additional storage beyond base plan allocations"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              8
+            ],
+            "segment": {
+              "start_index": 3497,
+              "end_index": 3685,
+              "part_index": null,
+              "text": "*Note: Aiven also offers a **$300 free trial credit** for new accounts to test paid services, as well as dedicated startup programs offering up to $100,000 in credits for eligible startups"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+managed+cloud+data+platform+overview&client=app-vertex-grounding&safesearch=active\">Aiven managed cloud data platform overview</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+pricing+tiers+free+tier+plans&client=app-vertex-grounding&safesearch=active\">Aiven pricing tiers free tier plans</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Aiven managed cloud data platform overview",
+          "Aiven pricing tiers free tier plans"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "cUQPa5w1gJiR1Q-mhrrQBA",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1321,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 316,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 316
+      }
+    ],
+    "thoughts_token_count": 1253,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2890,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

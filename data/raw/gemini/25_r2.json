@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:03:04 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=21075",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Avoiding cloud vendor lock-in for databases and streaming requires balancing **portability** against **operational convenience**. Every cloud provider (AWS, GCP, Azure) designs proprietary services (like DynamoDB, Spanner, Kinesis) to make migration difficult and costly. \n\nTo achieve vendor neutrality without taking on excessive operational burden, follow these core architectural patterns and technological choices.\n\n---\n\n### 1. Strategies for Databases\n\n#### A. Standardize on Open-Source Engines (Even in Managed Services)\nInstead of using cloud-native proprietary databases (e.g., AWS DynamoDB, GCP Cloud Spanner, Azure Cosmos DB), choose managed services based on open-source database engines.\n* **Relational:** Standardize on **PostgreSQL** or **MySQL**. You can still use managed offerings (AWS Aurora PostgreSQL, GCP Cloud SQL PostgreSQL, Azure Database for PostgreSQL). Because these services expose standard PostgreSQL/MySQL wire protocols and SQL dialects, your application code remains cloud-agnostic.\n* **NoSQL / Key-Value:** Standardize on open interfaces like **Redis**, **MongoDB**, or **Cassandra**.\n* **Distributed SQL:** If you need global scale similar to Google Spanner or AWS Aurora, use open-source-native distributed SQL databases like **CockroachDB** or **YugabyteDB**.\n\n#### B. Use Cross-Cloud Data Platform Vendors\nInstead of buying managed databases directly from AWS, GCP, or Azure, use independent database-as-a-service (DBaaS) platforms that run across all major clouds:\n* **MongoDB Atlas** (Document)\n* **CockroachDB Cloud** or **PlanetScale** (Relational/Distributed)\n* **Aiven** (Provides managed PostgreSQL, OpenSearch, etc., across clouds)\n* **Neo4j Aura** (Graph)\n\n*Why this helps:* Your database resides on an independent platform layer. If you decide to move your compute (Kubernetes, VMs) from AWS to GCP, your database provider remains unchanged.\n\n#### C. Enforce Application Data Access Abstractions\nAvoid calling database SDKs or writing vendor-specific SQL directly inside your business logic.\n* **ORMs & Query Builders:** Use standard ORMs (e.g., Prisma, Hibernate, SQLAlchemy, Drizzle) or the **Repository Design Pattern**. \n* **Avoid Proprietary Extensions:** Resist using cloud-specific extensions or functions embedded in the database engine (e.g., AWS Aurora-specific functions) unless isolated behind an adapter.\n\n#### D. Enable Mobility via Change Data Capture (CDC)\nPlan for data migration *before* you build. Implement CDC tools like **Debezium** or **Kafka Connect**. CDC streams database transaction logs in real time, allowing you to replicate data to a new database engine or cloud vendor with minimal downtime during a migration.\n\n---\n\n### 2. Strategies for Streaming & Event-Driven Architectures\n\n#### A. Standardize on the Apache Kafka Protocol\nProprietary messaging engines (AWS Kinesis, GCP Pub/Sub, Azure Event Grid) lock your code into proprietary SDKs and event models. Standardizing on the **Apache Kafka API** is the single best way to avoid streaming lock-in.\n\nYou don't need to manage Kafka yourself—you can use Kafka-compatible managed services:\n* **AWS MSK** (Managed Streaming for Apache Kafka)\n* **Confluent Cloud** (Multi-cloud managed Kafka)\n* **Redpanda Cloud** (Kafka-api compatible, high performance)\n* **Azure Event Hubs** (Offers a native Kafka API endpoint)\n\n*Why this helps:* If your microservices use standard Kafka producers/consumers, migrating from AWS MSK to Confluent Cloud or GCP requires updating connection strings, not application code.\n\n#### B. Abstract Streaming Libraries in Code\nDecouple your application code from specific messaging APIs by using cloud-agnostic event abstractions:\n* **Dapr (Distributed Application Runtime):** Provides a standard Pub/Sub API over Kafka, RabbitMQ, GCP Pub/Sub, AWS SNS/SQS, etc. Switching providers is just a YAML configuration change.\n* **Spring Cloud Stream (Java):** Hides binder implementations (Kafka, RabbitMQ, Solace) behind standard Java functions.\n* **Watermill (Go):** A Go library for working efficiently with message streams using pluggable publishers/subscribers.\n\n#### C. Adopt Open Schema Registries & Formats\n* **CloudEvents:** Standardize your event payloads using the CNCF **CloudEvents** specification to ensure metadata and event formats are cloud-neutral.\n* **Open Schema Registries:** Store Avro, Protobuf, or JSON schemas in an open schema registry (e.g., Confluent Schema Registry or Apicurio Registry) rather than proprietary cloud schemas.\n\n#### D. Stream Analytics via Open Engines\nFor stream processing (aggregations, windowing, filtering), avoid proprietary analytics engines like AWS Kinesis Data Analytics or GCP Dataflow (unless using Apache Beam). \n* Use **Apache Flink**, **Apache Spark Streaming**, or **Kafka Streams**.\n* Write stream sinks to open data table formats like **Apache Iceberg**, **Delta Lake**, or **Apache Hudi** stored on S3-compatible object storage. This prevents analytics lock-in to proprietary data warehouses (BigQuery/Snowflake/Redshift).\n\n---\n\n### 3. Infrastructure & Deployment Best Practices\n\n* **Infrastructure as Code (IaC):** Use non-proprietary IaC tools like **Terraform**, **Pulumi**, or **OpenTofu** to define your database clusters and streaming resources, avoiding AWS CloudFormation or GCP Deployment Manager.\n* **Kubernetes Operators:** If you require full control and portability across private and public clouds, consider running open-source databases and streaming engines via Kubernetes Operators (e.g., **CloudNativePG** for PostgreSQL, **Strimzi** for Apache Kafka). \n* **Containerized Local Development:** Ensure developers run local environments via `Docker Compose` or `Devcontainers` using actual open-source images (Postgres, Kafka, LocalStack) rather than relying on live cloud environments.\n\n---\n\n### Summary: The \"Portability Tax\" Trade-off\n\n| Approach | Portability | Operational Complexity | Cost |\n| :--- | :--- | :--- | :--- |\n| **Fully Proprietary** *(DynamoDB + Kinesis)* | 🔴 Low | 🟢 Low (Fully Serverless) | Variable (High vendor risk) |\n| **Pragmatic Neutrality** *(Postgres DBaaS + Managed Kafka + Dapr/ORMs)* | 🟡 **High (Recommended)** | 🟡 **Moderate** | 🟢 **Balanced & Predictable** |\n| **Self-Hosted Multi-Cloud** *(K8s + PostgreSQL Operators + Strimzi)* | 🟢 Maximum | 🔴 High (Heavy Ops Burden) | 🔴 High engineering overhead |\n\n**Rule of Thumb:** Aim for **Pragmatic Neutrality**. Use managed services offered by cloud providers, but ensure the underlying engines use **open protocols, open dialects (Postgres, Kafka), and common abstraction layers in code.**",
+            "thought": null,
+            "thought_signature": "EvUtCvItAVjVB3tbkI1QyX7L3L1da-hXFoFA7fFA1EhXPnQhEI3gf-Yu2O5q3loTNaqglrJX79f-nsQhtyvQbInK8Xzdt5k_WSKA-b6o0384g-YFWPhso_WBGITvG1ClzH9o6pJ4TtuIdViWKecOKtbDcmpGh6opCqBK0Byoum-p0vHxBavEVrFCSiZ0dpXke44yMKBm4hfFJ6gMWCO8HLyzgtFFq8z9nSrqWoGeuNr1fYh8cESfJWh0v7X_7CyallhCEM0umi7x9zjHzzzDgoja4a3h4Vvr5f1bsvDIlN7mIXyT4bnM_QV8PCEc7R0Amk8xTUHJTzyzvyEPREBKarSfVYGPBvDfOU_jEO9SHHq2gh-RQdyHDl6V_AtzhvVU06LWgvAA6QvCI5SUH-I10yDZNYn8_6I6xkCCvJL_CNm9DcGD2DwlRh4doxhkUMmidw8fEjnnzMBDJyikiR8r7yvsFWOZ33S1T6UknpoVxB17rqvrRs8w2fTbAyX2c4cEXDa9kS8wdrxo850qJAEjVl9Pb4lLjDHk5znMAgdzUByYhM64JtLe0WP9n76glZoImEiiZCEthqtNN3EDtj0T2THR00MixdbRgXdnH9j8UgtrB6_h4EFnJTZ8xI6vWGUfylQ37dNXBcAud-JeWxlr7JUmBj7-GZ0NJG8OAKzcL4ReGDGoPDfrLc-w3Eokyfbfru7QTDWpYYvn6jD8ttXbl-AmY9g0jhvIPcRj6cajjtqfri_S1GhygjmyiiSRZ74pQBZ1FXDYIJfPTK15QR2Gjo7dTb20PylikBk_dPVJ9sOoX18M-hCRtUlh8JYfs-jxEK03P8vgH4BRBm_t9CF53IHuNqvuMTyfTx-H7imhenzCXq4fNAVG5Kr5NHDg0ZYOoqmx13aPi7_75sprGH7z0HCss0F5FsntcG_54HhCRawbPRscbr5vCRN1d_tj-dYcTf8lSC4Soa3WVHHzmwr9_x8epbFVmbRHJ4I1r-x71aFVb1vIhy8W85Du8dIey3JS53s27OxutK7BrRAqr1pfIcPIOIsMuEyyNsVhJjc-kyga4doPd1D_bDpn8u8ZVEWVAqIkFxDF5ivFKn99IRP9mB-QzaLSBSPU4W6Xd6XNzp00rLZOJFiTVZ5TB7ZPM8-enrp7XjnDYXmYdBhanleJvkSsW2_au3k-4g0PHJ7_3-Gnes_UmUvnls2KMSafpG99AJn13oyvgEjEAUbQ2V3_b7n-GUlnwE4-0QCb50jAvKrO27Oqu7h6qNlsemZNV2IfoyyksBgelGFxBaMcjLz66No_7TvRaTe8F7jxEb2uhhmsHbSpZBLxcbudmm6KY0HQ4KA4foVVBr5H0SLIjQS-i9SAn3AByzq9_b8xJl1cZXNp0hhFzz0oqlliFcRA5pulEpTHk2aDZ6tzLKHpmcZoXn3RJ6zR1WCYEHsWVDc3HYJ1H9oouuU30e7G1RgUot55KqapkRpj63bDLQAZgbRq9ph4Kxh2APuW5sIlfPXYcrWa0JsgFaBjcrGZQPb8pXcvsdQUJ-tKtOnbbrkqyaYNYH1o_kurhWzboCoTU6SmxPX-XZQ9TzQcPZ9XAETf-V97EBRh3O1RH7B-0eoZD0W36hSZ6TxYGz9v6NaA7SK1HkBS0MTbCYV7QOOjMBi4djh10Xcdy2O4t93o4EmnBHoBErpWel9KN62oh1Ee3EfOG0eUNbowbxcvK7NDeLjB6WrufzpARa_MAv5QjmM3YYHSdkCnHl9Y1YF6F4c-oPmQ-X-pXrSnGC0ks4MIaFjbz-bjNrtVSBbx_KZIYna4lf5fCnt25zGNUG5S__s-44e8AZNWqgT-ZYV4sKArOFnCSguzVNOqnccvgrC1MA9Mok1Q9vI1mNDHlOCzQquNwPLMsWeyS3ezQ9gOLXABsMqEoNtfXwnnY8mRcBGtLapyccEAHi1dZMg-F8CVRjosDPJb_3cxOrLZt7di_iFG0M-PImaEEtQKg6e1fsR5_gK3BA2YmYnBr3uJwxozXqd5o2AwKqMgLNl9RZcLi9R3lyEFtI10RXUfgvNfNgvXSs_YjTmISeKKNdwrGhB1uvZhJKhsoobpOAEOkyMDcmc1eRumq9d2dsUN1tjCGAKbQY4UsZCySeNg9J9h0bnqULUXuqNAFDk8iyzlUKdkX-euvnrlbyBHrx1w6ZS5orKOUm-2qJtguttCb-4h7Fbg56xG9DQYUW_Y1S143jQbZLFuKQIdDV5uc2L9Z4Mchyst7rRebq0iEVpDwDUA0-xX4g-Zx_4fxlXUSztx4ys_GTbALlrFKUIp25ByFeKXiwcyQbTQfebj4n_BLXBI3pifQatKa27tMMi6ePxM2XvG2L2_U4HYSr83Q7uQmWIovnTKUg_vv7apxfWLdl2iFOpuWFtKdn5brAHCMCq-GwhP5qEmDyOvH1S5RbQtMqJdUH8hk9bT-3nk2-t84kXKjnnnUkO--RlmRlVano56BqLUP1C9fYb2JF380_wHo5zFzPdD9Hxglj9TQQ1ftGeH787ORBaxJEMEJ-opncrABbdonh-LJ7nRMEif8DnFAjq3_U9_sdEh_XTw6n51P1kMO6g8myR0v-UBr3Y3h-Q_qv-wcW1NeVMT_sLkQsgfKM37dN2IaO3BZ0hfdOGP0GwkodeoWxz3q_OBAk4yfDlyLO9AXDo1SDk_vcD5Q18ej_8c4SnOS_ukgLrcRm-wpYBc4O77CEqTA5X0DRnJsMZ0lwtqryXLJdwRqW55rN8RoNBHIe99xPCc20_kiRG8ttoniiHfrG_y1jh3p5_VPi3N6TCglVEDO0eImUuKIWUXHieIsrBuk9epw4BftVBsqh0mCd0Az6NVXVkH7pnWc3MEEVkLPVwBKGkBNJLwhGOsOrmxqmTYB9giYX6NU-dLR5WMfsIMdgbfZZYVUc5934gfjbspbQFvgwpT2rw-dxXNQeeC0v794ekz2fn6ZGlgw9G91MPxxClZy4R6IvTc6wsCIQoQlhWBN2F8g4xIBnevGn96bye34RaLP44I07pkgh65SzUl9VwJgt5738TzVXxkMYM9xbeWSbKPp3OM4Rfs1v1VXt8-gSGEdZW4S3NFyU-VbosWkChy_Z2gm75VfNVHlaHYlEbhya4j3l4mIU3S5oWHwRMl49jqHy5WlsOYXVsJJm1Q-vVfF6w9RfwqvMIy6kQOLZvowP_9Yjo45s-xQrwo1PiiX9y8U29it9By7WtqkWhRRZBhfhHAEmx4GqV-XH027y_L0q18s-mR3QLdihNUcVzBEEbtHdmKIxs9qi02LHr-ekOyWP7YVhBs0byEIGLRqgcasatd3O1jOBADs4k4kWAZjCbv7o6btar1a1mNPSE62EGxc6yAibrOc4T2pfbJudo5Br0UlkEdTqhqi66Qw5nHVCQPJdPsLMn7dyW1sU22dwIvLg80Zqm9kIBs1itE8lOAG1sMT8IpEqQpjgYMCjLO6k0ssp_g23QKS6Mw5M9Z26OYW-bKoorq8LrSySc9sUu70zCndExRDQeej_kvaZcYlWPNEFKuEm2_E_TkCckgvWnFV7mdyKBCKODktRGxraS6OyzfYtjJEcUybrgnI3Bg8SC6YsI6Y0w1ygiEg-PbVtrnTGnVLVpm1M4t5S1zI2jw9a7ArCf1VpjrochfB_z7VSOL9HNjrCjwIgN0EbVDW6hMyBMqh2uiirHu2XjzaXnwFElmm7yEvLjzNxqAuFkrRVVuJeaOSDsAGqm_Uti4txu1gzEmyene6UQkODTLH60k-Fw_lPPfbTFyuCKGpoaTOUT9SVmCbUxdlZFWWNy0MVk5WnF4pNwu2QRK6y2Qnzhfxz2Pw-B16Owghk0aPS1GwTlKGcJJkDFJizRMvTEkqoohcA_qpE33ujRr-3sqboL7Fh4teB5_RgrboNOdXlEA7wwsx4fDKlZO0LwqUUhfeQhDCwNdg4y4KZVKYSpuJfP-mPtxcVoakLzFDalY92yKQAZgaZQQDUmztjt8-HVBdq7D86vDIY9mPtA5FV_yyIAMYFJVqluGdjOQqNKW2Zy2SlUDDNLcqqrSiOIviXcbSZm7amFhpAsqrpZzVLX0V-UJMpBEEdEXLA37Qnji9nYP7FLJQzW8u6S8zq8koJZEjLZ5rbhkT1FpAmd3SlJJHq8p1KCV06pXV6PCkS4saAG12L-QHExgF3rhbDHLCYOz520Fe4lgYFzwUIJcMRwRMZfdpVoljSv8SQeEM_vJHZARiltvjSeCf0n2EtI7nPCeIeNfViCeJaYW22_Nxx2Dm534UQiI225nh8Aw6PmXRb611nT3UF7OlD5fk73EcJbskQSAmibZVnwxhfwlLmh-_Aftaqolj3nVoOLeiJdSn3XZ93uGZzO6TM2deTNIxni8Xh4mZZOkNc9_v4-jyLjdQneF5_Jz8g8UNCl4HjCghWtwI45_Q2kT892kZMugq1dj5YGjOvremDW70bJOqHZ0NS_ZZFdLQkH4AeLikdkdzpjUy-RXP-UPq84Tum-QFn0oDAaZ64DDXAIKeIb4dE2YSw8zYjMUMte1CMQTvmnU5PI1BvYxOK6-10QxMMYyMFiUfrKPHVTkJoK3sLaXMgGQ9Bxx67ZZJFbQCpkH7d7dprSV8fdPUNgI0B0qJaMJMWLarMmQgiBsPw0wUMvDshxTenuL95JW_oY_cqt5zK4VabozyRskqEwNrvk8FcR7v98kRF0T6Ask7zS5XofOVLjAXaxYtZJ-8RSmSFiX5y6kmj8Gq3QblBvoWlPne4MnnMfqJbC5ljuKJAjNLw6fEjsCj_6GjtDpvJ3tx_Zb1I7VfEzqWbFpM1O3e-GtnI0jRc-NocvH7mprIZSWhLK5G-s5mmLXs-RUwHQYE6MyapERHr5bcih8tERdoH71TkDKgSqAhzd2S5fND4oSQFgBWZV273ycKoIOohRfeck-Nzv6P6M3zbt9Hec-JNm284RWC2T_tG4_GNemlITCPPyw3UmzgJlkFUfUTBOKYy1c1HRmHPKNP28nKky2WAzMT641F-_ZOSgDK3jPp2EaN3iz2almNqhyVL2tPEMktcSXJx9ksLxm1ToQYiOqa7OqfNOYw3fihC4cx85P48TseUDx4p2mvwDwQyfmoJucV1bDrrnDp9i006fikRfbMD9yPqfXjByTIrVMJcApqwzkJrnigF2P9GIFrfs9PWK_g3Tp6_96T15TL7J_DAw7Spik56mT_2oONm3j3AG9RBuNqKrIm-blluDI4Y3c0uWEYc6J7fcAo6LvCn1Zv7DEaUjwObm2MGPxcN34UB-B2AY7XVV6kJcbVYXn1khz76ORCpAvco1xb-PI8usQ4DvuPtYJVX9pmYsZ4IFqWZzl39_f5kA1D4rFfMTDAiKCGAXDCO1RAKCBdt71dXKIKdFgxhBq3G0isx1d5UqVPM2MAAKZSzvSgfLXdT-199FswxyYAjih0iSKJH-hVFX-vSCou1Pv85Al-eGBzy30s3v4MAtZdQkwpN_1hc3o2N3VQGRql8cmT66tKXW0zMETRJR0jscG6wF6WXZ1Ae-9ojGFIfP7P6BsZS4Hqk4kyzVL7tKXPuLUrHzA4pEtIEvhQlCbODM9Sqi32gFhkySJsJGJe4MZhvZC_6hxgUTqVX9uqTGSHUSvLiAIOqP_ZIPKf4wRehFX__-dSVhi4tPfUBRTO3SbIl9KD45ZcThp3WEF2WRaY6csOqDVf1wg_3brYfQqH-0N2YxJM2VYQAWXfiBcyNhacLO0gKVBVW6z8leiilS5cY2snYGLVVzdQjBryjz6vgUoMxcROCk36dkM_UoraPVeC8RYVAAnZPUZ3teEm24hZuAzSeXnSjk-y_t2nQmepLO_9xK3x1jHuuMkwi-0tvC9Dtnd5tEue2QXTjjFnX0CXy2eq9GCgYkNFEIPOae0sTM2vqmu9om6GT4ZqtVj0-aJ60_rAHzBihlCOYUbbRs9hPJnqhgKQo_Bw2qs9BuFU_AOK5JnOrR36OlBKOaXujVJxFluy4DwwqbOsrhDC7wCxfh2pNH2TX3SAK1akT_1D2qf2xDIkK2RfGNlxt8CYZytHbk6j11HulNUJmD7prFa0-gfRdBYXkyGW--GwkNhenSBYSjcRfM4cX-zlv9rEfOORFiJsv1k057Rsb0y19FtMxYVSQFoOyKNjAuv9PKXxvXO8VOuLkm5j4AHzHCSEOI68Yp9zmIrf-EcYHXxkqwRLR3Ut1XSex0YxOAZ3EOg-5ZpJ-8WguaI-XkvlC0UnsKJB2UJKichACythi0ef6Ml5PxAeoM5i69fsvWgcw5Zu0iXBld7a1ILNThhSU1ELi-rppqN-DWrHOXexQB-oPizvHjjdVHcSHKl84ViVTiZzjv9FLeOxyHsyrn-6BpioH6Mll1vTpl-XLXCW2cTDK9GewxnCoqsXcUDgxbyVD7wd4jKII4wyyGV09UuQmGIoPKDCqRbudMmZO0O0eBw2Mjfbiw2r5qy-hBZi_48J0ABjveVXUISN7Ag3cqXstMZDV7U9y1_-yusMhPIGiXCrymtftDT0nrUzsxyoI7uVWhyH9D-lcWwMCEzUgSayREc96ON3IV-hcAaY8X0N0RVEOXKxJtYa5PBN6XoGm5rPt7HjFMdrM_SptJnJgkX8iDp13_g7f7_6sCbDpCrPg1Mkz59E8mxiADR82vGXDIKEIJxFEKWW8x3nPfg8SpvHwls-iXCSwKcBO2I4gf0-ku_bGEi7H8Mh5LaLKIAN_pMTuWorjhCyoIvkhbHxN7MohG_NLVsR_Gakzy1yaNt3R8OGfJt1SV0CRdfYWn54JbNaDJEuPOcCp34g3aKJMZtvM7tsca1HNsT5m4s6jbAM2jpnAFEyIMwiN5sMNPttegCANdU_syokgli1JKvmRcLYYRAsywU6-9doYHaJ7EG11jM3cfXj9pL3AqKpL8BEBBYPRuCvo0XJW70481jnSrN13NFvdBWA-KjyyUpx86-IVcMUvXyVe3O_ednGK9JuD_beuN26D1via7L08KjCHX2_mJX9TzNUgVG2-EXPpXG-kVfcPvlZOSuZXs3Wi4ucHtx1DFKeN1Y9uL9BB6Vfh_dsIOINZdEKc4aNoEUjBxirpb4oKCahsaFvQe8CQMEwHybe2-KU8txuhUR7QZaUc4zrxHAWrem48uP_af6K3p1URmRn7n_SHh2eW86FKJIIe4IyZt9T2naDEI0Ijjf66BfoowrR0j5dho8p8uNn6YvZmSZWrFMBk3MVGVcz_QxNJO8fQaqr64bKgV5IwCLzaAGoGfnVxSVAYu4Grudh3EszeMf9wznyFtFmWk7dX2lQkWx9B9qzhHEZuXpIOBGY99yByiRF0xx4DqaewL8z934pEziv3t3nfb5ZWVK882MFFZop06V_zzhqY6hYtSYoQQoHD5WE7EREITjas97kKvjGEdkFohhAC0sOh_RNf_oF9HrYaiaghTYaBIHFMkyn_4oX_6qgL7WARHxiUIp4j1AyWPg54iXkjWHNeOgikCqJ71Reca9MumqvocTZFUIZFKQRPEuafjQtQ4V2A-fjS6lu7KgwI5bzWkEmCSwL_ESim2oD2QPBLa60zfO-qfKdahDsoGqI87T_J5A8ttg1atT_VCwykUnBQHgH0ZzSbVs6tT_F4DZgYzmhM-8Q-osPJ5NXLJzjW9dmpbVXyKAHS2c3640BZListjxUuOAiMnhFXpL2MazBH35dRiGaw6yY1wZ1Hl6yGPFMzuZhKoJU-YQQQypiFt0tZGTR3RzeUOa4VKq9t2FNz8U8qDWa_NSQ4Q49VMmsbTTXkL7k-L0jNIY0AccJPlCxWGyLKAPRhAG9Eg-MPk-wGyWp_Wnw0Ol",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "A0QPa_mgEeK8vdIP2rb6mAk",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1492,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 15,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 15
+      }
+    ],
+    "thoughts_token_count": 1360,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2867,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

@@ -1,0 +1,171 @@
+{
+  "id": "resp_0b77d4fbe26c2e7d006b0f322d722c87d2b17692a783c729a5",
+  "access_programs": null,
+  "created_at": 1796157997.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0b77d4fbe26c2e7d006b0f322e434487d28fc0be2e33d3b48d",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed Kafka reduce costs Confluent Cloud pricing partitions throughput retention AWS MSK pricing tiered storage serverless cost optimization official",
+          "Aiven Kafka pricing cost optimization managed Kafka compression retention official"
+        ],
+        "query": "managed Kafka reduce costs Confluent Cloud pricing partitions throughput retention AWS MSK pricing tiered storage serverless cost optimization official",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0b77d4fbe26c2e7d006b0f3230ecd887d29d01003750c9bcb5",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1403,
+              "start_index": 1291,
+              "title": "Billing Dimensions in Confluent Cloud | Confluent Documentation",
+              "type": "url_citation",
+              "url": "https://docs.confluent.io/cloud/current/billing/billing-dimensions.html?utm_source=openai"
+            },
+            {
+              "end_index": 2612,
+              "start_index": 2486,
+              "title": "Amazon Managed Streaming for Apache Kafka - Developer Guide",
+              "type": "url_citation",
+              "url": "https://docs.aws.amazon.com/pdfs/msk/latest/developerguide/MSKDevGuide.pdf?utm_source=openai#page=148"
+            },
+            {
+              "end_index": 3477,
+              "start_index": 3344,
+              "title": "Confluent Pricing–Save on Kafka Costs | Confluent",
+              "type": "url_citation",
+              "url": "https://www.confluent.io/pricing/?clusters=general&pillar=process&product=managed-model-inference&utm_source=openai"
+            },
+            {
+              "end_index": 4927,
+              "start_index": 4794,
+              "title": "Confluent Pricing–Save on Kafka Costs | Confluent",
+              "type": "url_citation",
+              "url": "https://www.confluent.io/pricing/?clusters=general&pillar=process&product=managed-model-inference&utm_source=openai"
+            }
+          ],
+          "text": "You can significantly reduce managed Kafka costs without taking on broker maintenance, infrastructure provisioning, patching, or on-call responsibilities.\n\nThere are three main approaches: **optimize your existing Kafka deployment, switch to a more economical managed provider, or adopt a storage-decoupled Kafka architecture.** I'd pursue them in that order to minimize engineering effort and migration risk.\n\n## 1. Optimize your existing Kafka deployment\n\nThese changes can reduce your bill without requiring a provider migration.\n\n| Optimization | Potential savings area | Effort |\n|---|---|---|\n| Enable producer compression | Network and storage | Low |\n| Reduce topic retention | Storage | Low |\n| Remove unused topics | Storage and compute | Low |\n| Right-size clusters | Compute | Low–Medium |\n| Reduce excessive partition counts | Compute and partition charges | Medium |\n| Enable tiered storage | Storage | Low–Medium |\n| Reduce unnecessary consumer traffic | Network | Medium |\n| Consolidate underutilized clusters | Infrastructure | Medium |\n| Negotiate committed-use discounts | Overall bill | Low |\n\nThe actual savings depend on how your provider meters usage. For example, Confluent charges for replicated storage, while Amazon MSK Serverless includes partition-hour charges. ([docs.confluent.io](https://docs.confluent.io/cloud/current/billing/billing-dimensions.html?utm_source=openai))\n\n### Enable compression\n\nIf you aren't already compressing messages at the producer level, benchmark settings like:\n\n```properties\ncompression.type=zstd\nlinger.ms=10\nbatch.size=65536\n```\n\nAlternatively, use `lz4` if CPU consumption and latency are more important than maximum compression.\n\nCompression can reduce storage consumption, network traffic and throughput requirements. These settings are starting points, not universal production defaults; validate them against your latency requirements.\n\n### Reduce retention and use cheaper storage\n\nInstead of keeping every event in expensive broker storage, consider an architecture like:\n\n| Storage layer | Example retention |\n|---|---|\n| Kafka hot storage | 24–72 hours |\n| Tiered object storage | 7–30 days |\n| Data lake or archive | 90 days–several years |\n\nThis is particularly effective when Kafka is being used as both an event transport and a long-term data repository.\n\nAmazon MSK, Confluent and Aiven offer storage options that can address this problem without requiring you to manage the underlying storage infrastructure. ([docs.aws.amazon.com](https://docs.aws.amazon.com/pdfs/msk/latest/developerguide/MSKDevGuide.pdf?utm_source=openai#page=148))\n\n## 2. Compare cheaper managed Kafka providers\n\nYou don't necessarily need to switch away from the Kafka protocol or rewrite your applications.\n\n| Managed provider | Best candidate workload |\n|---|---|\n| Confluent Cloud Standard | General-purpose, variable workloads |\n| Confluent Cloud Freight | High-throughput, latency-tolerant workloads |\n| Amazon MSK Provisioned | Predictable workloads hosted in AWS |\n| Amazon MSK Serverless | Variable workloads where capacity management is undesirable |\n| Aiven Classic Kafka | Traditional managed Apache Kafka |\n| Aiven Standard / Diskless Kafka | Storage- or throughput-heavy workloads |\n\nThese providers have different billing architectures, so there is no universally cheapest option. ([confluent.io](https://www.confluent.io/pricing/?clusters=general&pillar=process&product=managed-model-inference&utm_source=openai))\n\n### If you're currently using Confluent Cloud\n\nI'd evaluate the following before migrating:\n\n- Downgrading unnecessarily expensive cluster tiers.\n- Moving eligible workloads to Freight clusters.\n- Comparing AWS MSK if your infrastructure is already in AWS.\n- Evaluating Aiven's diskless Kafka offering.\n- Using competing vendor quotes to renegotiate your contract.\n\nMake sure competing quotes include replacements for Schema Registry, managed connectors, stream processing, private networking, support and disaster recovery if you use those features.\n\nA cheaper Kafka cluster does not necessarily mean a cheaper streaming platform.\n\n## 3. Consider object-storage-backed Kafka\n\nThis would be one of my priorities if you're processing large volumes of data.\n\nTraditional Kafka architectures couple broker compute, local storage and replication. Storage-decoupled architectures can shift more of that responsibility to inexpensive cloud object storage.\n\nManaged options worth evaluating include:\n\n| Offering | Architecture |\n|---|---|\n| Confluent Freight | Direct-to-object storage |\n| Aiven Diskless Kafka | Object-storage-backed topics |\n| Amazon MSK with tiered storage | Broker storage combined with remote storage |\n\nThese architectures differ substantially, particularly in how they handle hot data and latency. ([confluent.io](https://www.confluent.io/pricing/?clusters=general&pillar=process&product=managed-model-inference&utm_source=openai))\n\nThey are especially worth investigating for analytics pipelines, CDC, application logs, telemetry, event archives and high-volume workloads that do not require extremely low latency.\n\nBefore committing, test p99 latency, consumer lag, transactions, replay performance, feature compatibility and availability guarantees.\n\n## 4. Identify what's actually driving your Kafka bill\n\nYour optimization strategy should depend on your largest expense.\n\n| If your biggest expense is... | Prioritize... |\n|---|---|\n| Broker compute | Right-sizing, consolidation |\n| Storage | Compression, retention, tiered storage |\n| Ingress | Compression, filtering unnecessary events |\n| Egress | Consumer consolidation, compression, network locality |\n| Partitions | Topic cleanup, partition optimization |\n| Idle capacity | Elastic or serverless plans |\n| Cross-region networking | Co-locating producers and consumers |\n| Managed connectors | Connector consolidation and alternative managed integrations |\n| Licensing and support | Contract negotiation or vendor migration |\n\nOne frequently overlooked factor is consumer fan-out.\n\nFor example, if you ingest 10 TB per month and five independent consumer groups each read every event, you generate roughly 50 TB of consumer reads before accounting for retries and historical replays.\n\nOn a throughput-priced service, that can make consumption considerably more expensive than production.\n\n## 5. Set a realistic savings target\n\nWithout knowing your workload, I would use the following as **illustrative planning targets**, not verified vendor savings:\n\n| Strategy | Target cost reduction |\n|---|---:|\n| Configuration and workload optimization | 10–25% |\n| Cluster right-sizing and contract negotiation | 15–35% |\n| Migration to a cheaper managed provider | 20–50% |\n| Storage-decoupled architecture for suitable workloads | 30–60% |\n\nThese ranges are not additive, and actual savings could be considerably lower or higher.\n\n## 6. Run a 30-day cost reduction initiative\n\n| Timeline | Action |\n|---|---|\n| Week 1 | Audit billing, throughput, partitions, retention and utilization |\n| Week 2 | Implement compression, retention and topic cleanup |\n| Week 3 | Benchmark competing managed Kafka providers |\n| Week 4 | Negotiate pricing and decide whether migration is justified |\n\nI would track cost per TB ingested, cost per TB consumed, cost per retained TB, total monthly spend and p99 end-to-end latency. That allows you to measure efficiency even as traffic grows.\n\nAvoid reducing production replication factors, availability-zone redundancy or durability guarantees simply to save money.\n\n## What I'd need to recommend the cheapest option\n\nIf you can share the following information, I can build a more specific cost comparison:\n\n- **Current provider:** Confluent, MSK, Aiven, etc.\n- **Monthly Kafka bill:** Approximate amount and billing breakdown.\n- **Cloud and region:** AWS, Azure or GCP.\n- **Monthly ingress and egress:** GB or TB.\n- **Retention period and stored data volume.**\n- **Number of clusters, topics and partitions.**\n- **Average and peak throughput.**\n- **Latency and availability requirements.**\n- **Dependencies:** Schema Registry, Kafka Connect, Flink, transactions, etc.\n\nMy recommendation is to optimize your existing deployment first, benchmark storage-decoupled managed Kafka second, and use competing quotes to negotiate third. Migrate only if the recurring savings justify the engineering effort.\n\nI've assumed that retaining Kafka client compatibility and avoiding infrastructure operations are hard requirements. I haven't assumed a particular provider, workload or contract, so the savings estimates are planning scenarios rather than a validated financial projection.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158011.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10774,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1674,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 12448
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

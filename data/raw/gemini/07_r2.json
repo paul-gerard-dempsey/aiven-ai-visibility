@@ -1,0 +1,775 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:45:51 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=13810",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Several managed Kafka and Kafka-compatible streaming providers offer a **Bring-Your-Own-Cloud (BYOC)** deployment model. In a BYOC setup, the provider manages the control plane (orchestration, provisioning, upgrades, 24/7 monitoring), while the data plane (compute nodes, storage, networking/VPC) runs inside your own cloud account (AWS, GCP, or Azure).\n\nThis gives you data sovereignty, compliance guarantees, and the ability to leverage your existing cloud provider credits and enterprise discounts (like AWS EDP).\n\n---\n\n### 1. Dedicated BYOC & Cloud-Native Alternatives (Kafka-API Compatible)\n\nThese platforms implement the **Kafka wire protocol**, allowing you to use existing Kafka clients and libraries, but are re-architected natively for BYOC and cloud storage.\n\n* **WarpStream**\n  * **Architecture:** Diskless, S3-backed architecture. \n  * **BYOC Details:** You run stateless WarpStream agent instances in your cloud VPC (AWS, GCP, or Azure), and data is written directly to your cloud account's object storage (e.g., AWS S3). WarpStream manages the metadata control plane with zero access to your data payload.\n  * **Key Benefit:** Eliminates inter-AZ networking fees and broker local disks.\n\n* **Redpanda Cloud (BYOC)**\n  * **Architecture:** C++ replacement for Kafka (no JVM, thread-per-core).\n  * **BYOC Details:** Fully managed Redpanda clusters running directly in your AWS, GCP, or Azure VPC. Redpanda's agent manages lifecycle operations, patches, and 99.99% SLAs while your payload data never leaves your infrastructure.\n  * **Key Benefit:** High throughput, low latency, and low operational overhead compared to JVM Kafka.\n\n* **AutoMQ**\n  * **Architecture:** Open-source Kafka replacement rebuilt on top of cloud object storage (S3/EBS).\n  * **BYOC Details:** Both the stateless broker compute layer and cloud storage reside inside your user-defined cloud network. \n  * **Key Benefit:** 100% Kafka protocol compatible with cost optimization through S3 storage pricing.\n\n---\n\n### 2. Managed Open-Source Apache Kafka BYOC Providers\n\nThese vendors run **upstream Apache Kafka** directly inside your cloud infrastructure.\n\n* **Aiven (BYOC Mode)**\n  * **Clouds Supported:** AWS, GCP, Azure.\n  * **BYOC Details:** Aiven allows enterprise customers to run Aiven-managed Apache Kafka within customer-owned cloud accounts. You pay infrastructure costs directly to your cloud provider and a separate management fee to Aiven.\n\n* **NetApp Instaclustr**\n  * **Clouds Supported:** AWS, GCP, Azure.\n  * **BYOC Details:** Offers self-service BYOC (formerly known as \"Run In Your Own Account\" / RIYOA). Instaclustr automates node provisioning, 24/7 monitoring, and patching inside your AWS/GCP/Azure subscriptions while keeping data in your network.\n\n* **AceMQ**\n  * **Details:** AceMQ offers \"Managed Kafka in your account,\" deploying upstream Apache Kafka directly into your cloud accounts or Kubernetes environments. Rather than using an automated external SaaS control plane, AceMQ operates as a co-managed SRE service with response-time SLAs.\n\n---\n\n### 3. Alternative BYOC Streaming Platforms with Kafka Interfaces\n\n* **StreamNative (BYOC)**\n  * Built on Apache Pulsar, StreamNative provides a native Kafka API layer (via Pulsar/Kafka protocol handlers). It allows deployment of the data plane into your AWS, GCP, or Azure VPC via cross-account IAM roles, leaving payload data entirely inside your account.\n\n---\n\n### Key Considerations When Choosing a Kafka BYOC Provider\n\n1. **Native Apache Kafka vs. Kafka-Compatible Engine:**\n   * If you need 100% ecosystem compatibility with exact Kafka internal behaviors (e.g., custom Kafka Connect plugins or specific Admin API features), native open-source Kafka providers like **Aiven** or **Instaclustr** are safer choices.\n   * If cost optimization, zero inter-AZ networking fees, and diskless operations are priorities, **WarpStream**, **AutoMQ**, or **Redpanda** offer significant cloud architectural benefits.\n\n2. **Control-Plane Security & Access Levels:**\n   * Review how much access the vendor's control plane has to your environment. Some providers (like **WarpStream**) operate with zero data-access models, whereas others require agent roles into your Kubernetes cluster or VPC.\n\n3. **Billing Structure:**\n   * BYOC usually involves split billing: **Cloud Infrastructure** (billed directly to your cloud provider, which applies toward your enterprise discounts) + **Vendor Management Fee** (per-broker, per-node, or usage-based).\n\n*(Note: **Confluent Cloud** primarily focuses on a fully managed SaaS hosting model rather than a control-plane/data-plane split BYOC architecture, offering VPC Peering/PrivateLink and Bring-Your-Own-Keys (BYOK) for encryption instead).*",
+            "thought": null,
+            "thought_signature": "EqoiCqciAVjVB3v2Vl5GSKDCFAYJogFNl_xJ6EX8TPTcWaTIVPVwGfugfnN2VJlIoPtDh28vpgsPMzAFsEo2fEczqQ0j2A-LGb7DOUoXEDeCaflfOMPb1RPzT6V14IfO2c7NGf_HIn8m13VnCVBWUOZRpurIlJC1o0_uG5kn4tZm5CSXD2oxtnufZSAAC6K6PoCtxgM-kh2UEJ5iSMvFsAMhgkzwFm-72rnFm5bfFqguFq3qRTAhIFFtFq6rNqqRS4nGNZgatuy820gxVJWqx1sut97IjSXBlCrFyPOsDS6U7HpZMde7thy1MQBff1eP-ojb3jX1nilPn1OzCal_6mmfBRcxhyLO0kQKzK2hCfi8xSZxlcLd70RIx9A3VuD_nKm9P-DX5XPhZlfNlrF6jf05dmyxgzhrq506xE74vFTrGVyPD2-3sZCjiKXTPbEUIrjtXfLkqx2TGKnLKrQhjJBjAYyqp_RtW245yEKxJx0_wbgPHrYBQ23T7EvrBq32h6H7FA2k8cmwMwyiLwQhPc7WJRVv8NiDxIs_3l7VfJOa8Pe5kJvShNcu2nocfzSeqsaz6wkbDiU8IEJBVtnrgVCA4HHCfFpwjU2yWZw4vy2R1EUVuehEfH5jKkBUbX9LbRoExTnbpC_10Dsb4baQLOIrYUnX1dt42Jx7A42U74NIoMn7mSQvJTorp44hjRYieCC_s9Qsxa-19lA_bv90vJtS1hNeAuR5fYp0mq6I7bLODXrFNTkrETOM9hDqEvKkOnNYnbkomTkRwhMx9d6a-ISFTMMUoGMSK0UcsSUQo8ZxcT8fMDVpVPZp53oWlUdl44jjfga4lpteD24GFmFLCRbhJkRGE2fnQJCj2QkwfoP3BGFW1I7AiyuN2HkVGwJozue7_QFcDPsNslNn7P3Vi4nEEn-ZSPYIXmg3jxx_tb-c3pfqcZG29x1aUCacazJRosV_iMCz5qf29ksGkDvVx6NqazhAvOhPFZCEEgQYfh-1wyRmDqwMcIyVvQKaoXFDxgznBi9fC2O_x-zLl6fKAkeUwR9TMI0FYKXa3JvH4qGe8Ot3OB4UKemfRsZdTA0RftqIloYh_7K3vViWTvx4cR66-1HHIZsJQ82vSD9ZkIPg5bbmVCclChfhtD-tkuaNKU3FUY4iE59nNV7Rc-KekdQgeHRSXYzq4mniAE8LCrqXqhHpcIUj4XbVCMcR_20ZjY287nedAmDCvXhYqJ3Xcmzxae_p4CDWhIpvlOqzakY9b5mhxGeyX9bJOwEYgqn2oRaz6Z4-jR_IripnF1Z-04qCNXqKC3LmRmg4Rdwxz1grYv1EAC_mvfmfvZyFAA9z49L9U6ftRHS5A9n7_k3kRVluvk-MyZ9esgUgcpUfymDO29torYpLpwwMI02Vib_9HAEAnLhHRJSp2DffYnhHWHwoh6uNg3M-kZ_UwXx6S0q6JtBYz40_U0XnwlF5BH5BXqjgV-pMxom1oLS-2fozb1ZWmNMk6m_uwMI9ckHMOn3Ai_XcCMzwSOylHxqOx_sVT53NA9VE6SlNsGsdS6TVNXfg7LMIKxwoHXxZZgMcNr5GOYGzox_LJiWfyKNS5wUmyuEWskIBgDUxe0460yISM7vdtJMMqLydk3VdAEvO3mOmXp9Gd3WA5B1OHzUFYeOsYCGh3bCEVVFZ3h785xvCtfMEeVhGvQWf0c4GVm7mO19rxG5lXggB0XmZAvcZetKy_kwZxxJbrvHFKGQtQjiHXbr9weC3xkZf7_mebXHK0D2CEOgNnpYb84wyNO8jYUnZ555K1DcRrgMesOMKcZJFYbSfJ401krnUZb86bgCC0ashlSeZ-x_U3ezp5CFXzZXAmfG7_qXtiTywrxW_BXuEWUW4qo1Jx3YeMotTe4iMgsh3x290bX6PW1QyTEVIZxOzxifaob7jIYKV-V7f-dJzId5d4KhJ1Bi3CTePgoXAwRMHO2Hb54-aA_8bQQU6TquJgibSNwFQi6Iat6cfWVllE99_MFK6WFatva2NEddI8eeaIAYC1sSIDIqIzKxvd6cOQg7QoM2q3aiv0bQe3Bj95PZVkK8DwXECXHTsnzSqt3FlZO0av8crMGqiZWP61nd9Cue1OTsUdsTq-9THa8PGnWtvQXUQHhZFQ28OLakPhL1d4sRFF5x-z_L0nZWHey81AeVqymBil2ha5GoUceK8Z2u2z3f3HCcfUI_a1s4So6GswaG9gR2DNnZENBvpY5cur6aGEiu5O3NJROyJLgS3o0_ZMOlfkI8zENAtv0w7m-1ZNeuhPJ9rExoDQAf_tLkV0m_M6Wd6UV_Pm6G-0qlaMYvsqUedXb_AccVzekhps_paZYjEWH_p4wWS9E5a40LZflMM1HvCPwi5PoeTFXSSu2EUi8HJJHxdsf5uTN72WYG9lx6i3bxucuEnN5BC81JvCVGXoCF_fLUPecHEvL1v4GfQfqEczi91Eb2D2aC9KIF2LrWAgNzOmr6_rnpALVjZIRBq11-BQ62vCD4gkuJ6mLXBDdv0KcPuCvEKWP7BbkKMZ_fjv_cOj6o1cP4CGNq6L0fIcIxz5opGxyT-Yz3zVovC39QOSlgXiBLIb1Xlo5IHe4HNwKmcPbZiwwW79LbHocWhG7QBdjL_VLl7ebSDU_It7vwsx8Ad5RTsNlyFOx6d-LI8P-hM7mOEMuW8jLrW-ENuUzDdgkjMC9KSRuHSIRz2JQf8VqG1K1wNgtcdfDKb0DGVd0Fmt2drxG_TAZ7cA6Pmnmcv_--S5dnXO8HtEGQskP8NxLsSZJkLQjBcyleHFXejkk8mnUyhF9n0TrGz77sj9bcM6AOxMByvE9Y8gGqs-NMXW5O7nMLSbVdyaVbV_zKg0im2GVbXxVtqXEsOhfWRZT1ilzs-jRA_zBrBy3D_NmmIdAWy1Oe1DvAsVBhWseogIFuCmo7_jIhnS-j4eYVvKd8mtlQbbo5D1Y3MIhJrag_EyVig9ThTyWdkDKN2s71tTE_Zg1w9JQD__8kfL-ADg0Wp2i5l2MbqS8-C6z-1sr5ItDEzJtQtmzAUGxfU0ZCPXuPDOsr3dpBuy4rhQ4uhtIEEesR1X8brprex_K7MCX_IYJwCWcN0ejY7JuFEGdgMTJp7Mwyh2N0ttWSG9Q1KrVwwNq0MDLIECBWpd6dEQt9h5jk1cJUzDxxze80l869Mn73QwMAPLIZ3F6vdRjFI3EbElC1irk3PW3anEgC4l4sHPNxE60bZimCUAz0ZL5Z47CPOPWt3HpDeHAZzCeSbVaaaOIi6BSqrfEB6uD68QM0ZBXXliDqjvC6TJs4S87j_OXhvxNTcgSnvGNehLwFDinvkqMTmNND_1pw1XLvJhXER4vioQhJhv2I_m1dJ3lzkI38BuJdk8wnMQt0xhM3A2__9X-mZ-jboJsTjeRc7S-NoEseCtmbdO8z_8wxui_wmSybjVg_7r5Cp_LfwtHcwPLWKH5dQHVv3AYjN9ebK1o3P7AIXB9x2F0MzbeDpAV0TAFFnQ2r09PWBQZuShq3AEJJ8eIeZxiacg4gY1JkphfZs4psNicn5o25ZvN9cI8wFpZfaVxBQGvwNwMRtH1rwOY_xdFFIHuelxtr9evmSxTArVC6v5YK3B1r250hJUzUW-cW1OpIccwigfS-q0tbkw6yCQjTx0CTAytsYca1IxWmBqwU-vAwaIs-nUGk9em7Xb6edTBSeubl8LM8lhz9yA_rTpZAzfFivcI7sHtG346FYJ5_ZvQ6xjSfrhPG_x4efZjTvZrmG7qrztIsT_YEY5rxBypFe5-7sEaUMvyXuwASA99ek1A3Ek_8gsiAXVhJIrO4b5112WqZbfmCXj71KAgVmBB8sfKuZRAOILoLsibILgKro8YyXdyytuAXKpEZL8-q0oR0luyZKhoYWEFI9Ot8LgicLljkoAW8dKrp1i4QYjbDUgYdL-vqM1vhgSkZT7Bh_AuxFM3Ymp6ftuHM5Q7fEGIl1Re08IWOnz5QhK6IWgvSqWv5gqjNrd90Zp1VCnx6n-k1GZiIT9-tom-CHfCv9kxwYiuayGB3cAFyBg1v2esp8f3tdc0NFv7SR38Ign3vFcd_9AQ7-4Ob7d4cl9H6t03J_7gd3YyVBX0YTF1BXu8aJsTdm9iVblM_HiHeMv9-JhnPufvMWLO4I3kJlKj1DHph56bvb8JLGMY_Tp1ZdSwt9AR9vjJ7ZX95oUNitsbefV7Qopm6jfKCKuMv_VqaIPTdFB_k9t-JAd36hyvSOVsiNNkUeq_BXMcvSMtWgmUXfdXVbUDPUcbmrFDvnvQ9kh5Hps_Eq5dtagHgHOE466ZrP-7QMlBCSkeSS8oNu6DPeP0vjO-gQQzqJabBWGCt3Eo-VYl8Q0xGefjv5-4K23OLLMDwxfi-drnTt5SFIIbbMUNHDwXym_J68TxWRDx5VUMSplBuIPjv1dfr-o6aNXVrJc9_b9PW1yuQB1tkNjvJjjKYLtpbObMkjNJIikn5k2dJA0PCy0zDeKCgjQ3nXNFvgt87ie4lvr-DrD3vEl4stP-sQlsH1R4cCuinZK7B4zgn-zyxxDdrdLxkaa90r2vtwwWuoADqXbsbGfNBW4DTPzbYdExcVAnYldBkvGVxFSl4AV4VOn8CHMRGf9fFWP4xjoDOirY3e9ONTpWVG6ub_EYCGg3AdgVkUAkAUcQGOhlPkWSA2T-rCINhGEIehsanUhEs-Xm1wbsdeT4ywd3Mh-t02W2XGmWqzWdVrGxYLVdDZjOmPdtOUJwwEeLncVeoJq4UV7NPPyxn0_yHeVXTsnsA-osDluf2T-Vr9vl-yA3vVRc8w8ZxWnj_5SE9h0H7q3MfXOe2r-iZaXoAyi8HnVoJjDVyJ4yvHWsdCELUhdrxlfd82QJ6t8h_97lsDpE3H3MGjsViVrkTg1WVZft06FW1pU5V9jSrkRt2w7Ax_0v5gE-fkW1EEscmppZYvZDLazunC57lE0CX91g-d4D_Z-jo_QF-8S98xYdZZp7lcSTVcs7CrmbNWC-k5Ila8l-8SqJphlEpi4EvxR0uzQooQugWOy77O8cMuCQZxdNit2N1ByeAdVEeT8qmz39njUUmZBEzjB1nJps3R_NwUR2AX2TnkcQSN34eJx0gMT7SfeM3BPbBBhNH_9ZNB4H2-acgwL00YNBe8sCUo0KqbKC-Qj4EAOmKVzuAxRPs4UOCQhGmThB-7wspz6lILboS5fYng4nTWu0F779bFsbmzVbobtAKakfkyYN21OZ9v_y4PAy8q0ObYwKkjnQi7qBel0DJPNBxp8HlMHgwMjVf6QNbRy3rRgdADfeAbgfS1mqGndTw0FPCVXobBX3IDkTdUQPEe5rRm5YUCTn_djcCwrOXx4akm3tV6WKOGJwiSgsfi9b0QVtFvywr2u-pr_HsJJQ82XVdse1NCbzA7OBL0saEwcEjJ8WUV2mSMp4Qv2DpUIfyv8NNvj1VIN96ARR50qsmmGbyJZROxCPqd0MnRQhNkjrAm9ceEmTFjuQyENeROW3nUcj6OgxoJiYejoGi_kCVrhktpZyopkWNbO4RPbyskCr7pfovN1GIZsrx0wwrFOrqD3J7r5c3LvCZ0_QN_SNUMN0QLJCktiyU5ZbkM0kZ7ch-KAa1saAztYprBf4842601Nm9Jp4aF9D70ikbyWiAsX2jXdLMqd7hjbFOlWV_ijTub86DW1oSwVK-ID6025ke5aGSPMW_kAmqxEPk-3khq0doHPyaK1a0-y5WHvif3dX49MhGBlNxPBQ9MAk-afGOA3o5LZnxi8_yLU7VcY8rhC1ytfn5buA4NudXHX_ekFjV1MkxVr6Rn6UPY6y7hfo3huIzO5SHQpY1dC_dsFOLBOlGGf1U=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "acemq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUA7lOsX4KQZfGz9Kau8izzxwrdnQ7BzIFxxAoLsw3jYQarmUZ-mVOhdu4nGAKR1sxvH1ySscr1AR7DUzk90JgHixtTdJNXlKkXVmq5Kmh-Ua0aWGS6knctCVi67GeYPC3jg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "automq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm6d-3piv0siCgYDSLYKvTZBiRmhsyOqBJtYtMA5B98iEmAohKtPTPePRsG3pym-4o1vzlnGCklUm1_4ipSIicQRfV7Gk6Vfc_t15E1HkaTSMiFsgQpK7OfAOU8mKrigYpyX9-dhqxjhrOfau0fkX2fjwvHfgfYDsD7raBqfO-lJzARA19H-rVZo-i_FV96_lRiWI="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "redpanda.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnuqGKSniy_N0kkk9AD4y1eGC2l_PWoGbQbOCpZLdT1oc5CjgnepU_jCeOaX7PWAPurqpqjWaYWaunbKcEfuTMRQEO6G2TU-QcWdjs1Fr6-8jvf48zgvn56oh6aMiDXhc57XI1aeG1wa6kilnpBsshnmhpDOA9"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "redpanda.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjUdY7izLb05rR9iNdOFtUTM1RgozINbmLtYtDK-53PoZu_dUXnvW8mFfZFL781l0DWLPgusD2ElYW2TmV7ImX186E9kWU_7H3yHk0IZGqSP8vK0LN35NF13qlWjJKIcDVS0sV9b5q5NgCypHMbmteDBK3N7naog66"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "instaclustr.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO_YgRFpyVA6dKPMP7yWEBbi4LZoe-nwW4eDp7U9ye8quxom86jUbUfaSdHZ941OPeRl8Lo4sxsHjsP9br3uotG7uofb8FOJjvkxP4RvOtzsVq78mWGhXKbmRNSGx9lspWYJfL97CLh-UvNX4hmX315hQNoYaAYQGbKGKLyjbNIs5vTdnX20X23x8QcoLS_jWJsgOswLuqHNeMSyo-DBpmp66SsOr1tEYHkeABKx98V5Q="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "automq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm6d-3piv0siCgYDSLYKvTZBiRmhsyOqBJtYtMA5B98iEmAohKtPTPePRsG3pym-4o1vzlnGCklUm1_4ipSIicQRfV7Gk6Vfc_t15E1HkaTSMiFsgQpK7OfAOU8mKrigYpyX9-dhqxjhrOfau0fkX2fjwvHfgfYDsD7raBqfO-lJzARA19H-rVZo-i_FV96_lRiWI="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "warpstream.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGflOlqt_WPBcTposaxNq4cP6jRKpCMicqofBdpQ5yV-uGPFlDw695ab3keLS6ZpLnbtrdST5TdcpIKTrYJ4Z-pPpWyGNM3MFKtDv-dC8WnOecRgKUO1wP74WvIEzLpLE30Ssf89tzj3vnnCfbtWNBTjd8VCfyRmvrL"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "instaclustr.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEze4lEZp-WoRl6unSoqVxBUT7EDRGJUGUjIVwb-NiYzJYnvOeOReioMr38S6sduDU3echnsVYekBrktBBQwTVHCXf2E0M_m0Y3pL5-55Qgl-ThiE9RbuW96KLI6M2xWV-G0V3chtEuL8xzwLzRVtfyruFBqltBZBbkJx_e5wIw-Lx-VASV3ssKSiQHladuhpELaeCL7KA7PLSl4X5U4UY="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "warpstream.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGflOlqt_WPBcTposaxNq4cP6jRKpCMicqofBdpQ5yV-uGPFlDw695ab3keLS6ZpLnbtrdST5TdcpIKTrYJ4Z-pPpWyGNM3MFKtDv-dC8WnOecRgKUO1wP74WvIEzLpLE30Ssf89tzj3vnnCfbtWNBTjd8VCfyRmvrL"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "streamnative.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRM2FIKC8cM64hBAefhvRTnzonH2xB5UgYY-B60I80mCyRUtq7b6jY-B9jK936J8DapPj2DGvzzRfjLE8Cp1OM8259STS7Uw2ZFn74znWJJb4gPCwQW6Y="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "automq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFir8iAzNkqh07XRN9_PpQ3qVQe0SXLztCGMa1YDGjPThAMJQC-JvYxGlLY6TV3k01G0r61qUE825LhLDQNdyj4Hff3UBFcWjux7kAY4azvNlTwms4tU7UhF8oh0sw-oBBYlg1qQn53Zsfg616Fw8osBt1El63hfKAcbrtkU92xvYhsC_30bhW8LnKbLA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "acemq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFbXkjo7t0kJdlDcoTO1fE-pnISNs45k3pE2TiXYuMx4yA3Ei57T_ZyNacW2hqt5t3vZvEe-G_d0Sa1-iHpYVVTW6zdceJEMWf2UWwBYf5pzJ18ziMkQDdO_k--SkSMnD99WjLkA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzsx52AgjqI_CoQMZp9crHdVkYyevK86b6aLqywcItw5IwBPAEJjxOZdIslW-rNbfZPzYjErv33ZNbMsZ0Iwp5ERfRLBzkhrRdtDidUbY-h3bjfNyWtAiu4dxwYQXu5lAEMkj768qVLugXB14jh0st-8cM_z_-Ne8nMb1U0bLV"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "kai-waehner.de",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc5Q9zMHrU3gLFxu0U8dSnxLyICeNqc-rM_6yza1Tf2lXqqp7t-HVdq8PhYN-Ae9lrqWZiwnaeZx0xNwzLe8BRb1YdFWUEJWRPOHd7cR9wz4rF9xA1WSwZE6RVqUGLkr0-je06M7W7cKcBLQ6RYPP5KBGDXvzhK0ygCwBAY63NomngbffqShYHZKDpxmxL3g399bYAHtDTK0Q-4m6VXmG_w1d8ZTTTLr7W6VQ7g6JpPkzh8e8N393xOdzEjK_jxOzLOA_A1Ep7t6M="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 119,
+              "part_index": null,
+              "text": "Several managed Kafka and Kafka-compatible streaming providers offer a **Bring-Your-Own-Cloud (BYOC)** deployment model"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 121,
+              "end_index": 352,
+              "part_index": null,
+              "text": "In a BYOC setup, the provider manages the control plane (orchestration, provisioning, upgrades, 24/7 monitoring), while the data plane (compute nodes, storage, networking/VPC) runs inside your own cloud account (AWS, GCP, or Azure)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              4
+            ],
+            "segment": {
+              "start_index": 355,
+              "end_index": 515,
+              "part_index": null,
+              "text": "This gives you data sovereignty, compliance guarantees, and the ability to leverage your existing cloud provider credits and enterprise discounts (like AWS EDP)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 597,
+              "end_index": 768,
+              "part_index": null,
+              "text": "These platforms implement the **Kafka wire protocol**, allowing you to use existing Kafka clients and libraries, but are re-architected natively for BYOC and cloud storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              7
+            ],
+            "segment": {
+              "start_index": 773,
+              "end_index": 787,
+              "part_index": null,
+              "text": "**WarpStream**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              7
+            ],
+            "segment": {
+              "start_index": 792,
+              "end_index": 842,
+              "part_index": null,
+              "text": "**Architecture:** Diskless, S3-backed architecture"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              8
+            ],
+            "segment": {
+              "start_index": 849,
+              "end_index": 1034,
+              "part_index": null,
+              "text": "**BYOC Details:** You run stateless WarpStream agent instances in your cloud VPC (AWS, GCP, or Azure), and data is written directly to your cloud account's object storage (e.g., AWS S3)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 1036,
+              "end_index": 1119,
+              "part_index": null,
+              "text": "WarpStream manages the metadata control plane with zero access to your data payload"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              7
+            ],
+            "segment": {
+              "start_index": 1125,
+              "end_index": 1200,
+              "part_index": null,
+              "text": "**Key Benefit:** Eliminates inter-AZ networking fees and broker local disks"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              2
+            ],
+            "segment": {
+              "start_index": 1205,
+              "end_index": 1230,
+              "part_index": null,
+              "text": "**Redpanda Cloud (BYOC)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 1235,
+              "end_index": 1304,
+              "part_index": null,
+              "text": "**Architecture:** C++ replacement for Kafka (no JVM, thread-per-core)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              2
+            ],
+            "segment": {
+              "start_index": 1310,
+              "end_index": 1407,
+              "part_index": null,
+              "text": "**BYOC Details:** Fully managed Redpanda clusters running directly in your AWS, GCP, or Azure VPC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              2
+            ],
+            "segment": {
+              "start_index": 1409,
+              "end_index": 1537,
+              "part_index": null,
+              "text": "Redpanda's agent manages lifecycle operations, patches, and 99.99% SLAs while your payload data never leaves your infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              2
+            ],
+            "segment": {
+              "start_index": 1543,
+              "end_index": 1640,
+              "part_index": null,
+              "text": "**Key Benefit:** High throughput, low latency, and low operational overhead compared to JVM Kafka"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              5
+            ],
+            "segment": {
+              "start_index": 1645,
+              "end_index": 1655,
+              "part_index": null,
+              "text": "**AutoMQ**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1660,
+              "end_index": 1755,
+              "part_index": null,
+              "text": "**Architecture:** Open-source Kafka replacement rebuilt on top of cloud object storage (S3/EBS)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10
+            ],
+            "segment": {
+              "start_index": 1761,
+              "end_index": 1882,
+              "part_index": null,
+              "text": "**BYOC Details:** Both the stateless broker compute layer and cloud storage reside inside your user-defined cloud network"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1889,
+              "end_index": 1986,
+              "part_index": null,
+              "text": "**Key Benefit:** 100% Kafka protocol compatible with cost optimization through S3 storage pricing"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              11
+            ],
+            "segment": {
+              "start_index": 2050,
+              "end_index": 2135,
+              "part_index": null,
+              "text": "These vendors run **upstream Apache Kafka** directly inside your cloud infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 2140,
+              "end_index": 2161,
+              "part_index": null,
+              "text": "**Aiven (BYOC Mode)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 2166,
+              "end_index": 2203,
+              "part_index": null,
+              "text": "**Clouds Supported:** AWS, GCP, Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              12
+            ],
+            "segment": {
+              "start_index": 2209,
+              "end_index": 2331,
+              "part_index": null,
+              "text": "**BYOC Details:** Aiven allows enterprise customers to run Aiven-managed Apache Kafka within customer-owned cloud accounts"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 2333,
+              "end_index": 2432,
+              "part_index": null,
+              "text": "You pay infrastructure costs directly to your cloud provider and a separate management fee to Aiven"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 2437,
+              "end_index": 2459,
+              "part_index": null,
+              "text": "**NetApp Instaclustr**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 2464,
+              "end_index": 2501,
+              "part_index": null,
+              "text": "**Clouds Supported:** AWS, GCP, Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 2507,
+              "end_index": 2603,
+              "part_index": null,
+              "text": "**BYOC Details:** Offers self-service BYOC (formerly known as \"Run In Your Own Account\" / RIYOA)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 2605,
+              "end_index": 2750,
+              "part_index": null,
+              "text": "Instaclustr automates node provisioning, 24/7 monitoring, and patching inside your AWS/GCP/Azure subscriptions while keeping data in your network"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              11
+            ],
+            "segment": {
+              "start_index": 2755,
+              "end_index": 2764,
+              "part_index": null,
+              "text": "**AceMQ**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 2769,
+              "end_index": 2920,
+              "part_index": null,
+              "text": "**Details:** AceMQ offers \"Managed Kafka in your account,\" deploying upstream Apache Kafka directly into your cloud accounts or Kubernetes environments"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 2922,
+              "end_index": 3048,
+              "part_index": null,
+              "text": "Rather than using an automated external SaaS control plane, AceMQ operates as a co-managed SRE service with response-time SLAs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 3125,
+              "end_index": 3148,
+              "part_index": null,
+              "text": "**StreamNative (BYOC)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 3153,
+              "end_index": 3260,
+              "part_index": null,
+              "text": "Built on Apache Pulsar, StreamNative provides a native Kafka API layer (via Pulsar/Kafka protocol handlers)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 3262,
+              "end_index": 3412,
+              "part_index": null,
+              "text": "It allows deployment of the data plane into your AWS, GCP, or Azure VPC via cross-account IAM roles, leaving payload data entirely inside your account"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12,
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 3541,
+              "end_index": 3773,
+              "part_index": null,
+              "text": "If you need 100% ecosystem compatibility with exact Kafka internal behaviors (e.g., custom Kafka Connect plugins or specific Admin API features), native open-source Kafka providers like **Aiven** or **Instaclustr** are safer choices"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              3,
+              5
+            ],
+            "segment": {
+              "start_index": 3780,
+              "end_index": 3963,
+              "part_index": null,
+              "text": "If cost optimization, zero inter-AZ networking fees, and diskless operations are priorities, **WarpStream**, **AutoMQ**, or **Redpanda** offer significant cloud architectural benefits"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 4093,
+              "end_index": 4166,
+              "part_index": null,
+              "text": "Some providers (like **WarpStream**) operate with zero data-access models"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              9
+            ],
+            "segment": {
+              "start_index": 4093,
+              "end_index": 4238,
+              "part_index": null,
+              "text": "Some providers (like **WarpStream**) operate with zero data-access models, whereas others require agent roles into your Kubernetes cluster or VPC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 4272,
+              "end_index": 4489,
+              "part_index": null,
+              "text": "BYOC usually involves split billing: **Cloud Infrastructure** (billed directly to your cloud provider, which applies toward your enterprise discounts) + **Vendor Management Fee** (per-broker, per-node, or usage-based)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              13
+            ],
+            "segment": {
+              "start_index": 4492,
+              "end_index": 4726,
+              "part_index": null,
+              "text": "*(Note: **Confluent Cloud** primarily focuses on a fully managed SaaS hosting model rather than a control-plane/data-plane split BYOC architecture, offering VPC Peering/PrivateLink and Bring-Your-Own-Keys (BYOK) for encryption instead"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=managed+Kafka+bring+your+own+cloud+BYOC+providers&client=app-vertex-grounding&safesearch=active\">managed Kafka bring your own cloud BYOC providers</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=BYOC+Kafka+providers+list&client=app-vertex-grounding&safesearch=active\">BYOC Kafka providers list</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "managed Kafka bring your own cloud BYOC providers",
+          "BYOC Kafka providers list"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "AUAPa7WNKJ6YkdUPw8708Ag",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1501,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 324,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 324
+      }
+    ],
+    "thoughts_token_count": 1383,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3208,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

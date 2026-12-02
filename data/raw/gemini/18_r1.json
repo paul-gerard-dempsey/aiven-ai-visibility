@@ -1,0 +1,788 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:56:07 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=16552",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Several managed PostgreSQL providers offer **SOC 2 Type II certification**, **GDPR compliance**, and **EU data residency**. \n\nThe best options depend on your architecture, performance requirements, and data sovereignty priorities.\n\n---\n\n### 1. Specialized Database Platforms & Serverless Postgres\n\n#### **Aiven for PostgreSQL**\n* **HQ Location:** Finland (EU-native company)\n* **Compliance:** SOC 2 Type II, ISO 27001, GDPR compliant with Data Processing Agreement (DPA).\n* **EU Hosting Locations:** Multiple EU regions across AWS, GCP, Azure, and European cloud providers like Exoscale and UpCloud.\n* **Best For:** Enterprise teams needing multi-cloud flexibility, strict EU data sovereignty, and robust open-source database tooling without cloud vendor lock-in.\n\n#### **Neon (Serverless Postgres)**\n* **HQ Location:** US\n* **Compliance:** SOC 2 Type II, ISO 27001 / ISO 27701, GDPR compliant (DPA available).\n* **EU Hosting Locations:** AWS Frankfurt (`eu-central-1`), among others.\n* **Best For:** Modern app developers needing serverless scaling, database branching, and instant provisioning while keeping data in the EU.\n\n#### **Supabase**\n* **HQ Location:** US\n* **Compliance:** SOC 2 Type II, ISO 27001, GDPR compliant (DPA + EU Standard Contractual Clauses built-in).\n* **EU Hosting Locations:** Frankfurt, Ireland, Paris, and Stockholm. *(Note: London and Zurich are also available for GDPR-adequate non-EU regions)*.\n* **Best For:** Teams looking for a Firebase alternative built on top of Postgres (includes Auth, Storage, Edge Functions, and Vector extensions).\n\n#### **Crunchy Bridge (Crunchy Data)**\n* **HQ Location:** US\n* **Compliance:** SOC 2 Type II, GDPR compliant, HIPAA compliant.\n* **EU Hosting Locations:** EU regions across AWS, Google Cloud, and Azure.\n* **Best For:** Heavy production database workloads requiring enterprise-grade PostgreSQL expertise, deep tuning, and dedicated infrastructure isolated in a private VPC.\n\n---\n\n### 2. Major Cloud Providers (Hyperscalers)\n\nAll three major cloud providers offer SOC 2 Type II certification, GDPR compliance, and standard Data Processing Addendums.\n\n* **AWS (RDS for PostgreSQL / Aurora PostgreSQL):**\n  * **EU Regions:** Frankfurt, Ireland, Paris, Stockholm, Milan, Spain, Zurich.\n  * **Strengths:** High availability, fine-grained control, automated backups, and extensive compliance documentation in AWS Artifact.\n* **Google Cloud SQL for PostgreSQL / AlloyDB:**\n  * **EU Regions:** Belgium, Frankfurt, Ireland, Netherlands, Paris, Zurich, Madrid, Warsaw.\n  * **Strengths:** Excellent analytical/AI integration via AlloyDB and strong cross-region replication capabilities.\n* **Microsoft Azure Database for PostgreSQL (Flexible Server):**\n  * **EU Regions:** Germany West Central, West Europe (Netherlands), North Europe (Ireland), France Central, etc.\n  * **Strengths:** Deep integration with enterprise Microsoft identity ecosystems and regional compliance controls.\n\n---\n\n### Quick Comparison Matrix\n\n| Provider | Base Jurisdiction | SOC 2 Type II | GDPR / DPA | Dedicated EU Regions | Key Advantage |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **Aiven** | **EU (Finland)** | Yes | Yes | AWS, GCP, Azure, Exoscale, UpCloud | European HQ & EU-sovereign infrastructure options |\n| **Neon** | US | Yes | Yes | AWS EU (Frankfurt, etc.) | Serverless autoscaling & Git-like branching |\n| **Supabase** | US | Yes | Yes | Frankfurt, Ireland, Paris, Stockholm | Postgres-backed platform (Auth + DB + APIs) |\n| **Crunchy Bridge** | US | Yes | Yes | AWS, GCP, Azure EU regions | Enterprise Postgres performance & deep tuning |\n| **AWS / GCP / Azure** | US | Yes | Yes | Multiple EU Member State regions | Industry standard infrastructure & scale |\n\n---\n\n### Checklist for EU GDPR + SOC 2 Deployments\n\n1. **Sign the Data Processing Agreement (DPA):** GDPR compliance requires signing the vendor’s DPA (which usually incorporates standard contractual clauses for sub-processor transfers).\n2. **Pin Database & Backups to the EU:** Ensure you explicitly select an EU region (e.g., `eu-central-1` Frankfurt or `eu-west-1` Ireland) during database creation. Confirm automated backups and read-replicas are restricted to EU regions as well.\n3. **Data Sovereignty Considerations:** If your organization requires immunity from foreign extra-territorial laws (such as the US CLOUD Act), prefer EU-headquartered vendors running on European cloud infrastructure (e.g., **Aiven** paired with **Exoscale** or **UpCloud**).",
+            "thought": null,
+            "thought_signature": "ErIeCq8eAVjVB3sApomZPeAasYF-acwQmCQ7cdTxybGwlfVVGpINOcBTnCfVd7Vy9-yx-Rn3mqflHY8fsWXcQtOPYTkyi8fUCoAfIfHIf4m9aT3D2CExido_eBruHeec_gH2glZDT0fy6YKk4fb7eCOhK1YaA9ZUu_3aRyiCUAqZ5z83M08ZqcQ5vURN8sGae-H3ULsIjL8uFte522IZUWNc17y7eq45Wlz1G251fImkMSWAsdcenv0vo-_s535NyzoraK5GAyEfw5SSzM91Pv4x5w6kTT8oc203-d0Nz473y9yaZfAAm5EuJnxCrBW-TgYegU68iWnkox8vbsSTv3eG3QHHhGWPmJ2ZQ5jKhWl8paV2LI621ClFBF8o1hjGx_-PVnUPQk9MvOlHkXRMSdQT0oK8otWPrA6tR_z_CXOHtoNwUa-2dUm-lnWudNrzKZCHJDtnA1a0Pbt5HolEK_y6MthDQ5AnpipMc96JPSTRIwI8p2qZ605-VjNkhA2iE9G5uOB0qLTzTMCVbktlEtzSB6Ft0ha5OThlwTskUtdHWaQzy6ai8Bn4txXNpJn0Vpl3eFGjNUBJPAJFXw8mVV_XQJSvPMMqK0zBcnsYRxT0-NMUu--MEiyqqrHwTLlnRGCxLisEIpNojLvmZPP-qlOKDTLgT7tv3Wy8APNqYgs_w3TW3Ng2ODyzzdMNtb2UMadnhh6DJFbx6sFpO1CF_HTfbDG8Fs3XFrB3mWhP_ILEnx0UcID0NW4XscmYphCz-YygyA0sKruANeb5mkUQfO1FnHPjt1N3GDKW2caB5sQwP3gtaYliys0qdh0Mwb3q0v9FY4lxr5CP5xG1IDo3ww9ChLMqaWSsrhl1QTMtVvWGfkIwNVacOWFBXDX5x_EeK1kRLL8YWR4DNGEwYsVczrg6N4t3BfWPTdLNTRL1ESdjSg4EmgIaUxacnPm7JM3gA5BozF15aCeYHkAySGWjG_ZXJbpyk-7XPFbJOWBnvguvGejtd_GJynpnnhtbgAYPKvJkx6-1ISmOSnnfce9g28R9gs_Rs_H5HbDhP-rIXCKHNDlqH9uSvEX2YQmPIRJppoH4CXrBOzb_a2838zBisAmpK3QHVFziaUEdew4op_GEcIJtlFxvUxwYm568Ha-e713eXxaKAN0TG_e9-c5iXUiVvtnII772g4XtVnuQvKd0Sor2iE9vkgAk0j_wQ3uCmuaUVp6_DsyEcPOTPUCXD0m5pIx7zafJAl8zGuBhpxJ6jmAtWVuF9pha86gwpjoB5Tqg4GYUYW3Ub08YW1YimWYZn_JuOFuf801pOkxWrbE1HHtJlzfItOfBTR9zD76BqM0DNJyft2LzQHelSaG6rwvR606W-s7JjyIj9m4W7L536lNgKeeiUJgRewWLc2GNTMK1GJVAoV99Oyhdu2xaD1sVNDd-aFQPfv_-SG52EIq-m4wst4Zh1En8exFa_HMfzqxHO-itVEFk6_saQAosmwDsvUiv6DDFhAinKi3TmkvYohxoZBUOW0rkomtuD9ZCMrKzzTe1TRr07wWbpEXP0Ry_3PFt2l_mLEMFu5WVG0hu8NjYJVYbuj-8GodcVxceijMGaBxu6hMXAh-pr5dAzT2ZUyxQ11FKJE9EI5HXtqa1bFALECtZdzuJiCVOKR6IznCMikz0GRpU1cIQucRblDM-LSZssannwgyaRABI9r71k7ccFDkSGJDgEMXXuz7TeqoL3inUvAfCnri0Uo0fHdjiZzIo0Yi370VesISqlPGCVUZZ68gsnsxYlUkX2GUddXrexVbBNKmf4nJlu7TK0k2cZg9bSMfKxZQJ5eZWK2leTLCuNHYkmwBA4ufD8Fjzt40uxISmpHmRS0PMD1UMcCw0SmQhHfwNxj4J8YNwdNnO5IxU2mOoGd1hyCXictO-hCw6xj63dc2jjgXplszWuqf3ZBeCG0HIA3a-YlbCAr3-YbQPsyfrZwlKuiWPu12PuMaAtE7NPxy1dfRDaf2tWeBqRoQll4jQPurzsGXbhVPTGmakaTDK-A-SzjV0I7TyRlq1DVLeouCgnr6fyIkWPcnxgOP-mXBdy_xoaqZrTGQYSSZuvJZPBgYGl7hMC9qk1TrltFn_hlZr0eod9ks2eM8vNJfd5FeAoDUSkxvBupZH7_FLErirM5BzCTigQjT7PjCAWIyvkmUZmLe7XVTgNr29i_evY900UbE6hb7-Nmq7D_wxXDDuYmLy9x3Kq1rJlvHPVcUROq3Ovx1BcOXMrMdPVUxNlykVe9XsUtL4GFt14e7nFaIOvoxKxnd7BrAWg1wgzmjtnASbTMJXQFml_oTS0WN99gG4mo7iKKkVq6ZFMvYzIcLF1-FHjG0MYSpwLO-lrxkWqPpZZTaKcp8-L2qRRx9cmRt0ltLPC-qlXmen3VJ7wKptpkupFwtaQNI7jRHcJJ0_u4RDNxyupFm7ZXHIVUga2eNM5S2RBCOZMxHSBbuUpvtXRfAnf9FTkeBsr0-PZhLbWHyCchVT2pphXr3V0W4lpJjeG0HUaMNPJcKNpSIlCBKQ77nXoXt2lFkSSCg2dcj7Y8mO5C3ww1xO3MSzThB_LFPUf7VWuNOa88ACnuv3IBnRWdiBQ-GCVzegph1oeYpc-ZiEe9Y9WSNiIEuxcVdJgXTnrzYH0E8dsgs_zH5ZsQv_KowLjxQ2Y6ISB7xnEoRV1efSKdPgaJu9vRXt9ToXrZTtauCoDn2_r8vE_POFnhZNNN8FoP4jPwKlkLEZgPU1UdSXllMnOeh0ye7TYVUq5VvDzS4gS_ZCzt8rffXMz5GhYQugyLZ2hQw66aILUuffgMDCHijJD1mRLVx7qqeDOUx47ycoxqoq4QCzvhcIfNXeA0xx7xURvXzD4xYzZx9P4J8aebONQWtd3o6rsIcbPHHnx2dv-gAFfyLt-tJocyZMvGr-TmPiRQCN3GK0Qf6ELy2bpzok4W61iXEhATmGuLKBcpOP5vFeb0DIle5j7C-E0jCO3j5TjaMsQeEBesftV-UJIL9KAORvWZ3yMPmjRIhWFtfamGUSpmDfrW1ChSYBNbhjC_UPG4OINrjOR615D1IdZhFgn-nOKIrdzGWjNPJK2HLK-XLVa48ZuqLNPXtGtvCqDFVSCAhgmXkMcysy7kDvlRpQIKoY_DoR-xWev_MTKwuYfh3AiEau5Gzwlx0R-K1q3_Om-ETdroJWvRWPK1C0kr5qvJ91W5WyUuJYq39kIoKrnlPVRD62iX2Vj6pzsUUJ3VbWsIa4xUx-uvvWhshRbp9TifkMsd3BEVPOxjEI8nYeoms4Dys6-ZK-Wfc9P1Buu4ztJfwp_DO3MVOxBMZrjtabFktZL4adtCtRgyB8pY71m2bmc65V0xkwiraGoow2br6a56goNuDi8_eP7IWQ8zA3InBZw226Y3-9tQnN1vLknjr99E7ac34n5zbfUjY2IDCP4l9nZ-E19IU7XVIfKLpPRWK3DXgOetE0wbFp42bdO-3rbCg37GVf6KLttDoQ3-6Kf6pesCSPVH0DwTsn2sRK9IbHEbyLNA38-e31rXNAEOzArs_WKYjwbFaOQLYqYSXHY4fW235x_qwqOVsv_jVSwOQ1N7z0wl7BR_s7ewykJsixmPGi_YSFfvEi_HkY5MrMTYOLFl8f5ktYIpKERykAFpZswPyn-XvcO1QNcoywAnt6RslGQR-PYs-hrWCDduYbiRt4DPx1_ZFgO95Z-sZW6N0xeMVFtBDDwC71zkhi8dQq1P46HdhYuA8C9G9NC2XroIMZP4j1saLf6N9hXj6_mOnG6lDPyDJZ_eGXNT8i1ivqSPoJm7a95ftBzjHDNSI-2KNiFefDPUXbo5GP2FSNQtI5aw1T561CbEZB2MVYnQvbLI-DJDRmWp1YTVOMFlYPTnNqj-JLAb3rAO28qvdrlt6CUuhP6BkYvAIdl_oPHAi0vX8yLNvFN4T4N_9ynBZEaLehhZUm6-NTLzd73F6kfDdC6EzNBPM34J1y-06YcvTKr1qcNknfkcD1hquX0p0gVYwUizlTsnz2XUwH9hNVMjhHLnCpxbvRL0EaaXLqet1NCOjl425mhB4Yy092uzRsDsn3i7O5OKAeZQmyycuJMOJ8zVZKa-wo-3qHVQiJqKvNo91qxQkxEAYKPYJm5_injxUl-0oeqY8BNZgfEqUf0x6PxUSOFjIwhf9HK-gQiKjyQCVMQStgAUuyNegMStUnXoVEsTkVw6HwmOvNQJtpsQErGoS6VfvO9T9xzjvUmwf3ZHcTBYIhoA2YPs1L-xviWkKz6PuqR9bm9p6K6A4zISgpSdDqScxYvs3EnQHL5lxNlRESiXxBJb8pdAE6Jevu6BNLmuzE_xg6U26u5iej0UupmLjtLzNtiDBj4LoT2J0XVbtkM6J-jk-KfVgOrb_z0XRqpJWyP1QB2dx2YcBEN1_nLcw3Xf6yW_IAbBVwAO2mQRb_RlH-Cxp5_QggOzqOfDB3HzM7oDrgQ94czYPw8ffzWOLrdIH2vKvXtJmWBrmszIbBotLQEobAqRIIDhduMrq2EZfdVeZGbyStRjtThA2zT5_0Q-8nLaLULR-Pub-TX6-ScT4sIK9xEyYy6l66qKyc7V67O5GFlYI6r7ZkFt0gDfaC8Ame7EwMjYv9eBnq0Yyj_uOU185PFc6NwnSypcWjks_aZYG9FPAgs3d3-XvYW5ehWP9ZsdfHnbgXeOzAuGMKMOUHBP0mKJZtyP7iOs-5UK5aQ2y-C3wVtWv7zJl-WYzJnETW8KrNMNNXyJhMp8_QBpLYCNR8lZh-l6v2TtAcwcGC4JVY6SSw9X2YfoXBWHN3blHXdUjj0kRhgREv6wdJaL4JJK6RrlPRjABDRjSefNs6kFXeRO0Rx56oUCYuf3c_rngXZl5zcGLx44Hz52hh9alh-sgo7RX2CIxWlmfYmdtPLY2yDYc9RRPnEChpn1UO2jBl7AUCriciIHzEm0PZ0x4fxSJHVYOLMZdFAh_zxDYQYfOqrNVNNGKImjAc2WV7uT-J-3WdgrlxxKvD4Tm8w1zWUoPyV6XnY6C_Ee1EVLsnLkqPu84FYoEXDOz5X9giISSwv5jZOXKtwY19iKtLCgB2vh5ilry0Ownhn305KiS9_oWO6sFAQ0O93sTUtfby5cSaQiZBds9W0g6Gky6fNoqqM6XPbBdhI9Clsn4PXnVm7PI=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFwE4LtHvH0Zu6vopowQmr-8ikbazGBhMfthPc9P5jlaO2i-_xCZBnLP7_gzYBcHjqqjZrQDOvyUYnglRLj5bLFirr6Pu0h0BhKfqw0YuEAruLAGET6y7fJsb86dgmL9w="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoSfbQA4jFmldRT1SM6cfPn0D3yKrE0B_MF-4oSnGOV55P7_vHXV1IYxIbl4QtwHYbNdCFvmD4VfSvjooS4zko48c25omi-3h4AMjgOrWbN57K"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "neon.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE708vkwFKFQUO8E4r6yZ7Dta-EN_2RnXCwwbygA5HuT1cKE7BaUdZt_sa8lxr_XFQOHdPD41xvQqoV-TklaZznGnzgMLRyOa_4s8b5WsQ="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "sliplane.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBgJS9utW4VLgmhVl-8T0LLiUuAPJgvaZQEJyBwKz6aWpWCqnB19cdN1wc_QhsXj6o2S9D9dilaLFw2i7PDGZdi2EIgMMYgw83BeM8d6UC57D0zYqKvvakcYbH2OfolOD9KzPtqdkXLxh91SbafiA0ZZCuAxtn"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEiUEOzAOgOKt3gs9siR7i4VrKRZmLBuYKMxlG1gnGkJ2UVp3Y9XCj3bPkPo8yUUJNOw42XBEg-hEb9rYIamT1r1mk1y5khnPRrAuFONnVBnml0p3s7k006g=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl8-ZFTDwcUJM0sbDQzuc7lnrJwrZk5CMaUhPnVJKfAn9JefBlUxhMGwfN1JnhFPUSezI2peZTzteM2xftSUiy70jUT5fV_Xb_"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH33EGzIWhvXCUaSf4-2L9RxeEXTcwpQMaD2CiJvABmVqlN-ZFboJ9R6SkJRbT09Oaaz4DIOXFlN_K7mGXOCrbNVl5CqmbL5aQYp2HDQMx8ECDwsrXQB_ZAT5W_Ky3ln7jqZJo7303pLOq3Mu2Np6q7Id10-bPcc-8="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEADyedZXikPo8wEahMtoEXSveKwpuCCHnDLyLGNPwr5LwoeXa1HFDKYwhH0AnvBMOlwQA5mc5z9LUhlszNYeY6Gi0WcOsuNaxkLPyUt3bQnGCBv_fFXKO9pcBEB6GzebbLO7U02P-aBjxI0HCQOhXjjKOE"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "neon.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8deTnNw25EaOs3LG3fEytGZkfWdfruWfBKnZ4yxwDUtquHFowOQqRf2PTyiDny_BHTg4aooeKCndsZksB-wBMhjS9CmgpA-tQ_9xN4FHC-yysJoe471T7dsTIlJ-d"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "neon.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbyNZegR-8fWNH0WoEc7S7wLyCK5cUhuBbuQXiEoSVOWjVl4-pgMt00DOjw5then5wZ8oTXkWxDRo5WRPUgTXnD2ramcAIdeIH3WEFDYn3RyWTPQMvk_ry55LMCaPVDiC-1UI="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "prisma.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT05OTTH6o90_F5Xox0GAgpq7Ft-TQd6kSDDt1WXc1F-bgQflqNnE5RhwqDDMQPCsnVPBbjmR-fsA02Ogk4jy5ngZiGSjbttqg-cbI7m0JDhddViG7WNnIZW6wnvlLvwtqO3T-aA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "opendpp-node.eu",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMuZ9l5xxDlg48re8n3vmX8frXDr6FFZNg582vJXMlie9QxyENZ6yXuMyK4v9VQEOq-A4IIjSbxqUMStpG0rkBu609pdUd67W-R4fqYcjd8jbHVkM3"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMaNk_uyMGkPBeIh5C1wKdHRNArMBsX4b9vGqW0xPZON65Mrimtei1zw2eRBhzd4DG6cmNUiWAUNcrh_TwgGfItAnJjPjEQ80OYzLSnaPRpss="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDyBSSnbd9_R-3CEVrMWOecu6QDlcUvrogpoiMV3UNlCw1eAPmbi8y3LXN5RSAxdP5C2S5QnXHNtkyKa_uxDYLlcyT4MSoSvAQnV7VLqnrzXa0FGppLpHy"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "backupdrill.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy-Pf8kr-rtHb2D157hTMsL6HQhEgv9NATS2J-IV-leqYCLAEhG4LgtdRX1j234UhseBrvInYNC9dj-LCe1cgYioR2SmOIaEhQIkneb27qGqMZGI-IXmnqaWMciE_0ZKURbCYhWhN3Sg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-4HNUQjQcGHoTsgWZc4Ishxm9fzHR0I_4mNme_7XlqgNsR-n2tOCZ49C9TSrepBzDCnp50chpVYu0tJxTgPxNsf6pzuySo88UJq1Qv7ORTYJsFHow1MzYIbMsjcvMw6_E_rQHnuStkYeGrcZo6w=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "danubedata.ro",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKGe-JCUja5bAeCBHjet5-ZoyzeWBO5rjJ7xXIzbT0O6wsKNfa7MpxVsQm50qUsF9Kze52yw_v7NwMfWwL2Pb962qMd5w6FwRJsNhCC0tuAWt1CpZGIovmPu9_bdXoOxAUysSHK16UeBFYcYfjcSPXZtn8m5Iv"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "crunchydata.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHecxo6bKdtyeqV5r2QG0yvqd9sgO5KRKTnIfnNxtIiake744x0RJnWj0ECVFzCdlKrb6MndbFysI899L6CiS1DINRBP6yVaadkHH-tk3TvWnNO3DwEN-zbuQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "crunchybridge.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFW_u-FE1gOVCvtLwA5xdTofe_qVhJv_yGuOH1tB5rRbJs0N_g9zyimXvx5nnHrw3CLQI1pnnN7_DeRurTedDLQMtjFLfK2qLzRMxT3Tko8I2wXajSzauujsMXrqk9FrW101tm7oA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTjtBHceZpDW9njISA6qfGSOe4ic7GshjFEc7kJthp6uShCcxCBxtUByFR9sXYDZpwfdIomWy-VnTyeA95FfKSotaJADpDp7iORrAB7-dsCph4WiIyHHjnR4bLndCt0tijRuRQ8pRqLr6SUCSNL6w="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 122,
+              "part_index": null,
+              "text": "Several managed PostgreSQL providers offer **SOC 2 Type II certification**, **GDPR compliance**, and **EU data residency**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 330,
+              "end_index": 374,
+              "part_index": null,
+              "text": "**HQ Location:** Finland (EU-native company)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 377,
+              "end_index": 470,
+              "part_index": null,
+              "text": "**Compliance:** SOC 2 Type II, ISO 27001, GDPR compliant with Data Processing Agreement (DPA)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 474,
+              "end_index": 598,
+              "part_index": null,
+              "text": "**EU Hosting Locations:** Multiple EU regions across AWS, GCP, Azure, and European cloud providers like Exoscale and UpCloud"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 602,
+              "end_index": 762,
+              "part_index": null,
+              "text": "**Best For:** Enterprise teams needing multi-cloud flexibility, strict EU data sovereignty, and robust open-source database tooling without cloud vendor lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              8,
+              9
+            ],
+            "segment": {
+              "start_index": 825,
+              "end_index": 909,
+              "part_index": null,
+              "text": "**Compliance:** SOC 2 Type II, ISO 27001 / ISO 27701, GDPR compliant (DPA available)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              11
+            ],
+            "segment": {
+              "start_index": 913,
+              "end_index": 983,
+              "part_index": null,
+              "text": "**EU Hosting Locations:** AWS Frankfurt (`eu-central-1`), among others"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12,
+              13,
+              14
+            ],
+            "segment": {
+              "start_index": 1169,
+              "end_index": 1274,
+              "part_index": null,
+              "text": "**Compliance:** SOC 2 Type II, ISO 27001, GDPR compliant (DPA + EU Standard Contractual Clauses built-in)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12,
+              14
+            ],
+            "segment": {
+              "start_index": 1278,
+              "end_index": 1344,
+              "part_index": null,
+              "text": "**EU Hosting Locations:** Frankfurt, Ireland, Paris, and Stockholm"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15,
+              12
+            ],
+            "segment": {
+              "start_index": 1346,
+              "end_index": 1425,
+              "part_index": null,
+              "text": "*(Note: London and Zurich are also available for GDPR-adequate non-EU regions)*"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              13,
+              16
+            ],
+            "segment": {
+              "start_index": 1429,
+              "end_index": 1572,
+              "part_index": null,
+              "text": "**Best For:** Teams looking for a Firebase alternative built on top of Postgres (includes Auth, Storage, Edge Functions, and Vector extensions)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              17,
+              18
+            ],
+            "segment": {
+              "start_index": 1638,
+              "end_index": 1700,
+              "part_index": null,
+              "text": "**Compliance:** SOC 2 Type II, GDPR compliant, HIPAA compliant"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              17
+            ],
+            "segment": {
+              "start_index": 1704,
+              "end_index": 1776,
+              "part_index": null,
+              "text": "**EU Hosting Locations:** EU regions across AWS, Google Cloud, and Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              18
+            ],
+            "segment": {
+              "start_index": 1780,
+              "end_index": 1946,
+              "part_index": null,
+              "text": "**Best For:** Heavy production database workloads requiring enterprise-grade PostgreSQL expertise, deep tuning, and dedicated infrastructure isolated in a private VPC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12
+            ],
+            "segment": {
+              "start_index": 2180,
+              "end_index": 2254,
+              "part_index": null,
+              "text": "**EU Regions:** Frankfurt, Ireland, Paris, Stockholm, Milan, Spain, Zurich"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 3125,
+              "end_index": 3155,
+              "part_index": null,
+              "text": "| **Aiven** | **EU (Finland)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3125,
+              "end_index": 3161,
+              "part_index": null,
+              "text": "| **Aiven** | **EU (Finland)** | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3125,
+              "end_index": 3167,
+              "part_index": null,
+              "text": "| **Aiven** | **EU (Finland)** | Yes | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 3125,
+              "end_index": 3204,
+              "part_index": null,
+              "text": "| **Aiven** | **EU (Finland)** | Yes | Yes | AWS, GCP, Azure, Exoscale, UpCloud"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 3125,
+              "end_index": 3256,
+              "part_index": null,
+              "text": "| **Aiven** | **EU (Finland)** | Yes | Yes | AWS, GCP, Azure, Exoscale, UpCloud | European HQ & EU-sovereign infrastructure options"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 3259,
+              "end_index": 3280,
+              "part_index": null,
+              "text": "| **Neon** | US | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 3259,
+              "end_index": 3286,
+              "part_index": null,
+              "text": "| **Neon** | US | Yes | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              11
+            ],
+            "segment": {
+              "start_index": 3259,
+              "end_index": 3313,
+              "part_index": null,
+              "text": "| **Neon** | US | Yes | Yes | AWS EU (Frankfurt, etc.)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              13
+            ],
+            "segment": {
+              "start_index": 3362,
+              "end_index": 3387,
+              "part_index": null,
+              "text": "| **Supabase** | US | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12,
+              14
+            ],
+            "segment": {
+              "start_index": 3362,
+              "end_index": 3393,
+              "part_index": null,
+              "text": "| **Supabase** | US | Yes | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12,
+              14
+            ],
+            "segment": {
+              "start_index": 3362,
+              "end_index": 3432,
+              "part_index": null,
+              "text": "| **Supabase** | US | Yes | Yes | Frankfurt, Ireland, Paris, Stockholm"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              13,
+              16
+            ],
+            "segment": {
+              "start_index": 3362,
+              "end_index": 3478,
+              "part_index": null,
+              "text": "| **Supabase** | US | Yes | Yes | Frankfurt, Ireland, Paris, Stockholm | Postgres-backed platform (Auth + DB + APIs)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              17
+            ],
+            "segment": {
+              "start_index": 3481,
+              "end_index": 3512,
+              "part_index": null,
+              "text": "| **Crunchy Bridge** | US | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              18
+            ],
+            "segment": {
+              "start_index": 3481,
+              "end_index": 3518,
+              "part_index": null,
+              "text": "| **Crunchy Bridge** | US | Yes | Yes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              17
+            ],
+            "segment": {
+              "start_index": 3481,
+              "end_index": 3547,
+              "part_index": null,
+              "text": "| **Crunchy Bridge** | US | Yes | Yes | AWS, GCP, Azure EU regions"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              18
+            ],
+            "segment": {
+              "start_index": 3481,
+              "end_index": 3595,
+              "part_index": null,
+              "text": "| **Crunchy Bridge** | US | Yes | Yes | AWS, GCP, Azure EU regions | Enterprise Postgres performance & deep tuning"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              14,
+              2
+            ],
+            "segment": {
+              "start_index": 3775,
+              "end_index": 3958,
+              "part_index": null,
+              "text": "**Sign the Data Processing Agreement (DPA):** GDPR compliance requires signing the vendor’s DPA (which usually incorporates standard contractual clauses for sub-processor transfers)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15,
+              12,
+              11
+            ],
+            "segment": {
+              "start_index": 3963,
+              "end_index": 4123,
+              "part_index": null,
+              "text": "**Pin Database & Backups to the EU:** Ensure you explicitly select an EU region (e.g., `eu-central-1` Frankfurt or `eu-west-1` Ireland) during database creation"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              19,
+              12,
+              14
+            ],
+            "segment": {
+              "start_index": 4125,
+              "end_index": 4205,
+              "part_index": null,
+              "text": "Confirm automated backups and read-replicas are restricted to EU regions as well"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              6
+            ],
+            "segment": {
+              "start_index": 4210,
+              "end_index": 4480,
+              "part_index": null,
+              "text": "**Data Sovereignty Considerations:** If your organization requires immunity from foreign extra-territorial laws (such as the US CLOUD Act), prefer EU-headquartered vendors running on European cloud infrastructure (e.g., **Aiven** paired with **Exoscale** or **UpCloud**)"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Supabase+SOC+2+GDPR+EU+region+postgres&client=app-vertex-grounding&safesearch=active\">Supabase SOC 2 GDPR EU region postgres</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+PostgreSQL+SOC+2+GDPR+EU+region&client=app-vertex-grounding&safesearch=active\">Aiven PostgreSQL SOC 2 GDPR EU region</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Neon+Postgres+SOC+2+GDPR+EU&client=app-vertex-grounding&safesearch=active\">Neon Postgres SOC 2 GDPR EU</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Crunchy+Bridge+Postgres+SOC+2+GDPR+EU&client=app-vertex-grounding&safesearch=active\">Crunchy Bridge Postgres SOC 2 GDPR EU</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Supabase SOC 2 GDPR EU region postgres",
+          "Aiven PostgreSQL SOC 2 GDPR EU region",
+          "Neon Postgres SOC 2 GDPR EU",
+          "Crunchy Bridge Postgres SOC 2 GDPR EU"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "ZkIPa-yyLKzOvdIP4-KOiAU",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1485,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 488,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 488
+      }
+    ],
+    "thoughts_token_count": 1446,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3419,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

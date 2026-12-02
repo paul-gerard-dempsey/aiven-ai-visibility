@@ -1,0 +1,872 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:52:10 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=18739",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Several options exist for managed PostgreSQL databases offering genuine, permanent **free tiers** suitable for prototyping and side projects. \n\nBecause the ecosystem changes frequently (e.g., ElephantSQL shut down, and providers like Heroku and Fly.io removed free Postgres), choosing a platform with transparent limits is crucial.\n\n---\n\n### Top Managed Postgres Free Tiers\n\n#### 1. [Neon](https://neon.tech) — Best for Serverless & Branching\nNeon is a serverless Postgres platform that decouples compute and storage. It is one of the most developer-friendly options for modern web apps (Next.js, Remix, Node).\n* **Free Limits:** 1 GB storage per project (up to 20 GB across projects) and 100 CU-hours of compute per project/month.\n* **Sleep Behavior:** Compute scales to zero after 5 minutes of inactivity. Cold starts take ~300ms.\n* **Standout Feature:** **Database Branching** (like Git for your database), letting you clone production data instantly to test migrations or new features without altering live data.\n\n#### 2. [Supabase](https://supabase.com) — Best for Full-Stack Prototypes\nSupabase is an open-source Firebase alternative built on top of Postgres. It provides an auto-generated REST/GraphQL API, Authentication, and File Storage alongside your database.\n* **Free Limits:** 500 MB database storage, 1 GB file storage, 50,000 monthly active users (MAU), up to 2 active projects.\n* **Sleep Behavior:** Free projects auto-pause after **1 week of inactivity**. You can unpause them with a single click in the dashboard.\n* **Standout Feature:** Complete BaaS functionality with built-in Auth, Row Level Security (RLS), and real-time database listeners out of the box.\n\n#### 3. [Aiven](https://aiven.io) — Best for \"Always-On\" Compute & Extensions\nAiven provides fully managed open-source databases. Unlike serverless options, Aiven spins up a dedicated VM, meaning your database never goes to sleep.\n* **Free Limits:** 1 CPU, 1 GB RAM, 1 GB disk storage.\n* **Sleep Behavior:** **No auto-sleep** (Always-on). No cold-start latency.\n* **Standout Feature:** Great for prototyping apps requiring specific extensions like `pgvector` (AI/embeddings) or `PostGIS` (geospatial data) with predictable low latency.\n\n#### 4. [Prisma Postgres](https://www.prisma.io/postgres) — Best for Prisma ORM Users\nPrisma Postgres is a serverless Postgres database designed to work seamlessly with Node.js and the Prisma ecosystem.\n* **Free Limits:** 2 GB storage, 200,000 operations per month.\n* **Sleep Behavior:** Serverless scaling.\n* **Standout Feature:** Deep integration with Prisma ORM, easy connection pooling, and 2 GB free storage (one of the largest allocations among free tiers).\n\n---\n\n### Quick Comparison Summary\n\n| Provider | Free Storage | Active Compute / Sleep | Key Benefit |\n| :--- | :--- | :--- | :--- |\n| **Neon** | 1 GB / project | Auto-sleeps after 5 min idle | Git-like DB branching |\n| **Supabase** | 500 MB | Auto-pauses after 7 days idle | Includes Auth, Storage, and APIs |\n| **Aiven** | 1 GB | **Always on** (No sleep) | Zero cold-start latency; extension support |\n| **Prisma Postgres** | 2 GB | Serverless execution | 2 GB storage limit, optimized for Prisma |\n\n---\n\n### Tiers to Watch Out For (Pitfalls & Discontinued Services)\n\n* **ElephantSQL:** Ceased operation.\n* **Fly.io & Heroku:** No longer offer permanent free Postgres tiers for new accounts.\n* **Render:** Free Postgres database instances **expire after 30 days** and get deleted unless upgraded to paid tiers.\n* **CockroachDB & Xata:** Shifted their offerings away from permanent free tiers toward short-term free trials.\n\n---\n\n### Recommendation\n\n* **Choose Neon** if you are building a serverless web app (Next.js/Node) and want instant DB branching for easy feature testing.\n* **Choose Supabase** if you need a backend solution (Auth, File Storage, DB APIs) to build an MVP quickly.\n* **Choose Aiven** if you need an always-on background database (e.g., cron jobs, continuous polling) that cannot afford cold starts.",
+            "thought": null,
+            "thought_signature": "Es8ZCswZAVjVB3uAKXH__Nbkff_zHgSdeNn9yNErCCZ1gPdAzkT0mPESbkhD3KLK67QRreLhUJoJrAr7r3V39uG19yb10E9ztSwQU8HMKLVqIHq4WU4b4Ey-kSLp0F64JHe36Fkv3PTFuoIaLqlb1NY09ZsC3wucepM560Od1rHXh7E4z2zXc6Wgvxo43AAlrnLOxutljETA-8KNR9utfVgCfWFfApMPEhnLWSp49OiXzPE70EKX76Ui4x3HJOpsjWp9_n4zz1coW7WNLxZDJ1id4OFhghXQ5JTT6dY4M5YY7r3fvobD1VniihllJHcfh8PlILSDUB11aFuta4eJLr7qWQzNiz2L8JhrD4vgnnGfn5SiY0KGkE_4SikDjAWjdhRLdAc5pxVjIai-dq0Nw0XSAAhf461Y0R2UMa0i-_nbUK6RaR6IEhYeDpICHEYp-DGJ7suWG2yhPDiwA0qocssC8qsQOs8j3HR4IBw-52b6xFb_rUbZx_LOBPPPpZVCOCpeNmpAIS3LE0zXyjRzmpsTOTl6S0XXQSzWB30gt58TDtX3Nh-7BkPlUGPEsnGL54cmMyU74TYe1LBikAI3lSuE1Y8MGE-EVBYmJ_YpCzFc8od9az1qwEFgvRWK40ROoA2UJOl76ufPe85YofKSCJon7_qJEijqsUJbWv-phjTeZQ8wQoiEjx33bN4c6FuOQimnuYVG3Y8yM2vmZwK5RJhd0RiOee7u1NugNtzQklLVDw6YHscVZgD-ufJbyHu862xU6TXc_4EqQFlki1VXJYcoARqaq4WDojjShjqtjv9v8E5YXDux-M3alytNl83T2jLLwcHF5sQqwlweXPMpQESbclt7aUJ1SkTIhIjK9Zw1Qh9eGC_q0aaMU7jh-yVUhOW2PFankOhSB77QRgUvCHI2kU8pqtChH5GAx2VDiOzhhMsKgqqh8Dk9MQGYEevmYLBjKQiZ1K0x8KRQkAy3eWQL473KiFYRHbwtAayO1m9uielvnOsvcpPCpk07nK1BFN4Ilyo_8Ab-q7PLk8Y2aK6P1VnRLQu2CebpUJeGE4C6H-9Po-zpWHtlQ1eENGYK8W1b_6rh7qzq7wB4fP-o-4WuBjwOd5tMkN3SrylV9jVCqOwSCeVd2MvDPA5yvFvLCB_PuWHaGGCYjrLydUvlFjLpOWfmk1G9ROL99xocymGd4Bm1tMPyufu7Z8Ecszw8v3BpqLeU3v7meYsxWxhRHsL2JaraPqqsmyiHQ-m9MRjv0SmpQLB6DdDA1Ol-GXR8Pz91mH7W1sVzUTBqyUzlBc-C3WetEUMgCOljf-WSWQ1o9EKHxZh2ERxGdROulXfDONoFSzforyPBfiOMZxt2mUAUL3iXnDCm4loZYZ0M7e-2YdU5s_kvmj_xDqGvxomHu-ZK9U4EP3-k4zUNefDBMC9W7y-t--CM5Qy1W4NKBFugnazI2h60RoqQ_pp2jH5Fjntf66tV3liIgZkW1kI0EAYIRt1lPiCtK3ChhNlrJP4bV8Sga2_poJgR2FCO2Eb9oTLhtl60WNOxGd5krEejnK2Knh8NL0JtNdEbm-8FS7vxAwkQyopR-EZ3cYlbUeZ9lF0XYmb89PCQ_trFPx6JNvGRkQFikFxDb_peP6CIj37_96-8oFLakaxqqBe4vs4MxKplW6O7eiOJ-Zl7P5Splzr1HUi4VJUJ5OSNDt83uPWXLs-Gif6AMYBoR-KAt5Gq1750iFWwktBe7Vg4iYFNF_yZFWPQux2jDJnbFB5EuDIegcrksdHse7tknk-pqGnFmagJQSbyVF0y7_60-O_RSbfa9oHsxDPfAqMl62AvY65SmutkFod_a37yROqDGYnAyWrV5SM1UEV6Ngi15gHAcdPWmkjOOsSsCXz96Pj_Do8dqMEEe4q3_ZZO6x7va4MM0sUOe886W2yS50QVRdjT4XQWDo5hp6LQLLyxU_EmdTzzZWqqVCaGaotBXUh0iORpwlcsJrqp1iZMcUO19uX3wO3w-xQF5Bmu-nB8c0YalIlNP9AnAXgXy_CuDH90m0EQez8GF565Q1_oi2yRQiOaqIvZ03YhbqKDNHUyvZYl9c9MOeEULWowWLWeE1OvWs2naWgihDFEeelxzE9b-lUEM18s3aJxY6ttzyyiwkSY166WyrtWnLguEG13ijzgCZr2BAGwtzLg_yfi07dMeJ2V8FhY6jjD3gSYh-qrCCaPKrjjReNWcT9k3bTwfQHhqGff8I7t4ibz9R-mrICx2zGdt1QqNKKTHJIfY2Q7vwyA8TCroCOE91UDPkzNblE5etNMRIBj4ayxE7M-hHGLobWnpD_Lg9M4x2-s1GAUjDwMChumt3ADGiI7mWP7qQ4ji3-p2mTjftnYZIog53DS2iTJsxeBDb0X_-_IaRnmUUXcBBRz_xbHwQampiWqdiwPoLnkOAv_W03XmY_4UUILj6QlTUo9_nT0xodupB7maw1W7JkV5Z3jeT6icejhDJdz-vTpTfhK1vAUwKh3QlJ_PRKKRz3hKuHXQwzOZr24nb3V4vIhwxVXMb_uldxdsUbhWAiwKEiV1SQrNVMKTkOrKm4ie6xVoiKKFEKqyM65wO_0LRpgdR8JIEr2kBJfi2rdu4IHNuVIRV5h_BFOwAsO6IKU98YZ1nnWQf3KNnJr90KfOmuzn2V9TZOEBsfH3is7VDSKQnnxonk4XGdCrdyNpog18S4HYnjIcfqZcW_97hSQHrRANJZXWkMDuwvxg-Vy8T2N99M8plaMkQmRzQrRGMbi-dffoHQJVOyx5Mrk5OPEUhXbbYnGdHgUpFMO6F75DG2PAC_tXw7emDAx53bzuhp1aaKhPUqK_gY7F0n2aNpaDVfRBUJ8fza9apN44-mkguTg7c8OAQy7EXxPktHNYPXCoYwo9xaMApK6c6xNkfTSERRIQNwMAferjdVjySNS7C_SzR5hUl_p7B8XqRe7WBEYUv06JQPN9cbREXQWj9HHBCOPBOQ0K-gIFrNcd7yAdlX3Rto5aTbyszQ8o3SY6TzDF8sJx4ZOy6h5fUnCbTzQ5CeeY6Wy18KnUP79l4C3dZHhSNMsrySDTLUymuchFZmp733v2usAFCSB19NdUZF_iLKNJr7h-9-jMc9BLGZTmkaJLEUc_6pVt2J05yMlYDB-eUgjh_BZ0i-GdNAbFc6mRAX51dBzWSZSlL8M2zCv83BaNwSmnQSAYScKS3HnbtFQhY17mLKTh8RgPXLH0cGkxsQjzpcbIrBxK7iaBxTnPZ3-taQ73f4LvsDbxf-5dwuEzGYDimyX8XTDRu1gnBPG2jauTntQA706rIpOfXbSo3UC1zDcTV6nUum7NlinJHhWkm8q_SNPlbkem71teeb0AgzihnrejWM5dU1UlwZ1um-J9VX5F6WoveWSmH8bfHJfsvO3iqvZyvytsi1Q0TWWhL6N9EK8eXYdvmiQOmKS0n-J0DGE9vV_3tLN7-aWs2oQGhZDV4qgxA7Sj0ccF66tj1llVdKdi96vRLGNdq5fmS3yk3_ukg3VP8iO8uNKDfFVfQwf51Og3bn7R2Kywez5NkQMx38wZTwbuEAp1iaBkiXWNU8YFGEpbHEfYzzqjlNEfu1GWc2n1M57PctF1wkB7THO-I5AqcGYINsnk0Tyz9gobh24oDB12PaCA-CYTFhnMooYrjBq5Z5-7dvWylQhN2O6hELvI2gRdvSb1gi2nMjngMRKK2tQp6eTlYHHpWS6iB9umQUzv9mEb8u09Y-SuWSj8ydrD1c50HcvjHzfUBD6ECEmAHPiPKTzqO8mULiZWo9521HR3WT_DVPX07TxsXBLquhsDNSpBTLI8-AdNuJd3v-Bpx2Mh5BHFnoTwccfpo_Kzy4-2hIT95tJ_t0PD7cQHh9ODUe8LjRGO9a1TevUWsLdG_fsoDBdisyIcNAQDo1orf6sqvgTtUhT3OE-o1z66wf9ferDd1aHUMFGZxgx1ZE1vfX4IQV8BEeC76xlf0zX7cu9xoUIExvw0BJdFJ-jH3zsr67CIcCXgLsUNkCC0gW34NI9eihhAzD5RGXCpqFsYE5WqNFQO384MrGAV77QYcThJdiC8LnvBBNP1kUYsDpItYx3mWAid-siE3ITUgu4kJnM4Nav8jr6xmZoBoXg5r9j0rwg4qYeO0pC-V8hovGAfpsenbLrlKc1mGqFmsyHbMeTOTO55azev5Bz1p-z9R7454U6zItxwwTIjo2n0zc0IGKQvfMD6z65jPf8M22Kx2smY89X5xzf72E_jGXA8Dyk6fquVJR4_M7oUYucUfWm3l1gskxu2WpzAUNIiO_57eM3q0BPoKpF_2fRvaHRnxd7-Ju709cBXAs6-Q7UA1OJm5knyMooB3aRyw9NkLuQ",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "outplane.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESZED-WCl1HOjxSESp9bGeHaxr0NK1D5_XvWI_bAdvpbXGV0NvM1cMPV-1fUkD5Au8EEcvQoXAGBNh0I5gKt8_LzEgfMoRZoXUM0Reeyp-l197ebEAdUbbS_-wr8hUVodl1TYhm9k="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "getvoroa.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8qExHpxe2FmdNiXhw8OiAK__yTzKRmmhSUukQi075Z9o_hBkU9I3c02igDI6ZIoy6Ox6zTRJMll3we4XXLDOLz-fukjuqqco4WoTCahIVHjVupMRTcOKiSV7e997a_CV_eZXrcCk="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dreamlit.ai",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC5leG62F8tiCgMy7CtYNLlq90RX6uaMCuZQPQ4zYtc6kHegIjvs5LLhDFwQATvCBvqCn-G-xpbWD_JzmO1Zw8d75eEzyZiLBw6mWsdvY8_g7dqGe1cD3RoSrmqX4qpKndgxJI9lBKbzwy9uBgBcs="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "activepieces.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP7WIGtsOgHmOQIkZg9nikleFp4tsr0b_OfXI0E_gvgwaT5q4xmPDupOPvEaHUBMubrgacBDh7XAIpuBrxLnFDSVOKkOMjQgckdv8Z63jv3LQPKn0FDkc3a1nvdlyD02JMr8LoEtYZZduc2UCiyPSLaP0-BA5w9IahcfzIY2PpWD-H0v5x_cUxdA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "rafftechnologies.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvgbNOiLRgBnC_AbcBjYjizAPPKlalcfgDG9PuI7tGlGfEvBToaxABMtrzTsaJgP15MUk_zKVPg56VDVI2Sc8NR6h-ZeMqFConW6gtfL3lfIFFYfxRCbLqyEq5gyLkk5UFvxx1nNILnJ_GqmK0Am0iurGVG0Dezg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dev.to",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtxpCPCwnGHp9dSbHAAliZYhlGJk1hFqpZVGXG4-SMft-UzF1NiubV9G5ZoAa13vee0XvRONW8HFN8aTLI6Bta_bE-PsTUXlX0PhNGtANwwBjVs-tzedasknmyslVSojk9lZG9wJV1Sky26AzSGY0uF8lGftYISHQYtYjnEvvhLSanwI9rTi8TC171jACUaHE3it7X12zOGgcFXqgIaSKIKaRyhTidfhus"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "neon.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFavVvkJMX0HChYAdNN90TgwOCnSbemIIj9U_2kbJ3ZI-qUYcJGXVOU1hSPv4hUmyj73Rl8YFWXIKLhGOL4Fk8otiwdvbEnVBRIydS68PrUJWVhukkRpDu2ReQk5btjTUQIQg1BLgQ="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "cloudzyro.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJYkm422bagODN6oZp4pLfUztJDpwBmtMB-mszFA6TAtHTmEDowsmca3ZqyFAlundLmdwwFztDItDHpscPWVfIGCTxYkeLtKyrjKpusyYJIPwRJuTSQNOdOIdf67ba"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiagencyplus.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRL7wDfQkItpv3qj7R1__dGtqyma-w3mU2BMC97v-AfTbjWmkKGVGeHDJBp2QgNRPua-Uup1LgLpDWRH7xc_WMu0sANh0iuqUS5JZiqqJqgA2JeyACMiupOupCYxL-4YTpxlBXurZnXg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "mykavo.app",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxnmOMSQXvT5FPwoCFHpSvZVF8Vit71ucohDoRTQnyUKzshKhcGW-D-nLGsbXDIIi_IvKysFqPmURZDX4mp36a0fupKuXgI-64i963Tx_nTfm0EW97YOaPZ2oKLdBT3VRyVryRttk="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "jetadmin.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjnFkO7YOq9A-RAtpaXcyI60FQIQ5L738uQ9j7tjS-faDEi0Kb10KPPpqs5GBjZOq3J2__82F9i-Y-lDNppMq0hY9HFclYgRyHlP8Z8pXL7KAIbQlyzQb3wdEm5ZlJoNm6wGlDuIp-Njsxmf6fKqVM6wTIGSMpsO4y0G9p6vJkQZXIasaNKD97MSXVHTTdK-aDgH0="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "youtube.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkKgyatRMjX-s6oJx9ctLwDiUM6HPsCye1Ggn6UGRvNZTJcYiYhqKDBb6--HXkRTraCUyd-qVmb5fuhghWuzSzJEjwjWa9PBi97O04Hks5b7jiduuPy3moCbGOKkTeIkY="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5fSVSI9SPNlL7VEsNS6WSAX62pFlkZ8Hr5FT1ukQwc2luwyeDukkei66BS64QT-Vz1Dq-9bWJSKAWTBIUJj8AXhWOrzLQxIGaz0PXPSw9qbapXOPIk2SZGYvGnvQwLbMsKQDsVNKlX7d3rbfNWQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "freetiertracker.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGurUiqjw4QFDl0UNno0qaLw54RvU2Wd9rfydTb1h2I2iP9ehM-lBjnUz0oBKhQbQNbViemOLtORhZQ1BGmQU6WgEq-CpXG_-yP0RfQdOKDY13IKHMN6yDRs5jquFvI9-iMIg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTWnP4_i_UHHKOlhjpiKbId9ISt5Wiax5mWQcHSNslLwgQf983fCaV4TgGdrHux_nOu0R-9ORp8H18m6zAZxh9qwIcYdL2r7TguzoVaiJb"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "prisma.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyesVd5ZNilE79rGG8AXWqXY8aG7-uHN9OBwGfu7CArETtlJIAaX2W87Zsr_03V2wK80nvXOMAKoY2-fgNt949QHv1EqPZ5u-jLpTPKMbvsSR6TH01CW-JN7hJSOkLogpx3uHrLyUtS9e8fg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "fastero.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcMjAwODkYPCbN8C4i-e3CtwT2faJE7ekEqDg3_QzJNVBrRRCcO1WZfkgeabbumH_lCKOtm4DP0G4X_wgQdNsUJ59RT6Yc_FMjnBLpgsDxbObJ88bXlkedfNJaL3Ijs1WgAK_5"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 140,
+              "part_index": null,
+              "text": "Several options exist for managed PostgreSQL databases offering genuine, permanent **free tiers** suitable for prototyping and side projects"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 144,
+              "end_index": 213,
+              "part_index": null,
+              "text": "Because the ecosystem changes frequently (e.g., ElephantSQL shut down"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 144,
+              "end_index": 273,
+              "part_index": null,
+              "text": "Because the ecosystem changes frequently (e.g., ElephantSQL shut down, and providers like Heroku and Fly.io removed free Postgres"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 144,
+              "end_index": 330,
+              "part_index": null,
+              "text": "Because the ecosystem changes frequently (e.g., ElephantSQL shut down, and providers like Heroku and Fly.io removed free Postgres), choosing a platform with transparent limits is crucial"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 445,
+              "end_index": 518,
+              "part_index": null,
+              "text": "Neon is a serverless Postgres platform that decouples compute and storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 520,
+              "end_index": 611,
+              "part_index": null,
+              "text": "It is one of the most developer-friendly options for modern web apps (Next.js, Remix, Node)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 615,
+              "end_index": 732,
+              "part_index": null,
+              "text": "**Free Limits:** 1 GB storage per project (up to 20 GB across projects) and 100 CU-hours of compute per project/month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 736,
+              "end_index": 808,
+              "part_index": null,
+              "text": "**Sleep Behavior:** Compute scales to zero after 5 minutes of inactivity"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              7
+            ],
+            "segment": {
+              "start_index": 810,
+              "end_index": 833,
+              "part_index": null,
+              "text": "Cold starts take ~300ms"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 837,
+              "end_index": 1017,
+              "part_index": null,
+              "text": "**Standout Feature:** **Database Branching** (like Git for your database), letting you clone production data instantly to test migrations or new features without altering live data"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              2
+            ],
+            "segment": {
+              "start_index": 1096,
+              "end_index": 1168,
+              "part_index": null,
+              "text": "Supabase is an open-source Firebase alternative built on top of Postgres"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              9
+            ],
+            "segment": {
+              "start_index": 1170,
+              "end_index": 1274,
+              "part_index": null,
+              "text": "It provides an auto-generated REST/GraphQL API, Authentication, and File Storage alongside your database"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              10
+            ],
+            "segment": {
+              "start_index": 1278,
+              "end_index": 1397,
+              "part_index": null,
+              "text": "**Free Limits:** 500 MB database storage, 1 GB file storage, 50,000 monthly active users (MAU), up to 2 active projects"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 1401,
+              "end_index": 1476,
+              "part_index": null,
+              "text": "**Sleep Behavior:** Free projects auto-pause after **1 week of inactivity**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 1478,
+              "end_index": 1535,
+              "part_index": null,
+              "text": "You can unpause them with a single click in the dashboard"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              9,
+              10
+            ],
+            "segment": {
+              "start_index": 1539,
+              "end_index": 1682,
+              "part_index": null,
+              "text": "**Standout Feature:** Complete BaaS functionality with built-in Auth, Row Level Security (RLS), and real-time database listeners out of the box"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 1765,
+              "end_index": 1815,
+              "part_index": null,
+              "text": "Aiven provides fully managed open-source databases"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12,
+              13
+            ],
+            "segment": {
+              "start_index": 1817,
+              "end_index": 1916,
+              "part_index": null,
+              "text": "Unlike serverless options, Aiven spins up a dedicated VM, meaning your database never goes to sleep"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              12,
+              13
+            ],
+            "segment": {
+              "start_index": 1920,
+              "end_index": 1971,
+              "part_index": null,
+              "text": "**Free Limits:** 1 CPU, 1 GB RAM, 1 GB disk storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              14
+            ],
+            "segment": {
+              "start_index": 1975,
+              "end_index": 2024,
+              "part_index": null,
+              "text": "**Sleep Behavior:** **No auto-sleep** (Always-on)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              11
+            ],
+            "segment": {
+              "start_index": 2051,
+              "end_index": 2221,
+              "part_index": null,
+              "text": "**Standout Feature:** Great for prototyping apps requiring specific extensions like `pgvector` (AI/embeddings) or `PostGIS` (geospatial data) with predictable low latency"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15
+            ],
+            "segment": {
+              "start_index": 2312,
+              "end_index": 2427,
+              "part_index": null,
+              "text": "Prisma Postgres is a serverless Postgres database designed to work seamlessly with Node.js and the Prisma ecosystem"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              15
+            ],
+            "segment": {
+              "start_index": 2431,
+              "end_index": 2490,
+              "part_index": null,
+              "text": "**Free Limits:** 2 GB storage, 200,000 operations per month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15
+            ],
+            "segment": {
+              "start_index": 2494,
+              "end_index": 2532,
+              "part_index": null,
+              "text": "**Sleep Behavior:** Serverless scaling"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              15
+            ],
+            "segment": {
+              "start_index": 2536,
+              "end_index": 2688,
+              "part_index": null,
+              "text": "**Standout Feature:** Deep integration with Prisma ORM, easy connection pooling, and 2 GB free storage (one of the largest allocations among free tiers)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 2823,
+              "end_index": 2850,
+              "part_index": null,
+              "text": "| **Neon** | 1 GB / project"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 2823,
+              "end_index": 2881,
+              "part_index": null,
+              "text": "| **Neon** | 1 GB / project | Auto-sleeps after 5 min idle"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 2823,
+              "end_index": 2905,
+              "part_index": null,
+              "text": "| **Neon** | 1 GB / project | Auto-sleeps after 5 min idle | Git-like DB branching"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 2908,
+              "end_index": 2931,
+              "part_index": null,
+              "text": "| **Supabase** | 500 MB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 2908,
+              "end_index": 2963,
+              "part_index": null,
+              "text": "| **Supabase** | 500 MB | Auto-pauses after 7 days idle"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              8
+            ],
+            "segment": {
+              "start_index": 2908,
+              "end_index": 2998,
+              "part_index": null,
+              "text": "| **Supabase** | 500 MB | Auto-pauses after 7 days idle | Includes Auth, Storage, and APIs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              13
+            ],
+            "segment": {
+              "start_index": 3001,
+              "end_index": 3019,
+              "part_index": null,
+              "text": "| **Aiven** | 1 GB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              14
+            ],
+            "segment": {
+              "start_index": 3001,
+              "end_index": 3046,
+              "part_index": null,
+              "text": "| **Aiven** | 1 GB | **Always on** (No sleep)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              11
+            ],
+            "segment": {
+              "start_index": 3001,
+              "end_index": 3091,
+              "part_index": null,
+              "text": "| **Aiven** | 1 GB | **Always on** (No sleep) | Zero cold-start latency; extension support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              15
+            ],
+            "segment": {
+              "start_index": 3094,
+              "end_index": 3122,
+              "part_index": null,
+              "text": "| **Prisma Postgres** | 2 GB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15
+            ],
+            "segment": {
+              "start_index": 3094,
+              "end_index": 3145,
+              "part_index": null,
+              "text": "| **Prisma Postgres** | 2 GB | Serverless execution"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              15
+            ],
+            "segment": {
+              "start_index": 3094,
+              "end_index": 3188,
+              "part_index": null,
+              "text": "| **Prisma Postgres** | 2 GB | Serverless execution | 2 GB storage limit, optimized for Prisma"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 3262,
+              "end_index": 3295,
+              "part_index": null,
+              "text": "**ElephantSQL:** Ceased operation"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 3299,
+              "end_index": 3382,
+              "part_index": null,
+              "text": "**Fly.io & Heroku:** No longer offer permanent free Postgres tiers for new accounts"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              16
+            ],
+            "segment": {
+              "start_index": 3386,
+              "end_index": 3501,
+              "part_index": null,
+              "text": "**Render:** Free Postgres database instances **expire after 30 days** and get deleted unless upgraded to paid tiers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              16
+            ],
+            "segment": {
+              "start_index": 3505,
+              "end_index": 3613,
+              "part_index": null,
+              "text": "**CockroachDB & Xata:** Shifted their offerings away from permanent free tiers toward short-term free trials"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 3643,
+              "end_index": 3769,
+              "part_index": null,
+              "text": "**Choose Neon** if you are building a serverless web app (Next.js/Node) and want instant DB branching for easy feature testing"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              9
+            ],
+            "segment": {
+              "start_index": 3773,
+              "end_index": 3877,
+              "part_index": null,
+              "text": "**Choose Supabase** if you need a backend solution (Auth, File Storage, DB APIs) to build an MVP quickly"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              14
+            ],
+            "segment": {
+              "start_index": 3881,
+              "end_index": 4011,
+              "part_index": null,
+              "text": "**Choose Aiven** if you need an always-on background database (e.g., cron jobs, continuous polling) that cannot afford cold starts"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=supabase+free+tier+limits+postgres&client=app-vertex-grounding&safesearch=active\">supabase free tier limits postgres</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=managed+postgres+free+tier+2025+2026&client=app-vertex-grounding&safesearch=active\">managed postgres free tier 2025 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=neon+postgres+free+tier+limits&client=app-vertex-grounding&safesearch=active\">neon postgres free tier limits</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=aiven+free+tier+postgres&client=app-vertex-grounding&safesearch=active\">aiven free tier postgres</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "supabase free tier limits postgres",
+          "managed postgres free tier 2025 2026",
+          "neon postgres free tier limits",
+          "aiven free tier postgres"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "d0EPa_64OvyU3boPnL6dOQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1454,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 597,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 597
+      }
+    ],
+    "thoughts_token_count": 1476,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3527,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

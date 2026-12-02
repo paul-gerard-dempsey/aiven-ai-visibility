@@ -1,0 +1,181 @@
+{
+  "background": false,
+  "completed_at": 1796163113,
+  "created_at": 1796163113,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_47fded9f-57ff-4b92-95ad-a92487fbc8b2",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Best way to stream Kafka data into ClickHouse for real-time dashboards"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "last_updated": "2026-12-01",
+          "snippet": "# Kafka table engine\nThe Kafka Table Engine can be used to publish works with Apache Kafka and lets you publish or subscribe to data flows, organize fault-tolerant storage, and process streams as they become available.\nIf you’re on ClickHouse Cloud, we recommend using ClickPipes instead.\nClickPipes natively supports private network connections, scaling ingestion and cluster resources independently, and comprehensive monitoring for streaming Kafka data into ClickHouse.\n...\n## Description\nIt is more practical to create real-time threads using materialized views.\nTo do this: 1.\nUse the engine to create a Kafka consumer and consider it a data stream.\n2. Create a table with the desired structure.\n3. Create a materialized view that converts data from the engine and puts it into a previously created table.\nWhen the `MATERIALIZED VIEW` joins the engine, it starts collecting data in the background.\nThis allows you to continually receive messages from Kafka and convert them to the required format using `SELECT`.\nOne kafka table can have as many materialized views as you like, they do not read data from the kafka table directly, but receive new records (in blocks), this way you can write to several tables with different detail level (with grouping - aggregation and without).",
+          "source": "web",
+          "title": "Kafka table engine - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/reference/engines/table-engines/integrations/kafka"
+        },
+        {
+          "date": "2026-11-06",
+          "id": 2,
+          "last_updated": "2026-11-24",
+          "snippet": "Kafka to ClickHouse: 4 Ways to Stream Topics, Compared\n...\nStream Kafka to ClickHouse with the Kafka table engine, ClickPipes or Kafka Connect.\nCompare 4 methods, delivery guarantees and duplicate handling.\n...\nKafka topics reach ClickHouse in four ways: ClickHouse’s own Kafka table engine, ClickPipes on ClickHouse Cloud, the ClickHouse Kafka Connect sink, or a managed pipeline that runs the consumers for you.\nClickPipes is ClickHouse’s recommended path on Cloud.\nThe table engine suits a self-hosted server that should run nothing extra, the Connect sink suits teams that already operate Kafka Connect, and a managed pipeline fits when nobody wants to tune consumers or Kafka is one of several sources.\n...\nEstuary covers this route with a Kafka capture that reads topics continuously into a durable collection, and a native ClickHouse materialization whose table writes follow a sync schedule.\n...\n|Approach|Best fit|Freshness|Operational burden|Example implementation|\n|--|--|--|--|--|\n|ClickHouse Kafka table engine|Self-hosted ClickHouse with no extra services|Continuous, flushed in blocks|Low to set up; consumers run on the ClickHouse servers and scale only with them|`ENGINE = Kafka` table plus a materialized view|\n|ClickPipes for Kafka|ClickHouse Cloud|Continuous; a batch closes after 5 seconds or at a size limit|Low: managed by ClickHouse Cloud|ClickPipes, set up in the Cloud console, Open API or Terraform|\n|ClickHouse Kafka Connect sink|Teams already running Kafka Connect|Continuous, per Connect batch|High: Connect workers, converters, tables created in advance|`clickhouse-kafka-connect`, self-managed or on Confluent Cloud|\n|Managed pipeline|No consumers to run; Kafka plus other sources; self-hosted or Cloud|Continuous capture, scheduled table writes|Low: configuration|Estuary|\n...\nFor this route, the Apache Kafka capture writes each topic to a collection, and the ClickHouse materialization turns each collection into a table over the native protocol, self-hosted or Cloud.\n...\n- **Logs and observability:** Vector, which parses and routes events on the way.\n...\nSub-100ms end-to-end latency for real-time pipelines",
+          "source": "web",
+          "title": "Kafka to ClickHouse: 4 Ways to Stream Topics, Compared - Estuary.dev",
+          "url": "https://estuary.dev/blog/kafka-to-clickhouse/"
+        },
+        {
+          "id": 3,
+          "last_updated": "2026-11-20",
+          "snippet": "# Integrating Kafka with ClickHouse\n...\nApache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications.\nClickHouse provides multiple options to **read from** and **write to** Kafka and other Kafka API-compatible brokers (e.g., Redpanda, Amazon MSK).\n## Available options\nChoosing the right option for your use case depends on multiple factors, including your ClickHouse deployment type, data flow direction and operational requirements.\n|Option|Deployment type|Fully managed|Kafka to ClickHouse|ClickHouse to Kafka|\n|--|--|--|--|--|\n|ClickPipes for Kafka|Cloud, BYOC (coming soon!)|✅|✅| |\n|Kafka Connect Sink|Cloud, BYOC, Self-hosted| |✅| |\n|Kafka table engine|Cloud, BYOC, Self-hosted| |✅|✅|\n...\n### ClickPipes for Kafka\nClickPipes is a managed integration platform that makes ingesting data from a diverse set of sources as simple as clicking a few buttons.\nBecause it is fully managed and purpose-built for production workloads, ClickPipes significantly lowers infrastructure and operational costs, removing the need for external data streaming and ETL tools.\nThis is the recommended option if you’re a ClickHouse Cloud user.\nClickPipes is **fully managed** and purpose-built to deliver the **best performance** in Cloud environments.\n...\n### Kafka Connect Sink\nKafka Connect is an open-source framework that works as a centralized data hub for simple data integration between Kafka and other data systems.\nThe ClickHouse Kafka Connect Sink connector provides a scalable and highly-configurable option to read data from Apache Kafka and other Kafka API-compatible brokers.\nThis is the recommended option if you prefer **high configurability** or are already a Kafka Connect user.\n...\n### Choosing an option\n|Product|Strengths|Weaknesses|\n|--|--|--|\n|**ClickPipes for Kafka**|• Scalable architecture for high throughput and low latency • Exactly-once semantics • Built-in monitoring and schema management • Private networking connections (via PrivateLink) • Supports SSL/TLS authentication and IAM authorization • Supports programmatic configuration (Terraform, API endpoints)|• Doesn’t support pushing data to Kafka|\n|**Kafka Connect Sink**|• Exactly-once semantics • Allows granular control over data transformation, batching and error handling • Can be deployed in private networks • Allows real-time replication from databases not yet supported in ClickPipes via Debezium|• Doesn’t support pushing data to Kafka • Operationally complex to set up and maintain • Requires Kafka and Kafka Connect expertise|\n|**Kafka table engine**|• Supports pushing data to Kafka • Operationally simple to set up|• At-least-once semantics • Limited horizontal scaling for consumers. Can’t be scaled independently from the ClickHouse server • Limited error handling and debugging options • Requires Kafka expertise|\n...\n### Other options\nWith the ability to read from Kafka, and send events to ClickHouse, this represents a robust integration option.",
+          "source": "web",
+          "title": "Integrating Kafka with ClickHouse - ClickHouse Documentation",
+          "url": "https://clickhouse.com/docs/integrations/connectors/data-ingestion/kafka"
+        },
+        {
+          "date": "2025-10-10",
+          "id": 4,
+          "last_updated": "2026-11-19",
+          "snippet": "# How to stream Kafka topics to ClickHouse ® in real-time\nStream Kafka to ClickHouse without the headaches.\nThis guide covers setup, gotchas, and the patterns that actually work in production.\n...\n## How to stream Kafka topics to ClickHouse® in real-time\n...\nConnecting the two creates a real-time analytics pipeline that can ingest millions of events per second and make that data immediately queryable.\n...\nThis guide covers three integration patterns for streaming Kafka topics into ClickHouse®, from setup and configuration through production optimization and security.\nYou'll learn when to use the native Kafka table engine versus Kafka Connect versus managed services, how to handle different message formats, and how to troubleshoot common issues that affect throughput and latency.\n## Choosing the right Kafka to ClickHouse® integration pattern\nThree main approaches exist for streaming Kafka topics into ClickHouse®: the Kafka table engine, the official Kafka Connect sink connector, and managed services like Tinybird.\nEach pattern offers different tradeoffs in setup complexity, operational overhead, and developer experience.\nThe native Kafka table engine runs directly inside ClickHouse® and automatically consumes messages from specified topics.\nThis approach requires no external components but means your ClickHouse® cluster handles both ingestion and query workloads.\nThe Kafka Connect sink connector runs as a separate service and writes data into ClickHouse® tables, separating ingestion from query processing but adding another component to manage.\nManaged services like Tinybird abstract away infrastructure entirely, handling cluster management, ingestion load balancing and back pressure, compute scaling, and monitoring while providing features like API generation and CI/CD integration.\n...\n|Integration Pattern|Setup Complexity|Operational Overhead|Best For|\n|--|--|--|--|\n|Native Kafka Engine|Medium (SQL configuration)|High (cluster tuning, monitoring)|Self-hosted deployments with existing ClickHouse® expertise|\n|Kafka Connect Sink|High (connector deployment, configuration)|High (separate service management)|Enterprise data pipelines with existing Kafka Connect infrastructure|\n|Managed Service (Tinybird)|Low (CLI commands, declarative config)|Low (fully managed)|Application developers who want to ship features quickly|\n...\n## Step-by-step streaming with the native Kafka table engine\nThe native Kafka table engine in ClickHouse® creates a direct connection between a Kafka topic and a ClickHouse® table.\nMessages consumed from Kafka flow through this engine table into a materialized view, which transforms and stores the data permanently.\n...\n## Monitoring, alerting, and troubleshooting lag\n### Observability dashboards examples\nEffective dashboards track both Kafka metrics and ClickHouse® metrics.\nKey metrics to monitor include:\n- **Consumer lag by partition:** Identifies if specific partitions fall behind\n- **Messages consumed per second:** Shows ingestion throughput\n- **Insert queries per second:** Indicates write load on ClickHouse®\n- **Failed inserts:** Catches data quality or schema issues\n- **Query latency p95:** Measures user-facing performance\nTools like Grafana work well for visualizing metrics when connected to Prometheus or other monitoring backends.",
+          "source": "web",
+          "title": "How to stream Kafka topics to ClickHouse® in real-time",
+          "url": "https://www.tinybird.co/blog/stream-kafka-to-clickhouse"
+        },
+        {
+          "id": 5,
+          "last_updated": "2026-12-01",
+          "snippet": "Integrating ClickHouse with Kafka | ClickHouse\n...\nOptions for integrating ClickHouse Cloud with Apache Kafka include:\n- Kafka Connect - Kafka Connect is a free, open-source component of Apache Kafka® that works as a centralized data hub for simple data integration between Kafka and other data systems.\nThis is the option we cover here in detail.\n- Vector - Vector is a vendor agnostic data pipeline.\nWith the ability to read from Kafka, and send events to ClickHouse, this represents a robust integration option.\n### Confluent Platform\nConfluent Platform is a full-scale data streaming platform that enables you to easily access, store, and manage data as continuous, real-time streams.\nConfluent solution is provided as On Prem & Cloud Solutions.\nClickHouse Cloud is only supported on the On Prem and is enabled by using the JdbcSinkConnector.\n...\n- Create a database and a table in ClickHouse\n- Create a Kafka topic that our JdbcSinkConnector can pull messages from.\nCall it `ClickHouse Cloud`\n- Create a new JdbcSinkConnector with this configuration and provide endpoint, password and username properties:\n...\n```\n- Press `Launch` and data will start to flow!",
+          "source": "web",
+          "title": "Integrating ClickHouse with Kafka | ClickHouse",
+          "url": "https://clickhouse.com/integrations/kafka"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-10-31",
+          "snippet": "ClickHouse accepts data through multiple ingestion channels, each suited to different source types:\n...\n**Kafka engine.** ClickHouse reads directly from Kafka topics without an intermediate consumer application:\n```sql\nCREATE TABLE kafka_events\n(\nevent_time  DateTime64(3),\nevent_type  LowCardinality(String),\nuser_id     String,\nrevenue     Nullable(Float64)\n)\nENGINE = Kafka\nSETTINGS\nkafka_broker_list = 'kafka:9092',\nkafka_topic_list  = 'analytics.events',\nkafka_group_name  = 'clickhouse_consumer',\nkafka_format      = 'JSONEachRow';\n```\n**Materialized view routing.** A materialized view reads from the Kafka engine table and inserts into the target MergeTree table, filtering and transforming as data arrives.\n...\nThe ingestion, aggregation, and serving patterns in this post are the standard way to build analytics that keep up with your data.",
+          "source": "web",
+          "title": "www.tinybird.co",
+          "url": "https://www.tinybird.co/blog/md/clickhouse-real-time-analytics"
+        },
+        {
+          "date": "2025-11-03",
+          "id": 7,
+          "last_updated": "2026-10-07",
+          "snippet": "Streaming data from Kafka® to ClickHouse® with Kafka table engine on NetApp Instaclustr - Instaclustr\n...\n# Streaming data from Kafka ® to ClickHouse ® with Kafka table engine on NetApp Instaclustr\n...\nToday, I want to walk you through one of the most elegant solutions I’ve encountered: using ClickHouse’s Kafka table engine to stream data directly from Apache Kafka into your analytics warehouse.\n...\nIt can aggregate hundreds of millions of rows in seconds, making it perfect for real-time dashboards, monitoring systems, and ad-hoc analysis.\n...\nClickHouse can consume directly from Kafka topics, eliminating the need for intermediate consumer applications.\nOnce configured, your data flows from producers → Kafka → ClickHouse automatically, with ClickHouse handling all the consumer group management, offset tracking, and fault tolerance for you.\n...\nYou need this data queryable in ClickHouse as quickly as possible for real-time monitoring dashboards, network optimization, and trend analysis.\n...\nWhen you’re working with NetApp Instaclustr’s managed ClickHouse, the first step is configuring the Kafka integration through the Instaclustr console.\n...\nIn the Kafka integrations page for your ClickHouse cluster, you’ll specify which Kafka cluster to connect to, which topics ClickHouse should have access to, and the message format (Avro, CSV, JSON, LineAsString, Parquet, or Protobuf).\n...\nOnce the integration is configured at the infrastructure level, you’ll set up three components in ClickHouse itself: the destination table, the Kafka table engine, and the materialized view that ties them together.\n...\nYou won’t query this table directly.\nInstead, you’ll use it as the source for a materialized view.\n...\n- `kafka_group_name` creates a consumer group, allowing multiple ClickHouse replicas to coordinate consumption.\n- `kafka_format = 'JSONEachRow'` tells ClickHouse to expect one JSON object per line (standard for many Kafka producers).\n- `kafka_num_consumers = 3` runs three parallel consumers, increasing throughput.\n...\nThe materialized view is what makes ClickHouse act as a Kafka consumer:\nThis materialized view continuously reads from `mobile_performance_kafka` and writes the results to `mobile_performance_data`.\nIt’s running constantly in the background; as soon as messages arrive in Kafka, ClickHouse processes them and inserts them into the destination table.\n...\nWhen you create a materialized view sourced from a Kafka table engine, ClickHouse starts consuming from that topic immediately.\nThe view continuously polls Kafka for new messages, processes them through the `SELECT` statement, and inserts the results into the destination table.\n...\nIf you’re building real-time analytics, dashboards, or monitoring systems on top of streaming data, give the ClickHouse Kafka table engine a serious look.",
+          "source": "web",
+          "title": "Streaming data from Kafka - ® - to ClickHouse",
+          "url": "https://www.instaclustr.com/blog/streaming-data-from-kafka-to-clickhouse-with-kafka-table-engine-on-netapp-instaclustr/"
+        },
+        {
+          "date": "2025-10-31",
+          "id": 8,
+          "last_updated": "2026-11-25",
+          "snippet": "# How to implement real-time streaming ingestion with ClickHouse ®\nLearn how to build high-performance real-time streaming ingestion pipelines with ClickHouse^®^ using Kafka engines, materialized views, and optimization techniques.\n...\nThe challenge is not just writing data fast, but doing so in a way that keeps queries responsive and prevents storage overhead from accumulating.\nThis guide covers the ingestion patterns that work best for streaming workloads, from Kafka engine tables to HTTP inserts, along with practical examples of schema design, monitoring, and deployment using both open-source ClickHouse^®^ and managed platforms like Tinybird.\n...\nStreaming ingestion means writing data to ClickHouse^®^ continuously as events arrive, rather than collecting batches and loading them every few hours.\nClickHouse^®^ handles this through several methods: Kafka engine tables consume from message queues, HTTP inserts accept data over REST APIs, and the native TCP protocol maximizes throughput for client libraries.\n...\n## Kafka engine with materialized views for high-throughput ingest\nThe Kafka engine in ClickHouse^®^ creates a special table that acts as a consumer for Kafka topics.\nThis table doesn't store data permanently; instead, it reads messages from Kafka and makes them available for processing.\nYou then use a materialized view to transform and insert the data into a permanent MergeTree table.\n...\n### End-to-end data flow\n2. **Kafka engine table** consumes messages and parses them into columns\n3. **Materialized view** transforms the data and inserts it into a MergeTree table\n...\nWhen new messages arrive, ClickHouse^®^ triggers the materialized view, which processes them and writes to the target table.\n...\n## Use Tinybird to stream 10k+ EPS to ClickHouse ® with HTTP\nTinybird provides a managed ClickHouse^®^ platform and hosted event streaming endpoint that handles streaming infrastructure scaling and operations.\nHere's how to stream events into ClickHouse^®^ using Tinybird's Events API.\n...\n### 2. Define data source with JSONpaths\nThe Events API accepts JSON or NDJSON payloads, so you can define a schema to receive and store events posted to the API.\n...\n### Grafana and Tinybird dashboard examples\nKey metrics to track:\n- **Ingestion rate:** Rows per second being inserted into each table\n- **Consumer lag:** How far behind the Kafka consumer is from the latest offset",
+          "source": "web",
+          "title": "How to implement real-time streaming ingestion with ClickHouse®",
+          "url": "https://www.tinybird.co/blog/how-to-streaming-ingestion-clickhouse"
+        },
+        {
+          "date": "2026-07-05",
+          "id": 9,
+          "last_updated": "2026-11-30",
+          "snippet": "## Streaming ingestion paths\nClickHouse accepts data through multiple ingestion channels, each suited to different source types:\n...\n**Kafka engine.** ClickHouse reads directly from Kafka topics without an intermediate consumer application:\n```\nCREATE TABLE kafka_events\n(\nevent_time DateTime64(3),\nevent_type LowCardinality(String),\nuser_id String,\nrevenue Nullable(Float64)\n)\nENGINE = Kafka\nSETTINGS\nkafka_broker_list = 'kafka:9092',\nkafka_topic_list = 'analytics.events',\nkafka_group_name = 'clickhouse_consumer',\nkafka_format = 'JSONEachRow';\n```\n**Materialized view routing.** A materialized view reads from the Kafka engine table and inserts into the target MergeTree table, filtering and transforming as data arrives.\n...\nReal-time streaming data architectures describe the ingestion patterns that Tinybird's Events API and Kafka connector implement without custom consumer code.\n...\nThe ingestion, aggregation, and serving patterns in this post are the standard way to build analytics that keep up with your data.",
+          "source": "web",
+          "title": "ClickHouse real time analytics",
+          "url": "https://www.tinybird.co/blog/clickhouse-real-time-analytics"
+        },
+        {
+          "date": "2025-10-17",
+          "id": 10,
+          "last_updated": "2026-11-22",
+          "snippet": "# Kafka to ClickHouse ® : How to connect streaming data to ClickHouse ®\n...\nClickHouse® is a popular database for analyzing Kafka topic streams, and there are several ways to consume Kafka streams into ClickHouse®, directly through its built-in Kafka table engine as well as through managed connectors from Tinybird\nThis guide walks through complete examples of connecting Kafka to ClickHouse®, from basic table setup to production-ready streaming pipelines with materialized views and API endpoints.\n...\nThe Kafka table engine is a built-in ClickHouse® feature that reads streaming data directly from Apache Kafka topics.\nIt acts as a consumer that continuously pulls messages from Kafka and makes them queryable in ClickHouse® without needing separate ETL tools, batch loading scripts, or complex stream processors like Flink, which add unnecessary complexity for most teams.\n...\nMessages arrive in ClickHouse® as soon as they're published to Kafka, so your analytics reflect what's happening right now rather than what happened hours ago.\n...\nHere's how it works: you create a special table type that connects to your Kafka cluster and subscribes to one or more topics.\nWhen you query this table, ClickHouse® reads the latest messages from Kafka.\nThe data isn't stored in this table permanently though, so you'll typically use a materialized view to move it into a MergeTree table for long-term storage.\n...\n## Quickstart example: streaming JSON from Kafka to ClickHouse®\nThis example walks through the complete workflow for streaming JSON data from a Kafka topic into a ClickHouse® table using the Kafka table engine.\nYou'll create a Kafka topic, define the necessary ClickHouse® tables, and verify that data flows correctly through the pipeline.\n...\nThe Kafka engine table acts as a consumer that reads from your topic.\n...\nkafka_group_name = 'clickhouse_consumer',\nkafka_format = 'JSONEachRow';\n...\n## Alternative approach: Stream with HTTP\nIf you don't need the full complexity of Kafka but still want streaming ingestion, Tinybird's Events API provides a lightweight HTTP-based alternative.\nInstead of managing Kafka brokers, topics, and consumer groups, you can stream data directly to ClickHouse® using standard HTTP POST requests.\n...\nYou get the same real-time analytics capabilities without the operational complexity.\n...\nFor pre-aggregated metrics, use `AggregatingMergeTree` with state functions to maintain incremental aggregates.\n...\nClickHouse® batches messages before inserting them into tables, which amortizes the overhead of each insert operation.",
+          "source": "web",
+          "title": "Kafka to ClickHouse®: How to connect streaming data ...",
+          "url": "https://www.tinybird.co/blog/kafka-to-clickhouse-example"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "For **ClickHouse Cloud**, use **ClickPipes for Kafka**: it’s the managed, recommended option and handles scaling, monitoring, and ingestion without running consumers yourself. For **self-hosted ClickHouse**, use the Kafka table engine feeding a durable `MergeTree` table through a materialized view; choose the Kafka Connect sink instead if your team already operates Kafka Connect or needs its configuration controls.[1][3]\n\nA common dashboard pipeline is:\n\n1. **Kafka topic → ingestion connector → ClickHouse landing table.** Keep the stored event data durable and query dashboards from that table—not directly from the Kafka engine table.\n2. **Transform on arrival.** Use a materialized view to select, clean, or route incoming rows into the table your dashboard queries. ClickHouse’s Kafka-engine pattern is explicitly designed around a source table, materialized view, and destination table.[1]\n3. **Optimize the dashboard query path.** For repeated high-volume aggregates, maintain a separate rollup or aggregate table rather than recomputing everything from raw events on every refresh.\n4. **Watch freshness and reliability.** Track Kafka consumer lag, ingestion rate, failed inserts, and dashboard query latency; test how duplicates and replay behave during restarts. The Kafka table engine is at-least-once, while ClickPipes and the Kafka Connect sink list exactly-once support.[3][4]\n\n**Rule of thumb:** ClickPipes for Cloud; Kafka engine plus materialized views for a straightforward self-managed setup; Kafka Connect when it’s already part of your platform or you need more control.[1][3]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_863fb3e7-aea7-4f06-aa6f-ab9d0a84b920",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 6e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00016,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00122
+    },
+    "input_tokens": 6422,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 6419,
+      "cached_tokens": 6419
+    },
+    "output_tokens": 329,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 6751
+  },
+  "user": null
+}

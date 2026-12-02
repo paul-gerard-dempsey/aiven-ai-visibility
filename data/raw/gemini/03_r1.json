@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:41:48 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=15742",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When looking for a fully managed Apache Kafka service that includes both **managed Kafka Connect** and an **integrated Schema Registry**, there are three primary industry leaders, alongside a few notable open-source-aligned alternatives.\n\nHere is a breakdown of the best options based on feature integration, developer experience, and cloud environment.\n\n---\n\n### 1. Confluent Cloud (The Gold Standard)\n**Best overall for ease of use, ecosystem, and complete feature integration.**\n\nCreated by the original authors of Apache Kafka, Confluent Cloud is the industry leader for a fully managed Kafka service.\n\n* **Schema Registry:** Native, fully managed **Confluent Schema Registry**. It supports Avro, JSON Schema, and Protobuf out of the box, along with advanced data governance features (data quality rules, schema linking across clouds, and lineage tracking).\n* **Kafka Connect:** Offers 120+ pre-built, fully managed connectors (e.g., Snowflake, AWS S3, PostgreSQL, MongoDB, BigQuery, Elasticsearch). You don't need to manage connector worker nodes or infrastructure.\n* **Key Strengths:**\n  * True serverless auto-scaling (pay-per-use) or dedicated clusters.\n  * Best-in-class UI for managing schemas, topic messages, and connectors in a single pane.\n  * Enterprise-grade governance and security features.\n* **Considerations:** Can become expensive at high scale if not managed carefully.\n\n---\n\n### 2. Aiven for Apache Kafka\n**Best for open-source purity, predictable pricing, and multi-cloud flexibility.**\n\nAiven provides fully managed open-source data services across AWS, GCP, Azure, and DigitalOcean.\n\n* **Schema Registry:** Uses **Karapace**, an open-source, 1:1 API-compatible alternative to the Confluent Schema Registry (supports Avro, JSON, and Protobuf).\n* **Kafka Connect:** Integrated fully managed Kafka Connect clusters, pre-loaded with standard open-source connectors.\n* **Key Strengths:**\n  * **No vendor lock-in:** Relies strictly on open-source technologies.\n  * **Predictable pricing:** Flat hourly/monthly node-based pricing rather than complex usage-based metrics.\n  * Multi-cloud capabilities allow you to migrate or deploy across cloud providers effortlessly.\n* **Considerations:** Connector library is slightly smaller than Confluent’s proprietary connector suite, though custom open-source JARs can be used.\n\n---\n\n### 3. Amazon MSK (Amazon Managed Streaming for Apache Kafka)\n**Best for AWS-native workloads.**\n\nIf your entire infrastructure lives inside AWS, Amazon MSK offers deep native integration.\n\n* **Schema Registry:** Integrates natively with **AWS Glue Schema Registry** (supports Avro and JSON Schema), which is free to use with MSK. Alternatively, you can run your own Confluent/Karapace registry.\n* **Kafka Connect:** Offers **MSK Connect**, a serverless Kafka Connect service where AWS manages the underlying worker infrastructure.\n* **Key Strengths:**\n  * Tight integration with AWS IAM for authentication/authorization.\n  * Seamless networking inside your AWS VPC without third-party SaaS peering.\n  * AWS Glue Schema Registry offers cost savings within the AWS ecosystem.\n* **Considerations:** Less of a unified \"single pane of glass\" UI experience compared to Confluent or Aiven. You often manage Glue, MSK, and MSK Connect as separate AWS services.\n\n---\n\n### 4. Instaclustr by NetApp\n**Best for enterprise-managed open-source Kafka.**\n\nInstaclustr focuses on delivering pure open-source technologies with enterprise support and management guarantees.\n\n* **Schema Registry:** Managed **Karapace** schema registry included.\n* **Kafka Connect:** Fully managed Kafka Connect clusters running open-source connectors.\n* **Key Strengths:**\n  * Strict adherence to open-source software (no proprietary extensions).\n  * Highly customizable clusters with strong SLA commitments and SOC2 compliance.\n  * Available across AWS, GCP, and Azure.\n* **Considerations:** Smaller managed connector catalog compared to Confluent Cloud; targeted more at operations-heavy enterprise teams.\n\n---\n\n### Quick Comparison Summary\n\n| Feature | **Confluent Cloud** | **Aiven for Kafka** | **AWS MSK** |\n| :--- | :--- | :--- | :--- |\n| **Schema Registry** | Built-in (Confluent Native) | Built-in (Karapace) | AWS Glue Schema Registry |\n| **Kafka Connect** | 120+ Fully Managed Connectors | Fully Managed (Open Source) | MSK Connect (Serverless) |\n| **Deployment** | AWS, GCP, Azure | AWS, GCP, Azure, DO | AWS Only |\n| **Pricing Model** | Serverless / Unit-based | Fixed Node-based | Instance / Serverless-based |\n| **Ease of Setup** | ⚡ Extremely High | ⚡ High | 🔧 Medium (AWS-centric) |\n\n---\n\n### Recommendation\n\n1. **Choose Confluent Cloud** if you want the most seamless experience, zero infrastructure management, the widest selection of pre-built connectors, and enterprise data governance.\n2. **Choose Aiven** if you prioritize predictable monthly pricing, strict open-source software, and multi-cloud flexibility.\n3. **Choose AWS MSK** if you are strictly committed to AWS, need native IAM security, and want to leverage AWS Glue.",
+            "thought": null,
+            "thought_signature": "EtMkCtAkAVjVB3vqTMJ300GHiU2xL8WhO9OSOFjxgLoWqYkm-eLiqIjwovRmMonGnw0WQVkYkF5SEWdiaZpqQdeqXceY38NY7bqr4EDePZO8xHu9C0UsgRvRcQ6op-hwMjrl950L2z6X-AxKUYG7zQ-APWlTa4LQRE9TH4zBDhy9Oc8qOJLwjj5VnIQiKt-iZkr33dZX1Giutr8OSz-KXPMBNzbhy1aVsLt6oiEtVpT5HneO3WLetO8MuGH3WuvQCouSKuLpE6Sd25y07LeOkZGA9h45kxLCzVBJW_v60PTApbfizJcx9ij9oZ-cSCGfK6XmsIoiPmFNt02E_7UlvFjB0A3ITar_GgVzHTKLtYyJKFuXnV3Eu4CyolbUfZ3-F-ZWpMBcPK5Hncwt1a7vx9X0IqwVcrZVHv3Xo-B12y-fQgGkaZuxolYA7zuwkSu2rQ7lvm-SPwCU2wezK-tSOJRoRvuTg1ukG5mJ4xaErznE1aXAjtYmZZ-tvKQ5cjBRuZqI_qv8Cgn0YnODwn71i8sYCRnvZddVTMXwS5_MKOERNGpZ1FzCo-_ALtwA3-O_n3j9zlSd0seCIH8_trDKBhjuzG6BPrTY0H_OTQvwFaP3E4x-OVRcX1JWfYn_5zcKPQn3odij3MEqExo0_rY85ayftP9dMJIj8N6LYwnMCGCDqXAFSI-n-8HH46cwKRZj7jr89MM96yww5eRQYS26GPiQCn6Np2ZzUQ75w8KK4G8tB-tRSTIP9j7sqiEA0asnSjD9vqGjPj9jetcezQLxkn2FaYbQKnVZfLkdyvrRpG9-eEZoXGz4osU2su-ORp2lqqEgNq5nQFZ0iBUWvt_ki7TO6SnJNuf8vbYECTP-I5LNio1PUqtHlduSfEf6_9TH7alu2QdvtZhuIZI8d1wFrMeLNVRdBkCjBAPAD_50khWIK9CVyGmDVx_wZYM1qRkZ9lncLxdSRnmUFvdEr2-ABjOAOGqSqTuOWuVNNX2Q9QGTYZMPDWnML8U1gWPP2gEBCfL9cQhhe5iEJDIvnG5SjcuccX2Sri5EJs-QxAQ8uOd8CWXvQ1Fvoi4Qi11jqFgXGy5n5EYYQHnzu7nyLuhTu12uor0_9YFxts_ylziXBjYaMGf1VMN031HJSLoO3kr5ywLB32Rz6ZNPv1GQ3fJjLmZUZ3jVDIuhotHpjWqu__gD7l2ICFH3d0CWDY_fP4q5yssGy0v1bx_VSV2VGVAxWdct3y-z1PTwUY_S39qrPdlpiM8hqGoW-11YAU6Dis19jqNVO7JGah7PABC9jrPKvRE09QPOB2aGYRmjl1KK0j1hc2odxiElM7brJFw54gURqXYctttj89BhFPO8gT5weYKI4Mw-mVAzfBLN4Z5XyMkvQlv0k4INPcc-pxvjo0zAiYXdZJSqT167TadhMxPxroxtgQyfNvGUC5xXGZvELVQnwthdRI8dXBaaWhRulT5JPu1wFhvq7IUZmuZmr68KkBMe9hTDjaASu9sjuBwuH3cfIquej3aFeRWSfPRZs1dolHuClaGLpDVAApLXrrZv7M7AjH_j2czquCiDINiIu1fDObsWSmUCCyXamoC7WqW9ngoTIFRJHwRJbpL4T0_YnHzV6OgnssBQ36vnN1gZ5tTxw25QJHILZaR18Su40duMvP8bWk5QCa-NojfnXMc9KfmleYUnKjvyLS3vZbD7LgpeXnUDYVSq9BCNV-pkDaM31yqy1eCwzeDrB2Rgxe1SbxJ2uVv0lCLaLhHqRG9gTVUAw-1c7b9b-nxzWw8Re0yZg2tMNFuoWFlDPMN5F1kd4rkHLuKbtJ7l1mq-DTaoEVmLQ4GVEqseUPYnYXC4fpqIE6UFTIGArHov-OWvnAjdsdA9iWaxfL3f2COnVVMNZ1EITQ-8uwijQDafJuCglvZFxJZuRYcc9fYiU1JqTDCn2OnZ0zVtDM6JIUaXQYuNjdTyFjepS5qPvC5MKOS2Wa5f1iBOC1V2WfPgSLzY0HmHc3hPzxaZAQQ_oAdouNev5JBHXEB1dvw-V4I5N5ke0kbn5Lx4D8jG-xrvQjEXsYkF94b3jGenXdQa0aLM2CaMkUMJE23iVImILDCXdns_Qk27yu0Sf7EWBDJuwk4CIzw6504uY1kSpUTrYO_bHMaL0N1-BAD5QZFTkS-z7Gm2tNjbIkZ0S9Cf-TACEhRSJ71ERKVEFYXABvTMTKwCkPdSo60pQ9eZhLXZSseJgjFWyxuwxETmp6P9CoXhYPY8OvqLFFMat-4v4V8XAH8KxfD2qMEw2mXefhnlbJxcL2h_Us_Qp6ZoG8Fc8gfhcqp-xBsIJjhVTQnt2rnLhR3piHiwJ7pjf0f5BRJPDK0ZwH1JYhIdgw2XWy3JWJDgCGYtYeejckZ-y3WXUHPy-8Ezq7_73R-aPWl6iVHe8fqloGH8O3d_EzL_CST8w5rAfdTcbtw79pQfUO25mk2UXWB2rKyZY3-zFcOJIsmjg9B7qp9OE3O7To3FnsNbqxrpA4QWZSu6i9ImnB-nl5p4RRZu-6DFEBjn-szyjbynA1KWVneQn4Emh23FYJJTWF0GmZeFUGKrih2PeBQiWlvbvTdYYx2mulomDZ3cbbGs3cU_p7zojgzOHbv47emwprVjvZAW5NpS6BvvOYM9JuddZ5bI1MyoSLsRkHv-OidR4bIUBjzV7_gLEzCUEGBfuyxvZ3eQQI1bGxGAFRr24AStUqCqU6iEEtFPZ5-awTK6wYs--RVq_TSIDj2F7i281ZZ9FN8G08clYR6WpOsVSCDyRBZ8YDXkyUVQQVopU30aP3TENHCggMSCiO1Okwp4XUObmMK4AspPMv4WXQt75Hc-HAPSRB8h1MqcEq_xQ_p7pNd-9z6EguRYYGQSB8g5kCgAI2-FQB70iF7iVE9SIyPbwXnlUrWwd0DWeW4uPYbUhG9SCFQ10xayuQsaGzZtd-l-kCiITtUOe-f97Hhbyu8GZqGK1rfF5y2qqDzGjn-jNej3c6CHcZKCDWpMZ_PdLJER_OGkf1bFo1i9l7mNUhzc7praVnslpFwX_XRt24jE8f_bpbks6QvejVr8XX-rU_STBPNgFxPMdc3U1vg1kiDHVXOzMn1MC0F3EI3tQlhO7Pyh0aY4dovXjykIwggPHN8HAif-kNnZ0JcQ-Z1PzAFyeHcsvPu9MBij2-zZ9GgO5hDuuvYuFiyqk2D8HS1I372JSA8VTP7U2HyEEusUg2CdllS5kA2FPSFNJjlt_HECnqJaePat2vFSAt2GYNhorD5YG1gIcYfTxLdr7P5gYYOHvVSi3NH718avGWdULx0676Dwv8vCp6TYDRihDCNa7MG1ANqaElKC8gqD0CrZp1Z8F6UYnpiIy813sDvvVZ9bSkUm0vZ0NOvfctIH9iWe08oCwhM8VIm1EsIfA3-qkfAHhQ4JL5Ev_e7qZxd1s7qu-xSzgYrl8am7OkNYCl5xVSm0VOMBwkQwNC7VMQpfIfC-xG6KVSZIF4twvvJgJQX4X8i-MaXe0QO2acJzLIlw9_M1u5GAgXKVVxBbzHCaE6VGZvgqXdJ3dm9zVQcHZTfs4DSqvV-ehlA2F3U2mVgqp2pQX5kn-wKp88EKr4hoHVzxy0V4ERdJi_bdMzKm3en3pJKh95hR7ODq-KGpN3lUoruY4stS4xximmT46WtvrBpCAYJEhmTYAp-tlfALUiAlWepkRXl8LEawlE-FzLJ41lUrKgV9ZTNl2paj_uad95uHBDcw4tF7kpP6aucACmVcUWVjtkgh5Tmj99FxdzMnAaoJ6EroiJ8tLbexDx9ndvyCTcKHUCKqhG348vCo9mD46bXL07PKC7MQGsa7XHrZH4CMiuTYZn0DxLKUQ_IBBoM-vceBu9ubhBEZwqMi1vll7ivLf3G2r0YWGVxzp-HNUlJOLmCdXTFf8IGKZ1_e_QQMHOlcYLrrLRoEODB2Pqxwg0C8zipbBaniPSeYAvFuvZwqRV360ceW0njoSPwY_1XMdQIH5BSW0G9abb1E1-YBPsx2Yvgq_n-S7iru0sag9WGzWXc0cjyJNujvoEGPLtB19xgQGHPiowU9qUjo_QCmzhmBYgLw6itjLnjK1XUs0SLaY4FZJMqZW_L85UrhNfIobT2icKUEP9VEmULe0XOr6REKSRi6tEsoHJsr3vTl_X1x6x-4Fta2VCRbAm30raFIquxtHd6ErrgFSB0HpqLtg9Zg5J5K6ZahrHTOSJ-hM_ImBFfiTbuyxyqsWxDh5suk-_mRVXx19qXl0_bZ99FKin9obIueYgX_9sESwA8g5hfxzqdWOz3ZwCc3hTpDAQzG9gZZykZsiqXERv-g1EMsWVOf1_lZNj76mEC54724Zd3Vh8pbsT-ErvwqsiUfbhUXgdTqohyqvImTKA9cxRM22rFW8vlkXvUxAILFGZO1J9Q5nNlTeUzKt1SyWw-2F5mfg9fkoYJ0JO9QSL4lyOYz336HDV_3KVbZSetqFK6pRe5zmw3J8RbR5Va60CHElpv7buQ_WbUuWg72B92dBVeaCi_yCBId8NpCYmVj8ztnGJHOuGGEZn0xyRoAC565V54PJI5MOZ-yn76K4Gg2p0geY_hB265_RWmDeS0BAoa85Js7AH19XZEGm_3SXK_OHyML374Wk8x1ASrtCkJt9h_zf56VbQFtzClRnEK9DabSE110lPfSPSTRuV6EwJceYEpOEVbY7NmSgt7i9y4T8oy2sNysTtEVp9y5uhT3fGazCsT9P18aipYnndtlPoF_Jul5F27ZvfZaArzLKvlBbCp-AuWqWamdj5urDhnOUZwihc3JzYy27F1R4tsl_h44sGAIk9-8CijwtngoPAsKqyhA1X37CzBwdCzATl7F4_l6SQBOw8G2-DBZMxh68qB5JHolLkXaY8Jpc7YwkuOb1Hq4j0IHOMuP3_m4xFpOZ9BwzjkzvAxhvB9RTWmKBPQwLYZAv8S-OughBWKMKadVVQkzFjG79rufvShAr5NNqUJCIVztU0jfhMs3-cMUgJMcGSIyHzJ1FY-O5Tk9a9TM8SIbUx6PDvQx02G0G820frxGxYq_haJc0t8Ggz4kgBqQndduBUvY8TeIrTrA9vE6yc_EMjYSpQpq6K65BbTvNS4tuGtMco1zzrIDOeNLhV52PiR-oQmKbTWfyRA2rbJI-TsFlqHgCzhvqymW3GheVx7ScurUuoz5TsOpw-g60JYgmCU5OUBMbnfTjeCXp_OitKpx_rbR7HyS5XVL6YyQGNsRjmZhXPk1fRFaPflSUC1e6NMJHXT8VQ3J3hc-KLlGNCcOOWsqd6L3AC5w3NdKUzOkTPhJwR0P9Zrvby0Dx4vCmiYv159GCVCnnBbdVJjDVLvykpoi1Qdhlca5YQCpKOIB0DS2HYV-QTGhiAecosutTkzimkaJ73a0WzQCUIJez3-j-Nw6Dc5ja0c_yHpVZusA4aWcLOJxsS5blfxiVbm_r7zh8tmgaiOD9ubspvR2prJN403QX0IxgoJmKbmzVYAK0uqJi_zkUOsRR5rKMjFaZwUoqYEHRQKn8ICeSg2L7qPXdJiYvX8Oc4DZAsT4c2gTeCbKgTH9SgVYL6m-2slZucSKXt-9qAXl6-XUCj9Z1u4z9z7HuNDZQsy8OieXYbPtw3Sx274vRq8Q2AC_38IJkAvklgp4HxLfblpdMGmTa_eY0SZNHWU65wFMj1boTJhvMoGCGIGjkelxozNG5M8ZkaKaaOeiDnLb3YkJKUTkp6zeNOCCWMBZCcQNLGdDkvB9JZ7eP9D2TctsPrin7hc6o39a5eAewpA9Npwh7dZchTJLr2_y6T0XiPUrNVnBYGCOcXylnrOCXnXYNhdxGx8keLSJo9SQqTMdnt_efleIptDQSsJIo8zAYWbXlTav623cePZfmJosA6bHVJ_UyT6nOloPgSl0nsxwW83s33KdhZI8N-J3sdrHeIRRudFHUjKbeYd2tgHguG4jWkY0sLBpeBoKkeMgPGxGFlZhLrsvN4Wg-FJe9YBsQTDmxuQ-bQ7VF1dmwe4vWMoej6f8F-nWetj-6XMROcCqlCGXBWKMlv3tz3wjxDLPK8bDY5YR3cAqCtSs1wuGhUPkSbLHQzU25A8FeYsxlje6dL4Xu6xit-bV1yeDXHnP-kETnMcW9ojun31bwUlu6wv4fGZrq01kPSRZsAgWjLJ2mGTklgr0C7xFjibnXZwLdrcOxQaF7WcFRTyuv4vnbO3PyvSbILtzb0J1p6JQqtKhJQ8B4vDeJ4M=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "DT8Pa5TKCL_pkdUPm8XDmAg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1154,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 12,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 12
+      }
+    ],
+    "thoughts_token_count": 1054,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2220,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

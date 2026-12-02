@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:44:09 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=13848",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When choosing the easiest managed Kafka service to get started with, it mostly depends on whether you are looking for an **instant serverless setup for a side project/prototype** or a **fully managed production environment**. \n\nHere is a breakdown of the easiest options available today, ranked by ease of onboarding.\n\n---\n\n### 1. Upstash for Kafka (Easiest overall for quick starts & serverless)\nIf your goal is to write code and test Kafka in **under 2 minutes** without dealing with clusters, network setup, or infrastructure configuration, **Upstash** is the easiest option.\n\n* **Why it’s easy:**\n  * **Zero cluster management:** It is 100% serverless. You just create a topic and start producing/consuming messages.\n  * **No VPC or networking headache:** Accessible over standard public endpoints or REST/HTTP APIs.\n  * **Developer-friendly UI:** Straightforward dashboard with built-in data browsers.\n  * **Free Tier & Pay-per-message pricing:** You don't pay for idle running time.\n* **Best for:** Serverless applications (AWS Lambda, Vercel, Next.js), quick prototypes, microservices, and small-to-medium event streams.\n\n---\n\n### 2. Confluent Cloud (Easiest for standard Kafka & production scale)\nCreated by the original founders of Apache Kafka, **Confluent Cloud** is the industry standard for managed Kafka. It offers a balance of extreme simplicity to start and enterprise-grade power.\n\n* **Why it’s easy:**\n  * **Basic/Standard Serverless Tiers:** You don't need to provision brokers or calculate storage upfront; it scales automatically.\n  * **Best-in-class UI:** Extremely polished interface for managing topics, schemas, and message browsers.\n  * **Fully Managed Connectors:** Pre-built, one-click connectors to databases (PostgreSQL, MongoDB), cloud storage (S3, GCS), and data warehouses (Snowflake, BigQuery).\n  * **Integrated Schema Registry & Governance:** Built-in tools for managing Avro/JSON schemas out of the box.\n* **Best for:** Teams looking to learn \"native\" Kafka, projects that will eventually scale to production, or workloads needing pre-built integrations.\n\n---\n\n### 3. Aiven for Apache Kafka (Easiest multi-cloud option)\nAiven provides managed open-source technologies across multiple cloud providers (AWS, GCP, Azure).\n\n* **Why it’s easy:**\n  * **Unified Dashboard:** Very simple, clean UI across all cloud providers.\n  * **All-in-one setup:** Easily bundle Kafka with Kafka Connect, Schema Registry, and Karapace with a few clicks.\n  * **Predictable pricing:** Fixed hourly rate per instance type, making cost estimation very simple.\n* **Best for:** Teams who want pure open-source Kafka without vendor lock-in, across multiple cloud vendors.\n\n---\n\n### What about AWS MSK (Amazon Managed Streaming for Apache Kafka)?\nWhile **AWS MSK** is a dominant choice in enterprise setups, **it is generally not considered the easiest to start with**. \n* Setting up MSK requires configuring AWS VPCs, Subnets, Security Groups, and IAM policies before you can send your first message.\n* Even **AWS MSK Serverless** requires a fair amount of AWS networking setup compared to Confluent or Upstash.\n\n---\n\n### Summary Recommendation\n\n| Goal | Recommended Service |\n| :--- | :--- |\n| **I want a topic set up in 60 seconds with zero infrastructure setup** | **Upstash for Kafka** |\n| **I want standard Kafka with the best UI, connectors, and scale** | **Confluent Cloud** |\n| **I want simple multi-cloud deployment with predictable pricing** | **Aiven** |\n| **I am already heavily built inside an AWS VPC and need strict IAM integration** | **AWS MSK** |\n\n**Getting Started Tip:** Start with **Upstash** if you want to test logic right away, or create a free **Confluent Cloud** account (which includes free credits) to explore how production Kafka ecosystems work.",
+            "thought": null,
+            "thought_signature": "EsYfCsMfAVjVB3twlkBpHxHMDK55N0UgBv6bow2Wa0VWEaE1DGsayr65ghygqw9TEPkwTLlZwW2Bp5DH_XWjk7wi9QUKsLeuJUzacl2ZV2BFfR_eR_fjB4BWek0vpbBsPA7UpJ42q_e4jXh5mIg_uxrm1-yhMkGADRmsrq8nIpBP4Pva8-QxaUwpV6yHJ0PuucM9EuaDNW3IG4y3zQNsjxes_9-fihtsE1zVkKTKAw-_rjyWK7wP04qAZmySb7BoQyWigLF0BPZmvCcNqNnfsVhqyvinRA1KSY-SnhQiJZpOnV3Juf7jl3gUugBYyDUwJDCk4BSe-ZQqxSqC2s54XioUQZbn_rQFuO1FGIwiacjAkUDmb6oNgKUGfZFQtsaUcfZLnKt1zQeuUg_R9kCNFoyhprJLjN7CHW2dwqI7WHfMefvAfm1WC0YpHpCEeP5D4ITHSutpZdRqs4kRpBusepxcvYzclKGdsSdBvJ5EnYjkr4IxKN7RHy3CjUqeEcmhX3rkoQ7-lpiBvnL1RZRtKEdX6f6kMIAE5fqRJIYPnEyxGGOwu7ukQ4hZi2UlC3Le-H044WnJ-DVn5S8fNFUdeRdqv6LRhXXLMGnP6ryR9Ap5OmPX4fRRPZq4nK4920AE3CAjvF-oidYtTFlCXfJUfuoVe8T8HfOya0gixeLjOZ_wkpugg6WBCbBkqmL2MnX43fUCP2BuOsPwXRtbPztPn3gPM-ow9ctZVUOwxNeiFvSbUyKBUUa25Pt8PFxa7d-9m2pTnx3Z3P9eRNQ7bAROCgmvlYB2zAiK-GRqlPXySida1QBaJsSNj8f-x-UUHwg057IHg6br4j-73MLcZdoKIU4EXVCkdaFU-53FkZuOEb3C4B45evEpeYrdSADrw3BTeDtK0T00vt2O4wejjkGO6F5ROHip_f6JzvExj4yDEAXhfMjIn81kRmUaQp5SG_eM28DqSssBLWY2HP4nQEnkx3SOYi1CmoD8AANgpvcWxeEsB9YDi7IitSBdhRRrMJaJOXHbKzIhis_rc5u4ZDbAwNdY5HKSA5j8AyEYYGnesGdyQwjCG-UAeLa9ozysce0FWcSGh7wrp5hsnUImN0PNznUifdTl-lJJvExIkIuXeQ9usLu3HnWacGbarCH6izkc7uBHT9xle2FUPlIhPxvWCKOqMb0JKAT6ggKrF7PVlZPUC79tpn660LQVzemdgnk-VwMoq2iF6hK8YpWAedXhiaBCd41RgNAvnCtOJx4nrirXE3SJQt3RyJbgQmFx59_dN3Bz1L_pR4ClEnLqTwKo7YyKMBjcU5RIg1n1dkFwH99vbXQvAPUo-8hXynE1IRJ-m6ok56yeKiRNtw8YtY8-j6C3e1IWYpLxNlb8EifMWq1Msq5HGO3gN-VBjry7_ScV8ZV3p3DI2C_nhuVHBoJM09QCreGKZEoGYkXFoTsuwy71z6MvVGmLRDQZNkyxc22Nelf-rh3wm6pitPjeKmfyT88ZXwCv-b7ceHuYugbmYj4N5lx8bsMZYBlOZXPx__YSP9hjCSeYLOdM8lbtFRTTxDTgj-XXUL7ZdMpxQjK7wqpJer6ULE3dDaDJU0Ld9z80KRnIs2GDMJHdblNZZCtB2r-FzZgfC2RhJCk60_phY1TbTa2j7KnOQxXBdBSykHy8b8t3yoYCWDGVy6lgZUPMBelE5uEJA4gKVOPLlvap9Smd970ea7ssIxagLB4zJMF4Ka34Bww8lVkMvTTImDDxHxSWow4jLKnpBNDs4HIAtmJkZzpB5Ia9cfHnWp0WaMKX9opqACXfhagi9WWj1g-Ydip87TaqwulRGmVG1mmMJlRJvLmnPqdkk3hcggKdflJbe2Svo-Iv5sqSE-E5PpU_tQw8zVAfaGqpev1LEiqn5M7A4H6SM5cVkio5vg7fqVGltPkXAy9un12I4aUaIYPNbapPyHpidYAr_Q29oReCrJAEkyXhcvpZCdlPm8RqgDOmoNekffX2Gtxd-zU8vlinT8vhqQMQwM032TWM-XlbN6sdgY2VtFZFhtMGBpRWjATR8d6CMg3nl2NPMwwIQBUXb-WGKQEBTVcxxZb1gvRFHvP9wwWtbYY_voIq-Nqa_X4aP2m64A6eLCIiqfdcmw3nIWpT7oE0AHZktJSPcoNTCpyPj9IL2orfJwgeoJYexTTEzhm7PFlVvnSF7LgNagKfN0cdAvDy3kqf-YxIhXdc8G9c4zjJ4czg_RQhlVEIaZYB46HOhiO0TUw6JQWlTv6R5Cm7ajjL_Bjc-8CnAK7Js1rhhAUQ0y_q0jONbA2QzUylCRQm4JTZ0uspQ30-EWaqMNKBOEEtMrWegb4P4j8oXeYohWeTLXbXdtnQySKZE7ankVvQ0G40DIXR4sADWwtBAIx47n2Gy97Dk_lWOBc5CDK8ZvIgwHM7TKAYkAdPCcKbq4V226Qj-67_h16d2-vztlPjeamM99iNWxWly-B-LqR816pvar47d7KI-k3LBELVXXsGQnoSuIpsZ-VyQPeEH2-cLzUTquH7569KW-ct1VLwztp4KyDbTTr9NK4X55A9uxQmOKHBUnv_w4BiaESqBUPJyzSK3ax0Tqy3SK-tIQwd6ASkA4Jjz9fSUJ0PxzX3tH-P6VSHB2lFtoN4jZubpRSQo8IoW4BQJFEuiWLkzeAWJA0sj3bvkcH83i8eF_eQXesnm4iPWD40gFA5EloH-dJnOl3bJeG-EOYMIxJ2kl_BVMJIakIETvQAewQDfJE3rKo7CWh_mX39RRNt-Qtkc6cv8vRDJ90loRY3lW4DMd3rl1oA7gqyN71G5t50eMu_9a-gp8M7sF0C2JKaXZ5HT5ndu5rZBfaFjluSzlmnA-R9vbTe0WDDsQ9NYU_PLcNLMrf7f3O3t6Zr44Ujiu7nDcBRrL-lNlaTovKhkIetHmShRN3X3bT5GL6op6nzJqEEESxB80ZmKjWu0WV7AUZgndnRTa6_E9yk5AkzE-rAWfbK9yGjOrti0g_geBuJgcAFJqX_27_DItANY0iFhHiKZ7kb9PT6j55Q2osdm-C3meACDoPSPyiPoIeu9HzPXwpXME2sRUECCftdJGG7nWghF4zmIS0WtaBwDD_H4CKRg36Jvrq8JtiI5Bc21rIz_2BBJFDk88c2J9ugbBlmopDJjfw3WVW6pGViw3HKGPj5gzWNB1d_b_mQkemxmvST2sYUX8LctXKFGGEpc3sc6pHL5RZUKlDC62MjzlAPHMf4dPrzOmku0qh2LIlXRn_KdN3MDFDoZ0sFhjs9vcZmWjjx8zzvPf_CxcTsnlC1dm0uzk07loyeRb60UX0PFypXC7JCJyJvYaE8zP9uu7dlQYQyKsOi8yod0KThLXurZwoHMhKUpMb6mDCEiObZqcmXkLQjd4UjhHNkYI7v7xa7clLDpx2oBX9rPtQp8_OpCUv75gv055g-SACMe-KHbR8DP7gfXioB3gRVE1yFU5TnTjSCmt6nx-el-fiDmrr_8ZLpi35Qp1aG6XiXGLAWkyCxp2T0q2HFxjcR7iO-3HD1JzOdoKXhLK6K8TKTmKKVllb2wLvIGAYZ9U9JKHu5Lw6UcXShYDwS0H3u0TObDDflh9sRwVvRzRS1qhD-guxN7dUvtQ7z7_ryXQM4ZINrrfb7VDbaKRAJMB2F_1l2X57amgs0Ai-tnDh6JTmDpzj8Zwl55Xb6e14JOfllJbX0Lorh-XYGMYow4JWT_vEl8yo--obRzl6UQV4ZNXfpzw_QUERTB_9ynnWmsrzWStVOrZhR8f3bH4NctFATR-WPzwoKPpCPEA0kw8NeG3wsTFWTFDxdB5PfViwwm9ZEc5akHyreZi9evKzDsK0cxvEbjg_4EAddMuTsi-JXoklxfiDLbiy_FQrtktoK9AIPXCPPOQEtIu-ILskgxCYAyj23icbR65eFzbe5RDQ9T5xt2TQumR08-_KYk8N8G0kDKfZlAWkvVVwrfUXMGyShrbEbkYp8So_nE8o3Wi_9chOpSvKeBToAZ0fyHQVRUcUafaFyoOKcJ1yhYCMk-rDtphh0NSoRt_OE-uKxL4qE9ahgSyWXI3CHy1kRJC7HsghEIIs8Q5exBIBDwgBEzCP7DSnTFpx-pc3OfNCkGyFb-NNZVh5oElbBjA79ONqyVv3PP-LpTj9hG1Lu3-J60xNxlQeS-gNWGR0zME_ojox5YExpWs8DTQxDHZrZnLgdyN-1om6bkQcXffnJhAqFRv-Q5DdhCzC8OxMAsi25cPZ6k4kbTWpYkep-mofcUbpwg-_-pbVbGkJ3tEQ6dKx9hFo2UDiBPR2UQeUFouuFYvmeRer8ZHN0vinZReMH9sBJHsD8yAQqw_la9Qw3Uge8h2KZRebuPh4wHOZQoyanVWTEvhoRDcy8sX4KkGMOeRGPt9QSL_laXizXHqClhJpXBf8Bas98ak_6xRf188oYbKWBnLHxehmYYy0VT1VBtSUdQOJ_505ztbIZWsuLmH5E2ZfPPGY3MN7ijj4lHaZuKhSuREMwfzKqQepuiU9OSwrUBDc0IONW1t0QCY2bY0j-5B3mMk_ZLDmlChVV2PyOHY9TQmPmZDLeN6b-dD4QU_iyWET8ykFdS5wl-EZmJWk8iPxIOYsCJB8T6BsTvRrxWMohQbHR8R1oDGm7cnUt7_4f9r9TrdJSaHG-LD3tw9tI1zib9NPVQnQhdimDLvwEjB6Yz8Tb6ra_mUdf66gwgpLDHAX8hiAazkTvZUykEuZPJTvkE-ZgPsHe7Abl2oqdfkQ9Wc5AIBz_kL1jC-9RZHjkLa9HK4LVSS1GwHTSQC2BjrIPIw-h5f29YCdRzaNqR-nTWQ39Z4-a3jMmn62dgkNvBUGqUZHTF0ltUCuVEdXnpXIpLo5Sv14T7z-b7cvliQMHlI4meCgkEstlBCTBRV-Bp_RXEYDnm4PtIXIvWlR-CBkVrihc3R72qeNL9MZohw6NJOpdAPOCFStvQSbCBQ4RIgwza6ACI917n6LlzmEC21j8rmTvtujEcihDAwj1zp9LQ_9K6jH4nqkNtxPm8T66JggsM5hE-A_U7GHIqJzbUzkR-ZHDuga0v0s3SnkhN4q4heW7N0BK0jSHZqPieEAd23-oJ8sTeJCQXN60lCFfvzbUP0yjnaeSr5Nteo8XjxDSYVgvNstm1jflTEks3rQcfLCC2ifkaBgIFdB7-qcCzQZuuvBXSDgHMRnOwZNEciHqrDIahX6iia3swVoFcUR6bNzDM4D0bdaQu3Ssvx4k6YxbpESkcIw7erIETqMHdh3Oa_6PuKcknjUDeNPDc7YitomcYjiXylIjFUh7JKgqWy0-ylT0zzOaLr81GdnGrgpb7SCkg0wWqrEkvegEMK_d1ljJfRamA2qc8X2yk-imkUoqoPtV",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "nD8Pa_OXC8y8vdIP_ZqwwAY",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 888,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 12,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 12
+      }
+    ],
+    "thoughts_token_count": 931,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1831,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

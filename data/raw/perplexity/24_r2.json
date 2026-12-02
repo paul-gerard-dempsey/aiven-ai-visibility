@@ -1,0 +1,184 @@
+{
+  "background": false,
+  "completed_at": 1796163139,
+  "created_at": 1796163139,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_059f2cdd-3e65-4424-9cc5-c51914932365",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Single vendor for managed open-source databases and streaming"
+      ],
+      "results": [
+        {
+          "date": "2026-06-15",
+          "id": 1,
+          "last_updated": "2026-10-02",
+          "snippet": "Managed Platform - Instaclustr\n# Your trusted Managed open source data platform\nTransform your open source data management with a scalable, reliable managed platform that unifies data operations across clouds—streamlining workflows and accelerating GenAI projects.\n## Deploy, manage, and monitor with\nA single platform\nThe Instaclustr managed platform is your one-stop destination for deploying, managing, and monitoring all components of your open source data layer and related infrastructure, all managed and operated in unison by the same provider with no competing agendas or priorities.\n...\n### Focus on innovation, not operations\nManaged open source platform for AI and enterprise applications\n...\nBuild and manage powerful vector stores by using familiar, trusted open-source technologies like PostgreSQL, Cassandra, and OpenSearch.\n...\n## Open source data application infrastructure made easy\n### Continuous maintenance\nOur team is aware of the status of every single node in every cluster we manage.\n...\n## Loved by developers Trusted by enterprises\nMy biggest driver was that Instaclustr could provide us with one single provider for the three technologies we were looking for: Cassandra, Kafka, and OpenSearch.\n...\n## FAQ s\nA 100% open source solution like Instaclustr offers several key advantages over proprietary solutions:\n1. **No vendor lock-in:** Fully managed, open source services like Instaclustr enable organizations to innovate and scale without being tied to a single vendor’s ecosystem or licensing restrictions.\n...\n- What open source technologies are supported by this managed service?\n+\nInstaclustr supports a wide range of open source technologies, including:\n- **Databases:** Apache Cassandra®, PostgreSQL®\n- **Streaming:** Apache Kafka®, Kafka Connect\n- **Search:** OpenSearch®\n...\nYes, Instaclustr supports deployment across all major cloud providers (AWS, Azure, Google Cloud) as well as on-premises and hybrid environments, ensuring flexibility and avoiding vendor lock-in.",
+          "source": "web",
+          "title": "Managed Platform - Instaclustr",
+          "url": "https://www.instaclustr.com/platform/"
+        },
+        {
+          "date": "2022-04-04",
+          "id": 2,
+          "last_updated": "2026-11-24",
+          "snippet": "Aiven - Your AI-ready Open Source Data Platform\n# Your data foundation for production AI.\nEverything your apps and AI agents need from data, unified and managed across any cloud.\n...\n## Aiven is the data cloud for builders\nChoose by cost, latency, and residency, not where a vendor requires.\n...\n## Aiven Data & AI Cloud\nEvery data service your apps and agents need; streaming, transactional, analytics, search, caching, context and runtime - fully managed, open, on any cloud.\n...\n## The open source data tools you already use, fully managed.\n#### Apache Kafka®\n...\n## Frequently asked questions\n### What is the Aiven platform, and what does it do?\nAiven is an open data platform for production AI.\nIt includes a suite of managed open source data services that lets your team deploy and run databases, streaming pipelines, search engines, and analytics services, without managing the underlying infrastructure.\n...\n### Which open source tools and databases does Aiven support?\nAiven currently supports:\n- Databases: PostgreSQL, MySQL, Valkey (Redis-compatible)\n- Streaming: Apache Kafka\n- Analytics: ClickHouse\n...\n### Which tiers are available, and what does it cost?\nYou can deploy your first service in under 10 minutes — no infrastructure setup, no configuration files, no cloud account required to start.\n...\n- Developer: From $5/month for PostgreSQL & MySQL (dedicated single VM: 1 CPU, 1 GB RAM, 8 GB storage) as well as OpenSearch, or $35/month for Kafka.",
+          "source": "web",
+          "title": "Aiven",
+          "url": "https://aiven.io/"
+        },
+        {
+          "date": "2026-03-30",
+          "id": 3,
+          "last_updated": "2026-10-16",
+          "snippet": "# Latest News\n## SEAMLESS, SCALABLE, AND SECURE\nManaged solutions for multiple open source data technologies.\n##### Store. Stream. Analyze. Search. Orchestrate.\nNetApp® Instaclustr accelerates time to value, reduces ongoing operational costs, and delivers improved reliability for your data infrastructure.\n...\n#### WHY CHOOSE INSTACLUSTR FOR OPEN SOURCE?\n##### One-vendor relationship\nInstaclustr provides a single solution for open source data infrastructure requirements, supporting a range of critical technologies, providing a fully managed platform, enterprise support, and consulting options.\nA single vendor relationship saves time, money, and reduces risk.\n...\n#### Store\n##### Apache Cassandra®\nA NoSQL database with continuous availability and tremendous scale.\n...\n#### Stream\n##### Apache Kafka®\nThe leading streaming and queuing technology for large scale, always-on applications.\n...\n#### Analyze\n##### ClickHouse\nA leading open source database designed to process high volumes of data in real-time, making it ideal for big data and analytics.",
+          "source": "web",
+          "title": "SEAMLESS, SCALABLE, AND SECURE",
+          "url": "https://www.gbiimpact.com/news/seamless-scalable-and-secure"
+        },
+        {
+          "date": "2026-06-12",
+          "id": 4,
+          "last_updated": "2026-11-24",
+          "snippet": "Aiven Platform: Managed Database and Data Streaming Services – Marketplace – Google Cloud console\n...\n# Aiven Platform: Managed Database and Data Streaming Services\nAiven **·**\n4.0\n( 7 )\nFully managed open source data for GCP: AlloyDB Omni, PostgreSQL®, Kafka®, OpenSearch®, ClickHouse®\n...\n## Overview\nAiven empowers organizations to leverage leading open source data technologies, including PostgreSQL®, Kafka®, OpenSearch®, and ClickHouse®, all across GCP.\n...\nAiven Platform supports: AlloyDB Omni, Apache Kafka®, Apache Kafka® Connect, Apache Kafka® MirrorMaker 2, ClickHouse®, Grafana®, MySQL®, OpenSearch®, PostgreSQL®, Valkey®, and Dragonfly.\nAiven Platform features: BYOC, 99.99% uptime SLA, near-zero downtime scaling/upgrading, single console, Terraform support, ISO 27001, SOC 2, PCI-DSS, GDPR, HIPAA compliance, VPC peering, data encryption, dedicated VMs, expert support, and cross-cloud disaster recovery.\n...\n## Reviews\n### AI-generated summary\nTechnical Specialist at Tech Vendor with 10001+ employees\n...\nI primarily use Aiven for reliable, auto-scaling Apache Kafka event streaming, positively impacting my organization.\nWhile its cost is high and support/documentation need improvement, I find it a good, cost-effective alternative to Confluent, offering significant ROI.",
+          "source": "web",
+          "title": "Aiven Platform: Managed Database and Data Streaming Services",
+          "url": "https://console.cloud.google.com/marketplace/product/aiven-public/aiven?hl=en-GB"
+        },
+        {
+          "date": "2026-07-22",
+          "id": 5,
+          "last_updated": "2026-10-20",
+          "snippet": "Enterprise managed data infrastructure | Aiven\nEnterprise program\n# Production-ready data & AI infrastructure in minutes\nDeploy fully managed Kafka, PostgreSQL, ClickHouse, Valkey, and OpenSearch on any cloud with a 99.99% SLA, SOC2 Type II certification, a dedicated account team, and no infra ops required.\n## We maintain the infrastructure, so you can focus on shipping\nA third option: managed and open\nAiven runs the open source tools your builders already know, Kafka, PostgreSQL, OpenSearch, Clickhouse and Valkey fully managed on any major cloud, with the certifications procurement will ask for.\n...\n## Everything enterprise teams need from a data platform\nDeploy services on AWS, GCP, and Azure from a single account.\n...\nManaged Kafka, PostgreSQL, OpenSearch, Valkey, and ClickHouse run under one platform and operational model.\n...\n## Book a demo with Aiven\nDeploy popular technologies with just a few clicks to stream, store, and serve data to your applications.",
+          "source": "web",
+          "title": "Enterprise managed data infrastructure",
+          "url": "https://aiven.io/solutions/enterprise"
+        },
+        {
+          "date": "2026-03-16",
+          "id": 6,
+          "last_updated": "2026-11-28",
+          "snippet": "NetApp Instaclustr offers fully managed open source services for Apache Cassandra, Apache Kafka, PostgreSQL, OpenSearch and more.\nIt solves challenges like scalability, reliability, and vendor lock-in for enterprises.\n## What is Instaclustr?\nNetApp Instaclustr provides fully managed open source services, enabling enterprises to harness the power of technologies like Apache Cassandra, PostgreSQL, Apache Kafka, ClickHouse, OpenSearch, and more without operational complexities.\n...\n## How does Instaclustr simplify managed open source?\n### Instaclustr is a powerful, multi-technology platform\nInstaclustr offers a comprehensive suite of managed open source solutions that allows you to deploy, manage, and scale multiple technologies from a single, unified platform.\nKey offerings include:\n- **Apache Kafka^®^ for streaming:** As the leading technology for real-time data streams, Kafka is essential for event-driven architectures and analytics.\nNetApp Instaclustr provides a fully managed Kafka service, simplifying everything from cluster setup to scaling, so you can build always-on applications with confidence.\n- **PostgreSQL^®^ for relational data:** This powerful object-relational database is known for its reliability and robust feature set.",
+          "source": "web",
+          "title": "Learn glossary term: Instaclustr",
+          "url": "https://www.netapp.com/learn/glossary/term/Instaclustr/"
+        },
+        {
+          "date": "2023-07-25",
+          "id": 7,
+          "last_updated": "2026-11-20",
+          "snippet": "Aiven Platform: Managed Database and Data Streaming Services | AWS Marketplace\n1. AWS Marketplace\n...\n3. Software as a Service (SaaS)\n...\n# Aiven Platform: Managed Database and Data Streaming Services\nInfo\nSold by:\nAiven's Platform provides AWS users a comprehensive set of popular open source data technologies, such as PostgreSQL®, Apache Kafka®, ClickHouse® and OpenSearch®, as a fully managed service.\n...\n## Product video\nAiven enables organizations to leverage the best open source data technologies, including PostgreSQL®, Apache Kafka®, OpenSearch®, and ClickHouse® across multiple clouds including AWS.\n...\nThe Aiven Platform supports the following managed data technologies:\nAiven for Apache Kafka®\nAiven for Apache Kafka® Connect\n...\nAiven for PostgreSQL®\nAiven for Valkey®\nAiven for Dragonfly\n...\nA single, easy-to-use console for all services\n...\n### Highlights\n- One integrated platform for popular open source data technologies for streaming, storing and analyzing data\n...\n## Pricing\n### Aiven Platform: Managed Database and Data Streaming Services\nPricing is based on the duration and terms of your contract with the vendor, and additional usage.\n...\n## Comparison\n**Aiven Platform: Managed Database and Data Streaming Services**\nBy Aiven\n...\n#### Overview\nSupports multiple open source data technologies including PostgreSQL, Apache Kafka, ClickHouse, OpenSearch, MySQL, Grafana, Valkey, and Dragonfly through a single integrated platform",
+          "source": "web",
+          "title": "Aiven Platform: Managed Database and Data Streaming Services - AWS",
+          "url": "https://aws.amazon.com/marketplace/pp/prodview-fx7pxfq5uaxha"
+        },
+        {
+          "date": "2026-09-26",
+          "id": 8,
+          "last_updated": "2026-10-27",
+          "snippet": "Best for a managed, unified stack: Instaclustr; distributed storage: Apache Cassandra; streaming: Apache Kafka; interactive SQL: Trino.\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Managed and distributed data platforms|Instaclustr|A managed, unified open source data stack|Fully managed multi-technology platform, 24×7 support, multi-cloud|Focused on a defined set of supported technologies|\n|Managed and distributed data platforms|Apache Hadoop|Batch storage and processing of very large datasets|Distributed HDFS storage, YARN, large ecosystem|Complex to run, batch-oriented, weak on small files|\n|Managed and distributed data platforms|Apache Cassandra|Write-heavy, always-on distributed workloads|Masterless architecture, linear scale, multi-datacenter|Limited ad-hoc queries and aggregations, steep learning curve|\n|Databases|PostgreSQL|Reliable relational and JSON workloads|ACID compliance, rich indexing, extensibility|Tuning needs expertise, limited built-in tooling|\n|Databases|MongoDB|Flexible document data for fast development|Document model, horizontal scaling, native vector search|16MB document limit, memory-heavy at scale|\n|Databases|Apache CouchDB|Offline-first sync across distributed clients|HTTP/JSON API, multi-primary replication, MVCC|No ACID transactions, storage overhead, no built-in full-text search|\n|Data processing, streaming, and query engines|Apache Spark|Large-scale batch and ML processing|In-memory engine, unified batch/stream, MLlib|High memory use, micro-batch streaming only|\n|Data processing, streaming, and query engines|Apache Kafka|High-throughput event streaming|Durable log, high throughput, Connect and Streams|Operationally complex, needs dedicated expertise|\n|Data processing, streaming, and query engines|Apache Airflow|Orchestrating complex data pipelines|Python-defined DAGs, rich UI, many integrations|Requires programming skills, setup complexity|\n|Data processing, streaming, and query engines|OpenSearch|Search, observability, and security analytics|Lucene-based search, dashboards, vector engine|Setup complexity, occasional latency on heavy queries|\n|Data processing, streaming, and query engines|Presto|Federated interactive SQL on the lakehouse|Query data in place, ANSI SQL, many connectors|No update/delete, resource-hungry, Java engine limits|\n|Data processing, streaming, and query engines|Trino|High-concurrency federated analytics|Fast distributed SQL, query federation, BI tool support|Batch-focused, concurrency scaling and security need tuning|\n...\n**How we selected these tools:** We shortlisted open source data platform tools based on how widely they are deployed for storing, integrating, processing, and analyzing data at scale, the breadth of their capabilities across the platform’s functional layers, and their fit for building a modular, vendor-neutral data stack.\n### Managed and distributed data platforms\n### 1. Instaclustr\n**Best for:** A managed, unified stack for open source data technologies\n...\nInstaclustr, part of NetApp, is a managed platform that deploys, operates, and optimizes a range of open source data technologies across major clouds and on-premises environments.\nRather than a single database, it provides one control plane for storing, streaming, searching, and analyzing data, with the same provider managing every component of the data layer in unison.\nThe platform covers technologies including PostgreSQL, Apache Cassandra, Apache Kafka and Kafka Connect, OpenSearch, ClickHouse, and Cadence, and it can build and manage vector stores on PostgreSQL, Cassandra, and OpenSearch for AI workloads.\nInfrastructure setup, configuration, monitoring, scaling, and maintenance are handled by Instaclustr while customers focus on their applications.\n**Key features include:**\n- **Multiple managed technologies:** Runs and operates PostgreSQL, Apache Cassandra, Apache Kafka, Kafka Connect, OpenSearch, ClickHouse, and Cadence from one platform, so teams can combine storage, streaming, search, and analytics under a single provider.\n...\n**Key features include:**\n...\n- **Unified batch and streaming:** A single engine handles both batch and streaming workloads in the language of choice, reducing the need for separate processing systems.\n...\nInstaclustr offers a comprehensive suite of managed services that enable businesses to effectively leverage popular open source tools such as Apache Cassandra®, Apache Kafka®, OpenSearch®, PostgreSQL® and more.",
+          "source": "web",
+          "title": "Open source data platform: Architecture and top 12 tools to know",
+          "url": "https://www.instaclustr.com/education/open-source-ai/open-source-data-platform-architecture-and-top-10-tools-to-know/"
+        },
+        {
+          "date": "2026-09-28",
+          "id": 9,
+          "last_updated": "2026-10-26",
+          "snippet": "Marketplace – Google Cloud 콘솔\n# Aiven Platform: Managed Database and Data Streaming Services\nAiven **·**\n4.0\n( 7 )\nFully managed open source data for GCP: AlloyDB Omni, PostgreSQL®, Kafka®, OpenSearch®, ClickHouse®\n...\n## 개요\nAiven empowers organizations to leverage leading open source data technologies, including PostgreSQL®, Kafka®, OpenSearch®, and ClickHouse®, all across GCP.\n...\nAiven Platform supports: AlloyDB Omni, Apache Kafka®, Apache Kafka® Connect, Apache Kafka® MirrorMaker 2, ClickHouse®, Grafana®, MySQL®, OpenSearch®, PostgreSQL®, Valkey®, and Dragonfly.\nAiven Platform features: BYOC, 99.99% uptime SLA, near-zero downtime scaling/upgrading, single console, Terraform support, ISO 27001, SOC 2, PCI-DSS, GDPR, HIPAA compliance, VPC peering, data encryption, dedicated VMs, expert support, and cross-cloud disaster recovery.\n...\n## 리뷰\n### AI 생성 요약\nTechnical Specialist at Tech Vendor with 10001+ employees",
+          "source": "web",
+          "title": "Aiven Platform: Managed Database and Data Streaming ...",
+          "url": "https://console.cloud.google.com/marketplace/product/aiven-public/aiven(cameo:product/aiven-public/aiven)?hl=ko"
+        },
+        {
+          "id": 10,
+          "last_updated": "2026-09-22",
+          "snippet": "Data Management Solutions | Sirius Open Source\n1. Home\n2. Data Management Solutions\n## Unleash the Power of Your Data with Open Source Solutions\n...\nAt Sirius, we understand this challenge and specialize in helping organizations turn data into a strategic asset.\n...\n### Discover the Right Data Approach for Your Needs\nYou have options, and at Sirius, we help you navigate them:\n- **Relational Databases (RDBMS):** Power your web applications and enterprise systems with robust solutions like MySQL and PostgreSQL.\n...\nSirius excels in implementing and optimizing these open-source RDBMS solutions.\n- **Cloud Databases:** Leverage the scalability, reliability, and managed services of cloud providers with options like Amazon RDS, Azure SQL Database, Google Cloud SQL, and serverless database solutions.\nSirius provides expert cloud migration and management services, ensuring your data is secure and accessible.\n...\nSirius can design and implement tailored data warehousing solutions to unlock valuable business insights.\n...\nSirius has deep expertise in deploying and managing NoSQL databases for diverse applications.\n- **Big Data Databases:** Conquer massive datasets with Apache Hadoop and Apache Cassandra, unlocking insights from internet search data, social network data, and more.\nSirius helps businesses harness the power of big data with robust and scalable open-source solutions.\n...\nSirius can architect and manage your data lake to ensure data integrity and accessibility.\n- **Real-Time/Streaming Databases:** Handle high-velocity data streams with solutions like Apache Kafka, Apache Flink, and Amazon Kinesis for real-time analytics and applications.\nSirius provides the expertise to implement and manage real-time data solutions for your critical needs.\n...\n### Why Open Source?\nThey provide:\n- **Flexibility:** Choose the right tool for the job, without being confined to a single vendor's ecosystem.\nSirius helps you select and integrate the best open-source tools for your unique requirements.\n...\n## Sirius: Your Partner in Open Source Data Management\nWe provide all the services you need to implement a successful open source data management strategy.\nFrom initial consultation and planning to implementation, migration, and ongoing support, Sirius is your trusted partner in achieving your data goals.",
+          "source": "web",
+          "title": "Data Management Solutions",
+          "url": "https://siriusopensource.com/en-us/data-management-solutions"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "**Aiven** is a strong fit: it offers managed open-source databases such as PostgreSQL, MySQL, and ClickHouse alongside Apache Kafka streaming, all through one platform.[2]\n\n**Instaclustr (NetApp)** is another option, combining managed PostgreSQL and Cassandra databases with Kafka and Kafka Connect; it also supports OpenSearch and ClickHouse.[1][6]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_1b39af33-aa16-4949-9a7d-24886a69f61d",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 6e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 4e-05,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.0011
+    },
+    "input_tokens": 5856,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5853,
+      "cached_tokens": 5853
+    },
+    "output_tokens": 80,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 5936
+  },
+  "user": null
+}

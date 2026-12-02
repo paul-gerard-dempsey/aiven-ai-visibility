@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:47:34 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=16483",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Cutting managed Kafka costs without taking on the operational nightmare of self-hosting requires optimizing five key areas: **storage**, **networking (egress)**, **data design/serialization**, **broker configuration**, and **vendor/architecture selection**.\n\nHere is a comprehensive breakdown of actionable strategies to significantly lower your managed Kafka bill.\n\n---\n\n### 1. Optimize Storage Costs (Tiered Storage & Retention)\nStorage is usually one of the largest items on a managed Kafka bill, especially when relying on high-performance local NVMe/SSD storage provided by brokers.\n\n* **Enable Tiered Storage (Remote Storage):** \n  Modern managed Kafka services (AWS MSK, Confluent Cloud, Redpanda Cloud, Aiven) support Tiered Storage. \n  * Keep only recent hot data (e.g., 2–6 hours) on high-speed broker disks.\n  * Offload older historical data automatically to cloud object storage (AWS S3, GCS, Azure Blob). Object storage is **70–80% cheaper** per GB than broker-attached SSDs.\n* **Aggressively Reduce Retention Times (TTL):**\n  * Don't use Kafka as a long-term data warehouse. If downstream applications process data in real time, reduce topic retention to 12–24 hours instead of 7 days.\n  * Archive raw event streams to an S3/GCS data lake (via S3 Sink Connector or Iceberg/Delta Lake) for long-term query access instead of keeping it in Kafka.\n* **Use Log Compaction for State Topics:**\n  * For keyed datasets (e.g., user profiles, current configuration state), set `cleanup.policy=compact`. Kafka will discard older updates for the same key, keeping storage footprint proportional to unique keys rather than total event volume.\n\n---\n\n### 2. Cut Hidden Network & Egress Fees\nNetwork costs (especially cross-AZ data transfer and public internet egress) often surpass broker compute costs on cloud bills.\n\n* **Eliminate Cross-AZ Traffic (Rack Awareness):**\n  * Cloud providers charge for data traversing Availability Zones (AZs). \n  * Ensure consumers use **Fetch-from-Follower (AZ-aware routing)** so they read from broker replicas located in the *same* AZ as the consumer application.\n  * Keep producers and consumers inside the same cloud region and AZ where possible.\n* **Use PrivateLink / VPC Peering:**\n  * Avoid routing traffic over the public internet. Access your managed Kafka cluster via PrivateLink or VPC Peering to drastically reduce data transfer charges and avoid internet egress rates.\n\n---\n\n### 3. Reduce Payload Size (Serialization & Compression)\nSmaller payloads directly reduce network egress, CPU overhead, and storage requirements across the board.\n\n* **Switch from JSON to Binary Formats (Protobuf, Avro):**\n  * Verbose JSON payload with repeated keys wastes tremendous bandwidth and disk.\n  * Switching to **Avro** or **Protocol Buffers (Protobuf)** with a Schema Registry reduces payload size by **60% to 80%**.\n* **Use Modern Compression Algorithms (`zstd` or `lz4`):**\n  * Enable compression at the producer level (`compression.type=zstd` or `lz4`).\n  * `zstd` offers superior compression ratios with low CPU overhead. `lz4` offers extremely fast CPU speeds with good compression. Avoid `gzip` (too CPU intensive for brokers) and `snappy` (less efficient compression than `zstd`).\n\n---\n\n### 4. Right-Size Configuration & Producer Batching\nPoorly tuned clients force brokers to work harder, requiring larger, more expensive cluster tiers.\n\n* **Increase Producer Batching:**\n  * Small, frequent messages create high I/O and CPU overhead.\n  * Increase `linger.ms` (e.g., to 10–50ms) and `batch.size` (e.g., to 64KB or 128KB). \n  * Larger batches significantly improve compression ratios, reduce network request counts, and lower broker CPU utilization, allowing you to downsize cluster nodes.\n* **Audit and Prune Unnecessary Partitions:**\n  * Over-partitioning wastes cluster memory, increases metadata overhead, and slows down cluster recovery. \n  * Right-size partitions based on target throughput, not arbitrary rules of thumb.\n\n---\n\n### 5. Evaluate Managed Alternatives & Pricing Models\nIf you are locked into a high-cost provider, you can switch to another managed or serverless alternative without self-hosting.\n\n* **Consider Zero-Disk / S3-Native Alternatives:**\n  * **WarpStream:** A fully Kafka-compatible data streaming platform that writes directly to your S3/GCS bucket without local disks. It runs stateless agents in your cloud account (or fully managed) and typically cuts managed Kafka costs by **70–80%** because there are no disk or inter-AZ networking costs for replication.\n* **Consider Serverless / Pay-per-Use Models for Low/Variable Workloads:**\n  * **Upstash Kafka:** Great for low-throughput, serverless, or dev/test environments. You pay strictly per request rather than paying for idle provisioned capacity.\n  * **Confluent Serverless / AWS MSK Serverless:** Good for unpredictable traffic spikes where provisioned clusters sit idle 80% of the time.\n* **Evaluate Redpanda Cloud or Aiven:**\n  * Compare pricing models. Redpanda’s C++ engine delivers significantly higher throughput per core than standard Java Kafka, often allowing you to achieve the same performance on much smaller cluster footprints.\n* **Purchase via Cloud Marketplaces for Discounts:**\n  * If staying with your current provider (e.g., Confluent Cloud, Aiven), purchase through AWS/GCP/Azure Marketplace to count expenditure against your committed cloud spend (EDP / Committed Use Discounts). Commit to 1- or 3-year term commitments for 15–35% direct discounts.\n\n---\n\n### Summary Checklist for Immediate Savings\n\n1. **Quick Win:** Set `compression.type=zstd` and increase `linger.ms=20` on producers.\n2. **Storage Win:** Enable Tiered Storage and drop hot retention to 24 hours.\n3. **Network Win:** Enable AZ-aware routing (`client.rack`) on consumers to stop paying cross-AZ egress fees.\n4. **Data Win:** Move from JSON to Avro/Protobuf.\n5. **Architecture Win:** Evaluate S3-native managed alternatives (like WarpStream) or serverless offerings for non-baseline workloads.",
+            "thought": null,
+            "thought_signature": "Es8wCswwAVjVB3tpwG0tRwRNQTq9LxWaT7OJpewRGJQe-iNMqweU8_mBsVH5a-7Y6SXU9R1A9-YPoup70CCcKjUaUV9RoppTLtCWoZOTkV5UYa0d1HB9aUi73K1sQeZshH2jS5fWaLci_aLwbKYaqZlfVqFYZEv8natON72IEqTy2suUBVybJLa_HeUH_Q1onZb21D26KBTl0SlGN4wSgM-ovuD0-ju6szHewdABKTdqrlaZTzA-fU_VHWva3ZUQUu9DmcLMQ1mllJkNm_0GH8PYwgiFuHJVZNVHutm49CP5y-ES7IFf1kg804NCFhknRG1hPMDwbkfifVbPr5-KfJPuztyCPrniF-nn2Qu-4OxmBVs8LZkLk2clKTeP-Uk2M4tjueEZXqOfBSd26jrj6cCHTx8QYb_4NT8ZB_FS3RfN3_Ek3z5MCSCacDiPKXsbxZcfOGonzR_9QAu-DPiNHs5NTQa89V70SKs6Avleos7ghBLbznq9YDaYL_m9e85ctcWVgItfQMKJFPtIUXBpuAe5PnQ_Oc4rc_Vk6UGVakiaSrF8h1i9Q7ZGysLBjC0OmESglaE11k6X8qDp4EXc0BNJHboZ3dnucxxonEHPjRVUgJA5FINiGXXm1yb9gXkSVtJUgD_4ZV-BvpxrQwGNln5_vSUohc9LiqK1110gAd41kLjVKXOYw2Tg7fuTl9GxA2Kz2Gjqdc9ZOVrGmOpa2z8dm89nuZ73qm9GuUtsZscfxuxEJMzHOulPYpPjxVAbvEjVZwrnbPqSAxlkkdxpvNnzDSBkuDvizNXbnqZLPw29tp8u7hqFQI8mvdFy7EC9br7Fnx_LVJA-KONqVIlQSHsQbBFqGKCroAP8zi1hGzjcO4gY22LG2WXCL4q2SqHt-Hy6sJLAt7L7oKU2DmkYig8rnYDRW2ztrfjdBE22rMuaoxhmh6a7Ykd_2bO6LATBksC8it6qk5Rmu6yZwwK7MaqaOsrM89CABpWVcyqVQwj2OFiUCqemSKnwrIhV8Rda_G0CX5WSEJzbvMneZix0zz_lKVk3YjktBJR_9cp3uQdxd4jBOWEJ0IlYVXG_1QBijZxIlsGniN-6_SQryhhOH5p-MtBpOEWfAewFBZuzNVrD7kk1XPwpIBZTEdS6-bAkv-WUUACu2rzx0dGNGLz6IT9JWOemV4mNKemmm7JxNmNi_bI5wlZ0EA9QD-1JyRl69QrKPnz4A-_8Sb_WP-VTi-4DRKmgrUilQi7pdh0k8oI3BXG9mAUiHyNnPVpkiAaBBj9vcX22zwIi2W3H_V6LMYjqwqT7j6G5NHKv-SF0g5Q2GdjCW0rZMTyAQcHkwro8F58_NiH1EIjJJ5p1f_kuGW3QYCLkzDWKTUBk-7lq4KzI9o2MIhT3cIPQjYXrKXgiZy17GbqEIfLfndyGcl4XyUvCRcdgk6702rH-TSVMD6jkfQQcPLzMWhA9Rwn5Y-sYdzd5jLtb6EPBvojsFO-xJzZ2SxK3iXWWo4HqOD7fxcmI7CUIfdnvNbyIL3zU5aw-2svUBeQyNscwrttOLybipycJdWMstSfNp4bTLPbtAjHu0nV5h1CB57JXWAEbmmu2a8pk4X949pvbgwNUuBdFQ1dkFt-NEZO-8qB8XJL8oXxe25Bn4AaGM7LF_Be6Yy6U40W116UxNqy1Ay1gd0TnW9SLFXkELPIVcC_lSj0kfTcLW4U4czFC3lJFvRAB7ySlzMWtYHEbQEdPWjT7g5FEtm9pMu_Kwv64OSlKKzKwL76zp-Kgsq0Wf3xTMdUmvr6rzXwFv1uvwKXDOkmFR0RUkvViGO3M7P76s98hF89XzyqHiVS4dI3rEE4B27fUeFUGG395_cDat5cUbrqU0oelPmeTk35OQ3CGe78RyVeLn-ymA4MnDPe1GzWKuNM-C14o82h9ClIGhxRYWOdSjg156G8_K51AF7P86K9mrb8mI1d37R-X-Re6YTWhuY6SVGlXsabWu_ZCl2pkQU9dxXPu7WABKLRqO1LTa8p0rs-PUgmneA1SLAbNgUMd7bHr7VaxA4XfxiL4U2TegX2b4Bk8jwR1mKP-GgcHQXy24oWrEkxjlmeZBPrNdNdrm-D3eMZPFom3iFiHYhfL3FFxWDoDBx9t5M8Sfnfcq1a1hChF3t-ijB6teYSYTIKkLruSZdUFg4BPgBgUKMH86-dtKTOPiV9Q4fg9jL-J6dU2ywhyXStA58xINDE0P_b2Ft3ntlOZB528YXodSAt_7yVdKJ1F8KEpJxtgZSek7xyQjeYnOeXkvVuUlM1o53gk9YRAq5HirYZVUE44CRYDk71OSBMXVOcsmNT6K7a0jpkL5JmAxB2-I9GDOj1AGmXwcpRo_uPrlPiMSZHRduz-Xk7znjEzy3-ogbpLnxQhn0VjiK6BNGyDh7ut9CWNnAJKmuSmejvN5OqNnGtPEaXHvBZ6YgfDygejfE12uuRV97c_aYF5Wp6EnejgQPDyEajRcTqTHeCqTRwRHSN393Z8mEFGwUjf4gB9wgj8ZC6fI99FH1_6Xgr87q1PEZ1SdCsRy8dAjH2r5PicZzq-gDpuRj634eXLTyIc-bjp--8hC1r1dpUwUhBgR52JlGznu9dDVa-mTOqWzfMWFC35w52yJm0o5LJ9_iorIdbJ4ToH0OqMA3pt8fKYed4PFflfqXFADg-rcsrovNrbyRtDhGs5yH_b8azZsXEOjPnQzUTZnbaF-TIOigMuX7_ZzoBgorE-yLrkw2QSjBCjsJUSD_wxBGe9SxtotlPKBHCr4kUd3cvM282R7dFTarlWjUeb0W6lImo6SF05FNOgEw1SOOKArFjMNYdh2KBECSUmd23hlFUnrf2RVzWnELkdqol9ka9r406m9LBt27lXz_7IztkVaHFnrGmli5yaLUOUM_TPIx9spKm23GqAuLcyR4OewegdSdG-n_fijYCWtLJvT6GsO_WcjRS_Z8A_W_okZWI0N_KeCHEjin_9XHLaJ0HMyDSyAFs6eY8fEOT-4BrQyVchn0J0H2WF4V0uHsUwV2Rf2WVY1WLifeuRO0LEY1mDhyGf7LcryLKG4HJaAUluuV56Zl9GV3bH_yVKYCiYJ4jdr4X5zDUQBl85npR1ewBf8SpTz56r9JPyMZZUxrF8V9moXPwDReXML5WMQB_RyeHzq9Nol13dClsRS0feWfRBg2xDr7jsZP63WNWiqMFBrWxK_OcgcgUA1vnz814bbLJNwJwQN-1zQAh8YEnlbTiugegDTMz6AiXXug1i1aZsBBRs-SKtgCDGkURnSge5TD8vB7o6xqwmbRrEMIWch701OkioZGHmu9ehQBxEdjs5bPo6S9S8po3jjkgJY-7IP1CzhvAzXMXbuCKDprAAoYK2tKYZHUblOXsp0QTqOwF3zNlje6Ke1tCkMmjlkh1QJSvKjXKWriVLz9oBahi8Q-i5kv-S17uPz5xwnLSVX5wLX1--SzvHhgv07XLBaTH5-vEu8O5i4sPmLQw8N7gXMN2sYkWsnGP6vh6NuUAguQSaPMwOwFUELvyNvAl1zujyRijI67y2oeTsylv2YosLzcKqhN2Zj5g77lhQ_7DoN5539u-VeTvyGtnsJ94QE697cKqY6UBk0MuTVw9QN3c6B5HyYuqL8ZA9jFUosQtptTnSPE-ECnhYLg9fVOMmKsWF9i5aHBkmdz29cPHw17oxr7zUdD8iTnIziuWJUP3J1Y1v4KKzBljgdSke0Veeiw9C7Er5CfMGJp2O0aZowoQ132gwrjVsBrO41DJKPHQLnxPFq4ZNJG6j76geVPeUO66gLHtxyjDWl2r6oucRtbx8BaFnzP-9OX39ZMB92v9o5sIs30cVyZUXae7nx-odaEDny7JbzLWKxiQDtheNTKbeq21ep7nsKEQc_pgoaOZgGf6kqoCOyM3v3eQUV4PuR-RRqLooyZvmG3hjRsFyehe_yf7DRc88WRrymHTilrTVNCuGCwSW_wmwsVQwgNEDu_bcswjO3Wbp_loGzPOt7I4LFLoRP09ebGpcT6lxHBtoQxREYb8yYTHvHmIOEnU9f4UtZXZk3qvz0RqC3SkO6lRhS7RZyiHfBID2TJs59TrNat8KRy3nnemm9IGNmlNVwGvtF6tL3oG2GsIeqHqXz5XCrpHh2aVxydwneM0ir8zmQeqzAILYBFzLVa-lkGc6f3k2KDykgQsuJCVhN2PBGnP83z0dGe31cbj35pnwzp8DYk3qVz47QwXwNFSebRXdigDr94lSriYSB2oNLmt-JZvIG5z1fV240ojXmNnl1Qq9pKfgY9IuaBeQBS3YitpSCiUDItF7qUPEywg7cSprx7KTaXVfpnazXkyJSlYJ2WeLETQHI3itg0DZNCY_VBAVk-2wvOk5orFOcBJR4q5nx23nJl9wlPJFllSL8BX-AK9SWrmPDXRiXz1s_u8E-wRHtAp6ediRDsmK4af4edkvoB5jS_z0ML-RlelH5ksADADVcisPDMroWS1JlhsZkFgT027VElhFX_NqNUBRTFuOd3vvego0ZYg9u5u6-YY7JLuQ_fgwqDSqX_unZli8R_pZgNmehl0xOXeJNpLoP8PkUQAZWCQJVPO4kOvadg_0HmFbvHjTzj3oMjGCu9UQt2NaXzY_slFJiCAgz0O6yUdHgEvMzNPM5e6XVUahkksxjuo3CXa2f46fVE7RIveVp6f0vdrPM7hmEbdquMX3sxrZMY_4SaPYx8mUpgm5mDN6UM-65Y9vkjXn9NYxievOw1dscWtQ3gePpNaxcYWZOdztHTOJ-nUotY3bfai1vWBIPyOH-yEjsRYWvLHBI_kj3HsUJroKrWZLI5V1mYX8v--GLkSxnoPF-2iVVNQOTJ1mYDxCvoFWTt8R2__XEnGYEt0XjfeGlX1ZT6_RAEj70olMG3vb0_7kRYzBaKWLubPHd_hWUyQHnNrrg0Pv0LDPChl4l9yxQfarK7WlJiUmWECEyOiZMSROQNneWq61kla9Q8yCc58G4UloF_vvVsSHOEm9rLP9U24PI092xntJxM4B5XRcwr_-TwCY8L7dE8r_sexgKFVCgjLnAvSO-8NjC3bvYsSXMWKxEfp468V_vSz2S1DHyREvgtzIPHbVX1yTxewbt4FVLTUYcUepUY8u0J0i2aumVimJcrfZJFsjDSXywp-JmyFOeCauouh2du23RsHE3aVSPahTFhTDRM8uidcrmMLydN_YS5FZuZUu9n75EOmQ3-OE1k3x0ZAW1LubzSxwtuSeNDU9OGP8Z16XlhfCJ2h70r_SHYW-EfFRCZoqZ2QdMKpdriiKYOGtqGP-PnBqY_ukV5CVxF7nagdOp36LRx9534ntDx_kxuY_Kh8PLJEd4OUrBRRh2Tjl_sbzDqZQFXtud4rzbRI6ckaqPgmDuEUQRFW44ruSNPJ3Qnw4dDT6qSaKY77o10dkJ2kpUfkVy5ZVM5F1BqjUezY-PK1WpxukH4yqCSts0Qpao3fKwlIzqgi1Ub1nalVUe0Duj64Rb-52Gz_oiBK-t2wLJanEI9MO6M3mNS-029o4grnzHv3F40cCJDLXHDyJ_Nkm3018N2PWyojUrLAmp33XubY0m6xAeXxnKlGoNwbCXEzC5LT-12-noQEYfPMRonQVhyhMuvOOMLXMJx-ljt1qdvyCiihnrAbWA_8ocf4GSKSWqORUwM5XEzrlLhcBgceamvnNKtIf3T4jlgpAMsdPNtwv-xPbdpLKSlhWmG8yXt_kP48amj8W7zFPAZmniWQi9RSgr2UB9hh7czLiKjxs2Pdm1x1AA-SGlMwbpwdCzCnWTJftMQk40qubtY3gPLP9i3Q8BDw0ZKoLALLRvxpRB1SRCe-fKR4znqFygPyWHoaFlHZmywYAdg2JnX1jpPonzESjE7z2EqxEQ7fYtUqLaEoAWfWZJzzStyzKdlxS9YJ6AJehbVH0A4JWfOhcm_HOs5Eu6Q5xlb3PCd0gixo9QkgcTddA3oKe4qbfcCRZzF44Licid8fDaWhS5elXnVcUTzMShtmMe6gOcZ1IWARP37974Hw0MEwtEom86cqC00lEMx-P5V82hPnoXpu0WIWt8-5JqSRoWXwo8hh9ReWOEKURRzUs-KQADb4Js_KOt6J8uVi6Fn0yrWWF2Ke31-b4Mw05qvgdHE7DQQGAFlTQIZlKXejA7vB3ZP9ChxBKW2kw5_1nRf4-v3t13gEoB5K9ZqhNVdsKpsShO2OCc1PZ85WrFwl46r9dOxVzFi3petfH5-lR4lgYkaDZaIAjKD_bpQy-ZdFbWFdyVqg2dBmYsNZfBUu7CKzC8ipF83QonsFqBUaAj59HJdBpYObNW5od3Zrayk-MuK8VGITbF02R96PIvxX3uyjekcIUJtOwVMiGnLaRIhVe6KcakY4d3u1g8lsKux41jWpqoTaB4gHLRc5kMXR6fXkmYZCVvjRGf3PPt737clozQEyd8gRP1-4xfORKPSOe-KrDwr94DshR8v5OPpvnIzieBR-uuvXXx9XkxmHzu8yasS1vtjzkXIjIsHbuzWBF2Vo_FfK9FD74-fxrZzYFroZiYlmsv3O8HU2QFSosI0-OMe1x_9JNtVVIcpzSe4fF_NE-oYgzbtvRlCKNBIfz-73vO40GuIP6eBmXeUZmSu1m0JBomsPOsedHOm-wE6kH2vjHBBEosqiV0WtWGMJRgCehKY6YwsSEuS59vck4qwvGCgffF8GsJqmimiTlkxa_3AHpN1M_1nQlfafCduEz_XWJmbJtOejtdW7LM6vGNPxqtQPxRj04xhyQgtDx4uNJl_rTB7p2GnM42qKILfndpQflFbR7mic8SRHf_wADsGnDvQXUR1-zZh3ZgwaWsKe6EbQKmka26BF7CQ903djanNLal1DfGy_4CKmg5P1SOUE2w5CXp2kDVQf-XL-i6oiBABG3cag65_6K5gga5HZLAA_UvdvicRtoyurC2PL3lWGuEWZhEYX_tk8o0S0ymshDa2RqG7pi_7i-unXWE2yQYjjvqwqFuKy3cjpbkNFJPEGwlsJSkARON9BHJbvqEeN6Fgn9CyXZDl7Xj__fW-acY4wzh0qP6cgFSZpKgGfrPa_GbpiTLUW2X6rTxEdZiEps2hruetQeRze4vyZmKo5ff79p7X3ozDI-6txiESac3FvVMdb9qoXvE6oX4bAElZP-JjLYdHdCiad5hrRdPcr53GKwy7qZdS50Ln5rgsXU7ZgDN5pPlZZewULmcjiJBbU_FvsivU9JTWLZqxCxBxB9sNWeG4zzvfho0kCeRM3MvNjlxJNdzmtDarpbTinEBk9xD7iarXxQs1KY9UqSOmwkL-lb89UQg0ssb9IeJGPol7hC2KlEQ9VYAi0H42oM8HVLS91LGMG_0E-jcymfl2KAQ6C4MSq3UlYa7zUNel2hv0IyWFyeJtqkyzQTyJmj25FRVX979vcwdjEG-KNQJcVAhTEuKnxonYZxVHj_pD4mjo-sUDBFDl0BB6Dv0326uesZBjnjtXbARF6jLXon2qxWYUuPwnnshoWK_aY2Jn6K3YVUJQH46iIUl-n8daxNuAAvSW2qZ_WnPwehh1VVla62z_9umppOy8lc5ueCgSS-8CCnD9jH9Yl993sERkJ5y0rnD1s4iFtCZlZcvOTHBVuzRRhd5tkojkT_tffHg8bB2_y7zR46Y9jBPact1XfTV3KOiQNwMBjoO2_8DrZq1thQQJCtxdVmIw7f8cYKWOeZnUU9nz1sioOWWOIFnE3V8jl1L10gK-e-tiQcbYmTgTh5GFlG_4AEq7yYTxde0B9ajRXG6r4ltbT0279tZEE1IcdEvolgEtPTvKZlyeBXHhAOapyLwXKSuEIaXJPkpDcYDgYS5zT0AsnuI1zDVg7m5tYs9v8vIMk2C6Pm5fXKRpxBIyI2Oegh8GIuIUGPodMjS2NLdWvF69aSlpC7pb9IUZUrmmkhycKrW7AZo2EqvcoDpCnBgIoL2RgSqp57R2MxB3OFGNYASD_WmtZ2ujuPHzTYV5MCm_aoD5r2bbTiOVqHughiG9MV4kioTu9-o7QeKbHtF2YdO4qNwDHMEKk_poHBoKKp8zjLVaEvwzuRX0llRT9ZAS_Eow0PJhj77718EAZU3Xbp-fmRIx2AGWtCXzfbg9snH0GNY4pZMvCLKepDG5BcQgREphtKTVxJbwEszz2ShSGLIIGIS72hDQBlIaQ6hihGiRuY2Oqa0kV_KvZBnVUG5S1GUYZZJGYFCwzL67Bugtd2sx0csOIKLKeDjEvudPLdS6yyC8t9zzJG_EgdH7N_KtQGrVMhMDdcuA==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "ZkAPa83zBvbsxs0PltbauAc",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1413,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 14,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 14
+      }
+    ],
+    "thoughts_token_count": 1456,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2883,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

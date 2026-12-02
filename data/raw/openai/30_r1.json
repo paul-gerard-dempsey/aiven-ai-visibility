@@ -1,0 +1,170 @@
+{
+  "id": "resp_0206e85313145797006b0f530c750887d2a71b70e4b6a263c4",
+  "access_programs": null,
+  "created_at": 1796166412.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0206e85313145797006b0f530d1d4487d28bd02ebad1d40876",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Aiven Terraform provider aiven_kafka_topic resource example partitions replication config retention_ms Aiven"
+        ],
+        "query": "Aiven Terraform provider aiven_kafka_topic resource example partitions replication config retention_ms Aiven",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0206e85313145797006b0f530f243c87d29a40c3f4ee85b8d8",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 298,
+              "start_index": 168,
+              "title": "aiven_kafka_topic | Resources | aiven/aiven | Terraform | Terraform Registry",
+              "type": "url_citation",
+              "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai"
+            },
+            {
+              "end_index": 2000,
+              "start_index": 1870,
+              "title": "aiven_kafka_topic | Resources | aiven/aiven | Terraform | Terraform Registry",
+              "type": "url_citation",
+              "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai"
+            },
+            {
+              "end_index": 3748,
+              "start_index": 3618,
+              "title": "aiven_kafka_topic | Resources | aiven/aiven | Terraform | Terraform Registry",
+              "type": "url_citation",
+              "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai"
+            },
+            {
+              "end_index": 4919,
+              "start_index": 4789,
+              "title": "aiven_kafka_topic | Resources | aiven/aiven | Terraform | Terraform Registry",
+              "type": "url_citation",
+              "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai"
+            }
+          ],
+          "text": "You can create a Kafka topic on Aiven using Terraform's official **`aiven_kafka_topic`** resource. The Aiven provider manages the topic directly through the Aiven API. ([registry.terraform.io](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai))\n\nThe following example assumes you already have an Aiven project and a running Kafka service.\n\n## 1. Configure the Terraform provider\n\nCreate a `providers.tf` file:\n\n```hcl\nterraform {\n  required_providers {\n    aiven = {\n      source = \"aiven/aiven\"\n    }\n  }\n}\n\nprovider \"aiven\" {}\n```\n\nSet your Aiven API token as an environment variable:\n\n```bash\nexport AIVEN_TOKEN=\"your-aiven-api-token\"\n```\n\nThis avoids hardcoding your credentials in your Terraform configuration.\n\n## 2. Define your Kafka topic\n\nCreate a `main.tf` file:\n\n```hcl\nresource \"aiven_kafka_topic\" \"orders\" {\n  project      = \"my-aiven-project\"\n  service_name = \"my-kafka-service\"\n  topic_name   = \"orders\"\n  partitions   = 3\n  replication  = 3\n\n  config {\n    cleanup_policy      = \"delete\"\n    retention_ms        = \"604800000\"\n    min_insync_replicas = 2\n  }\n}\n```\n\nReplace the project and service names with your actual Aiven project and Kafka service names.\n\nThe configuration parameters are:\n\n| Parameter | Value | Description |\n|---|---|---|\n| `project` | `my-aiven-project` | Aiven project name |\n| `service_name` | `my-kafka-service` | Kafka service name |\n| `topic_name` | `orders` | Name of the Kafka topic |\n| `partitions` | `3` | Number of partitions |\n| `replication` | `3` | Replication factor |\n| `cleanup_policy` | `delete` | Delete expired log segments |\n| `retention_ms` | `604800000` | Seven-day retention period |\n| `min_insync_replicas` | `2` | Minimum in-sync replicas for producers using `acks=all` |\n\nThese are supported configuration parameters in the Aiven Terraform provider. ([registry.terraform.io](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai))\n\n## 3. Deploy the Kafka topic\n\nRun the following commands:\n\n```bash\nterraform init\nterraform fmt\nterraform validate\nterraform plan\nterraform apply\n```\n\nApprove the plan by entering `yes`.\n\nOnce applied, you can verify the topic in the Aiven Console by navigating to your project → Kafka service → Topics.\n\n## 4. Create multiple Kafka topics using `for_each`\n\nIf you need to manage multiple Kafka topics, you can avoid duplicating resource blocks.\n\n```hcl\nlocals {\n  kafka_topics = {\n    orders = {\n      partitions   = 3\n      replication  = 3\n      retention_ms = \"604800000\"\n    }\n\n    payments = {\n      partitions   = 6\n      replication  = 3\n      retention_ms = \"1209600000\"\n    }\n\n    notifications = {\n      partitions   = 3\n      replication  = 3\n      retention_ms = \"86400000\"\n    }\n  }\n}\n\nresource \"aiven_kafka_topic\" \"topics\" {\n  for_each = local.kafka_topics\n\n  project      = \"my-aiven-project\"\n  service_name = \"my-kafka-service\"\n  topic_name   = each.key\n  partitions   = each.value.partitions\n  replication  = each.value.replication\n\n  config {\n    cleanup_policy      = \"delete\"\n    retention_ms        = each.value.retention_ms\n    min_insync_replicas = 2\n  }\n}\n```\n\nThis creates three independently managed Kafka topics with different partition counts and retention periods.\n\n## 5. Import an existing Kafka topic\n\nIf the topic already exists in Aiven, you can bring it under Terraform management without recreating it:\n\n```bash\nterraform import aiven_kafka_topic.orders \\\n  my-aiven-project/my-kafka-service/orders\n```\n\nThe import identifier follows the `PROJECT/SERVICE_NAME/TOPIC_NAME` format. ([registry.terraform.io](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai))\n\n## 6. Production best practices\n\n- **Prevent accidental deletion:** Add a Terraform lifecycle block to protect important topics.\n- **Pin the provider version:** Use a tested version of the Aiven Terraform provider.\n- **Replication factor:** Ensure your Kafka service supports the configured replication factor.\n- **Partition count:** Choose carefully because Kafka partitions cannot normally be decreased.\n- **ACLs:** Configure appropriate producer and consumer permissions separately.\n- **Credentials:** Store your Aiven API token in a secrets manager or CI/CD secret variable.\n\nTo prevent accidental topic destruction, add this inside the resource block:\n\n```hcl\nlifecycle {\n  prevent_destroy = true\n}\n```\n\n**Assumptions:** I've selected a classic Kafka topic, three partitions, a replication factor of three, and seven-day retention as example defaults. Adjust these according to your cluster capacity, workload, and retention requirements. I haven't executed this configuration against your Aiven environment.\n\nOfficial documentation: ([registry.terraform.io](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic?utm_source=openai))",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166420.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10603,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1102,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 11705
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

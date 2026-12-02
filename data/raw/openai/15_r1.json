@@ -1,0 +1,149 @@
+{
+  "id": "resp_0e98ef379a9b8f64006b0f3323801887d2be91ca44f01a42f3",
+  "access_programs": null,
+  "created_at": 1796158243.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0e98ef379a9b8f64006b0f332424d887d29a94043daeb9eaaa",
+      "action": {
+        "type": "search",
+        "queries": [
+          "multi cloud managed PostgreSQL no vendor lock in Aiven Crunchy Bridge EDB cloudnativepg managed AWS Azure GCP PostgreSQL portability"
+        ],
+        "query": "multi cloud managed PostgreSQL no vendor lock in Aiven Crunchy Bridge EDB cloudnativepg managed AWS Azure GCP PostgreSQL portability",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0e98ef379a9b8f64006b0f332839f887d2bbd939684880f811",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1056,
+              "start_index": 997,
+              "title": "Managed PostgreSQL as a service | Aiven",
+              "type": "url_citation",
+              "url": "https://aiven.io/postgresql?utm_source=openai"
+            }
+          ],
+          "text": "If you're looking for **fully managed PostgreSQL across multiple clouds without vendor lock-in**, prioritize providers running standard, open-source PostgreSQL rather than proprietary PostgreSQL-compatible database engines.\n\n## Best options\n\n| Provider | Deployment flexibility | Management | Lock-in risk |\n|---|---|---|---|\n| **Aiven for PostgreSQL** | AWS, Azure, GCP and others | Fully managed | Low |\n| **Crunchy Bridge** | AWS, Azure, GCP | Fully managed | Low |\n| **EDB Postgres AI** | Multi-cloud, hybrid and private cloud options | Managed options | Low–moderate |\n| **CloudNativePG** | Any compatible Kubernetes environment | Operator-managed | Very low |\n| **Percona for PostgreSQL** | Public cloud, private cloud, on-premises | Self-managed or supported | Very low |\n\nAiven and Crunchy Bridge are particularly relevant for organizations seeking a cloud-independent DBaaS. CloudNativePG and Percona offer greater infrastructure independence but require more operational responsibility. ([aiven.io](https://aiven.io/postgresql?utm_source=openai))\n\n## Recommended architecture\n\nTo minimize both cloud and database vendor lock-in:\n\n- **Database:** Standard community PostgreSQL.\n- **Replication:** Native PostgreSQL logical or streaming replication.\n- **Backups:** Portable backups stored in independently controlled storage.\n- **Connection pooling:** PgBouncer.\n- **Infrastructure provisioning:** Terraform or OpenTofu.\n- **Monitoring:** Prometheus and Grafana.\n- **Extensions:** Widely supported open-source PostgreSQL extensions.\n- **Networking:** Cloud-independent application connection endpoints.\n- **Disaster recovery:** A tested restoration or replication strategy into a secondary cloud.\n\n## What to choose\n\n| Requirement | Recommendation |\n|---|---|\n| Best fully managed all-round option | Aiven |\n| PostgreSQL-specialized managed service | Crunchy Bridge |\n| Maximum vendor independence | CloudNativePG |\n| Enterprise hybrid-cloud deployments | EDB |\n| Fully open-source database stack | Percona |\n| Minimal operational overhead | Aiven or Crunchy Bridge |\n\n## What “no vendor lock-in” should actually mean\n\nA provider should allow you to:\n\n- Migrate between AWS, Azure and GCP.\n- Migrate to another database service provider.\n- Migrate to self-hosted PostgreSQL.\n- Export your entire database using standard PostgreSQL tools.\n- Replicate data to an external PostgreSQL instance.\n- Retain control over independently accessible backups.\n- Leave without rewriting your application.\n\n**Multi-cloud availability alone does not eliminate vendor lock-in.** You can still become dependent on a provider's proprietary management plane, backup formats, networking, authentication and failover mechanisms.\n\nMy recommendation is **Aiven for fully managed PostgreSQL or CloudNativePG for maximum long-term independence**.\n\nI'm assuming you want standard PostgreSQL with a single writable primary and the freedom to switch clouds, rather than simultaneous active-active writes across multiple clouds. I have not evaluated workload-specific pricing, contractual exit restrictions or migration performance, which should be verified before selecting a provider.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158251.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10883,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 647,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 11530
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

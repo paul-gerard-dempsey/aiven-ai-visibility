@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:04:05 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=17612",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When selecting a **fully managed open-source data platform for a European company**, key considerations usually revolve around **data sovereignty (GDPR compliance, Schrems II)**, avoiding vendor lock-in, multi-cloud flexibility, and lowering operational overhead.\n\nHere are the best fully managed open-source data platform options categorized by their strengths and headquarters:\n\n---\n\n### 1. The Top Recommendation: **Aiven**\n* **Headquarters:** Helsinki, Finland (EU)\n* **Best For:** Companies wanting a unified, multi-service, fully managed open-source data stack hosted anywhere (including EU cloud regions).\n\n**Why it fits:**\n* **100% Open Source Ecosystem:** Aiven provides managed services built strictly on open-source projects without proprietary forks.\n* **Services Provided:** Managed **PostgreSQL, Apache Kafka, ClickHouse, OpenSearch, Apache Flink, Valkey / Redis, MySQL, and Cassandra**.\n* **Cloud & Location Agnostic:** You can deploy services in EU regions of AWS, GCP, Microsoft Azure, UpCloud, or OVHcloud.\n* **Compliance & Sovereignty:** Native GDPR compliance, ISO 27001, SOC 2, and HIPAA. Being an EU-headquartered company means customer contracts fall directly under EU jurisdiction.\n\n---\n\n### 2. European Sovereign Cloud Providers (Managed Open-Source DBs)\nIf your organisation has strict compliance requirements requiring that the **cloud infrastructure vendor itself must be EU-headquartered** (to mitigate risks under the US CLOUD Act):\n\n#### **OVHcloud Managed Databases**\n* **Headquarters:** Roubaix, France\n* **Best For:** Strict EU data sovereignty and cost efficiency.\n* **Managed Open-Source Services:** PostgreSQL, MySQL, Apache Kafka, OpenSearch, MongoDB.\n* **Key Features:** SecNumCloud certification (France), 100% EU data residency, transparent pricing, no egress fees.\n\n#### **Scaleway Managed Databases**\n* **Headquarters:** Paris, France\n* **Best For:** European startups, scale-ups, and modern developer teams.\n* **Managed Open-Source Services:** PostgreSQL, MySQL, Redis, Serverless DBs.\n* **Key Features:** GDPR compliant, hosted in French/Dutch data centers, high sustainability standards (water-cooled data centers).\n\n#### **Exoscale Managed Databases**\n* **Headquarters:** Lausanne, Switzerland\n* **Best For:** Enterprise workload security, Swiss data privacy standards.\n* **Managed Open-Source Services:** PostgreSQL, MySQL, Apache Kafka, OpenSearch, Redis.\n* **Key Features:** GDPR and Swiss DPA compliant, host options across Switzerland, Germany, Austria, and Bulgaria.\n\n---\n\n### 3. Kubernetes-Native / Hybrid Alternatives\nIf you prefer running open-source data platforms on your own infrastructure or private Kubernetes clusters (while maintaining managed operational tooling):\n\n#### **Stackable**\n* **Headquarters:** Pinneberg, Germany\n* **Best For:** On-premise or hybrid cloud setups using Kubernetes.\n* **Services:** Open-source data platform operator for Apache Spark, Apache Kafka, Apache NiFi, Trino, HBase, OpenSearch, etc.\n* **Model:** Open-source platform with paid commercial support and management operators.\n\n---\n\n### 4. Specialized Managed Data Stack Providers\nIf you need specific, best-of-breed open-source engines for streaming or analytics:\n\n* **ClickHouse Cloud** (Analytics / Data Warehousing): Offers managed real-time analytical databases with EU hosting options.\n* **Confluent Cloud** (Event Streaming / Kafka): Built by the creators of Apache Kafka. While US-based, they offer EU data region hosting, private networking, and EU compliance capabilities.\n\n---\n\n### Key Decision Matrix for EU Companies\n\n| Criteria | **Aiven** | **OVHcloud / Scaleway** | **AWS / GCP / Azure** |\n| :--- | :--- | :--- | :--- |\n| **Vendor HQ** | **EU (Finland)** | **EU (France)** | US |\n| **Data Residency** | EU Regions | EU Data Centers | EU Regions (or Sovereign Cloud) |\n| **US CLOUD Act Risk** | **Low** (EU entity) | **None** | Subject to US jurisdiction |\n| **Managed Offerings** | Kafka, Postgres, ClickHouse, Flink, OpenSearch, etc. | Postgres, MySQL, Kafka, OpenSearch | AWS MSK, Aurora, OpenSearch, etc. |\n| **Multi-Cloud Mobility** | Excellent (Easy migration across clouds) | Provider-locked | Provider-locked |\n\n---\n\n### Recommended Next Steps\n1. **If you want maximum service breadth and multi-cloud flexibility:** Go with **Aiven**.\n2. **If you need 100% EU infrastructure ownership (Zero US jurisdiction):** Pair **OVHcloud** or **Scaleway** DBaaS with **Aiven on OVHcloud**.\n3. **If you run on Kubernetes hybrid cloud:** Look into **Stackable**.",
+            "thought": null,
+            "thought_signature": "EuUmCuImAVjVB3sB386C7JqcWky4cKbH-9hLIJAfc8nYVG-qkHvBnaePnoPwQ3lU0UmKGEN_v_0PrQaFqhd3sozid9rFbM9Tc6Nr2Xv4oyJl2GjSfpIb7sOWts0DUwnftIvmRw6XNNIJecaYpTYwLEEtGy5_p_e0b2_LiEzLbPDQH7mk8LlNJQhu9loip0xH87xSXwkni8mPS7F-xCFfWFO8qm0JI-Sh74I7AB91yPHYwqjst2rg_bL8VB6Cf2S4pM1f55JE57nzxpsjkLXPLivG8bKjWo2tpIRH5q-ho_zvLHsBcq8JrvFfnRrhHZlHNzt163az46vpVSGsljuNUxO2snHHC01y_APlFZVejl-R8omD-U7xPDENbu4jJzn-BcCYEzz7no62BJMuYgqQiQiT_8MeQi30DBll-2JXt3rMcr8_jW1sgh_PbV6CBLiw3otyR3ZkPEVQHvxh2s7vWK_0l5TOG71PprO4GhauFGEuKwdXgWvPxFWQCtz0gbgjgWRlusUw9qmdwLuRlgQfHS4W9XfUa8utmtjiI27iQ15R7ip_4QLfX2OTB5DJFZez6ztcuFIIDM1JEkBe3NVX26WgwOsyWAX57CoRnzk3ojOZlfTlu60FV7ut_igC-OB4Yezs81ffeNnGC0kAj8N6hwO2Ja1oQ69f8iCO4tMGnvZDm99rm2z8qlRemdVNd8q34J--Hatw2Ts06OB-6YNrsjwb7m73Bb8VcUp0l1uKz2FF5reXQ0fNjvff8aH-Ln4wgvJsRmIMqfr4u47pvMC3DJbEv3BM2owOfCxcJItgSI2TbL1f9SiJInQpz1A4QA2izmrj0itPn-Xonkewz3xbqZ-7XWvEx8mCKyhVaZiG9mjrQcwhDecPJPODUZEZeZ04mAWmIakxJGRBdjC7j408-EAIYXXJSshgkUWa-o_mnZvYRbJrHbEyDqipg7uA5ARNMcPcZR-tDj6EUnz8bCzrR4LTlEHOBPXtetKksLVohVVEKrcRrRFOpTk63pZNHI95ieKalTSMFBYFqIHQgK7nqrUh-jcwx5Pqb7wKIuAlIqcFsqlwnPfkeYXfKcvyX2Idj92AeeaCLERbs6tTtX-VwVq1Oc6tz3cG0YYixSTz0KAfcU2n_PSzXX3QIt9AaTQxQ4vnf1wlpKqAzVQOkdX-PAHnNGOQ3JRRNLrJD9WhnfVbcoEH30ypX9mP-io2CMfKoQ3dhRM6n8kAES9z9NH37m4odteG6SpgzAIviFhQNe9ECpzRCvvk_-AanmXfu-l6yv6-vZIojoIO17LJxHtcqYMLJHidFy1T9URVRttQHW3LnGAbX_C-88g1shLOGJ2H-7f7_xlSadKvlGcmcCbdQc6460C5NGog2zr_WlY94TzwEf2D-8GMgy11kwBoslBDolnQvIQmjGXuZ1fL4ukSkHsFG1dEJZ4mijUiWEy25VfKIaIrS7DWxXH_bnZ5wqEIf0OPOJfU4LjegCY9zVbcPUCaw5NLoYKKgrGIpzeSOt6hddD2BnVf3j64YPZfoQyP2gON-SV430HU8Cou3DnxOJlV89mD5GXfeha_W1UyLL6cbbWuyY3lQW0bJPTutAZbMoWGjeE4oZV-aYQDSmn-jxXqM9oxUArDBqMJLLtB2hBEbPbZi61eC7EHa9Ux-1pWAp0dGOfEfzKAgUrY_J7FVxbp9IkjQgiAao621bBNdboY27Jc0jkQH7saVQ8nHJ7rdXwed6N_PHrQenWcBgi8IEC6-ymky8SmZrXuOKGvGBQdXhylFUvt6m6HKyBdG71AqNF48UaTkkSLrdqUrMMJiDYe7pqC_xAioQqS3RmtcUhOKD5c6gc3TT2coftgbcDPdW9YkwixFsbzLS1A-yGuWXT0IzXfXCAzRZN5vPAQ4-5vyLgItzsP5sOT_dckdd41hgy9y82XtHobF0fwRuGQkujqsqM5WUXZK8VZfNmhWAOZ52m7sgz_t2U64oXSy-CqODYcBJqMIAjTWU-uzvhkjYeZibihjYRFf6wvgApMlXGZWZPEHEFpLez9iRVZNLMeupr2mEsFfWVV6G_LDd5I95fnyflvmEQgHy8ySnVB5ULTL6oWQvpKRF9SIy4Oy9XPhsrPqx2r8rvkZEc1PkAYAOCiREAnOcRa5KfG6xGIhvis90HBIpEW4EPE7G0odLmquCzmwX6LObFUD-PbX8f7wCdWUIb2P0v2KzJUhtBmnogXEFpkrmCx6H2YoQTXOVgWF0DuvPUtzgvYvesVmCL99NNAvr5aWu9Z9pYgVx8jrpHTHJll6hUlPJWTAa82XwD8fjaSzVwPV9aTKbEFFA40psVKwsaXAoL1Mc3ReJmr105pg2z9P2i8uCasSPduIm3OXnyLtSYqaeDICUxkAUZb7-M5h_Hg8twak_5erJf4OXNg13SH36J1Euw8oPjmjiEG9m9dQ8YMMFJVnqH2EOZIRDAEUjD_OJI9jAewqjG7BzOqifwe4-s32XfOs5LgF5RU7hZIhMgh8kudPuZC9FpdPRwpbXzaaYWRiyKIsh5QZxqkBrN06EtygHKo0kSK83w1u7YAqZKs6LYOSxocqOOvLvue9pXuXEh52IUFpz6QhIQFRjIZgbm-A7yzbvIExCGUw8DQrG92CRwJbB_MVUqhWU8g6DZ79aG2eOqK05DQx36pTUgFePT4ltUdfnUeCdduUsDIIrpoZhqynpZWpPr6GLhHZlTjLr1lZfY75ucwc76ELfj-07sRTbfWmSddNx3sr2GQWe-3XxwsqD8iRkVq_POBUFw4ZiJC6hQDNfwo-rLPTUuRcKL8TIXE0rpdeBviMnOksF2KciwxcnS6cOzSoLRklxsNS2IXv_nxQl0eD-5Q7rpYoAzUos50FrI3FrWjzEUv23xMaqV3v7dGHIA-Hnv_I49zFS0OnTb5a64zf70fpOQUCClUHJwE2FZoVPqOxhRR3_s3ZAMwjD4VIiPTyF-s2p-6nToMSySSnJPThVcL4UbXjxI92hc-NZh_CXUMjpVOdASecLTG0cgNwkKlVIR5fDFRxbWuqNgqIfQwCgdu9Ju_VK5jaFUSah2D0O_XESe8rFDzluWmVlO0iVy6BxqwAVAc58ojOEbbYGxwuAFR3RHwqpQ_yqsdzdfFJCusFGaHiXMdq8Hw5n6nozTFhwXuiw6--_zOtvRZAD17XYXiOU7awTuxMDGrfaDMug8jcTSkmTFapgqVG6UR4be6j81SpeQ_gHMENokRg73Ri1h9wubC0jXOle2JBGxipb4yaU8pv_fZtyercQkT_BLq1D51ZEigo_HS8K8JZQtqM81SJqnllbGatBRou0UE8NapijiCfbJcEgBrLzOVMVtga3sT0oR7gG71CqeJhqm05a54gE5qLXSCdzwwz1bLjXNQRadhX7oW23J5EzUfnjpl1MRpR0U6Mw4Pf1Lyv_iy2kow2zP8RjwTqXy2oU4oCh31QEpRPkDsHxWdJJCAd-xy61WVM8ijpKmDgJxa7-bTjwIIBd2x5BsNnWnTXv4s1aFZLCVW_f2cj85lZuKmtXp2RGiHX13_qjvE5VSrcj1RMdg2_xttAYGGmFRqUMgfMYZeatRmy-vcn5BtYX54fjDG9mkCxqKQ50p2djctXhtJ0ETwT2m30fpHAnIFugYXlIL4NO1eFiW6xxSITu5hxnTrsmGvKbn9hm7lPVLIq4OchPp-vtleHno700kKBiVG_j1ejBypOcy_V7hoMcwtpqlaODRfGB1iJX6HNnru48pbFoW0I8gQ5wMjZm69jhcwotpOfdVWj8Rw5bA44fSZ14LU4fvBo607sMSWf-V5HtwaDLHPc1sVsxzaYMM0hXXSnSaJG5wNpfnxuclqW7ce6iNq_dUTtjV5BJ9Behsn3vyL_fYBgJZKIRFXogCyxTB7GBD6FDtIAlVS8xRRNfb1ksVElC5_fKvsqDYyj5zGsS7e8-NlcNYrlZb9mSJXk3F0tdQUp5OAef1s186lBI0UdP-Jwj_kbMyt9cw3uN10paF4dUnxoL8yvejOrQlv_jBHi1uxahwcwxA1rr0ES457feZT3zTnWCqxa4EmNNITIO7XrLDix4U08Ui_sKpgA0gWLPAO2EZBzuSN2KyFL9Fp4SkjBF8SJYorAV0bR_m7GWeZA0Cuqa7wx2e6CsDxaoX8o8FlhGnN8IEMK3SGrq3QKMyb5S2zF2Nu7ed0NSnxkwTysqGcgkWYG0uzgh_UTIRRyU_wDHnAyTk_BjLPlj4Z7C1oFcCpJGVw-goRZ1tt50hhqJ2f6KTNe1xfrxB-hWNSH11FFuRfSLlgjFKraMON4yHqWG8VVtYhcZSDyD5yspLFpb7v3zwveolodvbGTlxzfqLsWN0PVoqkHJP4FoY4vFwljyI0E1blDQoFBDS0kfd48udO6_EN4rq7TnYvCxyTl2j0_3ipwlQbZzOBpXFG3Q_zDMY6AJnwAzlr2ySjYYJcWNVm6OQYZz-uQ-oGQDVnVD1ipShTypNexFfKIT_A2z_wm2TiNTfRx_4j3QYDYlEP_CA3HMy4B6Xdqa7_FgJ090oZWaUcODpWcVclKL9-dXbCjwFZC1kwbP4MCGhUBJgz5C7YHOv9j_WvgW5dRlm4wxeocbW7eM1YZcWEyimuYF06VfjvBPzLBg_vKEUUBoKA00WAGWLOPqRIEsOfdOsSnXgd7Jxbp8dQ8bnp1PWnD_eUDjpkIrS3mIyabvW2gxS69BKEKI0y8IXxAt1NEWqynMMBeO6IDObgi4tKWDnfv47pZoceG8MXudGbvGq57hCPcw27hkEngkue030Add7N5MX1Q7Lrt43MJ9tgl7UDOSefHpvcnAUIIGrGXW89mmpC4p1qLobUKEiyZdqCggVzvINuM0aVRq789bWR8WqhCre16THhyE5-Tr0QncU_zVQSJxXPuih7z5-WkZR3JW_YArtRptitIdz2rBqodJfav9vOcBmYuNS0RJ6I2UaMwe4vIifzMtNplbTvdboorkV5z2j_gIutUGfn2kuxAIp4iOLYD0gmnFc9GgbodG2s3at4c24rnEuR8XbYhTjssiVA3E4d7mB3BimdGmFyM64tTYnX6yY_XeJT1DhGuyG7z4ofWPB7o187Po6woeIPwsOhBsBmSQmqOlMpni9QMklQmCvVyE6YpGTgLwqHQECkwKw9R3PHez-oMK0NQ8A91RWX9gVZ1olIo5Q8tZrZQUntp2pKPaHR7yPgDdaKtrT829hS4I-3jXGTksT1iAHSGCBYUVJk7QU_O_DB6N7KysEV9w1dHVJ-GWQQo7dxXLNKcT4jjvhZVqSEhTmJfc9Cc0S4h0rMzWtmuam7rEp3fed0chqj7K5KbkyELOOzHIhbVPsCs6QIKDc6Xernv2rQAve00Hkbn1S9akRRUOmp4IHCF1zwaDzPfoyaPPxi3nACDUJyW9L2tf2_Yt7MUQx16ybe-uIfKyahWldNrEnk4FkhSepNmSefnyZN0Hh_exAePfqvPe38G9MDR7OrrGpiL7aCqCLDlx950VBgsnDhiVDphMZbCV1aQQGlfNjaj6Uoo5WijbCui8ggjwzE54MJUiAgyXRmlMETJoFkDMs3EBfjMc9BOEAgBhnab6EedPEZXuSQypfmD58TrcqWdwTqhjHkIv_U4GvvjCVU6GDhiKqhwtUytGUyQl0vNtDQMhmpnJCtfcYjWhiIUQgcFpZq_B3VpcQzqKLEcU9C20SZOQVXwXbEoXwgSjgrJ16nZjb6iIdiH2S5Mxi317lN0KdURPxKdG5ecz03M2HzJ0gPFHgAY8Xee27KeWyRd2w8j2N5Q_pdHgi7620YCkhC2XSuD7-qnp54py7YEs4O22P5Mc5YXg2PNhizRy5GAam5tES3VKzXYspg-tYqZRnbrj-muDyyB4oeEsaIQq6GzSyiQlXeQY6ftwQ7LdYlxaXFstg-lq65Tg0q02pHu-_7tlyuwcYYgx6yL1wS4pSHvSgE1TB29HprNNGdP-a3056YA5RwLoFgeASoGicRQhte88Y8mOg4bQ-sOaZM_ZNXCNv6f8pUcNYhxJF5M4byzTu61dxepH5Sp6rDy6uYEiNRKOF7C0vl75xmjvPZYZg_dnxnZQbX_fnNJWzwzq9IBSCnc9htJSB2-tyYV84ID12F-DiK4LFPRaPIvU-fLTeYQ4cz6BdRIlRfn_q2uKnz1lUN45y0cRlD5qJGNZYJApQ_Nj9mQFaNBThBlmPIxEL8RpPJYwapM15QLl01B0aK_JwTmyBlUxCwmRuyE8arSZnwnxL1KEECd2pn4FBnHe6EcOw--L2aCVZ4HkzN5XyeRIKkV7CFvTkk4CBgjeiEF-bWTQH9aM9WszR0DHrEyY2-cUMdvBH1aDTap7hJ2STfJwi9E6de-np5sHPOsWIkW-Dk0tNs9_36sbwbMUypUhU3sqosnFPPmX1gSXkJsZ5tzZ6jXdRrL4DQ0eo46mN8OYelnjOQ4aAx99cYDFgLL00DiDwGAob96j5_2i-hm-zAGRvMSi4xVhbtvwqlGt1DRtKozpAJYSmi8weeLiLE5-oOvRMtgcX7nUxsx1gmXfsDMW7gQKhitAVigSosx5ZG4GUQpc-5aSQqBZhav56T_DnmCunpbU0BqrutOHwxvSc6hQDs",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "REQPa7CzB_yU3boPnL6dOQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1065,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 12,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 12
+      }
+    ],
+    "thoughts_token_count": 1170,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2247,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

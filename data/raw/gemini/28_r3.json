@@ -1,0 +1,609 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:06:04 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=14482",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "**Yes, Aiven offers an Always Free Tier**. It does not require a credit card to sign up, has no trial expiration date, and allows you to run managed instances indefinitely as long as your usage stays within the plan’s constraints.\n\nBelow is a breakdown of the free tier limits by service, along with general technical restrictions.\n\n---\n\n### 1. Resource Limits by Service\n\n* **Aiven for PostgreSQL**\n  * **CPU & Memory:** 1 vCPU, 1 GB RAM\n  * **Storage:** 1 GB disk storage\n  * **Connection Limit:** Capped at `max_connections = 20` (No connection pooling allowed on the free plan).\n\n* **Aiven for Apache Kafka**\n  * **Throughput:** Up to 125 KiB/s produce traffic / 125 KiB/s consume traffic (250 kb/s total bandwidth).\n  * **Storage & Retention:** Up to 3 days of data retention.\n  * **Topics:** Up to 5 topics, each capped at 2 partitions.\n\n* **Aiven for OpenSearch**\n  * **CPU & Memory:** 4 GB RAM\n  * **Storage:** 20 GB storage\n  * **Shards:** Up to 20 shards.\n\n* **Aiven for Valkey (Redis® alternative)**\n  * **Memory:** 1 GB RAM (with `maxmemory` set to 50%).\n\n*(Note: Aiven previously offered a MySQL free tier, but it has been scheduled for retirement. PostgreSQL, Kafka, OpenSearch, and Valkey remain available on the free tier).*\n\n---\n\n### 2. Technical & Feature Limitations\n\nRegardless of the service you run on the Free Tier, several global restrictions apply:\n\n* **Single-Node Infrastructure:** Free services run on single, dedicated VMs. They **do not support High Availability (HA)** or multi-node clustering.\n* **Service Limits:** Typically limited to **one free service per service type** per organization.\n* **Network & Security Restrictions:**\n  * No custom Virtual Private Cloud (VPC) peering.\n  * No static IP addresses.\n  * Limited cloud region choices compared to paid tiers.\n* **No Advanced Service Integrations:** Features like Kafka Connect, MirrorMaker 2, or cross-service integrations are disabled on free plans.\n* **Inactivity Policy:** Free services that experience extended periods of inactivity may be automatically powered off to conserve resources. You will receive an email notification beforehand and can manually turn the service back on at any time through the console.\n* **SLA & Support:** Free plans are not backed by Aiven's 99.99% availability SLA, and support is limited to documentation and community forums (no ticket/chat support SLA).\n\n---\n\n### Upgrading to Paid Tiers\nIf your workload outgrows the free tier limits (such as needing more storage, VPC connectivity, or HA), Aiven allows you to perform an **in-place, single-click upgrade** to a paid Developer or Startup plan without needing to migrate your data or change connection endpoints.",
+            "thought": null,
+            "thought_signature": "EpIcCo8cAVjVB3vkeYvxR8hKEqyPc5Rh8oLHF6g1nwFP-mXUe20T4KfNtOJmYqCa3cm5ul4pa9-Fex-P3HPIXUNviv9Zwq5P8g13j64DGNIXTERzrCPOBbV4MUbcvMKYGku7AOoCCrE1WzimeWwQd4EEdADxNFCIMosZaoIdaPJmuZLhDGA3UHfBJuO1tzV-CKETkFJ2a6ZXZwg4wA0DJG-vfdmRrPsZr2UJEXGttZRgl-gEzcKMy0AQpwofEOQY2tVYldGGWJREYfQ0YTeD6CUacFKUK66GilDcgCYNErauQNRs5lJhJC-5375sdgVBL7xbq0jJrbAg5R6K7rajpFkPY6Un1xOsRguzoYQGSfPGSuHN3nO0ZSQTTa_yezKlq-EQ_RbADSBG3snWbCZRcCdqIpMVXBpeN7enyxHDrSiQMIVlsDtSwEgCOzqjYBHQdJJVtzRiy5gnAQHN3Ni3L25mlgiHgVHeVUAUAApr7DQTKfDmb925_52HwWUNyFAq8gI0UNLgAQKHnsESP1Td5pfMmi5Sf6Dd0MEZ9GVoxnZ4nkhTSlRG9S2qvQ1sPbWjXMrYZe8ubaGuSEur7Da52ggUUmPL31IgrOkArmnMq6W-5blkMvpdegLOyZD-AZ0aQwSeLljae_D-nXWkLnfXdmxI7qzuZkmALf2iAi3O6YZSdwtREqzHDDOeCoqvasMX6fCe7C-1oNngMk2MHgo_b8DyMxRSxYC6w3sk6f5-TMvbDUz17_UnwxbEgzKFLqjrnloUHsvC4NT5vzOSVk6j0odzJRkkxh-8sJ9llEtTIJUPH-YQaML2AhI9jh6y6eJSVE-09IucIeqBJwJMBduF2aT3jIWS4qRbu8SmNDTmFExXeTgHwRZZn8i9rbQhoZRtjbZYvNW7kMIW6s4bGfsIL3YIy7opjottfTh6oBZItQSIKTdnBTbxgOFuHt0_mNDVGtRCik-FFpGK9FoP9-qUIDlfh2vHBmzPnMMeLbaW2OLwK81LNRuQ7kav46VL4lkhq9BApZZnHFT2lWFWeHfqaaNKVVqhFDTUL6Nq0_4SvV63_b-tW-jfETRkTmJw8TvukOGaxrnw0tCuD8lgoQG8GSBA__g_ir5DJQpskPRLup4JYKuIkuiT7e2OfEqhCAXQh-vVBhVBE_v867qRLGQJw86-9658UT5mfroGxco5NeWEUUmu2MLKQHMvT2qbI6fEN157RYIJXPzVVAZ1jIZesfmRnWdZtXvLRl3URsAFj6_15Zd_OOjg2DykSzZiRFeZtwbewu2EGOri2j3WdZoXHATY-kLYlF6OCraocdhqBeWtDtL76viCBpUu_pQgEdtP60yQohXLlRvTkiYi_eLMe-jC6gWox3EMpdws6G47dVQo_JIJgkTHhcMF_jMFjt5pZO0CoM0l_HA4cUcWpEAsreS6apkv79BNNS2iIaDa2HcFBQNCRmR6Qw5BPc7OI1vmgmzLAql89XfnundTG_vI7tNlA0MxOX11floUh33lpyFiLb21C126rJPG6IiYITufPhaMaz2OuwA5syKoT_j3abfAk6NIsoLUaDhD_UyS9l24Dd5ZOuRKn_JWv93mYpDcftWFRruq_3ncSEE1GtFZsxmq2y96-BQ9T_PAVFBB3rYHtdWkJo5xwqp-zYfxRjpG1WcEamtNuyGkJJhx6sjlO-Ga18pL3-EbX3YJLPIcZs1VeiHYSXOBbphnDUhWPCEUhXMi8q9v3_58OXBJTQ7drtCO0SJNe5aBVr5Qb0UnugQ4l6xS5PdmBDbwyJ1hmhE5PgEQNAIrfeqitOXbAXA8rkh-LjWm60PuH1vJDUIbIJBB6xpY7w4G7opt_RcwNkIi5EmYMmkdKXhEoz5TcD_iEafnldYZk3HlPjHxanQBLB4zFd5ewQtZAdQPWSh9ZY3c9-k4sesb96veVJn9Y0AUQso5nFEjhacXIpXgBqnNq0sFmNNUyDe6EemgF4xpTREpYNwb__N4KvlPvE-lPBF-oLhZh_P7UFIti9chLg50qyezqcPGxZSSDJgUpuebZFMTgMRLR-4CL1Lp2O4OBjHiY6iuw1ZxqqTXWGL3caC4ZLjaS08s5i0kjuWzVSXaZrjkVRzG1wLKgC_LrACdhTucA48SiPsldXkj2C2REATH9SX6HU46iZZ2a7wWl8kgxLRmfPbWAsmVU3V0uDSmak_deuDNXjX4DjD5ok_31VNm-WXV2w4ON4ZMW6JKyJoOK6iklFpEd9Yzpx-pAsbXGZ-m5u5syNTHuYOvyv16Me9t7-6OSGEBA4CLqQrlu4_mQicuXEdC53H_Vf_lLmBuLzUfDY_wEyxBODEt__mezWgA2qmyblwMtSvxW40nGSLsCTVR5vOezStPrk4UpACDosphPxCWM9_It5AMl-7wjnNniM-UjlapaxwmO7fveEvM-oMVAm_Eay9XuZN5HAK2sjC_w4AqdgOX4il9ilBCwYIWAYx9HjgkAnLnqFG5jUir8c82lmrJWZnhBC4qcqRN4nnRqyKjjwACwz-zf49CtYscfF-lvC_dr-q7dFHutKhiucC_iMmY5Y5B_vKepeClTgRIPriC0kyIpbco2Twu-nDkgHw7BmiRbykJu56nXgDsVr6vgMhenZlUiDTNEQ-mrXBghgQmELNqA00NF1p8XxrAAvUzbIrygu8FnSG0nRYz6-rlNWkOEx9tR6b9dUYq0VXux6nAnlVnpBDvyoI-H0HFQyqU2asw1cz5MTrGortQDXKeQpTFAqZf9QN_8_zWv2DxrSRdTLIAB_oc9Gb5HKUB9uHuSZpTZVSh61qnpDVuAE5WEMm2MbxD5i3PtQZPwNr7ouF8sWeOOYD2aGj51iI3llJcldefLJLNdq9lgtSezWwUvCDyYfEUL7weSIKMmYDQhc1M-zcrAO-kNGL2vSSzo7Xd8zGTVXMu0G3WlsZ9s-HGZgkL3F7qsVyEVB2TGeHE-uMwFc5W5-F31Z0Y1bB_leVLVKlqsqswidHqc9shCJd4NlqWjuq35WuX3_3zSjcc89o4m3lzCN0okle1SQTvC-HyanEZYblEpp2AmNaSzhoGHDME8_eyhSRZsN8qlyQPRoct561bc1mZh0fWiUd_s0CJcZdC2hmQSBabevheLtX53akeneCiSLyyk5pCDhBZx7NLHBoxnl2Hdcnl4ULVh5tKlKicr95QjjcDF_f_LYult0P0OU90Xc-dgxIfTBImiO5rl9ozQEE1IABBiU-B1yoHvQc_q6rFO14EzG-sAo8ozfzmge0r7pe01ymRGCQfKCiYSI09f3Pv0XmQ0gfnXkvwWm0AjnyC5n5h6GMOcdxN68zTgoUyNcGw3KsU9Ny6p0DU_h4_KPGIthlMDLVjAa4oxdgtFEbVQ7OU7apvSjsSJrTBwy1P_RKRIUPAbqKa5f_CmDKcgLEc_lhT_KAT3Yh8kf9SqGR6HP0I-7_5cxn2qeAH_mGOt97zSHDs9ixmRTdvBn8NM1_v9I_PeZdOiwXVlnNyriSohaFf_dCycCURYfEVAIqPyh1PE2kVoigc6k4EJYRETgju1oXHr-ZM7U-E18G9GpLO53z44neV-8Je_aQxlld0tABwRVjnhHVIaZPrqh09gxE_-SmiDDhxFaCmdX5yoo_tzrYcu5TuBayZ9yItd4NK0S6f5NanxFYXClMJJgpQTUb7fPb8vL90MPYY2aegFakj2T_AEtkUuGz5JRn-jA_Qtu3nedqUZE3J-ji00BBBIkZ9oUsxLqFEelzvPBoiL9thu3fSefI2D8mhoD7PFRApnEMGVVVkmIH3j0gFBseDIQ2EtRqt-JKcHODru7s3U__OJGVJuPftKHIgOWGOSPIXEySrqE9t9wWldm9SrYwQog5nAd_ZnmtwXZLGHo_QGBg9m822QkaSHA-nqVT4sdbXa3PxW-W7FK_IMUauRZkdHmH-bdvhEmkbn_ZL3X5BBLOtrW2KIJFb-bJFwzazyDe2XG45Y29y9CHVWMGBNQZy5M_oD54k4v5S453bDZVRKVD6gqlFXWntNpGsKj0hUoAGJltL0BY6fckzpqZr6AVVf0ZNV2dUUi-Vt3Oa1lOYSPYMG20NFlPPIv_Jl8yMY0h0WNfcFyh3h2Fmdb0dOAC9gUnP9k64hxCD3AbTOFpoiBk5R3cmlB2f_-wMiDWhOTjAzqkoeqA71godCc2jyAb0XY0Qi6T9Y6o2gquk9L7geT7fZE0-4vmUaE5cciRxn4ScOcJKC9ZxAtb0dELTpvz0jiG-PoWZSNSdmeAAM2e9OsamOXDf79Tyd3-Ly8UHpvoVGuhKXgHi9bhPYpyyv32TsL-51hKE_1inuWhJoEkAbOeuydNRci4PVZxp8fC_kw4Eaxjs_oQOv2QH6w7M9VA-BMpzUZhbgnkQFxwiiuBR2QN8jzZlDv9Lw3ZMNivsU2j7Q2LoOIVlcd8zNXXhZ7MfA9Fyi-DlnBHmRXQfsqpLE5dCqTwM7C8SeeQ3n-QnJrsbRnj22766xYNvj-3MH_lb0nq-74Ktklu5EnVEhPkwrGdf7LmtNq82QRhrBY5XomvVcvWI6P6YPosVkj-UnrKBGmOkvL6beblOgdzGXL0bRq9pWg-r5LjeKd_h3y6-HZPTH0wDCU4YDdAxmvpJZqYVoVYhAgNPS4lJ6fiqbtEkhGEtRdr50UdtmKVrGLq-U9Aubys6rd72hsXPLtnHwHgGMSk-UWXvlq47EabNEDhgBieYJrAZANtFcGh3xpI3tg_tAEi8Uvmw7HU4Nm7ZJs9e2l_Z7lmsjAR2XtfS-hLnyT4I4xwUBrCpINK4aXITJdY=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsnF48oJhvmLAKW0lYhM9mOoeD4MeCYR_KPyv_6mAquJ0cC9dTHQmCYHGtmqo-FRWe6vAgj0Yqyg9xuZlbh4S8nsnBhIEBjAzloIicNBw0"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsnF48oJhvmLAKW0lYhM9mOoeD4MeCYR_KPyv_6mAquJ0cC9dTHQmCYHGtmqo-FRWe6vAgj0Yqyg9xuZlbh4S8nsnBhIEBjAzloIicNBw0"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcYIBvJVh2uMFZ8R-NxevPxAaKjQvJKys57tFZDY-eDhlMgsSCG-l1PYL6ryektKXy0fdChiqjqpTISPGdbwbwhnvE3RZvxHyGCZny3zdV1GkjSFaaErCbtAq96tXM"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqhHBCkwCoJl0QafthyM_zRY4e0shuevD7Rtfqa1dMysNOkE69pUW4VNQDKQCe0zYLu9W99pJ0uCNbtQ2LaRRIpMRnWoGKBBvzczsAYlhLX6KiU4hlS1hBKfsmPJC_gsBI2Hp6fM0-sWbPd2j0bo478btzwA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRSEO2m9bCbO6ju17xNdBpIFY9aGBsOI3QRJTra8RuveCO0ZAbcpt4mArvm8gYQTcK0xRyOGYjZpcgwdBOGWVyZTbN6PDfqTEoYOAbosmy_r2N0Oci9dlKUvc7gdZ5adjvKIOg-BxfYPV2CpLRQFMROqYM7g=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaiJUZCeLqgk1IHLjCs5SgAqo9ztwtt8WTmbyXrf1hLAMutNcflSVYqfUJqkNagOzwEslc5Q8zsU2d-pkRYrL5Xp1T9b2ilFEkbyBHsjBg1g=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "reddit.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8yikggceql42MM2Ok4OMHaZE7wHQd3E5qqhtoFddLKfVhhLIUTDm29k78DU0y-qjdEa4nxyiqFqTc6Y2ePcy917x--zVWIXZBCiVsGJAFwNHck1UXS8p23-By6QnjTnpcs3o0r95W-TEVaXuS97LF1GJmq3AkAN5iqzbA9T_RdUTqAhX7O_XVb_Q-FQI4497kjw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAMKIW-gKhVyOWrhMMQ8DoyT2pFRZqotshnRfdhPIUJNstbF-qA0qgfADhX2UDXMjgZcvMKIBATQmAwDk6FEKtLDXZJdenrTeyhqsurPYUFh8XuBbZR3I_0L6FSSyGmr5q3ZIjIczb_IaiUxJ3fqaHfo8gWA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvkSZ47LLQeXZ-OLR8tA5JVbCMB01N-naly5MavMriqkA2FVSYbYIbnxyD3TTVvV2jM6wQkLdiH3noZfG-mCXAz12mJf5XH2I49y9fd8kJ7UZbijn1KqbN"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 41,
+              "part_index": null,
+              "text": "**Yes, Aiven offers an Always Free Tier**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 43,
+              "end_index": 231,
+              "part_index": null,
+              "text": "It does not require a credit card to sign up, has no trial expiration date, and allows you to run managed instances indefinitely as long as your usage stays within the plan’s constraints"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              3
+            ],
+            "segment": {
+              "start_index": 234,
+              "end_index": 332,
+              "part_index": null,
+              "text": "Below is a breakdown of the free tier limits by service, along with general technical restrictions"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              3
+            ],
+            "segment": {
+              "start_index": 377,
+              "end_index": 401,
+              "part_index": null,
+              "text": "**Aiven for PostgreSQL**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 406,
+              "end_index": 440,
+              "part_index": null,
+              "text": "**CPU & Memory:** 1 vCPU, 1 GB RAM"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              3
+            ],
+            "segment": {
+              "start_index": 445,
+              "end_index": 475,
+              "part_index": null,
+              "text": "**Storage:** 1 GB disk storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 480,
+              "end_index": 583,
+              "part_index": null,
+              "text": "**Connection Limit:** Capped at `max_connections = 20` (No connection pooling allowed on the free plan)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              1
+            ],
+            "segment": {
+              "start_index": 588,
+              "end_index": 614,
+              "part_index": null,
+              "text": "**Aiven for Apache Kafka**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              4
+            ],
+            "segment": {
+              "start_index": 619,
+              "end_index": 721,
+              "part_index": null,
+              "text": "**Throughput:** Up to 125 KiB/s produce traffic / 125 KiB/s consume traffic (250 kb/s total bandwidth)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              1
+            ],
+            "segment": {
+              "start_index": 727,
+              "end_index": 782,
+              "part_index": null,
+              "text": "**Storage & Retention:** Up to 3 days of data retention"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 788,
+              "end_index": 843,
+              "part_index": null,
+              "text": "**Topics:** Up to 5 topics, each capped at 2 partitions"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 848,
+              "end_index": 872,
+              "part_index": null,
+              "text": "**Aiven for OpenSearch**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 877,
+              "end_index": 903,
+              "part_index": null,
+              "text": "**CPU & Memory:** 4 GB RAM"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 908,
+              "end_index": 934,
+              "part_index": null,
+              "text": "**Storage:** 20 GB storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 939,
+              "end_index": 966,
+              "part_index": null,
+              "text": "**Shards:** Up to 20 shards"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              1
+            ],
+            "segment": {
+              "start_index": 971,
+              "end_index": 1013,
+              "part_index": null,
+              "text": "**Aiven for Valkey (Redis® alternative)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              1
+            ],
+            "segment": {
+              "start_index": 1018,
+              "end_index": 1068,
+              "part_index": null,
+              "text": "**Memory:** 1 GB RAM (with `maxmemory` set to 50%)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 1071,
+              "end_index": 1163,
+              "part_index": null,
+              "text": "*(Note: Aiven previously offered a MySQL free tier, but it has been scheduled for retirement"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 1165,
+              "end_index": 1240,
+              "part_index": null,
+              "text": "PostgreSQL, Kafka, OpenSearch, and Valkey remain available on the free tier"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              2
+            ],
+            "segment": {
+              "start_index": 1380,
+              "end_index": 1454,
+              "part_index": null,
+              "text": "**Single-Node Infrastructure:** Free services run on single, dedicated VMs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 1456,
+              "end_index": 1527,
+              "part_index": null,
+              "text": "They **do not support High Availability (HA)** or multi-node clustering"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              3
+            ],
+            "segment": {
+              "start_index": 1531,
+              "end_index": 1626,
+              "part_index": null,
+              "text": "**Service Limits:** Typically limited to **one free service per service type** per organization"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 1671,
+              "end_index": 1716,
+              "part_index": null,
+              "text": "No custom Virtual Private Cloud (VPC) peering"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 1722,
+              "end_index": 1744,
+              "part_index": null,
+              "text": "No static IP addresses"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              3
+            ],
+            "segment": {
+              "start_index": 1750,
+              "end_index": 1801,
+              "part_index": null,
+              "text": "Limited cloud region choices compared to paid tiers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              4,
+              3
+            ],
+            "segment": {
+              "start_index": 1805,
+              "end_index": 1943,
+              "part_index": null,
+              "text": "**No Advanced Service Integrations:** Features like Kafka Connect, MirrorMaker 2, or cross-service integrations are disabled on free plans"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 1947,
+              "end_index": 2085,
+              "part_index": null,
+              "text": "**Inactivity Policy:** Free services that experience extended periods of inactivity may be automatically powered off to conserve resources"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 2087,
+              "end_index": 2210,
+              "part_index": null,
+              "text": "You will receive an email notification beforehand and can manually turn the service back on at any time through the console"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 2214,
+              "end_index": 2384,
+              "part_index": null,
+              "text": "**SLA & Support:** Free plans are not backed by Aiven's 99.99% availability SLA, and support is limited to documentation and community forums (no ticket/chat support SLA)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 2420,
+              "end_index": 2693,
+              "part_index": null,
+              "text": "If your workload outgrows the free tier limits (such as needing more storage, VPC connectivity, or HA), Aiven allows you to perform an **in-place, single-click upgrade** to a paid Developer or Startup plan without needing to migrate your data or change connection endpoints"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+free+tier+limits&client=app-vertex-grounding&safesearch=active\">Aiven free tier limits</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+free+plan+details+PostgreSQL+MySQL+Redis&client=app-vertex-grounding&safesearch=active\">Aiven free plan details PostgreSQL MySQL Redis</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Aiven free tier limits",
+          "Aiven free plan details PostgreSQL MySQL Redis"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "vUQPa_L3Mt2Axs0PwZSFuAQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1030,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 213,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 213
+      }
+    ],
+    "thoughts_token_count": 1120,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2363,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

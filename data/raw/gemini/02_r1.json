@@ -1,0 +1,457 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:40:47 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=26435",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "For a small startup, the \"cheapest\" way to run hosted Kafka depends on your **throughput volume** and **tech stack**. \n\nManaged Kafka historically had high minimum floor costs (often $70 to $500+ per month just to keep a cluster running), but multi-tenant serverless tiers allow startups to run Kafka for **$0 to $10 per month**.\n\n---\n\n### 1. Confluent Cloud (Basic Tier) — *Best for Native Kafka Compatibility*\n* **Price:** **$0/month baseline cost** + pay-as-you-go usage. (Includes ~$400 in free trial credits when signing up).\n* **Billing model:** Confluent’s **Basic Tier** charges **$0/hour for your first compute unit (eCKU)**. You only pay for data ingested/egressed (~$0.05/GB) and storage (~$0.08/GB-month).\n* **Why it’s great for startups:** If your traffic is low or intermittent, your bill will literally be a few cents to a few dollars a month. You get 100% native Apache Kafka protocol support (no proxy layer required).\n* **Limitations:** Single Availability Zone SLA (99.95%), limits on maximum client connections and active partitions compared to their expensive Standard/Dedicated tiers.\n\n### 2. Upstash Kafka — *Best for Serverless & Edge Applications*\n* **Price:** **Free tier available**, then **~$0.20 to $0.60 per 100k messages**. $0 base hourly cost.\n* **Billing model:** Per-request billing model. If no messages are produced or consumed, your bill is $0.\n* **Why it’s great for startups:** Built specifically for serverless architectures (Vercel, AWS Lambda, Cloudflare Workers). It offers both a standard Kafka API and a simple REST API, which makes sending events from stateless serverless functions zero-overhead.\n* **Limitations:** Not ideal if you have heavy, continuous streaming with high throughput (per-message pricing scales up faster than bandwidth-based pricing at large scale).\n\n### 3. Redpanda Cloud (Serverless Tier) — *Best High-Performance Alternative*\n* **Price:** Pay-as-you-go with no cluster management fees (varies based on region/data usage).\n* **Billing model:** Usage-based (data written/read and storage).\n* **Why it’s great for startups:** Redpanda is written in C++ instead of Java, making it much faster and lighter on resources while maintaining 100% Kafka API compatibility. You can use standard Kafka SDKs (KafkaJS, confluent-kafka-python, etc.).\n\n---\n\n### Alternative: Self-Hosting Single-Node Redpanda on a $5/mo VPS\nIf you need predictable pricing, zero cloud lock-in, and want full control without complex multi-broker administration:\n* **Cost:** ~$4 to $6/month (e.g., Hetzner Cloud, DigitalOcean, or Vultr).\n* **How it works:** Spin up a cheap Cloud VPS and run a single-node **Redpanda** container using Docker (`docker run -d redpandadata/redpanda...`). \n* **Why:** Because Redpanda doesn't require ZooKeeper or complex Java tuning, running single-node Redpanda in Docker takes 5 minutes to set up, uses minimal RAM, and handles surprising amounts of traffic for an MVP.\n\n---\n\n### Managed Options to **AVOID** when starting out\n\n1. **AWS MSK Serverless:** Despite the \"serverless\" label, AWS MSK Serverless charges a cluster floor fee of **$0.75/hour (~$540+/month)** just to stay online before adding data/partition charges. \n2. **AWS MSK Provisioned:** Requires a minimum of 2–3 broker nodes, starting around **$60–$100+/month** at bare minimum.\n3. **Aiven / Instaclustr:** Entry-level plans typically start at **$100–$200+/month**.\n\n---\n\n### Summary Recommendation\n\n| Use Case | Best Provider | Est. Monthly Cost |\n| :--- | :--- | :--- |\n| **Standard web app (Low/Medium traffic)** | **Confluent Cloud (Basic)** | $0 – $15 / mo |\n| **Serverless/Edge stack (Next.js, Vercel, Lambda)** | **Upstash Kafka** | $0 – $10 / mo |\n| **Want dedicated resources + low cost** | **Self-hosted Redpanda (Hetzner VPS)** | ~$5 / mo |",
+            "thought": null,
+            "thought_signature": "EtEYCs4YAVjVB3vxw9XTZcOCp3nMd8jca7uu6Yk8JFY5fCM9m6S6-D6RnOGh3GNHHho240aGwr6pQHe_McRUJoKYNihhrr0gYFzS6Oc6rzX0-M6hlaOHCsMyx4jl3O27vU6bGQeqr1902J0nd6K51sem7reIATehouhDh_mfRFdOxGsHi6SxVqiq_7oyyNYSyTCUcJjQVlWGA58GB9KXXcygwmBQ-GdV8WUycnK3Vnzb12csuUFPDbQDL_pFlBulmIDuxnOJ2N6WFs6Ct9zIfm56fykrtxHKdFlCr_nj34_ytRMFWG5hMdc3J90a7kIP4ykbPRU-UsTdxN2CgBdHKN35e7NKe7KC-8qHkVWjCgUdU1uT0WOfw6imFiJfpz_CQL6XPbZ3opLQVE6Zm6648XV6CiGCBCXCQee-_ubk3KBSuiB_PaAmg14xS7oXCXbJh4uLZEAAaGXj3V5EFA0VHX2FRElEK8BIBziliZeVeqH7da91CxqboBcublOqBCPyO92Oq85dn2D97I9EXzFiwx3yWRN0u3cxOYkUCK8O-TIZjGnaoZCLe4xhU69zmHObNvEF3UC79ffAbA-cSkRhwzZiBYf_skBl0_9eAwDSTdan2bShRJEttZd_N-hMIuVyR79VDonEk_Zqo0U1Yi-REu9WrsHKfzqJCeHltHkUyqf9BaYsjgcPMpJ8IbPMY_gzhOczrsBkyH_JVOqDYNkrOlXUOMwvge91ZL7qlVkdrHljptO581MOMCS0uIGfbRzs7eGj20MW8U4717w8qinqQphZTUGpeGdxf8-R3L1scT5MHH6q9wq2NliPWoqMW2p1R0VjMPA7hgkCR47rP9YdXJYDDTeBuR9OOoXAM3vuOlZQYwGmaPfTrAEKT-fCHH8reINXg7kDag_d-QwecCGTVNkaSyDi2b-zAsm1Gk24pPHoxi5P032WPYvMZChD7EZWzlxAO6ducJXH2CN3ePlJ_Gs4u2RsvpLAFDAoKBxc38D-8lS5wSHWVVTDHlhwnZvCeLAmAbdnMIt4IkzW8IBpd6P20ry9lR4mjXGAbjjW4TIvFP7t1D782EbWVEfP1R1FA_0RlE2RtTSqtmN6kD8I5UtOINjC5r1fGdOmGC-PuWXpEIsj79Cl_PvRhbEj-vem6EFwByyNt5Ql7IoJee60DS8ExzBFeEK2jzZ8NCgA4oJ0SgG0QuCEUAYfqBy0B0zk5-MaykjOw6LfArsI-vWQ8zmbGgaSQjIa2ECXs6-B_mNXlZtu6HvG_LjG1rxNmYqPgmYIZrLWVgEbwrrxXGKQOqvvfvitLHj2uptjJORodiXJ2Ek_P13gBdlO01zJbDf3si6TFhn2rLfIqcEXv4WfG-i_1Mzyk9UJjUyXc45rPw9YLHOrd5PpX6tkPOJ8AI4pUAJTgKm5fGlDm8RELTUCUJ-EXpb3aZVa6opRFkjyzPgtdiHgG9V9-tJRKAC098uc5gyClk9AVZ4jGHKNseiXQ01dkl3KAwWX_vxJ4uF7qNxPI7l6soFHhT3T-W5AxJG22WR1_igx8HbU7LpAjbRIuDNL2PLUBGBzUcxEZ5tQO1cRvRBxoJAh67EbXlR3RbooFKDRh3emdjj6DwMGwOSbsBCHcIVIDhJhpVhsP5IViyv_nzK7eoSxGG9UaX4ObPvamGjBOHE7TaNjZhK0SBwzcY2a53GztdCMshzCVSy8oZdMGPdev1NViVlZnWTbi1czE2Xa5aMuazqD7O9zP770gnrESSucfAy4puLCG-nOEWnXCj4OOnxnLIk6BuvkL8_xygW4L0YUGlXH7EFVTueLCxSmwrFwaeuG9kxcH2_1RF1VIx_NRfZYi8Hw5EktkG1ucUJ37QZ9eeK-Yg2UKMYFW3xYeTBkloId_ZCVnZOXfasO_uf7GXgnztHkh2h2jkIXleXDH8QI3_ydKU1K7IK-ji2YYE6gjpqABQfrJkUstBc-bM-oyQMZlUbuKHBbpxcBlYv3iZymAMj_GPGoiXbikqQ69O3Gy-HhzrCP5tZ3SsR01Zxo1eIWfxI4_jykCC6_JhES_iUPUNDXf4vHyJMlHVfqTrIXbIVuDE592dM3RBpz8t2qBuDibIueuEa4Hd_JQ5OOPU_9Y40QvKlYdoP8lClKLhJM6b3uhgOqiHdLFZyFHAsld6gW9Yrwpps38w_ZRPpMLG_lNL6XpDRAVcls7woPSdy_W_fedZgD5asjIa0F0YgdxUxjT5WdAjtjODpeSAiIPkr5lwX0PdAXABL6jBSGVivV8jNjacF1510X8AcGbVwMfUHQ6mszNHk375l2PyGAyHXp2UjmnfjlPa8mXFSxJ0QgbyoOWUrqie31FciQJnXhUcazS2JZDANWrH0wTI07qPAYNm2rdanNgzvCdPcqIEzQBMI_23WTSLMYaOeFhW-6v1oDRb8ogZNeafr2TNU_69K5qVU-Yh_cCGp09CNQEPGlC4ff_9pD8680A8tNLWfnwRCxi7AdWMvuk2mbyOBU4b02uHbZNHZzppT-tSRU6xMUXjAvABcYrUNHTlZkHQPuxurYN9pwHnhjjt9uhiYGnQG-552H6eCbPcitHzahmS7Eb1QBQKpha9MGhUz8qJWdenPNf-gNAkVPvS2YY2umi63AC4fEgKmMMUzc9CeJJNeSSMq4_qODcX25u-Sfdj_dWs5hXXxartrE8BmRCHQrzxVgdMQO0dLVIkharflSYmMvaxuLKu21fp5h63hFmZtLEIqiSOzfrLFdcSo-2Ib5ThOkxztDM1S22F0iMogldxqNPite6A0YcjD9QlSKTow1SBMUFNFPs902Y3xKZb6J1c5K5ZhlkRIkOwMkv5VgbjB1qd8p7hHJIe-6L8yRwlAPT2JnbyBG3FIDJmPaHCDlizRbm0JR1LA4UFx3DJCghqeJoV0_SAaQtRUMbvi9sib_X5USyRI_0Vqgm4FOrzRORfI-ZFR5nJGSdFaU9JoXgRKR2uYlK_SyPtUz1QbNpMmvzwNOuat0v1OPcGbI8u2nKxvt0PHze3Nr3uAELtEWysd_EkRPXm8oyk-g-Bc2FijDt4x1iD_1ufO1y63zApM8XpCuY305M9ThqmmbPArxCBfR_6imhdO0R_ycBqGE-7if-ykan97Fi1eJMKCOlt7rjrSy9aZoXJpAP5icgWqAmgjP21S1KvrMLTRGbp7U3JAoxoU0JhTiHA7sGcCfOIVGmOTsbIbQW2kN4KddzqHVqVmizZ0Z5MEf362Wj88gcI8LiQzomtf8dXlK2NNsPiNf7arHFdKh_B3ljNrTVwnC_NFzNnJtJLZ_0-QWkLIRuaIpZXmEb2oySzc8khe6AYXJtxgUUKTlmO8JggWAubL8yayt5zmxrTfePtQ2F9YhOnU5eoVQctNgvmrXIqKykOIK07_SjV3vY8oQgEefenlaFMDsB_1mBoyL9pFiumXncmyO7ap-5zZVKpV_F7NjPyknM_nLFMrHf0efLUxQElpfuaYKGgvHGGPJYxhTgR3Dt1WrgQnN6Pz8WJZXkhDu9Py7mkEQSerU2bhyZ66M3FyLftzvlGL7ZxONSl-Dm7dUO06C8VD4xhXy0TVMprbeNxCYb-zaJvkGXrA-093jHVmMQY-EH0gMQrYwDgFU_RLujJhKr1dzsUyPj_TnGlfNsBJR5ynM31Hx7PjSldjKmbN8_4o3LFMjSfoNO9fSUYDr5NiHPT6-IZeOaYqSspVegN-gEuJqF95DLsHpWpry3glfGoj9XdG-JxMBLDuMktVyU7KVLB1bM9l2jUh_sKGyl04KcWZUuic9cbZWJ77LWNYA_QgvZozV3xzasWtmNzFu6z6TNag5E3A8n_Dlr82QTFEcb4cJ6puujs9WUFMvac69dV__x511jwvJWmPP8gd-yCQSVdt4uT3GH3nGBcLxagoZ6iqDIUZY7xfbYt7oanjK0MhwbsBkXsSDYT1iiEP0mxf3lmaCdhjhIhYfoAdr19ksPhV091ftdvE4R30Spo3vVxikLZBuWhC7xnwrA7bmetJRMu0Fz8Br7zHMITqQ3ULKKgeBMuPx8gleXbmD0xm_-47qhoo9ilQ2FzutV4VjaSu1K0ZSHNMFvmN7cihH1sq8fr5UMKSoei9GZC5dTAPXYvbSJ_dvmkw441mdAsAPKmbBImW6GF18muL3kci55qANkyvfyQ52kxa99rBjFgM6pokVnUILPOyUeqtU8xWxtEML",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "reddit.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtqrOt6jhq19MhC6t-7b9T6rDz0LURr0ClLOzETXiEKSuHHZEnxMpH5Hd5B9qb9fGSuItH5i3B1MtaZFWnfKpcLxTVK6rQCvenuRn4ZbPI-pHvH6gyiREtdUJJApzHAadPXTA1DLno5dnY3DZMoJ6TzaTIdQS4VDEuNyeFEgTRT7S9ZB7-A8Irm8nyxsbpepSAkg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "acemq.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoMCJO561swONo-2dAdM-aoB4aKPzA4QMEdHW80kLUE6KpF9eb_ecjbB_XsKfebXg93jj47qLXe4PFDdli1ap9EDqj1KS15cpp5L4-GdFQSIWgv7OMt7LE-utPeQUEU-Y="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "olake.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYi8CzXZYD9CAbe1NchO-wPjjdqGzxIEK90eeruXmsO5yCRTOHuier0zwl9v5fPyYgYNTlJqJ024YRrUSV9RrOa_KujAn5OODLkIdSKrseNKjEyv0AGjQT11CEm6rLPTAL6o9AoRTtnpuaCg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "confluent.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5NAgqoHDOxvsosgXNLKyMpvVdiJLSGf-eObXWzkFaBvaBGdOfc_sKVaLE5H2P-DCOsb5Ue9ldyqrViU2eByVSanq0JXKZsGzrX-l-KRoVEh_fsnxfc7c="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "selfhost.dev",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBAqjst-cV7jbdULCvZpXekBi3Y107rsu3-NTmvm7sDNBsE1hAVG9kPoCGxfB5iPA487WWhnQ6pYuO5hXwtpRuCEFtGb1gQanv3Ziw3dTM6DjX-8d6DG-fKLNszpAUD2YT1w=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "upstash.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlGbeKg5Hb0oJ1JepDuJTnDDeELmGc3ymbLRV4DV1zmKy6MJPkUpZt847tjFJwcv2s1-uKjYtxp1fFEq5Aug2UxfA51YxlM9fTfvrsg5RUwvkHTeGmbrZCpkji8a8DfBNF15IQ9tw="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "nocodefounders.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEXcfQd9n2Hkzl6tlq3LEmQqRPbUL9VLD-PEfmAfnqIJSEcNupYuRS-dolfuiuKZhiM-KL0XRc7MGKEHl1vDmSzeGNkqGWLqVdp6X87A-UI_tjctD-EAoaT6OZqDreN9t9Zw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "upstash.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZkiSTDPJ3mbsv1p3aBiocP7S_F7b9NCMu3lbBG8q1SfrQe4OIiuX92hC1JYE-VmdbRZLNeAs4i-ob1oyIwlCOzawlT-lIYd0vBjuQRGS8qBkPT5EbLwuS5S8rdDYEFiv11Ug6FO5Smrh-Lg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "upstash.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSHigLSxKF3s1w7gLswdOXgNXKXP8G606fAC3rQuWrW-8t9EZNqd9r16BIV3yvQUflNW9wWHZ17QACkmhax0Dc3fDcSPeHtj0VnKvnI6aoCz6DTMtZcjFnDRI="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "selfhost.dev",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2ssVQV_G1DfdmeeB66PenbftH_ZJwaFUV50xyFEN8H09_rdRwmLFrv2Ckf0hgqkl-LgvhFfI8ZuYvyahxPwfoDvUIOzZankojtTu9w8xJCzXinysWe4nt6aD90mK_vjE="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "airbyte.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOL0w3BWicJ3sJbiW4pbei32ZPg-cbqE0M28JssAY2lZXw1APVfQRu5vkqbZPJx3YsSUKViSBXcDcwHLQ6q6nqnNBkE9ZPcRkKM9c2pTbWInHh1RlHyf5M44MHypa5kzBPT3HhasfuUfmbp4oEnT-Oix4lLz1WUFtZ"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "wring.co",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbFzvjn5tYd-b7Bga5U_RFYAfnTGRbdiob6OObAIX8MAdN9WHe5Ty4fQ1XDY61nBMuJLguksA8IQ1qMaNCFeRMld7N9KxrqrvKlC_sUKSslSfx1cd3_lE3QS8BSHbcqwE9"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 120,
+              "end_index": 328,
+              "part_index": null,
+              "text": "Managed Kafka historically had high minimum floor costs (often $70 to $500+ per month just to keep a cluster running), but multi-tenant serverless tiers allow startups to run Kafka for **$0 to $10 per month**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              1
+            ],
+            "segment": {
+              "start_index": 416,
+              "end_index": 453,
+              "part_index": null,
+              "text": "**Price:** **$0/month baseline cost**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 535,
+              "end_index": 637,
+              "part_index": null,
+              "text": "**Billing model:** Confluent’s **Basic Tier** charges **$0/hour for your first compute unit (eCKU)**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 639,
+              "end_index": 720,
+              "part_index": null,
+              "text": "You only pay for data ingested/egressed (~$0.05/GB) and storage (~$0.08/GB-month)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 724,
+              "end_index": 863,
+              "part_index": null,
+              "text": "**Why it’s great for startups:** If your traffic is low or intermittent, your bill will literally be a few cents to a few dollars a month"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 865,
+              "end_index": 914,
+              "part_index": null,
+              "text": "You get 100% native Apache Kafka protocol support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4,
+              1
+            ],
+            "segment": {
+              "start_index": 944,
+              "end_index": 1111,
+              "part_index": null,
+              "text": "**Limitations:** Single Availability Zone SLA (99.95%), limits on maximum client connections and active partitions compared to their expensive Standard/Dedicated tiers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1183,
+              "end_index": 1261,
+              "part_index": null,
+              "text": "**Price:** **Free tier available**, then **~$0.20 to $0.60 per 100k messages**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6,
+              7
+            ],
+            "segment": {
+              "start_index": 1183,
+              "end_index": 1282,
+              "part_index": null,
+              "text": "**Price:** **Free tier available**, then **~$0.20 to $0.60 per 100k messages**. $0 base hourly cost"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              6
+            ],
+            "segment": {
+              "start_index": 1286,
+              "end_index": 1330,
+              "part_index": null,
+              "text": "**Billing model:** Per-request billing model"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1332,
+              "end_index": 1388,
+              "part_index": null,
+              "text": "If no messages are produced or consumed, your bill is $0"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1517,
+              "end_index": 1652,
+              "part_index": null,
+              "text": "It offers both a standard Kafka API and a simple REST API, which makes sending events from stateless serverless functions zero-overhead"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              10
+            ],
+            "segment": {
+              "start_index": 3013,
+              "end_index": 3205,
+              "part_index": null,
+              "text": "**AWS MSK Serverless:** Despite the \"serverless\" label, AWS MSK Serverless charges a cluster floor fee of **$0.75/hour (~$540+/month)** just to stay online before adding data/partition charges"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11,
+              9
+            ],
+            "segment": {
+              "start_index": 3211,
+              "end_index": 3331,
+              "part_index": null,
+              "text": "**AWS MSK Provisioned:** Requires a minimum of 2–3 broker nodes, starting around **$60–$100+/month** at bare minimum"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 3336,
+              "end_index": 3420,
+              "part_index": null,
+              "text": "**Aiven / Instaclustr:** Entry-level plans typically start at **$100–$200+/month**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 3528,
+              "end_index": 3619,
+              "part_index": null,
+              "text": "| **Standard web app (Low/Medium traffic)** | **Confluent Cloud (Basic)** | $0 – $15 / mo"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 3622,
+              "end_index": 3713,
+              "part_index": null,
+              "text": "| **Serverless/Edge stack (Next.js, Vercel, Lambda)** | **Upstash Kafka** | $0 – $10 / mo"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Confluent+Cloud+basic+cluster+pricing+base+fee&client=app-vertex-grounding&safesearch=active\">Confluent Cloud basic cluster pricing base fee</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Upstash+Kafka+pricing&client=app-vertex-grounding&safesearch=active\">Upstash Kafka pricing</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=AWS+MSK+Serverless+minimum+cost+per+month&client=app-vertex-grounding&safesearch=active\">AWS MSK Serverless minimum cost per month</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Confluent Cloud basic cluster pricing base fee",
+          "Upstash Kafka pricing",
+          "AWS MSK Serverless minimum cost per month"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "xT4Pa9-DIdL6kdUPj9TuoQg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1198,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1344,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1344
+      }
+    ],
+    "thoughts_token_count": 2191,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4733,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

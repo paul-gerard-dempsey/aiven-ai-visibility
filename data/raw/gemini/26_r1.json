@@ -1,0 +1,592 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:03:46 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=21663",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "When choosing a fully managed open-source data platform for a European company, key considerations typically include **GDPR compliance, DORA readiness, protection against non-EU extraterritorial laws (such as the US CLOUD Act)**, and avoiding vendor lock-in.\n\nDepending on your specific architecture needs (operational databases, real-time streaming, or a big data lakehouse), here are the top platforms headquartered and operated in Europe:\n\n---\n\n### 1. Aiven (Helsinki, Finland) — *Best overall for Managed Infrastructure*\n[Aiven](https://aiven.io/) is the leading European platform for fully managed open-source data services. It takes open-source technology and manages provisioning, updates, security, and high availability on the cloud of your choice.\n\n* **Key Tech Stack:** Apache Kafka, PostgreSQL, ClickHouse, OpenSearch, Apache Flink, Valkey, MySQL, Cassandra.\n* **Data Sovereignty & Compliance:** \n  * Headquartered in Finland (EU jurisdiction).\n  * GDPR, DORA-ready, ISO 27001, and SOC 2 Type II compliant.\n  * Supports **Bring Your Own Cloud (BYOC)** and integrations with European hosting providers (e.g., UpCloud, OVHcloud) to keep your data exclusively within European infrastructure.\n* **Best Use Case:** Microservices backends, transactional data, real-time event streaming, and operational analytics.\n\n---\n\n### 2. Stackable Data Platform (Germany) — *Best for Lakehouses & Enterprise Big Data*\n[Stackable](https://stackable.tech/) is an open-source, modular data platform built on top of Kubernetes. It functions as a European open-source alternative to Cloudera or Databricks. \n\n* **Key Tech Stack:** Trino, Apache Spark, Apache Kafka, Apache Druid, Apache NiFi, Apache Airflow, Apache Superset, and Apache Ozone.\n* **Data Sovereignty & Compliance:** \n  * German entity operating entirely under European legal standards.\n  * Can be deployed fully managed or hybrid across any Kubernetes cluster (on-premises, sovereign EU clouds, or private clouds).\n* **Best Use Case:** Enterprise data lakehouses, large-scale batch processing, ETL/ELT pipelines, and Data Mesh architectures.\n\n---\n\n### 3. Sovereign EU Cloud Providers (OVHcloud, Scaleway, Exoscale) — *Best for Strict Legal Sovereignty*\nIf your compliance team requires 100% European hardware ownership to guarantee zero exposure to the US CLOUD Act, European hyperscalers offer fully managed open-source Database-as-a-Service (DBaaS) offerings.\n\n* **Top Providers:** \n  * **OVHcloud** (France)\n  * **Scaleway** (France)\n  * **Exoscale** (Switzerland)\n* **Key Tech Stack:** Managed PostgreSQL, MySQL, Apache Kafka, OpenSearch, Redis/Valkey.\n* **Data Sovereignty & Compliance:** Data never leaves EU jurisdiction, hosted inside certified EU data centers (e.g., SecNumCloud, C5 certified where applicable).\n* **Best Use Case:** Companies with strict government, healthcare, or financial sovereignty mandates.\n\n---\n\n### 4. Databaas (EU) — *Best for Modern Open-Source BI & Analytics*\n[Databaas](https://www.databaas.eu/) provides a pre-integrated, fully managed modern open-source data stack hosted entirely in Europe.\n\n* **Key Tech Stack:** Apache Airflow, Apache Iceberg, Trino, Superset, Marimo, JupyterHub, Zitadel.\n* **Data Sovereignty & Compliance:** Managed and hosted 100% within the EU.\n* **Best Use Case:** Teams that want a turnkey managed data warehouse/analytics stack without assembling tools manually.\n\n---\n\n### Decision Matrix: Which one should you pick?\n\n| Requirement | Recommended Solution |\n| :--- | :--- |\n| **Turnkey DBaaS & Event Streaming** (Postgres, Kafka, ClickHouse) | **Aiven** |\n| **Big Data, Data Lakehouse & Apache Spark/Trino Workloads** | **Stackable** |\n| **Strict Zero-US-CLOUD-Act Mandate** | **OVHcloud** or **Scaleway** |\n| **End-to-End Analytics & Dashboarding Stack** | **Databaas** |",
+            "thought": null,
+            "thought_signature": "EoQhCoEhAVjVB3u-8QXKL5Q9DFR4DdTPSQ32UjzqG57efL8x9pzdMwYuTnIT1TNnVTyjf5zQ2CTzqJdH0c7KRUoa9Wo8oQcV8WAkQ8pSuznWbp1pjYfaKfpmvmrLkFpdH18IkQnIS68DElPLYuWJNHUUPSMQYTHebyWc-Zo2rLOW7hCgdZjfG6zaum9SglqQ6DNKz8Pt6IKG5xl56LaR2VI0QIUCLZSGSkr-G0RwVAaEWs6QI8bCEYfpJYOmnA4am8EUnXKLYRIPxwcRzZpGloCY9ByRn7AyUj-G_pCd1JD9RrnvsRnjY0bHwQEFRMX8OI0CG2ErumPwebDOKG0m-CNbcQF_0qSYMaZbsZ-KDlilxqp_RcNWVzFyOWYDgrBeUYuB2mLiDbOplXTpSb3mg6QWzW8R-c6V5k4CKbP1cAU5bmitQJrldZrAzdEr2YQ1HI1dfXA4p-ByRwlOh6nb67kfX_BIF3hcC3y9KEi-b1Nviqe_X5ygM3p0TR1O5h2-c3dsd4ZYizTpPClJRKtNTGIL-RiPHSE0A3hju0_uQP_bnROz7K19YIL2chepG9MqGNImHJkGYBsGM1gnwQXU8FOKybPYGNoEG6Kgmjf9vdN4OSwhTBS8k59_KBbBkVffVmp08k77q8mguGaFnj-lv8DlqaaHV6P9gAJfcsMlpgy4W1I-R3bcyUGcIy4SaamjS8dszYDkfvS_n_zYooiTh-udVXehU4Xb8YRbWSw-i2eu0oH4Y6-vhFYEMy830UeheUtlsFwni4XnDfoyHcju971M7WM1XntSCN42boPt-i6jk84dc1ldkxCye_21dNOliP9oEUH0fdwBehtoWpRJhdld4yA0gBo0O-HfwAoq9TSxEWqGasCFHUtY0yzTGGxAbBHqAte2q1WoTLGXUXv7bCxaeu7K_mEQoWNfK62bptZ2wgHzjp7-gnWKvk72AKZhdoJ29AFZJj5V_DsJLfoRqd-GUxwqRj-Ub7iPtcxL3oQqhK8U-3UqQSKnC1d82m8EWQApUY0-OrIiTt1e2iaNpglInaqhgMefVdOMVCnffMiA8SCJ7TcaS33iQakDUE1yjpBjuxewAMOBEcicpPNi4VIP-Rpf_bTBTutdZnhJUZ2L8nO5nBN3k5M_SLj3jqArkq1fN2LirNa43PqW-OplN5dxJ7lR_yoo0G5Z7ql4GOhY4MAbGdz1BTzQQiibql8dc1_k3AxVFRAPRYixR-XJtqLut_cy0KoYkAg2ztLk_vLSW6qubU60nG3vRGUI3MAGbn21n1hYgR1yHx2R42F1XudJUev9xz-xa_fnoKXihgT89aFT_mG9Gp5U62tfkbmKb6-VNtsXV_Au18ppIY67NqxrFP6j5oDgJHMxydPQbBteduCGF7sdBRrleEgtrWyW4NatAEdtNCIl9fR8DWJVVKq3-NvcX7iXNu4QRD_1SzAgqlee775CjbHHon6YOlEYZ7msgJVy2i5TMU2AcUi1kEYL-Sj5GhfdAqTDGhJAzwFxtPnVphJRQjx46S9TG3dl5cEPIUlhwEhyG2oIx-EzpUTd1ctaMYJaD7aE0tpK-C6D8aEXQyi5B96Cm-sAbw7-mTVapCk938eAX7hWYGY-A3ZLLrzTWY1AB7SFaaKClEZb_YRzotrDvWpav7KfTUlfMB7mldAjnnIj6pbeUC2XgwC_0LKwp_YTpkrmxt54Jl2bda32EN9MaFQ7Sk0pDEhx0s8EBMktSnAJJC-FeGniVozkQMVwD3W1L9Cvlv2jS-5fxnhiiAdUYAqa1SLSf_TMUpgB-lGOS8n_I_20jf7lkD2Ae__4WxrAAdQZ-1JjPBKGQGGk3jJhJ_u_cHg_W8-4KkXSyurLHljFYfvHpQUU3gim24K1LTozg2USAMZLrx3WnYs2u9K8pkL67hl4Gpg-AOwvV4zr-df75C1MEDXTIHCky2JcCcXoVmPH-lgtP-A6znWEW6j-HwMPkIQLbSC78n9ESW1YBpQW-k9uOzGe8zoMyjKVnBH8Z5WV69acVfqPnPhRC-WATfVloBAL4NMT7d_cFcE2C-DchwF7kD-HO3la4sVkHc7GjRFgfUMmozmMiREYSHocCP0S38cIcUrkG4gR8yCFe-L5KjQV4xVa-yyWQxKc3YPo1Ktx8J_plvNOygfdwBMI29Msn1QPo_cAnxcbCaNRggpdBv6JuTOrnMCRoaYri-HqWidos_qqspSxYa3IDEhB3J9_NMWVI_MwuwwK9gDI_Rezfr8n-QILEwpStoeY-8Zo4--kZqdDD6KC_EGz-zZoNYQ2ijnkVFE7nMnMshFeM5PTuYt4ePdhIaFJK85Fh9Dg1pafmmSj7USaKCPMcTQOCM3MctqBX3pZL3Zzxm9LkycrsktgpuHNoRz_nzoxD1V7Y3-QgeQLB73wI3ImsKSzQ9Q-s1UFJ2EN0ySKlIIH_wKKXn3Eydz70XAgzh1CYyVU0-P3RcHpNRPGTpNZuMJrkTjvTgDIL1YJ8Lqz5cPJOIpDJ0nt9tOp1vuzFG3NmI5RyVXOouM0dgtgjKOOdHZrGDmyu8hNL7eTp2T0lchzElxx4uAzYc2D2MFdHHZmV4873u7d-_mqrIECjKY2pCj8yqQH6dgmtApVNF3TkWPwnGofUoQee5on_aOGyOv8oArXoEoc4puTkQJoqT2kPcDBPHgg4XNOBtcPRBy9SkDWNNYNTl8aHC3iQwgrhemqVlTlu9NaauLhOCHESs_D3QOJE5p7jFccE2bzFvMb44ZVUZAqMFKvdE7ONLQYUFNCN1-8T0dwY_ELky7UdFHWN2gms6QPvOKkqAAJtBvfW7KcUYh2lDkllmtAAHSid5M7ZXB5OIjnMYdzgCsflty34OTZ0qyh0y_yd7fnXh7VlMfOo743v1GR4DIUdNmW7t-vEOfH5dV_EhMVqafsVag2cIdAuCBr0Clu4pCo7q9PcVdlqTHnvgH4E3mXRArUyJu8NqVehl-5Bz6ZXyP6bYg_xWF9ggFHuLFw3O6s_mdSgffCy_eaBcFt9e6mnLcveGpW85viav5CXcPK03NtFD1HY1AObU_Z2fL11QkYXDab85PaRk34NCPt_srHWl-BBhxWoMsqw-3GSDTbX_byHR2ZHBxbD4OISBQlRZ15SES_gJSDxpWevDb_9XwU3aaRdJrKcB0B8ptb3Gy7t8PwrX9EzuM0h8LrErXsOkXrgTKH3sqEF97iaZSMjDOkyLybt-WALKOqKLU46BlUP286e5Jt2tz0pLwCwRhFo8UF5OY6iGGwdz5Wr1JQDuNh-jj70EKjV0A65K_BJNVP_6xcD6_0agE2wGXPMN6GevcZUzc30FyHnrEvXN3_Hq00nSYsZtZX3uhBIE4_9EepY1_LWeI-DNFk883-L1bU7887SVnR1Up6KYQXBzy1r9P0SP5m-1YeJN3_iQI9yO02rcisIi9pupq5YmLWS-UslrbGg02n1e3kxdGKOYJC-YM5nVgbBkMGAweY1A_P_mN2rJT3MLFpW5DMS8pPJ06_GmGJPGT9rS2FKxx2gGWA9s8cjSwt-_HQuDqCirM9_bs0eQ1o1Z8n_7hQ5f3fIm9AcWfWv0dBEM8vJHMqqMdPZxSRNQPqFhhkNe4Om-JOxzicV0sajkVXWZbTzs0dzSnL6MYkdVV_RrONa-aMr-NSJ5ByZKgpsNxuxDZ3d2bOOKpr85ayRn4SaEsf66y_cmEMxxAMR2WTgFY9UrbParM7pz0vBtsM3H6tDwG7VfbXKxPV4fiLKlv_zOQ_ngWkN8p-rP347U26lQa0lXdQ2cCw2eVPFQ-6y7ducm0QOsufuPv4h_W9ZXxivBKMFpQHQYy35qoUoEDFc8YrCP7E8aeK75akYUXOEv3Lg855oU6o8ejVaARVJFHACSz9b1Y18LeKyypkYaSqpB2vvBBv_BGd-Dy13FF7z_QsWxBcDtP8ctA-14QDQ2JfsO-4f99NEvWEB7jZz4TSVSBsc-NOm5-OitSaF62LakTm2meCL0fJIJZOzuduLKJa0Q9MhKtPi5JVUXPp3OF1zwdNxFnB9iko4TzhkbnOaHiS6W0d8VNCLZjwvQe4Y5c10aZmUktTFsqet-1_WiWlE9sYlVnnR-8LRIqYEVXjt_boBVrrYHJzeVEGcyvpz4J5NLer66W51s2mqeYbrAk9q4FwYIAPAgwmwkGvwyhMCxaQvuvRp93r8r9Yk_8HhJwi2bNG8yp1xgBEUJfC4A_ElXIzT9wtmNvmlVpY-D9brQHjU0gStE0Edcegmi0GrBL2KsuDKMvc2ZuyHL2r2lq_rRWKmQu6_-GYe1R8aQL8PHmrnLO5MBMZzBSdBk2dOlYslKUvk3TSir65B6nz0K7-pTPgM9OIyQQwTYnEhBAHfTEn0j78KiYeXHOPFf-hgiEekDFP53gAcugaw2jf3odMu6jFkvMMlYkTQ1rlZfj9OYD0C_wcWurEQMCTkczicu8I8l3UTQ8ihHwz_YAE6Srs2MVJ5E4dNyJK6Xe0ghQqoVrJAcCPZYyyJWN-nAG8Y-nAp1uafmZ9SbZjJ3BrnV0msNEQ4mwHMjq471WN885_yepzt1GATBBIL0OFyiXfUzkagu2geEDGtq_WUN5kMgGHznfT9aJ1UDQEEbON6ZmZUJi9EDBgiN4sXcC5keOvZVPOZ3q0RT9woJeeUv74obG4DIk_yDFd4GmLbyPk1pIafFR0QwMmVTzePQ2TKKrnPKYNOzqbxUvSq3dYa-NZMHGEKFpztVvheTZEKsMlOCqA7c_kHNQZXMDSoj01Mg8krn1GuRtCEdwzQPWBRCwQsS6C31nj0VsoO11isHJcUeInKHwDfmCXy3jYITWPvDhqwvohldVYIrigOIy89lTronzdMVzH2HZ2nnSZVexaTLvvveNR7MYbgLUetbhmxag5R89wp4Ecp4X9DdC01HvCjDVE_nTspXo8WDDEszr_m1FyNaLPDPKiNPVR-sQ8eoRrTNiV3W7XDHIuaxZ5f_zLRoZQcGZb0t2iW7lDtEkGNxlMBncyOgeXpEDABQPW8wUNb8MLJD_eCfo3d9X7ZskBFSIO4-EypcJ-vFHiWog4IraTR3WFeSamNeAcahmqKoMstCNEEgVzA0c_-1yPcEDp4MPg0cuQe6m0I1EwxfmiYtxs5ZpLNylH5o8M9u2Ak6JrfboWewoUuNW3cY26b-GrMEXr8QHypv6zpXmSe3OeAuo9vVYm0IKtYwT13f5cNBmX10rzpaQHj-uBEOdDSUTnaYq254SLaodDrdIjKqwI82hOTXjz1B6-mvQ7uAvaKRldIsAkBEmg87N4w-whrv4GrMUfDguTRy41NwOTE-49bOUCTQZeDQ-bUVWDUaLtR9bRPd9RB3uAu0O-fAZc70kdM0PP-IfgpKquP5P-HEowuZHBiHJrs2ZpFCa03TriI18e12yMAp1ecOYHiHFAuVrGsQiGEudkhWr09AS7GMY_54Ir_m3-q9wKB1DZDiH3JW1ATaI7jol9hZJodPD9egWwHrgIL2PR3kdwwSRVJTmFUmxXW4qLVrEBhQUpW3khYVNktg7ergq9D0v3zwcdts3kAA9JD_t2SE6MciamNY7TJJKK8mJgyc1wpxnOoPeii8WtBmst5yxryK7TPA3BNX746KKrRsZqbw==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbsP7nuIRNXOE1TG57tMQb3LM5r-Cgc0lvtLD6IwDmPDkFN6MW-9p3q6gA2L_RNNrh8LcWB34_OD14diy590MDdmKTxSvoZgCLMUlJHRRrD6ZqeNcIf9UKDUelcLWLr0WN"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "europemaxi.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJQIib_FQgO9BcHcz7TUtgzY05KVeXTAA7aE61s4pb-K7iWEdes9Mywb7J7SUE3EXnO873s0NmkJoyfPOzmpjWnh9nDZZAYeSNYoFbkNXdSGStuBiHUASu7g=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "europeanpurpose.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxp6-TKx45DPinmor6esdhELNWUXjqYRfmvjfzaCpgNPTWFIedt5vZ0R1T_0En4lupQLP0ZQ-8YDJlZYey7Gp0BX_N2-dpIaNiqP8IRxXPqOSOJbGsUzI5idRxZLLMA8lEGBOu"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "eu-startups.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQeTowW_JY-o_vsCg05SgUOWmKJSfGR77pfX_rlIcffNh91UUHPlfmKgdfxZ-B4FDGcUXDTGlBesmKY_xXBatkec4faTkB_d-D6_Mi3Xslb0IpKb-Dm8kbGMBgG_gwgAIP7A=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGElNzc9sPgkHzRmUWnnbQ3AIX_hzyvKBX0aGUMHQ-KIz41UQDnzgHzKWWdRY7WhENm4vvcbKHWHZu1eGV1qetFjM8R_ZaUAb7V9k_W4C0bX_713ugnmVHXxT_n5pelO9p0GnXHhr24mY4qUcpaPcjVWQ3jDw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "scalingo.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmMBAIzL3PSBohYAkaNyG4kynFS-64LYyONwQJbSoRWLqT-m7MEXHmiJKMoGGWqw-CsWkCbiCNpb2wzGXqubdQk-O11U0ojOyVLlOYEeN3kA=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZhbRjQVSNxqbbiSFgpp_bNP4FKfZX14k-_vWqI82KlNLWlhKAb9gsgT08HuPk_RpYPVpDmYnPI4Pu8tRJD2hSGV9zkFYcx657L06udJAWo5kKP-FRpiMdTlk="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "aiven.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJat0wRlSzW5vGFhmDlHeIFZ-tvtfj-s5QN-XRaukUMilJ-_EG8XKud8aHC44nPmPWf2EFC0O1Ns3ZO1RcTyk88eJF8mchK318IRTOi701"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "stackable.tech",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF34-Ue4uoamwnv0cfFn_qTD8LlZ_f0a-SWrwI6X49U3WxCpK1UELuZ5vLNY3DYRRCzijwz55Wf25F0C-jG6yXWYpkHTRSMbOqcdigqvUpn0U8PHrNjrQdxAbzzFtMO8FMRM-bQ8RQ-6PgNGJzkO24"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "github.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyTrMGS2z06MJgZDd6cepqhB3TybqdHA2zbx8--Xr8vPLZqION03C81rHxNuhgWtjlZLMKoDQcV8pRsBjKMIWvNk6RDtxYuNFDRkqhziD-JBADIYJsxw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "youtube.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu_Kj9bq9RuStjPBXLTbiKoJLBH6mUX-FK4_Zxf1aVhwRclarlG621187daGZ_PIwQGOyau6SMBCghxNh-mYFkYLVUffq3pZYf5FOGs78oaH6X8mMmj7efA35Se8Xq8wU_"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "techtalksnetwork.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjvp2fFOLs-Z4bjBA0RRRWRxfV7_BK6ej1lvJfl9u1CdJcTxISNrKWLO1XZIwASsJwGx_9cYlOP7yPXg_Q_ADr_vi_2LtUnUQ1hoQLwQ_tyTmlIia3BpmwDDTHXQU18AkbtANZQcmv6Z_mQpi1yLQe8hWazVrPRibOzc2T-aZila1QYsz2tjzjBjFTRATxo9UMRS9_yD_ljpEx1mEb4zs="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "inovex.de",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjkUFa2b1ETXWQez7zKpKZShS-Je8CJV2TUQMZidMjn3lLFmUQJ879hNLAoj8xJslknL_tcCvUE1BEN0dRlvpBvhhv_6y0nY-VJ543OGnFg4LRwnW9nbv_3HsmXPcR6w9hRG7MAUzoq8375laCnT8afhVk5q9a"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "stackable.tech",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAAG4mG1Opnow2o-jC3V6L0qSdMJjNFdU6UJuInJqd9CjXFHzLvDyrIMc_tI_28kT01ujehrjL4BKS-gu3RBRJrJlfHmLl6QJ2PgWddGMwaw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "european.cloud",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8eybeNhzctMmrBiJVtHBfSo1bMO8CSzS0dACc7DIknFZpW6mqZl53IJEznl0W0rMVn-Aapo342spTKdiBsZnJtbHrTo4jMl41xiU32w=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "databaas.eu",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4FN2FlMLynk_PNgC3S6gWxFZCJTrZo7voNVN8UFfITvazX6pGU8w_WAMVaHRgWTomuftAt_g9b2dFALPqYfBTR2T_7Eeo_TWzYX0VanlMtIpnUAnZqg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "redhat.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5NhJ_Rh1Uxhu9k9FRz0cecvnyTDUCtbATP41IbvsGw6miU93ZTtBxEI9B3W4xy9hRLplrYgAk7bsVNUO0veyr9_IxqOPkiAJMg0oahUvNzmCStktcFeBExBXzNFokVkW59CaxPVu1yMNbXXirFRn7E9ypZDG1saxJGKl0mtsNeHLUsu-crDxeIeU="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 257,
+              "part_index": null,
+              "text": "When choosing a fully managed open-source data platform for a European company, key considerations typically include **GDPR compliance, DORA readiness, protection against non-EU extraterritorial laws (such as the US CLOUD Act)**, and avoiding vendor lock-in"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              1
+            ],
+            "segment": {
+              "start_index": 527,
+              "end_index": 630,
+              "part_index": null,
+              "text": "[Aiven](https://aiven.io/) is the leading European platform for fully managed open-source data services"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              3,
+              5
+            ],
+            "segment": {
+              "start_index": 632,
+              "end_index": 758,
+              "part_index": null,
+              "text": "It takes open-source technology and manages provisioning, updates, security, and high availability on the cloud of your choice"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              6
+            ],
+            "segment": {
+              "start_index": 763,
+              "end_index": 871,
+              "part_index": null,
+              "text": "**Key Tech Stack:** Apache Kafka, PostgreSQL, ClickHouse, OpenSearch, Apache Flink, Valkey, MySQL, Cassandra"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              1
+            ],
+            "segment": {
+              "start_index": 915,
+              "end_index": 957,
+              "part_index": null,
+              "text": "Headquartered in Finland (EU jurisdiction)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": 963,
+              "end_index": 1019,
+              "part_index": null,
+              "text": "GDPR, DORA-ready, ISO 27001, and SOC 2 Type II compliant"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              0
+            ],
+            "segment": {
+              "start_index": 1025,
+              "end_index": 1201,
+              "part_index": null,
+              "text": "Supports **Bring Your Own Cloud (BYOC)** and integrations with European hosting providers (e.g., UpCloud, OVHcloud) to keep your data exclusively within European infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              9
+            ],
+            "segment": {
+              "start_index": 1417,
+              "end_index": 1521,
+              "part_index": null,
+              "text": "[Stackable](https://stackable.tech/) is an open-source, modular data platform built on top of Kubernetes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              11
+            ],
+            "segment": {
+              "start_index": 1523,
+              "end_index": 1599,
+              "part_index": null,
+              "text": "It functions as a European open-source alternative to Cloudera or Databricks"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              9
+            ],
+            "segment": {
+              "start_index": 1605,
+              "end_index": 1736,
+              "part_index": null,
+              "text": "**Key Tech Stack:** Trino, Apache Spark, Apache Kafka, Apache Druid, Apache NiFi, Apache Airflow, Apache Superset, and Apache Ozone"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              12
+            ],
+            "segment": {
+              "start_index": 1780,
+              "end_index": 1843,
+              "part_index": null,
+              "text": "German entity operating entirely under European legal standards"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              13
+            ],
+            "segment": {
+              "start_index": 1849,
+              "end_index": 1972,
+              "part_index": null,
+              "text": "Can be deployed fully managed or hybrid across any Kubernetes cluster (on-premises, sovereign EU clouds, or private clouds)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              12
+            ],
+            "segment": {
+              "start_index": 1976,
+              "end_index": 2099,
+              "part_index": null,
+              "text": "**Best Use Case:** Enterprise data lakehouses, large-scale batch processing, ETL/ELT pipelines, and Data Mesh architectures"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              2
+            ],
+            "segment": {
+              "start_index": 2214,
+              "end_index": 2421,
+              "part_index": null,
+              "text": "If your compliance team requires 100% European hardware ownership to guarantee zero exposure to the US CLOUD Act, European hyperscalers offer fully managed open-source Database-as-a-Service (DBaaS) offerings"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              14
+            ],
+            "segment": {
+              "start_index": 2476,
+              "end_index": 2497,
+              "part_index": null,
+              "text": "**Scaleway** (France)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 2620,
+              "end_index": 2780,
+              "part_index": null,
+              "text": "**Data Sovereignty & Compliance:** Data never leaves EU jurisdiction, hosted inside certified EU data centers (e.g., SecNumCloud, C5 certified where applicable)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15
+            ],
+            "segment": {
+              "start_index": 2960,
+              "end_index": 3093,
+              "part_index": null,
+              "text": "[Databaas](https://www.databaas.eu/) provides a pre-integrated, fully managed modern open-source data stack hosted entirely in Europe"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15
+            ],
+            "segment": {
+              "start_index": 3098,
+              "end_index": 3194,
+              "part_index": null,
+              "text": "**Key Tech Stack:** Apache Airflow, Apache Iceberg, Trino, Superset, Marimo, JupyterHub, Zitadel"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15
+            ],
+            "segment": {
+              "start_index": 3198,
+              "end_index": 3270,
+              "part_index": null,
+              "text": "**Data Sovereignty & Compliance:** Managed and hosted 100% within the EU"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              1
+            ],
+            "segment": {
+              "start_index": 3503,
+              "end_index": 3582,
+              "part_index": null,
+              "text": "| **Turnkey DBaaS & Event Streaming** (Postgres, Kafka, ClickHouse) | **Aiven**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              16
+            ],
+            "segment": {
+              "start_index": 3585,
+              "end_index": 3662,
+              "part_index": null,
+              "text": "| **Big Data, Data Lakehouse & Apache Spark/Trino Workloads** | **Stackable**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              14,
+              2
+            ],
+            "segment": {
+              "start_index": 3665,
+              "end_index": 3734,
+              "part_index": null,
+              "text": "| **Strict Zero-US-CLOUD-Act Mandate** | **OVHcloud** or **Scaleway**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              15
+            ],
+            "segment": {
+              "start_index": 3737,
+              "end_index": 3799,
+              "part_index": null,
+              "text": "| **End-to-End Analytics & Dashboarding Stack** | **Databaas**"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=European+managed+open+source+data+platform&client=app-vertex-grounding&safesearch=active\">European managed open source data platform</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Aiven+open+source+data+platform+European&client=app-vertex-grounding&safesearch=active\">Aiven open source data platform European</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Stackable+open+source+data+platform&client=app-vertex-grounding&safesearch=active\">Stackable open source data platform</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "European managed open source data platform",
+          "Aiven open source data platform European",
+          "Stackable open source data platform"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "LUQPa_e-D6-pkdUP-6aIqAg",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1215,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1198,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1198
+      }
+    ],
+    "thoughts_token_count": 2239,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4652,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

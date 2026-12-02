@@ -1,0 +1,322 @@
+{
+  "id": "msg_011ChbiMheGYFMJtufiFj2fu",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSygUKEAgUGAI4AUIIdGhpbmtpbmcSDKxZafskuffjJj5o7RoMxez8OohkuyhExZKLIjC2L3VydKvjXImlPcvq/8k5BBB/SwLI/yK8tf7z4hyBMLt2362L6B3LSf57k6A8FUYq5wSSm1V6aAI/5aBhFHbAtte4kLY86bC24hJ1tJCf9ByjpulC74JtSIF1BycKq/Ohf92O0DnBL8aOHpRUEHydYKzZn2ep2fh3w077v0mcunqEXodE3bSmGoRZ2bSIad7tead4GXUfLCeGDPA9u55aos/NfSlNc1ZJo9C7JqdMgc6clCAn2257EHLUPB7Nx3WLkHu/11pug4olAALXnyFzqZEfNTB5xQuat13lmJ6/i3kh5sh6cMZ8Pjidd7Mrmwr7mBKhc7EaBS8dPhUVOmaKz1Jhe/Q00fymHbAhsbim40oJfo1rKvJW0/r2Q/7YdoCRuwb2hYWZZ3Kh7cKZJ7Q960EsQdeLLOytOshj9BWFN9/n+3qQwAt0Z8kuaKgzaHX97mmW2sw+PeQjB2KPNL1eUko8kBpnsLzo2w1C6M+tLUlW9I+90viJh3Xe6upZCZ+JXJugl1Xfhd6dxgeEVSzBqdqEEa7eKplepXVVhJCMJB63G+soL6lj3Y/2sjz1i+/wMyGGpFgahDUheajt8cxG7GYGmRqWsQwo4tIe4efNBj9Vk5vTlQGmN7RKs4gVi3laO2KC+r6kVs5Lnef23LkAZinAwutZHkfVQrjztFoh7BGCGXfh5MCC2dPseOHXkqwKkIg0UZOAx6/+LHpWdCZEAKheH3BC6wcoPdcCD0090sry1uugLR9Ctmq7ibN+4fUgImRfvAzieLXuvNQGT1gG1H8m+2Ok1Pk7mYX/7npWFlWKlh2GxStPBq57QOOhqA6Uqow8xDk8/5eDKsvV1JC8J7zx1EBdesAMOBOOaORsKALRJYbjJKrB2+AYAQ==",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01E6axZEUExcgsEguP29FTAx",
+      "caller": null,
+      "input": {
+        "query": "best managed Postgres pgvector free tier 2026 Supabase Neon comparison"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "266 days ago",
+          "title": "Best PostgreSQL Hosting in 2026: RDS vs Supabase vs Neon vs Self-Hosted - DEV Community",
+          "type": "web_search_result",
+          "url": "https://dev.to/philip_mcclarence_2ef9475/best-postgresql-hosting-in-2026-rds-vs-supabase-vs-neon-vs-self-hosted-5fkp"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "78 days ago",
+          "title": "Supabase vs Neon: Free PostgreSQL Compared (2026)",
+          "type": "web_search_result",
+          "url": "https://toolfreebie.com/supabase-vs-neon/"
+        },
+        {
+          "encrypted_content": "ErYLCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFo2M6tyD74T0bT/tRoM06vqh1WgRkJcsnxXIjBaiDGh/mkKURkk/Cd4Q5BWtHfsTAApPHiRXBiyf+HXVTdvAsmMtTaGd0xEetNHMZ4quQpT0hFVeuFPcbxo0F01U+3R79siiKaoYo8Zq2iKMvURH6A8PKshkdv79SHCJQA60fkN/YInMCDzzC6w9D80mI5lKK1rS9N5MdcPLJ4k5QDnMshRlEmmLvGMaokJvOrKiGgVn/hPan0nBUojJ7ZtJzHe6wXqT/w9SB3arr2XopahjQjkC1m97dCxZIKKwuqvb/gLeEJBimI4zvr6DTE+j0t3gM273F3d1n7V3Qv2XGTQWwq43EBcGQHjIJC4ovhxHYs5gn9jcCAiR2ySEa2FgvuApGmcQ5x5+8ou5ZQ/JgLNTPZPftJzLBY+FQVHJgqPsF+0dAawTBskxmK9uNmyb/5r1PovV6E5TypCodUKbGB5msTHqBh1b4P1XPVa6LJFTzve0aSaF/TqsCgjBdNH9Vi5u76JlVvhRD1dru3ZgDYSKI4GxAc3o52DeEYIZ4awzhHLfOAmi2NpjLb0PNkst12KD6xl7n2EQQHWQ0helsJxWeJqDzstrW8+mTYi1vxT42X06Npky1zgaAj5Co87kbwFNk/gDdqM5L1uDWXughsYlXaaFXiSO3/6dWWrga7H/MMe3Hhc5msRxIRknFV3Bv6YdM8G08k60ajVK1ltF2Rnmm7h7EQIHk5uLLc8GVe84nOKgWzZQ8jpdcQBpTq56D67vCjiu66vomXyrHLmOXR5Bc+PPVIaVNJ9HJ7kaASag6+pBv1U1111AjyZ7k90xWrUwQapOvWZLaYEYxmIKUh96vP0IkdyV8EvA7XVZT3D2yrlPMtQ8VZBuo3pU2uKuS6LTHipM3r0AWxNmyeA9jMnrC11G8uf9FtY/0iIrJL4znqKlkS4rbIE/V01ByRexcFduZnhDdPxfKMqVN2+Bv1eqZkCR9bTJNwMZsGkMm3ktAY7VZTuGUwc2flXcjHr/1JRtm5uZgsVZuTIkGRDn3zTCMdELI8d3MlkDc1lPB51mJ/vfCnfB3AbiAlGNj80okU2iYSJhg6L/NgXwexW5fuPjve5d7nhp/OR/gnp4JWg7X64dw4MQFujdvQ09yRShsvc4vkF9YNfHi20jz0EEHqWfK/7cf5eLwRQn3a7nGXakbto35RZw2zQX0el6CSK6ZO/OEi+nxCBFzL3Dr3lcY+pOtz2OhWj074YAItl8i4TVkNDdVf/kwxWswJkKQH25CXA6mmSxnEAtKfqh8UT+1d9gBQyoKeYQHkqkCPq1anv+5Rx/IhEpRLuK2vTLfp2ZvTRwYjO2Axh/NJUTStt50lnqf/auqgYk9akHY44c6GYaV81fA6G4upOx1UJtiN33l9k82LQBQ6IOjHAeClegucNtIFOAzzfjNrY3+ViupSeBTwayU7MQRG5WdzlszY973SCrPyNoUbdbd9MwjM9NVX6TIakmqJbzsZ5sf1EcvU/uS73+F2smCXcQBlMxgf7n1InSztLa7UGd/kFvN7ADdRho2CqjSLdqN/m8iWMM1e6joq/jxJ+LcaCLNFJLcYarTNfdnh+UcTC62Jwcm58lVaV3WoZ2s2hFQgTO9nlf6ZMMIoA6jbJE56z45drEopqH7wWjfGHOH5uclPFmG64XIHznCi6MyJV8yOKxlKDjKqbk5m0muln7O9jpiIOB84rDpjLNACBU2NsEeTVBwha/dAi0VjejWbWfBSHECg40geT/BuyDbg1yuBkFniy10RCkPRKFtmmf9ARw54TFCHbhlygWep0dVWYdXTQOVQgmo4IJDKY7wgHWU+kNEF+ED/tZJy4OL1CPBNmnR+zpNWr+T5UKA5/lx5OnglthRgD",
+          "page_age": "333 days ago",
+          "title": "Top PostgreSQL Database Free Tiers in 2026 - Koyeb",
+          "type": "web_search_result",
+          "url": "https://www.koyeb.com/blog/top-postgresql-database-free-tiers-in-2026"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "13 days ago",
+          "title": "PostgreSQL Hosting Options in 2026: Pricing Comparison",
+          "type": "web_search_result",
+          "url": "https://www.bytebase.com/blog/postgres-hosting-options-pricing-comparison/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "235 days ago",
+          "title": "Vector Database Pricing Comparison 2026 — Free Tiers, Storage Limits & Costs for RAG/AI — AgentDeals",
+          "type": "web_search_result",
+          "url": "https://agentdeals.dev/vector-database-pricing"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "8 days ago",
+          "title": "14 Best Vector Databases: Free Tiers, Pricing, Self-Hosted",
+          "type": "web_search_result",
+          "url": "https://webcrawlerapi.com/blog/best-vector-databases-knowledge-base"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "76 days ago",
+          "title": "Best Managed Postgres 2026: Neon vs Supabase vs RDS",
+          "type": "web_search_result",
+          "url": "https://www.techplained.com/best-managed-postgres"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "131 days ago",
+          "title": "Free PostgreSQL Hosting: 7 Options Compared (2026)",
+          "type": "web_search_result",
+          "url": "https://perkstack.co/blog/free-postgres-hosting"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "215 days ago",
+          "title": "Free Vector Database Credits 2026: Pinecone, Weaviate, Qdrant, pgvector, Milvus Compared",
+          "type": "web_search_result",
+          "url": "https://klymentiev.com/blog/free-vector-database-credits"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01E6axZEUExcgsEguP29FTAx",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "**Short answer:** use Neon or Supabase. Both support pgvector on their free plans, and the choice mostly depends on what else your project needs.\n\n**Neon: best if you only need a database**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Neon for a plain app database: permanent free plan, no card, commercial use allowed, with branching and scale-to-zero. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHFdRVsKoaMEwqcHahoMaCgQS+ZfVul92c9pIjAy69DunNRuitH1lUay+5Us+IwgePQiOmcLUoUsc9facYofEfvPKE477IvQjReIMZMqE0Jd7XZpt0fbGw8lTgYgkPuU4YIYBA==",
+          "title": "Free PostgreSQL Hosting: 7 Options Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://perkstack.co/blog/free-postgres-hosting"
+        }
+      ],
+      "text": "It has a permanent free plan with no card required, commercial use allowed, branching and scale-to-zero.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Neon: Free plan storage is 1 GB (was 0.5 GB). ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJxBalPGBVe7qWLMyhoMFj+mYpV3DK9uK74vIjA5XHGQQwUzjW01rP3UvBQjYgKSVOBhklnlm2LWsZ+Ay/MMstfQvIAEEn/NI6hWlzgqE5RgIRbg8FDGLKzK91y5gMsEqO4YBA==",
+          "title": "PostgreSQL Hosting Options in 2026: Pricing Comparison",
+          "type": "web_search_result_location",
+          "url": "https://www.bytebase.com/blog/postgres-hosting-options-pricing-comparison/"
+        }
+      ],
+      "text": "The free plan storage was recently raised to 1 GB (from 0.5 GB).",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "** Neon's ~300ms wake beats Supabase's 1-2s project resume for intermittent traffic.\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBxXVarXsoKWAhjCyRoMUyGXuLzhoBBujuQJIjCILNsZuAARHrJ9wFbtkk5z1/C29SMTKouLZ93HvMWUGkTYFlddhhO4mLC1l8E/8jwqFL+zuK1aQq/PKsYJviuEW6X3yFE9GAQ=",
+          "title": "Supabase vs Neon: Free PostgreSQL Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://toolfreebie.com/supabase-vs-neon/"
+        }
+      ],
+      "text": "Its ~300ms wake-up is faster than Supabase's 1–2s project resume, which helps with sporadic traffic.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- Free-tier branching lets you test migrations on real data. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Supabase has no free-tier branching.\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDOqO3oavW3Q0I3AMbRoMSomNQ5Ax9gBcNw83IjBQU3wE6wHUzvO9xz03zA8j38LSRQSXXcE3w5YIkHDz6x7WtLkLv9ZFfqXWyAjprhwqE/xBeRoAxwAa5/ouxuXqR/zKRWcYBA==",
+          "title": "Supabase vs Neon: Free PostgreSQL Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://toolfreebie.com/supabase-vs-neon/"
+        }
+      ],
+      "text": "Supabase has no free-tier branching.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- Paid usage is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Comparison Table#\n| Provider | Entry-Level (Monthly) | Mid-Range (Monthly) | Enterprise-Level (Monthly) | Free Tier Available |\n| --- | --- | --- |...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLyw5EBNjaqHOIM8fhoMzyRITOrOTXjM9ICxIjDjh4+QQ/iOwzXLbftQCDzHE0EC1bQr9WXSO8yGFM6Zy6sscQJ3OguSDHDcup5kK1kqE4/5dfJwihpPE5cVnHZ0FkwZS64YBA==",
+          "title": "PostgreSQL Hosting Options in 2026: Pricing Comparison",
+          "type": "web_search_result_location",
+          "url": "https://www.bytebase.com/blog/postgres-hosting-options-pricing-comparison/"
+        }
+      ],
+      "text": "$0.106/CU-hour on Launch, with no monthly minimum.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Supabase: best if you also want auth, storage and APIs**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "** Both support pgvector equally; Supabase has better first-party docs.\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBS+v5qrSAhqd4+ZKBoM7SxhNRDuBvNi6ToMIjDLeQp9o4+m7LLhxAx+HZI/vwunFqWVhid1Rv9xtYosRJCnOF25n1jnxAJV2ZdCw8AqFEEnY3p4y3fMfsDVeurQmqMpo1+ZGAQ=",
+          "title": "Supabase vs Neon: Free PostgreSQL Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://toolfreebie.com/supabase-vs-neon/"
+        }
+      ],
+      "text": "pgvector support is equal to Neon's, but Supabase has better first-party docs.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " That's useful if you're new to embeddings.\n- The catches are ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Supabase: Postgres Plus Everything Else\n\n| Capability | Neon | Supabase | Aiven | Crunchy | RDS / Aurora |\n\n## Which Managed Postgres Should You Pi...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDM59up8ED4VJHndu2hoMxFx+zhTAdxuWRgjBIjAuUBlovhtVn0CJKci9IDl9Ur7LohQ7rTE4C110VUR9UOOVwrrTXyQ7j/9+D+sxi30qEzBlIQj+k9T0cZtQZajYwqi7jhcYBA==",
+          "title": "Best Managed Postgres 2026: Neon vs Supabase vs RDS",
+          "type": "web_search_result_location",
+          "url": "https://www.techplained.com/best-managed-postgres"
+        }
+      ],
+      "text": "a 500 MB limit and pausing after a week of inactivity.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " One source also notes ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Supabase is the best free Postgres when you want auth, storage and APIs in the same box, as long as you can live with the inactivity pause and no back...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDL2osqloyCO9RB2vrBoMsYtF58dDgXG7gwPrIjDS3cUENcCWNRDFR/JmOsHzPYK3E8DHRjChKtt13tepehOqjeW/CMWDw9tcMlqoZJoqExR4311KT1HeHRnPNwyk8zbhbWUYBA==",
+          "title": "Free PostgreSQL Hosting: 7 Options Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://perkstack.co/blog/free-postgres-hosting"
+        }
+      ],
+      "text": "no backups",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " on the free tier.\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "When you outgrow the free tier, the Pro plan at $25/month plus compute add-ons is reasonable. ",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKxWn/4ln3KpEuFqKhoMJ+YinRtFauesAMWxIjCOkK5KPNHkDaaOefxPm8md7D6+Rh5JaOnMr0VBFjuSv4ECr9+UCEp6+Ls7LjOCG44qFOnRRu9+E1qo/m+B3iRal4QUIkFmGAQ=",
+          "title": "Best PostgreSQL Hosting in 2026: RDS vs Supabase vs Neon vs Self-Hosted - DEV Community",
+          "type": "web_search_result_location",
+          "url": "https://dev.to/philip_mcclarence_2ef9475/best-postgresql-hosting-in-2026-rds-vs-supabase-vs-neon-vs-self-hosted-5fkp"
+        }
+      ],
+      "text": "The Pro plan is $25/month plus compute add-ons.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Things to keep in mind for pgvector**\n- Free tiers are shared compute. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "pgvector on shared Postgres (Supabase free, Neon free) competes with other queries for CPU.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFYVseiBAlZgdgpZIRoMgJ59M8fOO8XaAF0MIjAvdk+LkJLRmlbGkJ37UQfigTmmQ9Z/kHanfOSaJv0Glti4TbrI6LZ5bOP3P6aps6kqE3a1a7clK4asjQg5Bn9U2tpB8kcYBA==",
+          "title": "Vector Database Pricing Comparison 2026 — Free Tiers, Storage Limits & Costs for RAG/AI — AgentDeals",
+          "type": "web_search_result_location",
+          "url": "https://agentdeals.dev/vector-database-pricing"
+        }
+      ],
+      "text": "pgvector on shared Postgres (Supabase free, Neon free) competes with other queries for CPU.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " That's fine for a side project.\n- Storage will be your first limit. Embeddings are large: 1536-dimension float vectors take about 6 KB each, so 1 GB holds roughly 100–150k vectors once you add indexes and metadata.\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "For small-to-medium vector workloads (under 10M vectors), Supabase's pgvector is production-ready.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFDKSh0C5cyvTUa/IBoMtjYDJsUGcEHkY0STIjDT9+fL+0QEyToQGiiH/p+XElPzavX3L8kjkAu0czAHYILVLvEcwFpQLEBJ6EgZeBYqEx/gf6nSV38fx5bDbmnmVv8VbVkYBA==",
+          "title": "Best Managed Postgres 2026: Neon vs Supabase vs RDS",
+          "type": "web_search_result_location",
+          "url": "https://www.techplained.com/best-managed-postgres"
+        }
+      ],
+      "text": "For small-to-medium vector workloads (under 10M vectors), Supabase's pgvector is production-ready.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**My pick**\n- **Neon** if you're building an API or app and already have auth, or you deploy on Vercel.\n- **Supabase** if you want a full backend in one place, or if you want the most pgvector tutorials.\n- If you want to avoid the free-tier limits later, both have cheap paid tiers. Supabase is $25/month flat, and Neon is usage-based, so it can be cheaper for a mostly idle project.\n\nIf you tell me your rough vector count, your embedding model and your stack, I can narrow it down further.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 14679,
+    "output_tokens": 1033,
+    "output_tokens_details": {
+      "thinking_tokens": 36
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

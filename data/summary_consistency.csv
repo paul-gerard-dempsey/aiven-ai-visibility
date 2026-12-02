@@ -1,0 +1,105 @@
+engine,prompt_id,group,runs,runs_mentioning_aiven
+anthropic,1,Kafka,3,3
+anthropic,2,Kafka,3,3
+anthropic,3,Kafka,3,3
+anthropic,4,Kafka,3,3
+anthropic,5,Kafka,3,3
+anthropic,6,Kafka,3,3
+anthropic,7,Kafka,3,3
+anthropic,8,Kafka,3,3
+anthropic,9,Kafka,3,1
+anthropic,10,Postgres: developers,3,0
+anthropic,11,Postgres: developers,3,3
+anthropic,12,Postgres: developers,3,2
+anthropic,13,Postgres: developers,3,1
+anthropic,14,Postgres: developers,3,3
+anthropic,15,Postgres: decision makers,3,3
+anthropic,16,Postgres: decision makers,3,3
+anthropic,17,Postgres: decision makers,3,3
+anthropic,18,Postgres: decision makers,3,3
+anthropic,19,ClickHouse,3,3
+anthropic,20,ClickHouse,3,3
+anthropic,21,ClickHouse,3,0
+anthropic,22,ClickHouse,3,3
+anthropic,23,Platform,3,3
+anthropic,24,Platform,3,3
+anthropic,25,Platform,3,3
+anthropic,26,Platform,3,3
+gemini,1,Kafka,3,3
+gemini,2,Kafka,3,3
+gemini,3,Kafka,3,3
+gemini,4,Kafka,3,3
+gemini,5,Kafka,3,3
+gemini,6,Kafka,3,3
+gemini,7,Kafka,3,3
+gemini,8,Kafka,3,3
+gemini,9,Kafka,3,3
+gemini,10,Postgres: developers,3,0
+gemini,11,Postgres: developers,3,1
+gemini,12,Postgres: developers,3,0
+gemini,13,Postgres: developers,3,0
+gemini,14,Postgres: developers,3,2
+gemini,15,Postgres: decision makers,3,3
+gemini,16,Postgres: decision makers,3,3
+gemini,17,Postgres: decision makers,3,3
+gemini,18,Postgres: decision makers,3,3
+gemini,19,ClickHouse,3,3
+gemini,20,ClickHouse,3,3
+gemini,21,ClickHouse,3,1
+gemini,22,ClickHouse,3,0
+gemini,23,Platform,3,3
+gemini,24,Platform,3,3
+gemini,25,Platform,3,3
+gemini,26,Platform,3,3
+openai,1,Kafka,3,2
+openai,2,Kafka,3,3
+openai,3,Kafka,3,3
+openai,4,Kafka,3,3
+openai,5,Kafka,3,3
+openai,6,Kafka,3,3
+openai,7,Kafka,3,3
+openai,8,Kafka,3,3
+openai,9,Kafka,3,2
+openai,10,Postgres: developers,3,1
+openai,11,Postgres: developers,3,0
+openai,12,Postgres: developers,3,3
+openai,13,Postgres: developers,3,0
+openai,14,Postgres: developers,3,3
+openai,15,Postgres: decision makers,3,3
+openai,16,Postgres: decision makers,3,3
+openai,17,Postgres: decision makers,3,3
+openai,18,Postgres: decision makers,3,3
+openai,19,ClickHouse,3,2
+openai,20,ClickHouse,3,3
+openai,21,ClickHouse,3,0
+openai,22,ClickHouse,3,2
+openai,23,Platform,3,3
+openai,24,Platform,3,3
+openai,25,Platform,3,0
+openai,26,Platform,3,3
+perplexity,1,Kafka,3,0
+perplexity,2,Kafka,3,3
+perplexity,3,Kafka,3,3
+perplexity,4,Kafka,3,3
+perplexity,5,Kafka,3,0
+perplexity,6,Kafka,3,3
+perplexity,7,Kafka,3,3
+perplexity,8,Kafka,3,3
+perplexity,9,Kafka,3,0
+perplexity,10,Postgres: developers,3,0
+perplexity,11,Postgres: developers,3,0
+perplexity,12,Postgres: developers,3,2
+perplexity,13,Postgres: developers,3,0
+perplexity,14,Postgres: developers,3,3
+perplexity,15,Postgres: decision makers,3,3
+perplexity,16,Postgres: decision makers,3,3
+perplexity,17,Postgres: decision makers,3,3
+perplexity,18,Postgres: decision makers,3,0
+perplexity,19,ClickHouse,3,0
+perplexity,20,ClickHouse,3,0
+perplexity,21,ClickHouse,3,0
+perplexity,22,ClickHouse,3,0
+perplexity,23,Platform,3,3
+perplexity,24,Platform,3,3
+perplexity,25,Platform,3,0
+perplexity,26,Platform,3,3

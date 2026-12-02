@@ -1,0 +1,183 @@
+{
+  "background": false,
+  "completed_at": 1796162905,
+  "created_at": 1796162905,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_616905b0-e476-4e3c-8898-1ae5b272c7b5",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Best managed Kafka with Kafka Connect and a schema registry included"
+      ],
+      "results": [
+        {
+          "date": "2026-10-13",
+          "id": 1,
+          "last_updated": "2026-11-22",
+          "snippet": "Best Managed Apache Kafka Services Compared - OSO\nblog by OSO\n# Best Managed Apache Kafka Services in 2026: How They Compare\nSion Smith 13 October 2026\nBlogs 8 mins read\n**Quick answer**\nThere is no single best managed Kafka service.\nConfluent Cloud suits teams that want connectors, governance and stream processing in one service.\nAmazon MSK suits AWS-first teams.\nAiven and NetApp Instaclustr run open-source Kafka on several clouds.\nAxual focuses on governance, and Redpanda Cloud runs a Kafka-compatible engine.\nChoose on control, cost model and exit path.\nMost teams that search for the best managed Kafka platform are really asking a narrower question.\nWhich service fits our cloud, our compliance rules and our budget?\nThis guide compares six providers on the criteria that decide that answer.\nEvery product detail below was checked on the vendor’s own site in October 2026.\n## What should you compare in a managed Kafka service?\nStart with criteria, not brand names.\nThe same provider can be ideal for one team and wrong for another.\nThese eight factors cover most buying decisions we see.\n|Criterion|What to ask|\n|--|--|\n|Deployment model|Does it run as SaaS in the vendor’s account, as BYOC in your account, or on your own hardware?|\n|Cost model|Do you pay per broker, per throughput unit, per partition or per GB stored?|\n|Kafka version cadence|How quickly do new Apache Kafka releases reach the service?|\n|Connectors|Are Kafka Connect and common connectors managed, or do you run them?|\n|Schema Registry|Is a schema registry included, and is it compatible with your clients?|\n|SLA|What uptime is promised, and does it need a multi-zone set-up?|\n|Support|Who answers at 3am, and do they know Kafka internals?|\n|Exit path|Can you replicate topics, schemas and offsets out with standard tools?|\nVersion cadence matters more than it looks.\nApache Kafka 4.0 removed ZooKeeper, so 4.x clusters run in KRaft mode only (Apache Kafka downloads).\nThe latest release line is Kafka 4.3, with 4.3.1 released on 25 June 2026.\nA provider that lags several versions behind leaves you on older code.\nIf you are new to the model itself, our guide to Kafka as a service explains what a provider takes off your plate.\n## How do the main managed Kafka providers compare?\nEach provider below is described from its own documentation.\nWe do not quote prices, because list prices change often and rarely match negotiated rates.\n**Confluent Cloud.** Confluent’s fully managed service runs on AWS, Microsoft Azure and Google Cloud.\nIt offers five cluster types: Basic, Standard, Enterprise, Dedicated and Freight (Confluent cluster types).\nFreight clusters are elastic and aimed at high-throughput, latency-relaxed workloads.\nFor data that must stay in your account, Confluent sells WarpStream BYOC as a separate product (Confluent on BYOC).\nOSO also works with Confluent platforms in production.\n**Amazon MSK.** MSK runs Apache Kafka on AWS only.\nYou can choose provisioned clusters with Standard or Express brokers, or MSK Serverless, and run connectors with MSK Connect (What is Amazon MSK).\nMSK lists Kafka 3.8, 3.9, 4.0, 4.1 and 4.2 as supported (MSK supported versions).\nVersion 3.7 reached end of support on 1 September 2026.\nMSK can now migrate a 3.9 cluster from ZooKeeper to KRaft in place, with the cluster available throughout (MSK KRaft migration).\nPlanning a move?\nSee our notes on Amazon MSK migration.\n**Aiven.** Aiven for Apache Kafka runs on AWS, Google Cloud and Azure.\nIt includes Karapace as a schema registry and offers managed Kafka Connect (Aiven for Apache Kafka).\nA BYOC option runs Classic Kafka in your own cloud account.\nDiskless topics, which write data straight to object storage, are an optional BYOC add-on.\n**NetApp Instaclustr.** Instaclustr is now part of NetApp and sells the service as NetApp Instaclustr for Apache Kafka.\nIt runs 100% open-source Apache Kafka, in Instaclustr’s cloud or yours (NetApp Instaclustr for Kafka).\nIt supports AWS, Azure and Google Cloud, plus managed mirroring with MirrorMaker 2.\nSupport is offered 24×7.\n**Axual.** Axual builds on Apache Kafka and the open-source Strimzi operator.\nIt adds self-service, governance, Apicurio for schemas and Keycloak for identity (Axual platform).\nYou can run it as Axual Cloud, in a private cloud, on-premises or across a hybrid estate.\nRegulated teams often shortlist it for that reason.\n**Redpanda Cloud.** Redpanda is not Apache Kafka.\nIt is a separate engine that speaks the Kafka API, so standard Kafka clients connect to it.\nRedpanda Cloud comes as Serverless, Dedicated or BYOC (Redpanda Cloud overview).\nDedicated and BYOC run on AWS, Google Cloud and Azure.\n|Provider|Engine|Clouds|Runs in your account?|Managed extras|\n|--|--|--|--|--|\n|Confluent Cloud|Confluent’s Kafka service|AWS, Azure, Google Cloud|Via WarpStream BYOC|Connectors, Schema Registry, five cluster types|\n|Amazon MSK|Apache Kafka|AWS only|AWS-run, attached to your VPC|Serverless, Express brokers, MSK Connect|\n|Aiven|Apache Kafka|AWS, Google Cloud, Azure|Yes, BYOC|Karapace, Kafka Connect, diskless topics|\n|NetApp Instaclustr|Open-source Apache Kafka|AWS, Azure, Google Cloud|Yes, BYOC|MirrorMaker 2 mirroring, 24×7 support|\n|Axual|Apache Kafka on Strimzi|Axual Cloud, private cloud, on-premises|Yes, private cloud or on-premises|Self-service, governance, Apicurio|\n|Redpanda Cloud|Kafka API-compatible engine|AWS, Google Cloud, Azure|Yes, BYOC|Serverless tier, Redpanda Connect|\n...\nIf you would rather not run Kafka at all, OSO offers fully managed Kafka on open-source Apache Kafka.\n...\nWhat is the best managed Kafka service?\nThere is no single best managed Kafka service.\nConfluent Cloud suits teams that want many managed extras, while Amazon MSK suits AWS-first teams.\nAiven, NetApp Instaclustr, Axual and Redpanda Cloud each fit specific needs around cloud choice, governance or engine.",
+          "source": "web",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        },
+        {
+          "id": 2,
+          "last_updated": "2026-11-13",
+          "snippet": "# Managed Service for Apache Kafka overview\nManaged Service for Apache Kafka is a Google Cloud service that helps you run secure,\nscalable open source Apache Kafka clusters.\n...\n## Schema registry\nTo simplify coordination between producers and consumers, Managed Service for Apache Kafka\nincludes a schema registry API.\nA registry provided by the service acts as a\nrepository of schemas that are shared among applications.\nThe service implements the\nConfluent Schema Registry REST API that helps in integration with existing Kafka applications.\n...\n## Data integration with Kafka Connect\nManaged Service for Apache Kafka simplifies data integration through\nKafka Connect.\nKafka Connect offers several built-in connector plugins hosted in\nConnect clusters.\nThese connectors are used for migration, backup, disaster recovery,\nhigh availability, and data integration.\n...\nKafka Connect provides scalable, reliable data integration with\nlower operational overhead and integrated monitoring and logging.",
+          "source": "web",
+          "title": "Managed Service for Apache Kafka overview",
+          "url": "https://docs.cloud.google.com/managed-service-for-apache-kafka/docs/overview"
+        },
+        {
+          "date": "2026-11-25",
+          "id": 3,
+          "last_updated": "2026-11-29",
+          "snippet": "Redpanda is the best Kafka management software for most teams, with a 4.6 out of 5 G2 rating from 66 reviews and a free Serverless tier with no base cost.\nPick Confluent Cloud for the widest connector and stream-processing ecosystem, or Aiven for managed Kafka across several clouds from $200 a month.\n...\nJudge any option on the same points: a multi-cluster view, topic and consumer-group control, Schema Registry and Kafka Connect support, access control, and how the bill grows as throughput grows.\n...\nConfluent Cloud is the managed Kafka service from the company founded by Kafka's creators, built on Apache Kafka with a serverless model.\nThe Basic cluster starts at $0, and Standard starts at about $385 a month with managed connectors, Schema Registry, stream governance and Flink for stream processing.\n...\n- Widest ecosystem: connectors, Flink, Schema Registry\n...\n### Aiven for Apache Kafka\n...\nKafka Connect**Business plan and up**\n...\nAiven for Apache Kafka is a fully managed Kafka service that runs on AWS, Google Cloud and Azure, with built-in Schema Registry, Kafka Connect and multi-cloud VPC peering.\n...\nInstaclustr Managed Kafka is a managed service from NetApp that runs unmodified open-source Apache Kafka in your own cloud account, with monitoring, backups, patching and 24/7 operations included.\nIt also manages Kafka Connect, so teams keep the plain Kafka they know without hiring Kafka specialists.\n...\n- 24/7 operations, backups and patching included",
+          "source": "web",
+          "title": "Best Kafka Management Software in 2026: 8 Tools Compared",
+          "url": "https://www.wplegible.com/blog/best-kafka-management-software/"
+        },
+        {
+          "date": "2026-10-05",
+          "id": 4,
+          "last_updated": "2026-11-26",
+          "snippet": "A fully managed Kafka service, on your own infrastructure or hosted on ours.\n...\nWhat's Included\n...\n### Kafka Connect, Schema Registry and MirrorMaker 2\n...\nKafka Connect workers and connectors, Schema Registry compatibility, and MirrorMaker 2 replication for DR are operated under the same service, not left to the application teams.\n...\nAceMQ's managed Kafka service operates Kafka Connect together with the brokers.\nConnect workers and connectors, Schema Registry compatibility and MirrorMaker 2 replication run under the same service, with a named engineer holding the pager and response targets from 15 minutes, by plan.\n...\n### Managed Kafka on Your Infrastructure\n...\n- Kafka Connect, Schema Registry and MirrorMaker 2 under the same service\n**Best for:** Regulated estates that must keep Kafka brokers inside their own boundary.\n...\n|Who does what|Tier 1 24/7 support|Tier 2 Proactive monitoring|Tier 3 Managed, your infrastructure|Tier 4 Fully managed by AceMQ|\n|--|--|--|--|--|\n|Who runs Kafka day to day?|Your team|Your team, with AceMQ reviews|AceMQ|AceMQ|\n|Where does it run?|Your infrastructure|Your infrastructure|Your cloud account or data centre|AceMQ infrastructure|\n|24/7 incident response|Response targets from 15 minutes, by plan|Response targets from 15 minutes, by plan|Response targets from 15 minutes, by plan|Response targets from 15 minutes, by plan|\n|Health checks and CVE alerts|On request|Scheduled|Included|Included|\n|Patching and upgrades|Your team, AceMQ advises|Planned with AceMQ|Done by AceMQ|Done by AceMQ|\n|Monitoring and on-call|Your team|Your team|AceMQ|AceMQ|\n|Data, keys and accounts|Yours|Yours|Yours|Your data, hosted by AceMQ|\n...\nIn both, a Kafka specialist owns the whole platform, clients and Connect included.",
+          "source": "web",
+          "title": "Managed Kafka Services: On Your Infrastructure or Hosted on Ours",
+          "url": "https://acemq.com/kafka/managed-services/"
+        },
+        {
+          "date": "2026-09-09",
+          "id": 5,
+          "last_updated": "2026-11-18",
+          "snippet": "The best managed Kafka providers beyond the hyperscalers in 2026 are Confluent Cloud for the fullest platform, Aiven and Instaclustr for open-source Apache Kafka across clouds, Redpanda for a Kafka-compatible engine, and OVHcloud or DigitalOcean for small clusters with simple pricing.\n...\n| |Confluent Cloud|Amazon MSK|Self-managed with a support contract|Operated for you (AceMQ managed operations)|\n|--|--|--|--|--|\n|Where the cluster lives|Confluent's account, in your chosen cloud and region|Your AWS account, as a managed service|Wherever you put it|Your infrastructure or cloud account|\n|Who chooses the version|Confluent|AWS, from its supported list|You|You, with an upgrade path planned and executed for you|\n|Connectors and components|Confluent's catalogue and Schema Registry, ksqlDB, Stream Governance|MSK Connect and the open-source ecosystem; check each connector|Anything Apache Kafka supports|Anything Apache Kafka supports|\n|Who answers an incident|Confluent support tiers|AWS support tiers for the service; your team for topics, consumers and connectors|Your on-call, with the contract as escalation to a senior engineer|Named senior engineer, 24/7, response targets from 15 minutes, by plan|\n|Cost shape|Usage-based; throughput, storage, connectors and partitions billed separately|Broker-hours and storage on the AWS invoice|Infrastructure plus a contract priced on cluster count and response tier|Engineer time; more than a support contract, without infrastructure leverage|\n|Data residency and compliance|Confluent's account; check region and attestations|Your account and region|Unchanged|Unchanged|\n|Exit|Mirror out; connectors and governance features do not travel|Mirror out; MSK-specific IAM auth does not travel|Nothing to exit|Runbooks and monitoring stay yours; exit is a handover|\n|Bring your own cloud (BYOC)|Not Confluent Cloud itself; Confluent's BYOC offer is WarpStream, a Kafka-protocol-compatible engine|Not BYOC: the brokers sit in your AWS account, but AWS runs them as its own service|Not needed: the cluster is already in your account and you run it|BYOC in effect: Apache Kafka in your account, operated by AceMQ (Tier 3)|\n|Wins when|You want the fullest managed feature set and are not residency-bound|All-AWS estate, standard workload, procurement simplicity|Custom estate, residency constraint, or a capable platform team|No Kafka specialist to spare and the data cannot move|\n...\nThe fullest managed Kafka: Confluent runs the cluster in its account in your chosen cloud and region, and sells the surrounding platform with it: Schema Registry, a connector catalogue, ksqlDB, stream governance, and tiered storage.\n...\n| |Confluent Cloud|Amazon MSK|\n|--|--|--|\n...\n| |Confluent Cloud|Amazon MSK|\n|--|--|--|\n|What you buy|A streaming platform, with Kafka as one part|Apache Kafka as an AWS service|\n|Schema registry|Managed Confluent Schema Registry|AWS Glue Schema Registry, or Confluent Schema Registry run yourself|\n|Connectors|Managed connectors in the same console|MSK Connect, running Kafka Connect connectors you choose|\n|Stream processing|Managed, inside the platform|Whatever you deploy alongside|\n|Clouds|AWS, Azure and Google Cloud|AWS only|\n|Vendor|Confluent, an IBM company since 17 March 2026|AWS, on the same invoice as the rest of the estate|\n|Who owns consumer lag, partitions and client behaviour|You|You|\n...\nChoose MSK when the estate is all-AWS and the team is comfortable owning Kafka Connect and schema management.\n...\nThe list is not exhaustive, because other providers exist and only those whose pages we read are included.\n...\n|Provider|Best for|List price and uptime SLA|What stays with you|Not the right fit when|\n|--|--|--|--|--|\n|Confluent Cloud|The fullest managed platform: Schema Registry, managed connectors, Flink and governance, on AWS, Azure and Google Cloud|Basic $0 a month; Standard about $385 and Enterprise about $895 a month at 70% utilisation; Freight about $2,300. SLA: Basic 99.5%; Standard and Enterprise 99.9% with one eCKU and 99.99% with two or more|Topic design, partitions, consumers and connector behaviour; connectors and data in and out are billed on top|The data cannot leave your account, you need to choose the Kafka version yourself, or the bill must be forecastable at high steady throughput|\n|Aiven for Apache Kafka|Upstream Apache Kafka on several clouds with plan-based pricing, and BYOC for larger setups|Free $0; Developer $35 a month, SLA 99%; Professional from $180 a month, SLA 99.99%. Support is an add-on: Advanced is the greater of $2,500 or 10% of monthly charges with a 30-minute P1 response, Premium the greater of $10,000 or 10% with 15 minutes|Topics, consumers and connectors|You need a P1 response faster than 30 minutes without paying for the Premium support tier|\n|Instaclustr (NetApp)|Open-source Kafka with BYOC or on-premises options, and the highest uptime SLA tier published here|No price published, so quote only. Its Kafka page lists a 99.99% availability SLA for standard deployments and up to 99.999% for enterprise deployments with dedicated ZooKeeper or KRaft nodes|Topics, consumers and connectors|You need a published price to budget from before talking to sales|\n|Redpanda Cloud|Teams that want a Kafka-API-compatible engine, not Apache Kafka, as Serverless or BYOC|No numeric rates published. Serverless (AWS and Google Cloud) SLA 99.9%, up to 100 MB/s write; BYOC on AWS, Azure or Google Cloud SLA 99.99% on an annual commitment|Topics and consumers; Kafka API gaps are documented by Redpanda|You need Apache Kafka itself, or a price before a sales call (see the Redpanda versus Kafka comparison)|\n|OVHcloud Managed Kafka|Small and mid-size clusters with per-node pricing, high availability and Schema Registry, Kafka REST and private networking included|Business from $138.92 per node a month on the US site, with 3 nodes, 4 GB RAM and 480 GB storage per node, SLA 99.90%; Enterprise has 6 nodes and a 99.95% SLA, but its page states no usable price|Everything above the brokers|You need managed connectors and governance tooling like Confluent's, or an SLA above 99.95%|\n|DigitalOcean Managed Kafka|Teams already on DigitalOcean that want a simple three-node cluster|$147 a month for three shared 3 vCPU, 6 GiB nodes up to $1,197 a month for three dedicated 12 vCPU, 48 GiB nodes; up to 15 nodes; extra storage $0.21 per GiB-month. The pricing page states no uptime percentage|Everything above the brokers|You need a published uptime percentage, cover from Kafka specialists around the clock, or a cluster across more than one cloud|\n|AceMQ managed Kafka (operated in your account)|Upstream Apache Kafka that must stay in your cloud account, Kubernetes or data centre, with a named engineer holding the pager|Quote only, priced on cluster count and response tier, and more than a support contract. 24/7 cover with response targets from 15 minutes, by plan, which is a response time and not an uptime figure|The infrastructure bill and the application side|You want a hosted service with no infrastructure to run, a pay-as-you-go bill, or a small cluster, where the hosted providers above cost less|\n...\nManaged cloud Kafka wins for small or spiky workloads, for teams with nobody to hold the pager, and when you want the surrounding platform such as Schema Registry and managed connectors.",
+          "source": "web",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "date": "2026-11-17",
+          "id": 6,
+          "last_updated": "2026-10-02",
+          "snippet": "Amazon Managed Streaming for Apache Kafka (Amazon MSK) offers fully managed Apache Kafka, Kafka Connect, and Amazon MSK Replicator.\n...\nYou can bring your own connector and deploy it on fully managed infrastructure through Amazon MSK Connect.\n...\nYou also have the option to enforce schema governance through AWS Glue Schema Registry.\n...\n#### Fully managed clusters\n...\n#### Metadata management nodes included\n- Apache Kafka uses either Apache Kafka Raft (KRaft) or Apache ZooKeeper for metadata management.\nAmazon MSK allows you to create clusters in either mode on supported Apache Kafka versions.\nAmazon MSK also manages these additional metadata nodes for you at no additional cost.\n...\n- AWS Glue Schema Registry for centrally controlling and evolving schemas",
+          "source": "web",
+          "title": "Features",
+          "url": "https://aws.amazon.com/msk/features/"
+        },
+        {
+          "date": "2026-08-16",
+          "id": 7,
+          "last_updated": "2026-10-27",
+          "snippet": "Best hosted Apache Kafka services: Top 9 providers in 2026\n...\nBest for fully managed open source: NetApp Instaclustr; broadest platform: Confluent Cloud; AWS-native: Amazon MSK; lowest-cost object storage: WarpStream.\n...\n### 1. NetApp Instaclustr\n**Best for:** Teams wanting fully managed open source Kafka on any cloud or on-prem\n...\nBuilt-in redundancy and automatic failover are included, with enterprise deployments using dedicated ZooKeeper or KRaft nodes carrying a 99.999% availability SLA and standard deployments a 99.99% SLA.\n...\n- **Kafka Connect and mirroring:** Managed Kafka Connect provides low-code connectors between data layer products.\n...\n### 2. Confluent Cloud\n...\n- **Stream governance:** Stream Governance includes a schema registry, stream lineage, and quality controls to manage data at the source and prevent breaking changes across teams.\n...\n### 6. Google Cloud Managed Service for Apache Kafka\n...\n**Things to consider:** Newer service; schema registry and Connect features in preview\n...\nThe service works with existing Kafka applications and runs open source Kafka and Kafka Connect code.\n...\n**Key features include:**\n...\n- **Compatibility and portability:** It runs open source Apache Kafka and Kafka Connect and implements the Confluent Schema Registry REST API, supporting Avro and Protobuf schema formats, with schema registry and Connect features in preview.\n...\nIt provides a complete streaming environment in a single service, including brokers, HTTP proxy, and schema registry.",
+          "source": "web",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        },
+        {
+          "date": "2026-11-12",
+          "id": 8,
+          "last_updated": "2026-11-12",
+          "snippet": "### Managed Apache Kafka services\n### 1. Instaclustr for Apache Kafka\n**Best for:** Open source Kafka on any cloud, on-prem, or hybrid\n...\n- **Kafka Connect add-on:** Kafka Connect can be added from the console and provides low-code connectors between Kafka and other products in the data layer.\n...\n### 2. Confluent Cloud\n**Best for:** Kafka plus governance, Flink, and managed connectors\n...\n### 3. Amazon Managed Streaming for Apache Kafka (Amazon MSK)\n**Best for:** AWS-centric teams running Kafka beside native services\n...\nProvisioning, configuration, and maintenance of highly available clusters are handled by AWS, and enterprise-grade security features are included out of the box.\n...\n- **Managed Kafka Connect:** Connectors can run on fully managed Kafka Connect, alongside no-code integrations with other AWS services for sourcing and delivering streaming data.\n...\n### 4. Google Cloud Managed Service for Apache Kafka\n**Best for:** GCP teams streaming into BigQuery and Cloud Storage\n...\n**Things to consider:** Three-zone clusters only; schema registry in Preview\nGoogle Cloud Managed Service for Apache Kafka runs open source Apache Kafka clusters on Google Cloud.\n...\nThe service runs open source Apache Kafka and Kafka Connect code, so existing Kafka applications connect without changes.\n...\n**Key features include:**\n...\n- **Data integration with Kafka Connect:** Available in Preview, Kafka Connect support migrates and replicates Kafka clusters and writes streams to BigQuery and Google Cloud Storage for lakehouse workloads.\n- **Schema registry API:** Also in Preview, the service implements the standard schema registry REST API, supporting Avro and Protocol Buffer schema formats.\n...\n### 6. Redpanda Cloud\n**Best for:** Kafka API workloads needing low latency or sovereignty\n**Strengths:** Brokers, proxy, and registry in one service; BYOC; 99.99% SLA\n...\nRedpanda Cloud is a Kafka API compatible streaming data platform delivered as a fully managed service, with automated upgrades and patching, data and partition balancing, built-in connectors, and 24×7 support.\n...\n- **Complete environment in one service:** Brokers, HTTP proxy, and schema registry ship together with zero external dependencies for the user to manage.",
+          "source": "web",
+          "title": "Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/"
+        },
+        {
+          "date": "2026-09-26",
+          "id": 9,
+          "last_updated": "2026-10-02",
+          "snippet": "The Most Scalable Managed Apache Kafka Services: Top 7 in 2026\n...\n- **Managed Kafka Connect:** Kafka Connect can be added from the console, providing low-code connectors between Kafka and other products in the data layer.\n...\n- **Single-service streaming environment:** Brokers, HTTP proxy, and schema registry are delivered in one managed service with no external dependencies to operate separately.\n...\n### 5. Google Cloud Managed Service for Apache Kafka\n**Best for:** Teams sizing Kafka by vCPU and RAM instead of broker counts\n...\n- **Kafka Connect data integration:** Connect support, currently in preview, is used to migrate and replicate Kafka clusters or write data into BigQuery and Cloud Storage for lakehouse workloads.\n- **Standard schema registry API:** The service implements the standard schema registry API in preview, which keeps producers and consumers aligned as the number of clients grows.\n- **Built-in operations tooling:** Cloud Monitoring, Cloud Logging, and Identity and Access Management are included out of the box for tracking cluster behavior and controlling access.\n...\n- **Kafka Schema Registry:** Centralized schema management enforces data consistency across producers and consumers as the number of topics and services grows.",
+          "source": "web",
+          "title": "The Most Scalable Managed Apache Kafka Services: Top 7 in 2026",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-apache-kafka-services-top-5-options-in-2025/"
+        },
+        {
+          "id": 10,
+          "last_updated": "2026-10-16",
+          "snippet": "Best Managed Kafka platform (July 2026) — ranked by AI · Models Agree\n# Best Managed Kafka platform\n...\nConfluent Cloud leads — All 4 models rank Confluent Cloud the top pick.\nAs of 2026-07-19, ChatGPT, Claude, Gemini and Grok collectively rank Confluent Cloud #1 for managed kafka platform on ModelsAgree — a unanimous pick.\nThe models' case: Best overall: deeply managed Kafka, excellent connectors and Schema Registry, strong stream processing, broad multi-cloud availability, elastic tiers, mature governance.\n...\n## Combined ranking\nAiven for Apache KafkaGrade ↗Visit ↗—7 pts\n...\nStrongest cloud-neutral Apache Kafka option, with AWS/GCP/Azure coverage, BYOC, configurable Kafka, managed Connect and Schema Registry, MirrorMaker 2, and increasingly flexible object-storage-backed deployments.",
+          "source": "web",
+          "title": "modelsagree.com · best · best-managed-kafka-platformBest Managed Kafka platform (July 2026) — ranked by AI",
+          "url": "https://modelsagree.com/best/best-managed-kafka-platform"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "**Best overall: Confluent Cloud** if you want Kafka Connect, managed connectors, and a Schema Registry as part of a broad streaming platform. It runs on AWS, Azure, and Google Cloud.[1][5]\n\nOther good fits:\n- **Aiven** — choose it for upstream Apache Kafka across multiple clouds, with managed Kafka Connect and Karapace Schema Registry.[1]\n- **Google Cloud Managed Service for Apache Kafka** — a GCP-native option with both Kafka Connect and a Confluent-compatible registry API, but those features are currently in preview.[2][8]\n- **Amazon MSK** — a strong AWS-first choice with MSK Connect; schema management is available through AWS Glue Schema Registry, though it’s a separate AWS service.[6]\n\n**Quick pick:** Confluent for the most integrated experience; Aiven if you specifically want open-source Apache Kafka across clouds. Before choosing, verify connector availability, registry compatibility, and whether those features are included in your intended plan.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_3ec11015-170c-41e5-8a90-f4daa422a191",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 8e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.0001,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00118
+    },
+    "input_tokens": 7713,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7710,
+      "cached_tokens": 7710
+    },
+    "output_tokens": 207,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7920
+  },
+  "user": null
+}

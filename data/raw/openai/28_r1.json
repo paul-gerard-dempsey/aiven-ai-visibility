@@ -1,0 +1,205 @@
+{
+  "id": "resp_0989ffeac2a52e73006b0f52b5b8d887d2b091b2e8cb07c2ad",
+  "access_programs": null,
+  "created_at": 1796166325.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0989ffeac2a52e73006b0f52b6850c87d2ac027bf12e5a452a",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:aiven.io free tier Aiven limits PostgreSQL Kafka MySQL Valkey free plan"
+        ],
+        "query": "site:aiven.io free tier Aiven limits PostgreSQL Kafka MySQL Valkey free plan",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_0989ffeac2a52e73006b0f52b7bfb087d289f3c9c41271f6ad",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:aiven.io/docs PostgreSQL free tier max connections backup Valkey free tier OpenSearch free tier limits Aiven",
+          "site:aiven.io/docs/products/kafka/free-tier kafka free tier limits retention partitions 250"
+        ],
+        "query": "site:aiven.io/docs PostgreSQL free tier max connections backup Valkey free tier OpenSearch free tier limits Aiven",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0989ffeac2a52e73006b0f52b9678087d282a9f71b5442e4a3",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 309,
+              "start_index": 260,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/?utm_source=openai"
+            },
+            {
+              "end_index": 843,
+              "start_index": 785,
+              "title": "Free Cloud Database & Streaming: Kafka, PG & OpenSearch",
+              "type": "url_citation",
+              "url": "https://aiven.io/free-tier?utm_source=openai"
+            },
+            {
+              "end_index": 1532,
+              "start_index": 1438,
+              "title": "Aiven for Apache Kafka® free tier | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/kafka/free-tier/kafka-free-tier?utm_source=openai"
+            },
+            {
+              "end_index": 2405,
+              "start_index": 2347,
+              "title": "Free Cloud Database & Streaming: Kafka, PG & OpenSearch",
+              "type": "url_citation",
+              "url": "https://aiven.io/free-tier?utm_source=openai"
+            },
+            {
+              "end_index": 2758,
+              "start_index": 2685,
+              "title": "Free PostgreSQL® Database, No Credit Card - Aiven",
+              "type": "url_citation",
+              "url": "https://aiven.io/free-postgresql-database?utm_source=openai"
+            },
+            {
+              "end_index": 3337,
+              "start_index": 3242,
+              "title": "Aiven - Aiven for MySQL® free tier is being retired on 21 December 2026",
+              "type": "url_citation",
+              "url": "https://aiven.io/changelog/507f8b1b-dd8f-4841-ac4a-940ac492b688?utm_source=openai"
+            },
+            {
+              "end_index": 3644,
+              "start_index": 3595,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/?utm_source=openai"
+            }
+          ],
+          "text": "Yes. **Aiven offers a free tier with no credit card required, no monthly charges, and no fixed expiration date.** It's a fully managed cloud service rather than a time-limited trial.\n\nAs of December 1, 2026, four services are available to new free-tier users. ([aiven.io](https://aiven.io/?utm_source=openai))\n\n## 1. Free-tier resource limits\n\n| Resource | PostgreSQL | Valkey (Redis-compatible) | OpenSearch |\n|---|---:|---:|---:|\n| Monthly cost | $0 | $0 | $0 |\n| RAM | 1 GB | 1 GB | 4 GB |\n| Storage | 1 GB | In-memory | 20 GB |\n| CPU | 1 | 1 | — |\n| Dedicated VM | Yes | Yes | — |\n| Maximum connections | 20 | — | — |\n| Maximum shards | N/A | N/A | 20 |\n\nSources: Aiven's official pricing and service documentation. Dashes indicate limits not verified in the cited specifications. ([aiven.io](https://aiven.io/free-tier?utm_source=openai))\n\n### Apache Kafka free tier\n\n| Resource | Limit |\n|---|---:|\n| Monthly cost | $0 |\n| Incoming throughput | Up to 250 KiB/s |\n| Outgoing throughput | Up to 250 KiB/s |\n| Data retention | 3 days |\n| Topics | 5 |\n| Partitions per topic | 2 |\n| Schema Registry | Included |\n| REST Proxy | Included |\n| Kafka Connect | Not included |\n| MirrorMaker 2 | Not included |\n\nAiven's Kafka documentation specifies 250 KiB/s in each direction, although its setup documentation describes 250 KiB/s as total throughput. I would verify this particular limit before designing a throughput-sensitive application. ([aiven.io](https://aiven.io/docs/products/kafka/free-tier/kafka-free-tier?utm_source=openai))\n\n## 2. General free-tier limitations\n\n- **One instance per service type:** You can run PostgreSQL, Valkey, OpenSearch and Kafka simultaneously for $0.\n- **Inactivity shutdown:** Aiven can automatically power off unused services. You can restart them manually.\n- **Limited cloud regions:** You do not have unrestricted choice of cloud provider or region.\n- **No high-availability guarantee:** Free services are not covered by Aiven's uptime SLA.\n- **Limited technical support:** Primarily self-service documentation.\n- **Networking restrictions:** Features such as private VPCs and static IPs are restricted.\n- **Limited scalability:** Increasing RAM, CPU or storage requires a paid plan.\n- **Restricted integrations:** Certain advanced features, including built-in PostgreSQL connection pooling, are unavailable.\n\n([aiven.io](https://aiven.io/free-tier?utm_source=openai))\n\n## 3. What's included for free?\n\nDepending on the service, Aiven includes automated backups, managed infrastructure, encryption, monitoring, software upgrades, and networking costs on Aiven's side. Your application hosting provider may still charge for its own network traffic. ([aiven.io](https://aiven.io/free-postgresql-database?utm_source=openai))\n\n## 4. Important change: MySQL free tier\n\nAiven previously offered a free MySQL database with 1 GB RAM and 1 GB storage. However, it is being discontinued.\n\n| Event | Date |\n|---|---|\n| New free MySQL instances unavailable | November 6, 2026 |\n| Existing free MySQL services terminated | December 21, 2026 |\n| Existing data and backups deleted | December 21, 2026 |\n\nSome older Aiven pages still advertise free MySQL, but its official retirement announcement supersedes those pages. ([aiven.io](https://aiven.io/changelog/507f8b1b-dd8f-4841-ac4a-940ac492b688?utm_source=openai))\n\n## 5. What happens if you outgrow the free tier?\n\nAiven's entry-level paid Developer plans currently start at:\n\n| Service | Starting monthly price |\n|---|---:|\n| PostgreSQL | $5 |\n| MySQL | $5 |\n| OpenSearch | $5 |\n| Valkey | $15 |\n| Apache Kafka | $35 |\n\n([aiven.io](https://aiven.io/?utm_source=openai))\n\n## Is Aiven's free tier worth using?\n\nAiven is particularly attractive for personal projects, MVPs, portfolio applications, learning Kafka, and small backend applications.\n\nYou could build an entire backend data infrastructure for **$0/month** using PostgreSQL as your primary database, Valkey for caching, Kafka for asynchronous events, and OpenSearch for full-text or vector search.\n\nThe biggest drawbacks are PostgreSQL's 1 GB storage and 20-connection limits, inactivity shutdowns, and the lack of guaranteed uptime. For a small side project, these may be perfectly manageable. For a business-critical production application, a paid plan would be more appropriate.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166334.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 16654,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1127,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 17781
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

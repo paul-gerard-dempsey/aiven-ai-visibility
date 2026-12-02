@@ -1,0 +1,202 @@
+{
+  "id": "resp_0ee5d91a5d9c6bc8006b0f32c1d5dc87d2a687270934f20e9c",
+  "access_programs": null,
+  "created_at": 1796158145.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0ee5d91a5d9c6bc8006b0f32c2706c87d293cad89069a8d8d9",
+      "action": {
+        "type": "search",
+        "queries": [
+          "cheapest managed PostgreSQL hosting pricing 2026 Neon Supabase DigitalOcean Aiven free paid postgres pricing backups",
+          "managed postgres cheap pricing Railway Render Crunchy Bridge PostgreSQL 2026 pricing"
+        ],
+        "query": "cheapest managed PostgreSQL hosting pricing 2026 Neon Supabase DigitalOcean Aiven free paid postgres pricing backups",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_0ee5d91a5d9c6bc8006b0f32c474cc87d28fa669411eb5d4b5",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:aiven.io postgresql pricing developer $5 free backups",
+          "site:neon.com pricing launch compute storage free",
+          "site:digitalocean.com managed postgresql pricing $15 backups",
+          "site:heroku.com postgres essential pricing $5 $9 backups"
+        ],
+        "query": "site:aiven.io postgresql pricing developer $5 free backups",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_0ee5d91a5d9c6bc8006b0f32c64b3487d2bbbe0279c89bd774",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Neon pricing Launch $0.106 CU hour official neon postgres pricing",
+          "Supabase pricing pro $25 daily backups official",
+          "Render postgres paid backups point in time recovery $6 storage official"
+        ],
+        "query": "Neon pricing Launch $0.106 CU hour official neon postgres pricing",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0ee5d91a5d9c6bc8006b0f32c8ae5887d2b9d0d6884355c471",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1142,
+              "start_index": 1075,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql?utm_source=openai"
+            },
+            {
+              "end_index": 1663,
+              "start_index": 1591,
+              "title": "Our most affordable Postgres & MySQL | Developer Tier",
+              "type": "url_citation",
+              "url": "https://aiven.io/developer-tier-pg-mysql?utm_source=openai"
+            },
+            {
+              "end_index": 2070,
+              "start_index": 1939,
+              "title": "Why We No Longer Lock Premium Features - Neon",
+              "type": "url_citation",
+              "url": "https://neon.com/blog/why-we-no-longer-lock-premium-features?a=27febbf8-e804-4504-b2a9-95564bf5f3cb&utm_source=openai"
+            },
+            {
+              "end_index": 2881,
+              "start_index": 2760,
+              "title": "PostgreSQL Pricing | DigitalOcean Documentation",
+              "type": "url_citation",
+              "url": "https://docs.digitalocean.com/products/databases/postgresql/details/pricing/?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven ($5/month) is my pick for the cheapest reliable, always-on managed PostgreSQL hosting.** Neon is potentially cheaper if your application has intermittent traffic, while DigitalOcean offers a good balance of affordability and operational simplicity.\n\nPrices checked December 1, 2026, in USD.\n\n### Cheapest managed PostgreSQL providers\n\n| Provider | Starting price | Resources | Best for |\n|---|---:|---|---|\n| Aiven Free | $0/mo | 1 GB RAM, 1 GB storage | Personal projects |\n| Neon Free | $0/mo | Serverless compute | Low-traffic applications |\n| Aiven Developer | $5/mo | 1 CPU, 1 GB RAM, 8 GB storage | Budget always-on hosting |\n| Heroku Essential | $5/mo | Shared CPU/RAM, 1 GB storage | Small applications |\n| Render | $6/mo + storage | 256 MB RAM | Affordable point-in-time recovery |\n| DigitalOcean | $15.15/mo | 1 vCPU, 1 GB RAM, 10 GB storage | Small production applications |\n| Supabase Pro | $25/mo | Dedicated Postgres instance | Complete backend infrastructure |\n| Neon Launch | Usage-based | Autoscaling compute | Variable workloads |\n\nPricing sources: ([aiven.io](https://aiven.io/pricing/postgresql?utm_source=openai))\n\n### 1. Aiven — Best overall budget option\n\n**$5/month**\n\n- Dedicated virtual machine\n- 1 CPU and 1 GB RAM\n- 8 GB storage\n- Always-on database\n- Automated backups\n- Encryption at rest and in transit\n- Included networking costs\n- PostGIS and PostgreSQL extension support\n\n**Downsides:** Single-node deployment, restricted connection capacity and limited backup recovery options. Aiven markets this tier primarily for development and small projects. ([aiven.io](https://aiven.io/developer-tier-pg-mysql?utm_source=openai))\n\n### 2. Neon — Best serverless option\n\n**$0 or pay-as-you-go**\n\n- Automatic scaling\n- Scales to zero when idle\n- Connection pooling\n- Database branching\n- No minimum monthly fee on Launch\n\nNeon Launch charges $0.106 per compute-unit hour and $0.35 per GB of monthly storage. ([neon.com](https://neon.com/blog/why-we-no-longer-lock-premium-features?a=27febbf8-e804-4504-b2a9-95564bf5f3cb&utm_source=openai))\n\nEstimated monthly costs, assuming 0.25 CU and 1 GB of storage, excluding additional usage charges:\n\n| Daily active compute time | Monthly cost |\n|---|---:|\n| 1 hour | $1.15 |\n| 4 hours | $3.53 |\n| 8 hours | $6.71 |\n| 24 hours | $19.43 |\n\n**Downsides:** Cold-start latency and less predictable billing. Not necessarily cheaper for continuously active databases.\n\n### 3. DigitalOcean — Best conventional production option\n\n**$15.15/month**\n\n- 1 GB RAM\n- 1 vCPU\n- 10 GB storage\n- Automated daily backups\n- Managed maintenance\n- Predictable pricing\n- Built-in connection pooling\n\n**Downsides:** More expensive than Aiven, and the entry-level instance does not provide full high availability. ([docs.digitalocean.com](https://docs.digitalocean.com/products/databases/postgresql/details/pricing/?utm_source=openai))\n\n### Which one should you choose?\n\n| Use case | Recommendation |\n|---|---|\n| Cheapest free database | Aiven Free |\n| Cheapest always-on database | Aiven Developer |\n| Best under $10/month | Aiven Developer |\n| Serverless or Next.js application | Neon |\n| Affordable point-in-time recovery | Render |\n| Small production SaaS | DigitalOcean |\n| PostgreSQL with authentication and file storage | Supabase |\n| Predictable monthly billing | Aiven or DigitalOcean |\n\n**My recommendation:** Start with Aiven's $5/month plan for a small application. If you're storing important customer data and need stronger recovery capabilities, consider DigitalOcean or paid Render instead.\n\nI'm assuming a small database with modest traffic and no mandatory high-availability SLA. I compared published infrastructure specifications, pricing and backup capabilities rather than independently measured uptime. The cheapest plans are not necessarily suitable for mission-critical workloads.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158157.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 3
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 21195,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1059,
+    "output_tokens_details": {
+      "reasoning_tokens": 128
+    },
+    "total_tokens": 22254
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

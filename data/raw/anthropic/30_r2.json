@@ -1,0 +1,237 @@
+{
+  "id": "msg_011ChbjJyGuKzxGcickzW2KN",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSnwYKEAgUGAI4AUIIdGhpbmtpbmcSDLsWha0rotI0Hp0RgBoMeoz8y4O1LFEkwLk/IjCVfQ9fEj0FPF9z5e+/WhVU+mymMbAutp7jTLNZ6996In4OKL3vkRlHituS/kK62hwqvAXATXwm9xmpgLdNO25b3SIP+xfLk+nBV0ovyTbAVvrapsjF9vo2JQ/l87e5qpbyWHRSp7AHwTi+K0ehigY9vAXaHWClek2B6Xdw8L91V0uwR8b40PMMYt8EacXKpLyTpxtkfKTRKM2SpkBqxMdgWSTEao/eV5RhwC/fjfcAPn9HEfC7vpSpXPZ9vH0SeN5oO4owKXGtY+TEpyf8bmNMtDsTcx06ho/rvBeGW20M2clufZ5jr6yYETWTsZSYTuyzEmqVWc7pLNQg3e26cIFIehetr2XxMZpogaHYU+buwelb+hesrWVq+zWyxrFp2Qx6l3whyDU9in5oOvWhB9REe8ksmEGT9qUtywy1XUrzQpcrkagLF29UPGlq4OmofzbLFFg0/+S9SuSqQiuSfd4y638eqPUDGMQ478f40MnY3iIrNXSnUvkb8cKFPpgwOFCuKoHHD8Ia2RjuMpfY/4sddOuQnpv2hxMCek6opN/N3UZC2iBiYgN+YYPNpk6a8kSJee8HmOjANE8BiyeWuSjUk4/indp+UQB/vZ6pISmX0sPsU+cva+vifN+0wA87rC15GTOrYtQeX5y3ORjjSC0L0vRelJkKYAlCCF1foWfhV/rLRMbr5SvJXB70n8UTFxanqELyLp+9wzLpdd4K0nIuuZpEJNilhtwbgIE97ccyJspwQ31Eo/oZTZVBi8bz8CbBHnqgCEipP9kkfQYVcrvqyG3PtJxM4i11niDq4n6OsdYwWwIYdxU2BqlEWmkswRME8rTdxGvUYTU5SN2GUuRruBmPo8GZAHFNLFVBjNG+3ocZ4p4ob0fjYX9Z+XTbZGttVbv9nCiyyT93Z/jInYxiS2Ms5Qc4Q1hMU2wdUmSG8ky8+SDKPH/0pGl7dJxxKT74SbEJZIWCKxQc3jJpNNztU2lD3GOT3ycKJ2txnxhcGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01EcB5DycaWhVB3DvuYJ4suy",
+      "caller": null,
+      "input": {
+        "query": "aiven_kafka_topic Terraform resource registry"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "EvAECioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLiZoSdJyBeDy1bDbxoMcdul7W57MQJ3b2dUIjCwWvpP7mdm6+5B1YP0YFjU5uxxzxygeQyC/enuAaWvVWtxllME9hlTy+S93WiTPRgq8wNqmpl3LtJ8EXd6JGoVOhkbfv+9UH3iotb0VjJViFMcQh4zX3E0RDeZcTX10DYzCEBRfL0UKataAwonjzeQM7p8CNtkNjuUj+3iD4FO8a3gmBgGaeicHAyq+r2nwN7ykC0F9bhqN3ftTXguxFt35AATY7NI3+400szTq8GYulY2ksmHBh/lLVQtwBjpEFlPt8XfR1AIR4BCbKjfML0u84wx8jKXLZk/RtqRCrPupai484D6jT0xkDBNdSwq4r4Ww4qVE0XKxJETga6aiZFZhVv43ZZd8g+AbEpw+tw8BTe7ELxg9CI2Rn/YKWgDMupVwp8nv4iax+gYE89vGejGMIW4hHAfgHxJaULWxXqZvs+3TIt32Eqi3mjBo0M+6wXgndXdaimzGDk01A/9q1TH7pJh/MSTbLEHIs9ABt9KrH6/APG6zn7gK07GlKZk0EtulFcYqtq0TpkkseK5clT64gvaBsOYmPX8HH+73nUeM9W3gvkQPoMUher7r6o1IUYq4uCi1YCf6GURr1ce7xGMNp+Sn8Q148s1waI9/bbfrowfc6tAO1rt/QhAKkfUynQCLQAJ5ZVv5cf16Tc/HaqK6R7l2V8cDeusMXgTbHguVDqwAsPKXHzvcftVNt3PkqxG32ISDW+J3fjR4IxPQWMTeIn1KMg9GAM=",
+          "page_age": null,
+          "title": "aiven_kafka_topic",
+          "type": "web_search_result",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/4.8.2/docs/data-sources/kafka_topic"
+        },
+        {
+          "encrypted_content": "EssICioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCCJJOZKtzup959azxoMQ5ahtI2OmHFzf74pIjAkpypNqoCrby1agMubMEaMl41KFkMKQhNSuGACpxAY8CD8SALDa8SwYfYTt3EhAMQqzgcnkuszqqiXv650SqKDnSCXyNByMSYD0aGK/Xs4ROe6WgxyE64omKA2eOICYI7zjtdWsiTC+6JUsgkZdfevlp+DRKThmwW7vbKOVkp1XUqwNbWY1HGc+4cnuCzAEvkXp3ZDiQYLbeGaZxC454HjpCk5bTWAGik8cPw30JxPKsrUI9dYuEFlY8QpWztG4Xk3CuhyZmLL5vyQN64S4B6dQoOoXTNxAmYWSOOA8sfxY45vYKuLr5SRONlwSQsUtbslKQ3zQt9scLYTp2lt9Hy5T93XavGIy43p5bIvfVHFXJ81aorKXQW71CLeiL6u8FrVlmajPhgFyE+lzclyBIP3UZ/1Ol8i8FlQ1HSgoeUadP2xVzCGNOEu6mvo1wE81pthub+L/Rh8n9tMzfirDLiO4EtkCjf1H3Uf9fqjujDNLMgId7Vjd7l6CUjrSfMHGChFHGZMFGBNr1t+u0cGpiE/TxwsMnyIPLDH7nb2j0KgqYyFksbBw6ZWBt81edTlT6dNnTegy0Sb5h+lsV+1o/ECJkH1wDL0x2N/9REQ+0z65kdpUoILL5boeL6m6jPX3r4T5OKNFV14LKqtuM8Kpw+IMAes+5gNBKcwX50JNwgaqk0TKK4L+BKZSgeYG7D7U8UDt9NTkhHxdWDxS8W+8shbJrD7zfiBlMVfrEdJXpVm1SsFDikaa4Jy+i9/ObOQrHiMJq7G4lYUmKHf2tttMOvoVW2y/ngx2gKRLteopher1Ta5xFUM79gt0LvDGvRoKArE6eqGqRltW5OyvaKxWVt3rl92jg7KgRCgunOtbFBajH1MhLk9+dg/6CKtsj2yTFOJNNEvZV1C06U6BXe2vh8EVJ31XnOdHA4TaZvUqU5zGTxyEJRM68J75JTbXwVaxI90N17etB7PKuLajTkyrXpwGVK5dLMfQbZwPX0IxSWTZ4ErRy2u92skT+B4Y7MJmMb3DOOjekrtHbmNFUCYs3jp78OuEs293OyJz2KgJnHDnX5tEu7We/CuVG2njZNaKOVqge1Wx6v/eDPTY+gJHnva+7/DkB2y2MwbpvyMdLtG8CK5iln8ShEcMJKJHH4x02DOpAdKhfZQiBzIYfix19v4cPMgGQJihRb2fgAnSjYH9fsZWXLmGVUr6znA4EirNjVmKZEJSufmgkNyFYpCL/ECsZgdbsebSHAkk7h3TB0jmLJ76q/MeMWXvjOGhpTnkdzAYC8lZ5gl/q1QjQH6VIMqCU6vuiWNBumFSqCSNayd8S/0cmd1UwMiycBbLbkv1JSDIA2XCm0qlz2Ls63nddIcchgD",
+          "page_age": "196 days ago",
+          "title": "aiven_service_integration",
+          "type": "web_search_result",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/service_integration"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "472 days ago",
+          "title": "aiven.KafkaTopic",
+          "type": "web_search_result",
+          "url": "https://www.pulumi.com/registry/packages/aiven/api-docs/kafkatopic/"
+        },
+        {
+          "encrypted_content": "EpkKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDD6xk5/sU0DYW7t+0hoMxEU0NOzo8W7QR+OrIjCrTja1m05PKopMVHpGE4vVUOispoUrLCj0Yzzvg1/rhLMLJ180gDhHJkn7T09TVmkqnAmrawQUVEzVKZGhu1tlEXcKfV7ofUpIJt2RxXUpX/9iNbtRoCBWUDYEbGsc37x0XF9VGe1w713jj91HJQhS6e2xX6N2GbIV97pD/sISA7p5kTa03Zt5Qkv2nrXGszw++bo4uDQR7gRy25e7wBOYK/ZKCgD0QdcpZVaHb6gkfb3mjo6xYa5A31fJHZQTUuSBWk3zeuOO0187ZywCdpgw4TO5QxYdw0BZUTWkb9Hr8rE4nY8pfulNX76kmRE9zeCNOY3A2xk79qqYaCRv6rLduPbMUGJAq4XHXqQdbLE0d6yQRlwvXBRp5T91l5j08GxjGulzY4NYDeV36ET9mBg0Yk5gg0Xl5qL/gPYydGHBUuaZe6g7zcHSukUuA+N2nEup8SF4aoMZ13t+R2G5HizguTfmYHs0jgQQGwITJ2H8CVg/NF+zVucjC8AODc1hL1uNRWvFyqEGyoChSFX0d9QojaYk2Z8oOvif6emWCO/m1rX5rWWf89i0fP9uRsD14+UdhXX9hCdVJDv3ZGPhaQdEJghDEVy3i7nCHF/1PzoZZ/V8mQL/lTDo0jAt7tDytjBGdbYTyvvIoNtMbRKNAXaP/71doOBA5F5tGJ7ce1sZXRR4iMQJmTbsoLjI1mml+vpbxzpyDoLKNeDSAxf/xilmMZkI4wg7wZxHRgfWvntR/TB10D2C/RGK6zhbinFxhl1CGI8b6r1XoYdNqmTCxJi46z8TAQGVsK9e5StnN52kzM/Y0dQF5GCzBTUpQ27FS7F+8YjdNbizAfuxfhx3mC6k0iEoF8xRT6on4rYICCHVSAiX2TfoqUjvUS6L2JmPtkvQDqGsjZJzUub3cV0T3lEzrRG9rEETyCYXlXWOCigTK2ziAGV4DCVWDpCn24MoGA85mxG2AEJnZhGoWBpXN4rhXkIajsSOlHp4kMxFLFsy1EUUwsAqwPYwqjKJZbn9sCA2vYZE+q29IIiOP1+AamTWgQ7IvsJfHuS7cIHGVcSbc8OW4goN1GTe+YyKF94PbLH49gm6I8pFXJwcAZwsKoCQBEfR+nTPQQzaSGz/DxZMDnLlTUPl5IG+g3yvRsJqqspd7IX3GuEBlOT2qCJLr0GgjaYq5Ud/Z3ZoAzeswfVZ98yFQx6GqXgk9FPdS6WJHILL4sx12tfxB/DR5yI04p6kKSyfVFUZUh7iCXS1mgbxubiAl7wcZD3e6us+53Dw4vyMkHVJa0aQAJ9xALuG478ahGoT8KkFiQ81hapgLcE9LP7MZPS6CkLMTs5TZFYqTWVvosBzDs8l1oaMiOyl5ZSaAYFE80KvsCuIsM9xEjBzCxsjMlar7byJDyK87a1RS38BVSogOmVkY3zgOQI8X5DgRu+BmsVlJxwMmVULQ034SZ8ZKONVqhgQludi37EJ4v+tMl8HjKKG/yHV6t1uAQ2Uz7nWmlW3Kun4n+7cHynfznUGSahvr+bJiRR4cPfVQiaCVAHvW1jSSuExIxPlbNwvnJbFV26+e5qSUXwLNj32Dl5RkhvLJFq0VaqyeCrv9EOD9sYgLS4Ty8IiHgHIvGmMTeToZpr+jh/vvCG7xiamGAM=",
+          "page_age": "1894 days ago",
+          "title": "Releases · aiven/terraform-provider-aiven · GitHub",
+          "type": "web_search_result",
+          "url": "https://github.com/aiven/terraform-provider-aiven/releases"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "aiven_kafka",
+          "type": "web_search_result",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/4.19.1/docs/data-sources/kafka"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "400 days ago",
+          "title": "aiven_kafka",
+          "type": "web_search_result",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/4.46.1/docs/resources/kafka"
+        },
+        {
+          "encrypted_content": "EvYKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCv9zTyWnCpHFr585xoMHc/6WiHi4YbimPJcIjCfRuzukTorh1Y3/C+0fBJGWl24TcpPFgP/siI2Fets1jYYQMLLwzVGWxHREZDVX/Mq+Qkmw977rsRnuqAKg+EKhJ7m+WC2IohljC/VnB3+UKHmrzs1SBgdhvb1MyZXa9lIYl2JvfbKCdPADRCOvtZt0Q/STW/Lf1O0FC8sGV6kaaMmuw0bFrc44GjAw93+XLjxOtrL5JK3eMCxYiMbAbN/N7enj+4UFYNh5vlZu03TS7opDw/2NEGaGM9QGKbYibLEEOscEUj6bRW/Y0kk+/Z9lPJBPmjUIeNDkf/SfMOxNikkkdOlGBo9OEf3ce6vZ5jym7cDmRTmTFU6Vs7jKJy/b26L0RXFriN8xRS20dr/9q9xHvvcTH3V6PaIzTxMRi14hPzyF40cvIXxLsQS/to5I3+4OhiNnm+MNMe1ZFheP/cqqEh/bUyXABbQFWyXGWYVu/e3ONWFFJ1L0cUqNwQx+WpL4L6M0GXACu5h5MKS7q+jW8A4gLLl61Q/kmFvIUQ30xhiZJQZAbAjZZBP9dopsj0Jcxg8iVS00FJiEeKtma4rgn9l23eGjAbN66snClWkvX8l/QYNjQTrOwv/7LM+svhvD9A+Jbg72aKiy7BMolyoQb0BBKw+cTtVNDB+rDjL+BfM/HnPMOI1Azx8O4txkEMV5t9lgzklzYOj3R91V5qO+jwt9muL3thmeQmDxPfNvySC3o1xZwGgsVXkjnyaa7Dc48rLwDkSCac8f92CL0cnr6+K8h787d1AzHvS/LbIaycygpN21Ba0Qns5oQRlL827YhR6Zz0cl55D8KOsW20XOQGXHuei5B6hQ0mRl8jWT/srx4SSeYQ+IdKrtU6jEQXlnYxVveNoeNiHHH3m4NAUqqtiVzt/1bdCusQlkUZG2UaE+DyPF2SAgwDn8VddSrDjUB6sZt6YVfFYkmFe3hPbGpIQaPBcD+QqcxE36CEWy8EuB1sXLprtoGZ3AAw/sh11yHW4oUlB1dnUiuKtkgk1ZQG8IJ3CgCnm/uKAA5yOoZ5Mi8Sm0ikpDaWBWM5qUgCq0hntms0h/B4autzaeNaOpYpryCBeHs41H2+H0obKqP6doVngrxiXzG/KYV9nctgTawJewApbtgGXlW/wkbCk+lHRvr8CEEKrKKSIca1SLu3eu9JYVHtFzzqQTV7EbWlkSVNDYbQpNahlBZ7vjch3J5UvBV55OuTmMmGIDWaaA7szYhzG3UPkFtcicDrkWQdL/gEAXXUxVi1UBYdTR1LXwVTojiaeggNnH/sami5ZI3URrIYVi2FuWYZjkXsXcUGKblnC8f2o6rFNTZdX5WhgL/ECPxW1RUFtuxcODV7NufcEtaSe+abQSquLTG8hsTjpjn/rhRKaQqm9B4zquX7zU08lZQwtZxhQP9T/HckSqlXfoPHGiN6xnvh04aW5zPZxBf2xYim+QGFLW/ZzHTA+HEsh+fZMTF7YUVKR4zFbShmb8Bh8H99udIndavnC5e/xUNbSiQDo/xOU4DIKbldMer/5TN1CCu/r/n+TcqjatQRkcfpfiCAe/3TFSDP4NsYO4mIJOydEv66Hqnzm0EFMfxPP5pXaI64ktUdgXXipvGBR4bZE3BPaSNF/fZTS1w5C4w95gV/0A5nVWKi3ejH04js+qYig7kcudtS2NyrtsawQ5XY+W0UR70/lvyO5bTS4kdjJNh4qscf3CLd9b7R6tDD63iluictbMO9doT05evaNMzucXQHCXx/JB4ZOWoHXyPtQTbdz+9qfGAM=",
+          "page_age": null,
+          "title": "aiven_kafka",
+          "type": "web_search_result",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/data-sources/kafka"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "2303 days ago",
+          "title": "terraform-provider-aiven command - github.com/aiven/terraform-provider-aiven - Go Packages",
+          "type": "web_search_result",
+          "url": "https://pkg.go.dev/github.com/aiven/terraform-provider-aiven"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "153 days ago",
+          "title": "Aiven Terraform provider joins the Terraform registry with v2",
+          "type": "web_search_result",
+          "url": "https://aiven.io/blog/aiven-terraform-provider-v2-release"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01EcB5DycaWhVB3DvuYJ4suy",
+      "type": "web_search_tool_result"
+    },
+    {
+      "signature": "CAQSrQcKEAgUGAI4AUIIdGhpbmtpbmcSDPSHtstAEW5TZKH/MxoMBpr6mQXTjMfvazE5IjCg1A6a3aJbMLXet/bTQnGTrXV8Uypm9ilPHawClwvRHszMxCnNWGkGoG/AarlEsAkqygb18g2m4JRwgYn8u9fYZYKCBHnn3uU82T1g3PADTY4KgHL87/2SJqniK/dnuIdatnx+KgTiDtwIMhtbYr5+XIPqLj4u89dcVii05e54m8KSk85gWuovIFLR3tnkKKHUAPCE6dfB7smOBTtO5qnV7K0bkFYVDs3MCoF1zC9Zds8lwyrf4rihedqQ2ybe994East3nQvw+eRLEp7jUU8HbYEpXxAoPWI3CtHvg1Gm05rkKfHBHTCpe3QScx4hQv1UNM/Yinzmi+XL6ydJ900UHQjfMmPXKR3xIuC/hpR7x8TvPz2cU2GSNPb5Nfq2n4jje7Bn6lT74G8OHyOdaOGWheJHr+0nG3e/ONrcmwOoNg3miDKYmMfHcscYWxIBobSWaZFvR59STJMiaws70aSekM+aZztWwu+HqX79GUGPynzHvA78DKZVAZxiKU8iHIs57RJAQ/DYGlvD+P4fcoZq5AaBWRerpdoAdnFCH4BgF2WDXwbBu8sUQrOFPwnR/P+7lgD6UlmenbnUeO46vKULpxP5Z3lqw53uhe0wU5Ol4CDpJIkX9wP2V2Qignp5Gr7sNhjVgP9flF+4wJlznWP1wGJx/1I9dqLPaI+yvDblR0pyr9Zk7hSTvv0XXvjWZvWeSsf3dDy2VY3Yz31xjZgeXBqI2j1tD8Dshx3ika8OSm9LMkwyZ0LKf1mAWwRtmZZmbdvSDPwUwVk7paGdbRzmw6dGWU0c5XQLYPIjtdkjQdS9J7WMcZW2YRVA6YaAcIna9xrKVA7U992IhRZJRTO4d1hkSGt8xA5p14MPkbeFhqxmHgRtAabJkXu/cIpOi1ZS+oqfLm7fqEf+CU7XFM3Xf+W/eC9LjYXeQVrpgqwprvTnqYC1U2+vDOkJVS2og22g3LeKIw+RZkjO5BBHHJ5Zt1pMJLdZSfRBj7LgxtPey/VYI73SFyujt2vBmJ5sKy3D3ldBLNgxaZANGxIdTMWEzWh7dV4OZZFd0bxZ2WZSECPPGL5a725mgfI5Ay4eP7kMQEyfoKU4Q6COKpV0ghQZ2x6xJR0eCg3+9+P2pazN4NAbwBjOyhkerKMFB22KRWRDGH9iuXN91jdybESQ3II2AxbrDXcTpjz5j7FGNRgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "citations": null,
+      "text": "Use the `aiven_kafka_topic` resource from the Aiven provider. Here's a minimal setup.\n\n```hcl\nterraform {\n  required_providers {\n    aiven = {\n      source  = \"aiven/aiven\"\n      version = \">= 4.0.0\"   # pin to the version you actually use\n    }\n  }\n}\n\nprovider \"aiven\" {\n  api_token = var.aiven_api_token   # or set the AIVEN_TOKEN env var\n}\n\n# Kafka service (skip this if you already have one)\nresource \"aiven_kafka\" \"kafka\" {\n  project      = var.project_name\n  cloud_name   = \"google-europe-west1\"\n  plan         = \"business-4\"\n  service_name = \"example-kafka\"\n}\n\n# The topic\nresource \"aiven_kafka_topic\" \"orders\" {\n  project      = aiven_kafka.kafka.project\n  service_name = aiven_kafka.kafka.service_name\n  topic_name   = \"orders\"\n  partitions   = 3\n  replication  = 2\n\n  config {\n    retention_ms   = 604800000   # 7 days\n    cleanup_policy = \"delete\"\n  }\n\n  termination_protection = false\n}\n```\n\nThen run:\n\n```bash\nexport AIVEN_TOKEN=<your token>\nterraform init\nterraform plan\nterraform apply\n```\n\n**Notes**\n\n- **References:** Set `project` and `service_name` by referencing the service resource, as above. This makes Terraform create the service before the topic. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# terraform-provider-aiven\n## Terraform Aiven\n### Resource options\n#### Resource Kafka Topic\nproject and service_name define the project and service t...",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMsjBHpMUlbbo5AYhBoMl2NL6nXd8X4Hvq84IjCTNfO6aZuUgmBATN4q7AULkQOK2YLghac4GbK2IUtxlKokk0VHAm+F8nMmfydFYs0qFVoLRwBy0OPgovui8JhBROMCMOs9bRgE",
+          "title": "terraform-provider-aiven command - github.com/aiven/terraform-provider-aiven - Go Packages",
+          "type": "web_search_result_location",
+          "url": "https://pkg.go.dev/github.com/aiven/terraform-provider-aiven"
+        }
+      ],
+      "text": "The provider docs recommend this so dependencies are set up correctly.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Forced recreation:** Changing `project`, `service_name` or `topic_name` after creation ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "This propery cannot be changed once the service is created. Doing so will result in the topic being deleted and new one created instead.\n\n",
+          "encrypted_index": "EpIBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGed7EwntyiLsnATARoMnqofYr1McP+RQUG2IjDxg/A42HcvP3hNXDASpO6feH0msps04Iz4mYXei9/hygY/UlKTaeIvqQdrja2kC00qFqP2Lj9dc+KcsUjCo0SrdueBnY6AZBQYBA==",
+          "title": "terraform-provider-aiven command - github.com/aiven/terraform-provider-aiven - Go Packages",
+          "type": "web_search_result_location",
+          "url": "https://pkg.go.dev/github.com/aiven/terraform-provider-aiven"
+        }
+      ],
+      "text": "deletes the topic and creates a new one",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". Other properties can be changed in place.\n- **Deletion protection:** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "termination_protection is a Terraform client-side deletion protection, which prevents a Kafka topic from being deleted. It is recommended to enable th...",
+          "encrypted_index": "EpMBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLXDmofX+f+9iBhPJBoMw90mAvqqMkfOcOsRIjCl8TPOYib3WiLrd7D23DI8bMIE5a+wGKj1TZW4MVqqA4bwFB0TEb1kM8IJIOtLwDoqFxJQ0X2hOllpYPCnSt9Na5wwSbgmYE94GAQ=",
+          "title": "terraform-provider-aiven command - github.com/aiven/terraform-provider-aiven - Go Packages",
+          "type": "web_search_result_location",
+          "url": "https://pkg.go.dev/github.com/aiven/terraform-provider-aiven"
+        }
+      ],
+      "text": "`termination_protection` is a client-side Terraform safeguard that stops the topic from being deleted. It's recommended for any production topic holding critical data.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Importing an existing topic:** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Aiven ID format when importing existing resource: <project_name>/<service_name>/<topic_name>\n\n- Terraform Aiven\n\n- Resource options\n\n- Resource Projec...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDNSkBYW3w7RIjqxIdRoMCo5Q2DzcyLD6VnGiIjCalXMqUK8v2NZUm9qe9zaOgsLU8lvMPK7X/uOWcPZScWsZWByJjowvXpuJX8yr3icqFMgc8wrbg9bI97JMEWvGmOfwTg/MGAQ=",
+          "title": "terraform-provider-aiven command - github.com/aiven/terraform-provider-aiven - Go Packages",
+          "type": "web_search_result_location",
+          "url": "https://pkg.go.dev/github.com/aiven/terraform-provider-aiven"
+        }
+      ],
+      "text": "The ID format is `<project_name>/<service_name>/<topic_name>`.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n  ```bash\n  terraform import aiven_kafka_topic.orders my-project/example-kafka/orders\n  ```\n- **Recent provider changes:** The release notes say ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Change aiven\\_kafka\\_topic: migrated to Terraform Plugin Framework. Recommended: upgrade state via v4.58.0 or re-import if coming from v3.\n",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCEZQomPCgv7KlwA1RoME1Z9rTksytJHPgbyIjAQi5BPyqY174LL34BiLfprLxazo4Rv6CIB9BD7Tda8sEV6SY3mvRGUGAmplbhKXhYqFZzM9hHDervh5wKiKC71+QLZ4yWVSBgE",
+          "title": "Releases · aiven/terraform-provider-aiven · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/aiven/terraform-provider-aiven/releases"
+        }
+      ],
+      "text": "`aiven_kafka_topic` was migrated to the Terraform Plugin Framework, and they recommend upgrading state via v4.58.0 or re-importing if you're coming from v3.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " They also say ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Change aiven\\_kafka\\_topic: empty strings are no longer accepted for topic\\_description and owner\\_user\\_group\\_id; omit the attribute or use null t...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDL+hVLdN6rLXtPHiCBoMZb3/zk5z6+c312JsIjBID0/vV/UA5H1Wd1EtRKV/6XSEuH5b97KdlRwMsHey8YKVk+W5X7NuX990qviBWTYqE+Lez9ACgsAlhCKgp5m0QTYxA4EYBA==",
+          "title": "Releases · aiven/terraform-provider-aiven · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/aiven/terraform-provider-aiven/releases"
+        }
+      ],
+      "text": "empty strings are no longer accepted for `topic_description` and `owner_user_group_id`. Omit the attribute or use `null` instead.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " If you're on a recent provider version, check the [registry docs](https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic) for the exact `config` syntax. Framework migrations sometimes change nested blocks into attributes.\n\nI can also show how to add `aiven_kafka_user` and `aiven_kafka_acl` resources so an application can access the topic.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 12753,
+    "output_tokens": 1333,
+    "output_tokens_details": {
+      "thinking_tokens": 178
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

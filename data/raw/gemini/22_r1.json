@@ -1,0 +1,680 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:00:15 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=20995",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Running a **managed ClickHouse deployment inside your own cloud account** is typically delivered via a **Bring Your Own Cloud (BYOC)** or **Managed Data Plane** model. In this model, the vendor manages the control plane (monitoring, patching, provisioning, and cluster ops), while the data plane (nodes, storage, and networking) lives entirely within your AWS, GCP, or Azure subscription.\n\nThe two primary enterprise-grade managed ClickHouse solutions offering BYOC architectures are **ClickHouse Cloud BYOC** and **Altinity.Cloud Anywhere**.\n\n---\n\n### 1. ClickHouse Cloud BYOC (Official ClickHouse, Inc.)\nClickHouse Cloud's BYOC offering is built specifically for enterprises with strict data residency, security, or compliance constraints (SOC 2, ISO 27001, HIPAA).\n\n* **Architecture:** Separates the **Control Plane** (hosted in ClickHouse Cloud’s VPC) from the **Data Plane** (hosted in your cloud VPC). Data, backups, object storage (S3/GCS/Blob), and compute instances remain completely inside your cloud account.\n* **Cloud Support:** AWS, GCP, and Azure (generally available across standard regions).\n* **Key Strengths:**\n  * Uses ClickHouse's cloud-native architecture (**SharedMergeTree**), enabling true separation of storage and compute, rapid auto-scaling, and cost-efficient object storage integration.\n  * Standardized automated deployment via CloudFormation or Terraform templates to provision dedicated VPCs, EKS/GKE/AKS clusters, and IAM roles in ~45–90 minutes.\n  * Direct 24/7 support from the original creators of ClickHouse.\n* **Enterprise Requirements:** Requires a committed contract with ClickHouse Inc. and deployment across at least 3 Availability Zones for high availability.\n\n---\n\n### 2. Altinity.Cloud Anywhere / BYOC (Altinity)\nAltinity is one of the largest enterprise contributors and supporters of open-source ClickHouse. Their **Altinity.Cloud Anywhere** product allows full deployment inside your cloud environment.\n\n* **Architecture:** Operates via an outbound-only **Altinity Connector** deployed into a Kubernetes cluster within your VPC. The control plane communicates with your environment over this encrypted tunnel—no inbound public access is required.\n* **Cloud Support:** AWS, GCP, Azure, Hetzner Cloud, or Bring Your Own Kubernetes (BYOK) for existing EKS, GKE, AKS, or on-prem Kubernetes setups.\n* **Key Strengths:**\n  * **100% Pure Open-Source ClickHouse:** Uses standard, unmodified open-source ClickHouse engines without proprietary forks.\n  * **Zero Lock-In:** If you ever sever the control plane connection, your ClickHouse cluster and Kubernetes Operator continue running independently inside your cloud account.\n  * **Direct Cloud Billing:** You pay your cloud provider directly for compute and storage (utilizing your existing AWS/GCP committed spends/EDPs), while paying Altinity purely for operations and management.\n\n---\n\n### Comparison Summary\n\n| Feature / Criteria | ClickHouse Cloud BYOC | Altinity.Cloud BYOC |\n| :--- | :--- | :--- |\n| **Primary Provider** | ClickHouse, Inc. | Altinity, Inc. |\n| **Engine Type** | ClickHouse Cloud Engine (Separated Storage & Compute / SharedMergeTree) | Pure Open-Source ClickHouse Engine |\n| **Supported Clouds** | AWS, GCP, Azure | AWS, GCP, Azure, Hetzner, or custom Kubernetes |\n| **Deployment Options** | Dedicated VPC (Standard) or Custom Onboarding | Managed Kubernetes inside VPC or Bring-Your-Own-K8s (BYOK) |\n| **Cloud Spend Integration**| Cloud Marketplace Billing / Sales Commitments | Direct AWS/GCP infrastructure billing (use EDPs) + Management Fee |\n| **Data Privacy** | Control plane receives system health telemetry only; data stays in VPC | Outbound-only management link; data stays inside your VPC perimeter |\n\n---\n\n### Key Questions to Determine the Best Fit\n\n1. **Storage-Compute Architecture:** Do you want standard, provisioned ClickHouse nodes (Altinity), or do you prefer serverless/decoupled storage-and-compute running on object storage (ClickHouse Cloud SharedMergeTree)?\n2. **Kubernetes Preference:** Does your team already operate Kubernetes (EKS/GKE/AKS)? If so, Altinity offers direct \"Bring Your Own Kubernetes\" (BYOK) integration.\n3. **Cloud Commitments (EDP):** Do you plan to offset infrastructure costs against an enterprise cloud agreement? Both allow infrastructure spend in your cloud account, but check whether marketplace billing (ClickHouse Cloud) or direct infrastructure billing (Altinity) aligns better with your procurement setup.",
+            "thought": null,
+            "thought_signature": "EtkhCtYhAVjVB3to2LjJZC3YQgv7rABqFy1s4GNR9NLQmPVKUZLYYjDK-zoUSlV365yG9q2IIxG5_dXxe8hhtIvRvUPRZZA60VxnUE0PnxD46xn1xCz9MaS6ALNVt94WROjgskwTeR4_5xbcgdqu6ZH9ht8ntYr0nFKDiYQ9w1vVUDI0CKcJpsOD5jUQ-s9P61FJhjbev5pLVFsPi3cy-NpeGeoA-PyEMe030GQfk04NHuv5Smsjd3OzbxXP1T8GOqBxPV4E8BFYkVUSAE0KJEKEpUfY1rmWSgQmeBqECGq1XToxMrUNBxgMluYglS8NiJ3F3M86ePc7E-ggFaEoQ9izw1hjzkgnm40pqwiu3bwdtXpJeIYbYGxsYWRCoLOw7In6_Nigm3J2xxfCNf3V4oMXIZCRtukUACAFkGyfOxBJgWGK8RnaWQNipIYAiqJYOr1QrNfFAS8OPQsUZjpGuvWmvSAi_fmXBYuK3GMIk1fgOyGStdBM4JQDki5HzHK5xJ2T7-oMOAfAKrOEOi0VDuQkmTi2JwFDzFHL8KNzl4nG1uUo1vDSlQlhQf0PGT6iUmPjHjfkfg1LOJsbaJ8nZYQQGn4GJ9WdrOKoNrTuJy2pUOPZ41RJtM3onm2DVW4x7uMOoLvYqlvqw26aUh6sevt7MrFhqB1i67QE9IToBm5ekF97NuBASVIhPUmRDsAT-etr7vLIkx9PKJkjEnhHTqSpVdmFSX5Zes3vdDCHFd7Ewkx_vCOXjmTtB11ho4MH8iNSd6i4CprF9xh_VZATiiUXhtQRr5-JW5Gje4p5q9OwwQCMA3DDKe-XdMmRkBKpzrLtRNS7w89AeccYdD5ZArTlMivNYhPIqndVkwgzDvXq8AEJLNjiFwDotbcvYp-mLvdg7AK8zZdGOYnXqBZGI43rtfGNgwURhW8ln5q79RS0YwmXvFKtLU5klTPc4AkvWFWKOzXXsK2Dnu9Rd-k5_Tl5HjgghbR1NEwr7AqOMknf7YgGOkWoaogbBZdwPpSyA_7sCdusJ1aTh82pzaIOnlWZde31vfysExJ8Whfqc6AZfnSp0e1WSNzR7u1gX0AXU9l5Nw-KVDRT1SZIiH1gfO9vT8nBxC_0FE6aVFjnYtydhRBbFB0gKBNfxvPalb-oFuMsNhR_31RroAaqm6ckKCx5wj-ZYKwDLPPPshreNtd1BFyAOkpv4mNGAzDI4G6vcZ-kAbHWAvjWgzIZaGvguQvtW9JLJlI_ZoBQ49CmJsfGS2gipxuwpCcQOJyKz-2HTrfUac_QIESpVfzWau7yomuO-UZOEyDD3cZtEadfJnFDMQDr0-if8CaiYdLOt6mZrWr-WE2s1PimoSDGPy7_qa1wJn7VEjza-XVkSx8PcTDlfgxEKjupvTCtL-eqiivmdkpkFBiTBa8Wy8kxbFJnUiUdySvQuCpSBKzqmSZaZFfujHpor2OFKSDXLJFhWMqfZ-phk6OKVOd3fQF6kfF4elg62HmL-q0tFTb60q_oHdj91kMgbM4SR6HFaTM-QqeAdWX11-EQEMQxFqXY2tVn2V-XJ_Ho7wMRYyo1ucdM-_i7Ev_52j8sQSENgcT6NCiuO_OoQVTR5DQTLPktYHL3Ej1zUC-1JC0hskyUhF3vkZQbWou2bG2DDqD-kSLz1exxZBSUABkrQ3-L-OfRgvWytJDsFMKLlvgXSt1GleKw2JOqCnSiSLww2Gkmtov9lw4tMRfKFvq3QYBRExwI4hj0ZP-Dk2fqYzjF0SwWC2HCeKUY9_uwyUED6OypniD0MfoNkFZ5l5H1_b0j_MNe7ylmn93J9bRGPB-hzBak2iYSn6sLEEmD358owDLRKy97a1KidF9ncXiEzuT48flmXLtwhqfZOaqdHohBtBy1r-jEYZcRCveuCBEDKXjy8We5uSLpvS9OLeUl6T4MnBqIeeoS_X_w__dp31xU3VDLzx_3x9YGqxmLQ7aU3L9EZ6CwXbYdDxHhvZTcb4COSWIP7zm46vweB0CsWCEEfV-9G-bO3fSrca13ThwSTF5ibxfPrBBf0uVTgVAkPC371ezikJmcSacorv2Rd2a5fn58ylopN_qQLdSnoEi5YOfttT1cya_HJUW_T5EHMYBy1MFU3DDNSwO_HVAVEqJqj3spMPvtc8SEz-F-HF2pPipIHx6EmRjsBs7L0sTbcKi0x5aWBW-5-CQ8KKC-kJkLSNVY7Y5-P1psr4Lg2rClSLp405v3jZ-EM6v0bTghRoSzHpGTVmF-1IEHUYxabGeUtg1XEag6XL5vV3aCg_Ny4dJAyYG43UR8HQjTCh4rjFKkbybKzjqbfCHGLkYhohTaZrXWsuUiFG1rudeSO7H1yTlFwo9Kf_8qUD0CfTBtEZ4oGQ61hrKi62S_cmgiWQYgSDRayhrhMclp2L-u6EXdg_5HBgW_b_ti-qraLPU3Suy0FPMUXNoG2KZTu4ex9-uYXrrF4j0DEEfraX7-5gxCJbJMVHsVUeS4nWokIf22TMK1ZB5rjogN2rx2fzytijzPC-Sg9sXJOWe8L5MeLtD0k8164q--x8fdSJZP2miQh-KNRYUZL47e72J4HVA_IhGIyg0fuMmL0S5l8ovR4BPjPh5exviu8hOBWYUAdmf5bxiA6xuBD32_oFhawyNuJNRoW9rv0NBJVlf29YsNINYzebzIaGF7cADUMBk5H_-Yvj812ZHyXFaEawpiFKCT7f3FccXCYO0w2_CA7Bm_0fHyitOj1HLqyy3fQ2AOfWkRjMN1vHbPGpIyPcON1q7K3F5PeYg7YYRZGyj62MbN6hxfw7L5BKiZGu7liGiAXizA_UOPVH9-5v7Vo9ZusC-ZIHIjtWnkVmNOLYmdTQhbMHKVBxtXUP6o1P8xtxHYIQcjUxecZkWLFaUjB-eW6jn6zQQTGnCQyF4L3zwLuWW19F39lhiL06KSqmJ3P1xeLhDUXQD2jwkbmrUMAennwAHZuvQxLaBvLqA1aBXTQbQuyxycu1Iw5aS6KS5jYp56_DbId0ymvwXWzuLHEuQYc6F69qqcSiAW0Vv7HMWLqvMqN4WOdV4l63uAIgJWdKs2AP_hF76OtqD6DW7fAUAhvIfDLpL8pTF530yQB938hM17CMxer9fCAHU3xNmH3riLQwoSWJ4CkO2yQw4MamLJjSofelXujSHNMKAyGIypCzA0gbWolon3-Y_6C6V6vgCtUy0ZPk5top7UoMaQGRHwRQTp9RrVpzXtXcSqCjR_8TxXnoMgTErSCfHfTStvdArgUxfNqnbmSSASHd6Gy-Rx6dSVUC1KPMpAyyOp4T7SZq-TVHmhmpyunF5oHNoUqtCGdkbkMHveNWQC3cQcnmr6Ay8jSp8XNKN892obQbX6o5zvnFt9h3FEQYkp_skNh39C1HRJUExi8VRZ-mS_GgLFIeaI6ZYtfnCAGUsjipcTzCzGhdCFqpCtfL7IWkjp91wkkONJgh_XdFruqUk-yn0lePDTOEeaqbN6nRKq6E4phqov3JEUjFwWUQhr-zLBnZIx-HnFfnXNhwI07cA6wJyylcLtgWfr_Q1lN-_cWR2wLLZNX_JTnYzScBvVrlc1-OMXe18u0uOns6FoROMo65ymzs9WC85WiGs85qB8z2WWsvxRmy8Rb7-xmJllvUjkYi7Jtc-Rr2xQ7bCm9Kk4MNc8pLPi9cBJ3kPeROyTMJdrER0Ep67bs3p8hP43tq6Ga7rtVC5FNe4z1mzYmsobHPf_p1uygIaIV5qFFP34eFWm4bFPCUWYHXiE_G3ZJoq-DJ5Ra1_ANP52lUStrXI8BdE7KFCih2g4Cy3VGw2ntzcBXdZ7-OdTETW5lR3q-xuuyCLI7VCaNPYY2mLCRMbomXAI_1bIFCo91La4crQTWo8en--iuDQjL-jP0cFxel1hFENFcQxtApi_iztvMl_jZhSJ5aDmxhnkua6BVAc_eEwZRgjTV5BLg_zMSj-r8LgFPYKOxUB0UBh8WZSv2QXBbzbne1mCUNmqL-89f6Xu3S2VgutgpT09QgbfKQMJxvJnr2Zc69VlR08vawDyA1rlT6cfcNBLld50s3H7qRqZLgYv3qh6UFRizlaNrkNV4MDRlOia6E3n1Vfm6QzV8ASHQcfUS6lEDkUmN3Nij2q4-BbjhzbyjgD5A6JfdYKw8R2B55XhaP46iRoxxIGVSzNvfDcIDdjWXh1KWEPBSAd-3VWu_zNu9orJQNjZYB-1cx1TsUP1OADZvlTz0saS_daVMWfTHaqsejA_1nTtSPerbRVi5jb-WHbiRjw-C86XQvemZLOJWIQlJ5aQU11yd2R0OUo0t2rbwLMei5QtCxev4d-YVXtbBuQKGblNV9KU6fiTQmxGVnJsFeb3U7uWy9FEgLjynE9xJ6g8NPZvzD_P6c35faBAlM-OO9XgZGGzPPxIyB6wGNySJj7PpoqW6inBW8lXkA7EvzMSulYwEjfHUKGsu0Oce63XOi4lYf0QChkay9eABFszIi42WjPiBkYwTHW3FAES0Ygdg1ErEWChYkK_SPQp2ywlFFqY8fnRLHinJD0MNRsCPOXu-MKYtKeTUb3f6vgWwewuNrTzQitawgHQcFP4eD5EuuU2mPrqckXrTu1bCLCLtESHzB1ClZgA8TV21UeSFP3KgKNWQ2WNU_mbkV0_L6YmUOxOBawjPyg6ngXh3iU2clU7SeqqCz85JYKxjxY_Dz-vnaQsVTfDP6qeh0Gt3mLHIhoNFW5nlU0tpmLT139_lsn24XFar3k7aRIQ1YulLFj42RxVDZddgAU-SNcv-Hv-NZ9hU7H01_9HpgL2sMDkyClqxL9qmWOa5rb25byUVg1gEVV7RSHgxcycIAI3YWMcd7pJ7GFHUyt9M6RAHBqawbzFZHT-a0y7_GNCPwdxhzQV2BIwonY0p2GGn19uY0uEusoWRv02D9JqPQTw39-YTtCr82ly71pYZGGoqDv-ea5GQoqcdKVQYhSdWJ6WBAzxYrToH_5EpB1XDlVu0r0UQUsl3J3v6CsrSh00jlw9zRrrtDlYDqtOm_WpX88HqlliO948VQ3EW6WqJiDwuvP_GetSe0kAxhq7M0P8fQIs7s0YPWKow1cz0v9TTO0UrheohIoGq36ng2chNcjxjIp2P71mDDDOUQlNUv6Ut1KLS8hq3KrCtqMFeiw-_tHom9LNkYy6vYNIQ_I1M78fNjzxWY-Qjdc5YsnvmO2bO00PEumjDxNIHGz9_N28e7mELaDFgxgncsD68xsDjP8YmG34REz0hwln02lOOA6Ger_q45CAePqJKJlpiEq2pEZavCt9jQkLrGffgsQ4tLAUwp9oNHGtbdmlvnPcPvPoi08A-nroQNAqLXb5Es9OcyU3avfpMwLlJl1GfC0LmQKuCNiGI55FePXxhIkuZvXwGFrqdEae-Mt4mk9shHxy_Eh-UcSe0X4c5-rwE2t1GsGTR3eRguSWWTLZjdOJTMQG9NXayI-kyxBwWE0ZjQokt7c44qshYWvFsrWYdHQIQ2hmBd659K-562P9doAeIiXHKOrj_Qmb_wMXRBOAFIlBMcBv55TPUNM4am55rVFzTwA8rm6oSs7pvbLbIrZX3RYNglO7pnz1HdlWDd1pmp7YlMWrtXIEJ4ahJEUjFaun7-z88JWTyr1yzAIzAq4zfU1OAKzbdLG1hBNx4xi3nXx4AsoO_RikMYUTTn5M_hRt0R5bfAVoMBqDYSuhwjc_q_WQyt_XS5y0pzLgq_Rp_4hT085IBX9zd07mAPo=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "tinybird.co",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8fc4AQfnlhjNU6DxOtqIwDp1v8ZX5AJiLwIGDQnMQwLXMyrhJab80F-Kkyr2NUWSFTWViwJmk7b2QYqw_pfwjW7fFcIu1x4ZUYNQ1Y7MIoZhB_dw8mt6atRJGJLWDapy20A=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHZD3Kj1a0sJD0xMDiR0iW0QDmxN1QH7qLp-NyHBglUtV0mCrEiRiA-3YL2UTxXPwCd8iJsv5wiF9AOAAYEq3SYpO6DVlOTfsgBYJ2B59JvAQ9XgbEHzpJW3Uedxg8bDG_GCwCnpL3q8K_fkL-_GivryTB8Pze23RSDB2Jja43Q10YnE20bUCgwj2RAu_uUYxHfKH3J82f"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "terraform.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfpSXnF3AJNdxbJPWGcjcnCvVVRziWOZIo6WJomFcJr1S2JIG5rx5s7EpOic5xaIw2uVS9PvL7PD4r6SI7oTNAasroWtK-vvuPS9xms1kYEOYivhiyhuNMXoeKLUf990E1QyZkN5gHQk6hl4p-zmAY5MxWPUlOA_TNwxJtLwH4TQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy09JrLYKBodgQ-oEHzewYGBKmuj1196l5IHqCy-so7ZtsQYI6etWin2YpGtQj7jAo0fTQ7BSpKcL0cV-EoH1I6ZH7-dVQqAEDH7sAFs-RoQFPDN29_fTzyOxubEpZ9X2gm2wgqQTW"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrg44nLrJ9wQ23MqOZ3JDuD6cxE19jRQfPxMrZaDZgJLWN9lmH4LPRZhxiCusv8PQ5EcEUCzhDdmQZJwFRnK6bd9rUxaCbs12iaGdLOFTRAXUQlc3gYd3IYBf7k4DJo_oXVDZIiVDw1xIu2F8LkoBSXr6DfjXNA3MsHRz8sPcGXVbKuc8hDzQjZTrD"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "hardcutover.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwqgkiYoEZ77tot3uGgAdOIeTm58lPWYn2Clv5Hroin4Zzmy3d5vEXE7r973aOex-ViYOxYz_A4kaOXH6aIi_UtiL_d1Nps3_mkNriaxXM3uxgus3Ywp3oHxzNPcBDmFQHbDo7Wf7KMqD0"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVS5v_V3-aOpLzi0qrxmy_ONl7LGgbdMZz9mJ9EAu-zvjA018YVfpqFgI49_vTXTNi9Kr15twoPb4I73fyP4U24e3gS6Oq_QcmrWeF2uTTz1jhLXng_WThv4vdSSzcOCTpKOUsV2S4iyupqEdxDpLCatRtQgIWeirlw0NbKYRd6bc2Gg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "altinity.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg3fYH2TRGq-YEkh7Tne9bANMcOqZflSBJVI3CSvrLvoqi7T5G4lgYrDlQALcc_L-GkCXWW1FC9DlWzcJDiOyfkOKbA7p9o7NR_ejSaZCiPL6vDFRfqL_7zAKEbL-WlEWVdKCETAL7dfAr8mtf3b6_yAy0"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "altinity.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRcz2KVPk1WseAwVCHwEUMmxeSdNEsiX_BgmSUcG6JgdAcq2In-vwr5qTr_XsRviDrcOwKVhN7U1AInQ92KAhbUJWWlortlG2Z-r7Kze9s0Ja_Dt8pSgsuJ3iDRbW2YeFkqcXO3HciGAYJMBM7OGP6GUr7"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "altinity.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeivlczTqyb8blUgTxzhEESQfA01K-QL4DNcPDH8tT_s__e1Lsdb-KzoshApiu-jMHMZDLNOQQPht5g3D854sK8H_UyhdFuvj1eiicFldtYqQyDFf2xhR4tFgrGw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "altinity.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRcz2KVPk1WseAwVCHwEUMmxeSdNEsiX_BgmSUcG6JgdAcq2In-vwr5qTr_XsRviDrcOwKVhN7U1AInQ92KAhbUJWWlortlG2Z-r7Kze9s0Ja_Dt8pSgsuJ3iDRbW2YeFkqcXO3HciGAYJMBM7OGP6GUr7"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1TyF2IXJmi1QOd5eEHI86hRJ-NrSCh1MqtXxGZ6b9aZsyU4ATLaRTqAl052dqMvY2h3-qc_IW3suiDNLFaRarv6x72GWBl1PzPpVEhcVegDncflIk-XkU0RpMzzKUMRx76OWF4SJ3zL-hAfGCPX6ik6XptULgFdQpAroG_7Eb-yGpLV9FhTnQ2sVJcIGsX_Q="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 166,
+              "part_index": null,
+              "text": "Running a **managed ClickHouse deployment inside your own cloud account** is typically delivered via a **Bring Your Own Cloud (BYOC)** or **Managed Data Plane** model"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1,
+              2
+            ],
+            "segment": {
+              "start_index": 168,
+              "end_index": 387,
+              "part_index": null,
+              "text": "In this model, the vendor manages the control plane (monitoring, patching, provisioning, and cluster ops), while the data plane (nodes, storage, and networking) lives entirely within your AWS, GCP, or Azure subscription"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              1
+            ],
+            "segment": {
+              "start_index": 606,
+              "end_index": 766,
+              "part_index": null,
+              "text": "ClickHouse Cloud's BYOC offering is built specifically for enterprises with strict data residency, security, or compliance constraints (SOC 2, ISO 27001, HIPAA)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 771,
+              "end_index": 908,
+              "part_index": null,
+              "text": "**Architecture:** Separates the **Control Plane** (hosted in ClickHouse Cloud’s VPC) from the **Data Plane** (hosted in your cloud VPC)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 910,
+              "end_index": 1020,
+              "part_index": null,
+              "text": "Data, backups, object storage (S3/GCS/Blob), and compute instances remain completely inside your cloud account"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 1024,
+              "end_index": 1108,
+              "part_index": null,
+              "text": "**Cloud Support:** AWS, GCP, and Azure (generally available across standard regions)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 1135,
+              "end_index": 1316,
+              "part_index": null,
+              "text": "Uses ClickHouse's cloud-native architecture (**SharedMergeTree**), enabling true separation of storage and compute, rapid auto-scaling, and cost-efficient object storage integration"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1322,
+              "end_index": 1482,
+              "part_index": null,
+              "text": "Standardized automated deployment via CloudFormation or Terraform templates to provision dedicated VPCs, EKS/GKE/AKS clusters, and IAM roles in ~45–90 minutes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 1488,
+              "end_index": 1548,
+              "part_index": null,
+              "text": "Direct 24/7 support from the original creators of ClickHouse"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              1
+            ],
+            "segment": {
+              "start_index": 1552,
+              "end_index": 1705,
+              "part_index": null,
+              "text": "**Enterprise Requirements:** Requires a committed contract with ClickHouse Inc. and deployment across at least 3 Availability Zones for high availability"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 1859,
+              "end_index": 1953,
+              "part_index": null,
+              "text": "Their **Altinity.Cloud Anywhere** product allows full deployment inside your cloud environment"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 1958,
+              "end_index": 2079,
+              "part_index": null,
+              "text": "**Architecture:** Operates via an outbound-only **Altinity Connector** deployed into a Kubernetes cluster within your VPC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7
+            ],
+            "segment": {
+              "start_index": 2081,
+              "end_index": 2199,
+              "part_index": null,
+              "text": "The control plane communicates with your environment over this encrypted tunnel—no inbound public access is required"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              2
+            ],
+            "segment": {
+              "start_index": 2203,
+              "end_index": 2346,
+              "part_index": null,
+              "text": "**Cloud Support:** AWS, GCP, Azure, Hetzner Cloud, or Bring Your Own Kubernetes (BYOK) for existing EKS, GKE, AKS, or on-prem Kubernetes setups"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              9
+            ],
+            "segment": {
+              "start_index": 2373,
+              "end_index": 2493,
+              "part_index": null,
+              "text": "**100% Pure Open-Source ClickHouse:** Uses standard, unmodified open-source ClickHouse engines without proprietary forks"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 2499,
+              "end_index": 2669,
+              "part_index": null,
+              "text": "**Zero Lock-In:** If you ever sever the control plane connection, your ClickHouse cluster and Kubernetes Operator continue running independently inside your cloud account"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              9
+            ],
+            "segment": {
+              "start_index": 2675,
+              "end_index": 2877,
+              "part_index": null,
+              "text": "**Direct Cloud Billing:** You pay your cloud provider directly for compute and storage (utilizing your existing AWS/GCP committed spends/EDPs), while paying Altinity purely for operations and management"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 2909,
+              "end_index": 2953,
+              "part_index": null,
+              "text": "| Feature / Criteria | ClickHouse Cloud BYOC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 2909,
+              "end_index": 2975,
+              "part_index": null,
+              "text": "| Feature / Criteria | ClickHouse Cloud BYOC | Altinity.Cloud BYOC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 3001,
+              "end_index": 3042,
+              "part_index": null,
+              "text": "| **Primary Provider** | ClickHouse, Inc."
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 3043,
+              "end_index": 3059,
+              "part_index": null,
+              "text": "| Altinity, Inc."
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 3062,
+              "end_index": 3153,
+              "part_index": null,
+              "text": "| **Engine Type** | ClickHouse Cloud Engine (Separated Storage & Compute / SharedMergeTree)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              9
+            ],
+            "segment": {
+              "start_index": 3062,
+              "end_index": 3190,
+              "part_index": null,
+              "text": "| **Engine Type** | ClickHouse Cloud Engine (Separated Storage & Compute / SharedMergeTree) | Pure Open-Source ClickHouse Engine"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 3193,
+              "end_index": 3233,
+              "part_index": null,
+              "text": "| **Supported Clouds** | AWS, GCP, Azure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8,
+              2
+            ],
+            "segment": {
+              "start_index": 3193,
+              "end_index": 3282,
+              "part_index": null,
+              "text": "| **Supported Clouds** | AWS, GCP, Azure | AWS, GCP, Azure, Hetzner, or custom Kubernetes"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 3285,
+              "end_index": 3357,
+              "part_index": null,
+              "text": "| **Deployment Options** | Dedicated VPC (Standard) or Custom Onboarding"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              7
+            ],
+            "segment": {
+              "start_index": 3285,
+              "end_index": 3418,
+              "part_index": null,
+              "text": "| **Deployment Options** | Dedicated VPC (Standard) or Custom Onboarding | Managed Kubernetes inside VPC or Bring-Your-Own-K8s (BYOK)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4
+            ],
+            "segment": {
+              "start_index": 3421,
+              "end_index": 3497,
+              "part_index": null,
+              "text": "| **Cloud Spend Integration**| Cloud Marketplace Billing / Sales Commitments"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              9
+            ],
+            "segment": {
+              "start_index": 3421,
+              "end_index": 3565,
+              "part_index": null,
+              "text": "| **Cloud Spend Integration**| Cloud Marketplace Billing / Sales Commitments | Direct AWS/GCP infrastructure billing (use EDPs) + Management Fee"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              11
+            ],
+            "segment": {
+              "start_index": 3568,
+              "end_index": 3659,
+              "part_index": null,
+              "text": "| **Data Privacy** | Control plane receives system health telemetry only; data stays in VPC"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              9
+            ],
+            "segment": {
+              "start_index": 3568,
+              "end_index": 3729,
+              "part_index": null,
+              "text": "| **Data Privacy** | Control plane receives system health telemetry only; data stays in VPC | Outbound-only management link; data stays inside your VPC perimeter"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              9
+            ],
+            "segment": {
+              "start_index": 3786,
+              "end_index": 4002,
+              "part_index": null,
+              "text": "**Storage-Compute Architecture:** Do you want standard, provisioned ClickHouse nodes (Altinity), or do you prefer serverless/decoupled storage-and-compute running on object storage (ClickHouse Cloud SharedMergeTree)?"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 4090,
+              "end_index": 4166,
+              "part_index": null,
+              "text": "If so, Altinity offers direct \"Bring Your Own Kubernetes\" (BYOK) integration"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              10
+            ],
+            "segment": {
+              "start_index": 4282,
+              "end_index": 4479,
+              "part_index": null,
+              "text": "Both allow infrastructure spend in your cloud account, but check whether marketplace billing (ClickHouse Cloud) or direct infrastructure billing (Altinity) aligns better with your procurement setup"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Altinity+Cloud+BYOC+ClickHouse&client=app-vertex-grounding&safesearch=active\">Altinity Cloud BYOC ClickHouse</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=managed+ClickHouse+bring+your+own+cloud+BYOC+enterprise&client=app-vertex-grounding&safesearch=active\">managed ClickHouse bring your own cloud BYOC enterprise</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=ClickHouse+Cloud+BYOC+own+cloud+account&client=app-vertex-grounding&safesearch=active\">ClickHouse Cloud BYOC own cloud account</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Altinity Cloud BYOC ClickHouse",
+          "managed ClickHouse bring your own cloud BYOC enterprise",
+          "ClickHouse Cloud BYOC own cloud account"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "WkMPa7GQCLjCvdIPnaDBuQU",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1324,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 405,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 405
+      }
+    ],
+    "thoughts_token_count": 1358,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3087,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

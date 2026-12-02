@@ -1,0 +1,216 @@
+{
+  "id": "resp_007e180fd7abb397006b0f32ae3eb487d2ba5af13498e20cfc",
+  "access_programs": null,
+  "created_at": 1796158126.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_007e180fd7abb397006b0f32aefa0487d2ba3a5e83dff66f0e",
+      "action": {
+        "type": "search",
+        "queries": [
+          "cheapest managed PostgreSQL hosting pricing 2026 Neon Supabase DigitalOcean Render Railway PostgreSQL managed backups pricing",
+          "managed postgres pricing Aiven free tier Crunchy Bridge $ hobby PostgreSQL pricing Hetzner managed postgres"
+        ],
+        "query": "cheapest managed PostgreSQL hosting pricing 2026 Neon Supabase DigitalOcean Render Railway PostgreSQL managed backups pricing",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_007e180fd7abb397006b0f32b242c887d2baca20750a29ec1a",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:neon.com pricing free launch 0.106 postgres",
+          "site:render.com pricing postgres basic 6 backups",
+          "site:digitalocean.com pricing managed databases 15 standby postgres",
+          "site:supabase.com pricing pro 25 free pause postgres"
+        ],
+        "query": "site:neon.com pricing free launch 0.106 postgres",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_007e180fd7abb397006b0f32b6730487d28442882522a887b5",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Neon pricing Launch free compute 0.106 site:neon.com",
+          "Aiven developer plan postgres backup retention developer $5 site:aiven.io",
+          "Render postgres backups paid point in time recovery site:render.com"
+        ],
+        "query": "Neon pricing Launch free compute 0.106 site:neon.com",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_007e180fd7abb397006b0f32ba2bb087d284a70fd4750347d7",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 901,
+              "start_index": 852,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql"
+            },
+            {
+              "end_index": 1381,
+              "start_index": 1309,
+              "title": "Our most affordable Postgres & MySQL | Developer Tier",
+              "type": "url_citation",
+              "url": "https://aiven.io/developer-tier-pg-mysql?utm_source=openai"
+            },
+            {
+              "end_index": 1720,
+              "start_index": 1643,
+              "title": "Aiven for PostgreSQL® free tier | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+            },
+            {
+              "end_index": 2185,
+              "start_index": 2125,
+              "title": "Pricing | Render",
+              "type": "url_citation",
+              "url": "https://render.com/pricing?utm_source=openai"
+            },
+            {
+              "end_index": 2602,
+              "start_index": 2481,
+              "title": "PostgreSQL Pricing | DigitalOcean Documentation",
+              "type": "url_citation",
+              "url": "https://docs.digitalocean.com/products/databases/postgresql/details/pricing/?utm_source=openai"
+            },
+            {
+              "end_index": 2993,
+              "start_index": 2911,
+              "title": "Hosted Postgres | Supabase",
+              "type": "url_citation",
+              "url": "https://supabase.com/solutions/hosted-postgres?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven is my top pick for cheap, reliable, always-on managed PostgreSQL hosting**, starting at just $5/month. Neon is worth considering for intermittent workloads, while DigitalOcean is a good option for conventional database hosting.\n\nHere are the best budget options as of December 1, 2026.\n\n### Cheapest managed PostgreSQL providers\n\n| Provider | Starting price | Best for |\n|---|---:|---|\n| Aiven Free | $0 | Small personal projects |\n| Neon | $0 | Serverless and intermittent workloads |\n| Supabase Free | $0 | Prototypes and development |\n| Aiven Developer | $5/mo | Cheap, always-on database |\n| Render | $6/mo + storage | Affordable point-in-time recovery |\n| Aiven Hobbyist | $12/mo | Traditional database hosting |\n| DigitalOcean | ~$15/mo | Predictable infrastructure |\n| Supabase Pro | $25/mo | Full-stack applications |\n\nPricing sources: ([aiven.io](https://aiven.io/pricing/postgresql))\n\n### 1. Aiven Developer — best value overall ($5/month)\n\n- 1 dedicated virtual machine\n- 1 vCPU\n- 1 GB RAM\n- 8 GB storage\n- Always online, no sleeping\n- Automated daily backups\n- Managed security updates\n- Networking costs included\n- Basic support\n\n**Downsides:** No high availability, point-in-time recovery, built-in connection pooling, or region selection. Only one disaster recovery backup is retained. ([aiven.io](https://aiven.io/developer-tier-pg-mysql?utm_source=openai))\n\n### 2. Aiven Free — best traditional free option\n\n- 1 vCPU\n- 1 GB RAM\n- 1 GB storage\n- Backups included\n- No credit card required\n- No fixed expiration date\n\n**Downsides:** 20 simultaneous connections, no uptime SLA, and possible suspension due to inactivity. ([aiven.io](https://aiven.io/docs/products/postgresql/concepts/pg-free-tier))\n\n### 3. Render — best cheap option with point-in-time recovery\n\n- $6/month base price\n- 256 MB RAM\n- 100 database connections\n- Storage at $0.30/GB per month\n- Three-day point-in-time recovery on the Hobby workspace\n\nA database with 5 GB of provisioned storage would cost **$7.50/month**.\n\n**Downside:** Significantly less RAM than Aiven at a higher price, although its recovery capabilities are better. ([render.com](https://render.com/pricing?utm_source=openai))\n\n### 4. DigitalOcean — best conventional managed hosting (~$15/month)\n\n- 1 GB RAM on the entry-level plan\n- Automated backups\n- Point-in-time recovery\n- Multiple geographic regions\n- Predictable billing\n\n**Downside:** The cheapest instance is single-node and does not provide high availability. ([docs.digitalocean.com](https://docs.digitalocean.com/products/databases/postgresql/details/pricing/?utm_source=openai))\n\n### 5. Supabase Pro — best if you need more than PostgreSQL ($25/month)\n\n- 8 GB included database storage\n- Authentication\n- REST APIs\n- File storage\n- Seven-day daily backup retention\n- No inactivity suspension\n\n**Downside:** More expensive if you only need a database. Point-in-time recovery costs extra. ([supabase.com](https://supabase.com/solutions/hosted-postgres?utm_source=openai))\n\n### What I would choose\n\n| Use case | Recommendation |\n|---|---|\n| Zero budget | Aiven Free |\n| Personal project | Aiven Developer |\n| Small SaaS or MVP | Aiven Developer |\n| Serverless application | Neon |\n| Cheapest point-in-time recovery | Render |\n| Traditional production backend | DigitalOcean |\n| PostgreSQL + authentication + storage | Supabase |\n| Business-critical application | Dedicated high-availability plan |\n\n**For a small application, I would start with Aiven's $5/month plan and configure independent off-site backups.** That's $60 per year for an always-on managed PostgreSQL instance.\n\nI'm assuming you need a small, standalone database and can tolerate occasional maintenance downtime. I compared published pricing, infrastructure and backup capabilities rather than independently measured uptime. If you require guaranteed availability, automatic replica failover, or substantial database storage, the recommendation changes considerably.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158143.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 3
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 23233,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1135,
+    "output_tokens_details": {
+      "reasoning_tokens": 192
+    },
+    "total_tokens": 24368
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

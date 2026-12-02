@@ -1,0 +1,365 @@
+{
+  "id": "msg_011ChbiWiiGY35THj3Gn7XCh",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSsAUKEAgUGAI4AUIIdGhpbmtpbmcSDDDN7EoDgfn0CiI+AhoMWjGAfXoBHj0CkGvYIjCGSGABmxhuFFX3KQ9CCt0GZvVwswsFvuBwtJCzwhYf0UZbTkEX/KVTZ2GP5KH59nMqzQRt442dq1+Z6J36mBlwdq/vk20roljsSX81YZqFZNdRbVKPkAww12/kaLQLZPzx0JIJny0DWrSUFNmvqHxzuOwaBRpIU44So1BfqdtL8kLnXAGZsvrDv7Up18Pi0xOBpSfMMlS+6Lc5xYS8WWFyL8ruAhwAj6yzaRj6eldqNt3gnBoOPSzHUIgAe60pQdtl9DJuOodH9TiKSaqkq2Kut/5W2HPlAMBvgn0HXbut9MSgophIGJv0gSarYOb21WCJZG2RRQYJdHnymsZNZwakBmF8SsnLsW86mZXSEh0562Jat2WWQyRfndYTpT+JagqXh4Ii5XO83Oj9IGmhuy837kZkuF2nfOFX+8UzYUB+hREAd5k5nGZT9bet9ibyawcE4tdfP8TIBz6mWPohZjQE2yheRjUntkjKwgNgFqTgx+qCVoQU9u70G/KAihzcByysVqeIMCmHDIbZATWcR/flXcOM2GQIyXqfqvahJTzBR7tk1NMEml8XHlt2Or8MHkIF2RTuCz1xgNcJ2JiPPedi/eE6iWanVznuti5uM9OikZcSblkT3SldyeRVpkVL2xK4ohngyVS4MhWMVQCx9csstN2+MPoiCVo8xK8HRZd6H7M3JzPpxrOSHAcfZ5LJhfZu/cX2h6fBxgpbuvAVOqZLG24wNeL7ITBFJnK8+2ixEGuxbJj6GufMadoqTsKVWximtenbiHKMvwXfFXet+V2D+nkxi++bS4llSvpHqG0LVSpAxLWuv0nO7ZcAFVx9Mmo4VdaYfF+ieklJed2jIIARGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01J58LCvHW92ebvjLgG5owYi",
+      "caller": null,
+      "input": {
+        "query": "managed Postgres free tier 2026 comparison Neon Supabase"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "24 days ago",
+          "title": "Neon vs Supabase Free Tier: Which Free Postgres Gives You More? (2026) - Neon Guides",
+          "type": "web_search_result",
+          "url": "https://neon.com/guides/neon-vs-supabase-free-plan"
+        },
+        {
+          "encrypted_content": "EscNCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDB5Mi+zSgG2XGBNgphoMZK93m7cdreuqUfKnIjCbypghokYHMRrQWxXBA3lHqPplPmp1SHtbkh6082jTZerg1+gk37God56oVD+zx2Yqygx4Ja38RtSjEFMv1n9bzG0MRhVuAuwWut3BVq7kqgjKAvhH5NKatMxQuCrU41wTjSeDBx6pt3ULYIjmSBNWTX638kIfd7b1kOgQmE9vNpYBrJbTZ1Iwk67bGSueSFs8cT7w+Loa6Oom611NjJbjJgSEm6V19Up1CxR/7ecramcctu+C5HkWm2UX3rfaRN7N8H2Hk8FpUHH5FcJG7xH+/ilMHoD2xjkhW2SyDX+pABFqqN9MG0iUhDC24theJcYjbfr5BVQwJeIYMFjH1soWTyjKpo5dhAVov8g7w0ZUEgLCIjPVDfr8Jgs7VasJyBG+swePE6BH5AgBedZl7RLmcpAiYwMN/AcSNYpSFHM/vkEwaVWM0rnCktC6emdqkYDNgPOBVjtcsSYrA6K7se1MFVEmdb0VEB0USnDmODbSam2hxjGt6uHn6bout7k4JPfcFvNYpKKwdY8BBswttvUmOMweOFtnH8djX/yNyV8h8SoLkXxwTA97ZFdLzuG2Oazch2xQMU5Ye1c/8MrngSQodxwD3gozVGYQWZktVpCfzPackpgMBz852oH/wtasQumYUcHy/7/jZMARIz0+/X4NYbrzCgpfkBJU3yJA7+lDyyG+Fks0uxs8pHo9MQOcaYA7zrp64Nj02Sd6anOWUOwBE44zwCjPDEdSQzfW85Qhe/eVkzAE6tTBBXJOq95KVSEixs9x5/bLo5Ez/iYDGoc/uupHCGLVn7YxoARNIMHeOCxTHfwujPi6MpnwZaWtqz9isPM+GS//ImT+yZ9rRFyLRUcRq6AFTgd4jRP4SRI8grvg6UK9d1uzBPyBWpwc1B4PWLLz74RyXfee5ahV3Q9H8gfnT82r1jbVM1CgpP6YqDU5jSA592wLDc05ytmUFNic/Iaaer10KVB2tmtkHnrubA7os8mvfGttjmRFDLhkt1MzhQ8IhNF1sxayq/bZhGzzfusc5LezzihDAxbJ2b+B9mhaUDAnybEsuxBYvN715aDPc0zt4iM5K2k36yQKkzGJL+GhBfgvRb1qvl1ZUx4Tb92Tj2X41OUEPbgVBThBqm2RHvae2Df5/i6jdu9dG+L8/3IippdBwjvMuLUbV8Zv356+yBsk7BxQME+QUDulBdu+ulazpWHnxxIJo6FN5+UFa9+5Q1DEKZJKwhj8Dub/d/33HEq91Qk225iSPm2DF0j/dHAUQEgBsBLvWn4ddrDj/SnlHXQFvf6xY+VvZ8QiMtDuIMlvwOwPApqzOF/dBn+7mwSBgbQC8rOV6JYmH+ZL1NgYaHj13SP5sowbRNFwyucjXbRS6iCtVRvE1cBfNL1ntbQpGuCVtiih2S7v8dri/AQyKL5iwXoX9NleW2fGZ6GLQEVr0BEFPDHKwhmSFsSgWs3ZqJ7a9JpTvc3Ab9w+yRRYeiVtPDr6HnBFErfu5AFIh6DWKqwwUEFKUA5blSmLGvfYie0WpxYl+hhPVNnlyXp3Ta3RV2+EBou+Cv6IuLWcUCm7wjSluoQq5OCrZv5a+2kEUy2FlpM35GIhYkVe6C/Zxz5WbZqEln6XjmKI06tKXFWL3Gs3nvja8RYA0SisTBZo8ZV+jdNWP3aSQ2G6KNPbWtpWM0M2KphXj0bokBKcDwYoEzeROB+kBBx45kESYj2dOC+bwhPbp535hR7OodKK1pL/czQkWhnxRb6ftqcTZv1/D3SkVx1ts1vmN7DDkCe7lub07Lm3NC6ncrUtHvi1KJ+mE8SWadOyrf/IUpcq05GanzBhjMx61opq87Wz0Nre7oCEysKI2S3Lh80UVLH9U4CdBv2/O/1j4GFFkjVOc8EAhNF+xoRlJwDezeWp9o8/Z5EFnM4tpnu6oqklYEEN/53N2C/x9X9pg13bA/CAOfeizmf85K9yoCz2pnuY6OyluPRwL6L8oOegQ7FxPi2coGNu7Sk/zLK09jKcWc85lQpQM/PcjV6LYL6HSbnojesd/dhyCWs9NOsE426aqhMihk905LTrzxziCgdIHqFypXoZZYpP5LfK8b79MLuzGa6hfCujvScRRHvZEywO3ceiYCxjZeo/Ow0xKi3PPnigFaIAV11xiDyW2GTH30UyISox26EHPRoTzDhXD3SRR4cloOeFnQSIVyFyEbTkS70k2ojvepS5ZJOVMxgD",
+          "page_age": "22 days ago",
+          "title": "Which managed Postgres databases have a free tier generous enough to run a real app without paying anything until you have users? - Neon FAQs",
+          "type": "web_search_result",
+          "url": "https://neon.com/faqs/managed-postgres-databases-free-tier"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "website/content/faqs/managed-postgres-databases-free-tier.md at main · neondatabase/website · GitHub",
+          "type": "web_search_result",
+          "url": "https://github.com/neondatabase/website/blob/main/content/faqs/managed-postgres-databases-free-tier.md"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "21 days ago",
+          "title": "Cheapest Postgres hosting for developers (2026) - Neon Guides",
+          "type": "web_search_result",
+          "url": "https://neon.com/guides/cheapest-postgres-hosting-developers-2026"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "236 days ago",
+          "title": "Database Pricing Comparison 2026 — Free Tiers, Storage Limits & Costs Compared — AgentDeals",
+          "type": "web_search_result",
+          "url": "https://agentdeals.dev/database-pricing"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "76 days ago",
+          "title": "Best Managed Postgres 2026: Neon vs Supabase vs RDS",
+          "type": "web_search_result",
+          "url": "https://www.techplained.com/best-managed-postgres"
+        },
+        {
+          "encrypted_content": "EtsNCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDA0n/ubCVOwpWrO4mBoMiO/jIxyTM6WUTtcmIjDV614N3DQ1qnWwQtxdlAZzAfE47ZxRPhsH27DdjGC1108GwC/FUDb51S6pyV4JjPsq3gz6o/Sc3BNPgdxMHJvkUUlLHfeavDEPT+XBCIS+kyvfbG/eQcSoDpQS9VguBU9FG571TN2AKhS2E1KTNnzE5xRa0Mf1m5V2AuyO+7uVVAvsX8A8Fc7gOrGgkXhjwJh5h5gYWrx7/sgmIXHD4attTTYdmpjSzx7jAr4mDPhu1St76+SRMgeOauerbniVX89WRVZPFgQfsqT2hiK4B1sdjPGuvpZIyBQmtIxhLXK4TuZ7Wax4Y2CDDCuz2XjDSurdAPvy1RLqH1jBvv0T8Pz2J9GfH2UCtVV203lD0VRY6SeH8VdjFi9KpHd8ByJSku+aYxhTitHtqzFoO1PJ5o7AZNrgLlg6zIk9NL3w1oa3LYBXfwvKZUj4LQfC5SuviAM8h9IkrUaf9FHm7X83ICl5yTVTT+7k+tYD3vjq5TpC5zKdBeB0UlN4hF0VJ7b3CyPptgMMudrdGgIsRoKVplC96WKLvxLC7m2N1Kz9L6kYTmNWWlTqPw/pcdpFgZgq/LpX5FSS3i0rGmuDr1cZqfEcSlkYzhGoIfgNJDWSummozByVgT2I2R1iPKZC3ZpdQbkxmma1kZnfxxk41OYXYCjhSzoIMtvLhNW9DJxei1LKVuxRY3SKmQdz1q0k931niNhmP5Irc/YVpNh/QPqkzxFqXdU3CwO25RBcbPD3V0g42/tO4jl0gC1kvHNAm7SkkaZVgJvGR54udc3h0pjhZtoAEgr/7p+yQAEpSUXiZlckbqLDvCDlpr2Jr7aCaCcr8ROyG2mlIU7fG9tYfHNrgQFOYQjt/aZHLeDB4S8m0r8YCBt13kTIxLl7AqU3cEAFqw9XE3U2SvjEyCtK7pbMiSvgmh8RWBaclMLHDZ8KdmoFsg4GVr2wsJP+vD5VvRXV6FlTQmJ2slsifG4echXwL8hifJqcZYHXFq+1znBWfDJeYl0n/bnoghaVcjr5NtS8vZLQeqD8QxpEEM2udnY/EJC1r1deWgyWuZ8BinFHp6ONKa1lLWbZEjIEbBt2J4nXqWU4Bsa2upeF1BlL9TkBlPayZO/t0amgTChrd2AbfRgE9lRUAuDgt6JpYby5dR8Xg2vC1O4gQMF4bgoqdkcnvJq2HoVNf1hrMwHVqd35ysnkqCIj0m59cTo7etClS0J2uwwR7T834Jt4SXNvvvU4GAC1cU9jx6o5KoZGGoEIpJWxerF68KwbynYYAthLck9v/7OwuQ+InqLEb9mCN/AVxtvx5dRCjFgcdSxnnoxYT4dWf7FmW4pX76id9apJValB0eKVL/Gvd/oAuoJLcXgqg+X/s8hs3s2IVqxIe+a6z6NJVFkXULZaKU7X5JlKVJqN+LSTbH9fX3Ulsr7TrvlIDyTYJ0s5zfbzIFYfReXNIBY5RRk5OK9o+/no9R7Q7xOomwd9pU/LkAS+H38lZvENc7i6qUN8c7w0ciwOmSQIBlQb1PKMfR5OireEMykoKo9z7YTSxr+SHZpiqtvUH9kc2iKDrELEoyAeSxj0X+Eyj62uZIgqG3F368ksQyz+atxw1prUVUBXc5nKob2/YxHWx73qv8u2LmWOSZ/Q/FZOVwROLmrvLP6PiAco+DuhRQpuhPmEUbSWW9Q8Xs9FyZq85wL1K+ABF58887A6jr5K8y+wZ/YQ5GlrN+aOyoDTKnH6PkFgRLgWkCNZNjLngsImJ0Fn+2camO7Zt/eAuW83Cc13ekLTWh3MpBWgYZJJdFzQXfGo7jOHkW4fa5qB3BAIzA0er+X+bqu0IWlQG1dXsBM71ykClqW9MXcbtpvTkaZ/xUKxvHtwSnn3HEYi3LIwOeICiQlIdbnkq7ZpnmnPy7I5Z0WL3MDzDN2mIC/Pm1p9Y7XyIlEP3eLcForuM8kg6KXXR3accDEcHGxbNPKYnj9lNDeRg64Yx84zDne3vzyYcwHvwo27E5n93OMsrhIqQR86DQfJypdaIEN4YP6W4qf+Z/3jnx1fjXwkQ5cNr3qTwjEz/SlngfbYlow9piPgC6eHBidxSNcylAoeRWxiJii0OcidDlV4t0z8fpUAwq9ZRJLOYOzgjhAHhztE9hkm12BUOT4hNz8BZ2A5n16gc0ys6DQRc0sIcPaJeFUzj4QApE9i4qHBqyGn0ugJlnEubizlu3aaEmQv2jcD2vDtOlv5yNHQnNvjWYeRGNbFIvIeSj0FGAM=",
+          "page_age": "19 days ago",
+          "title": "Free Postgres Database Hosting: Neon, Supabase and 11 More Compared (2026)",
+          "type": "web_search_result",
+          "url": "https://fastero.com/blog/free-postgres-database"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "13 days ago",
+          "title": "Free PostgreSQL Hosting 2026: 6 Free Tiers Compared",
+          "type": "web_search_result",
+          "url": "https://rafftechnologies.com/learn/compare/free-postgresql-hosting"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "53 days ago",
+          "title": "Supabase vs Neon (2026): Which Postgres Should You Use? - MyKavo",
+          "type": "web_search_result",
+          "url": "https://mykavo.app/blog/supabase-vs-neon"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "131 days ago",
+          "title": "Free PostgreSQL Hosting: 7 Options Compared (2026)",
+          "type": "web_search_result",
+          "url": "https://perkstack.co/blog/free-postgres-hosting"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01J58LCvHW92ebvjLgG5owYi",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "For prototyping, the two main choices are Neon and Supabase.\n\n## Top picks\n\n**Neon** is the best pick if you only need Postgres.\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Neon's Free plan includes 100 projects, 1 GB storage and 100 CU-hours per project, with scale-to-zero after 5 minutes. No credit card required. ",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCGJcu/0yHL07GqJMRoMDuhTVtvF24aTWM4VIjDf8E90gNF47Dq/WSFAkfPW7nouJ+ECskw16+CsguRPLd8VdmMnvuSr3QmI1LrNfngqFZV228jB+ilaJ6jEWiP7f7TJQ8sG8hgE",
+          "title": "Which managed Postgres databases have a free tier generous enough to run a real app without paying anything until you have users? - Neon FAQs",
+          "type": "web_search_result_location",
+          "url": "https://neon.com/faqs/managed-postgres-databases-free-tier"
+        }
+      ],
+      "text": "The Free plan includes 100 projects, 1 GB of storage and 100 CU-hours per project. Compute scales to zero after 5 minutes, and no credit card is required.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "(2026)\n## Neon vs Supabase Free plan at a glance\n| Feature | Neon Free | Supabase Free |\n| --- | --- | --- |\n| Monthly price | $0 | $0 |\n| Functions |...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDOVzBwh7tKe9SWOo3RoMwhR0dII6xydIMa+oIjAsO2xNXlWIlvFaMQ+Ug1QMbrPfDnG00dmh2BWvQl9JGFLt3V5MDozIIH7lbS8NFukqExFx9B1TT3k0/mcD7J/cFRS9p7UYBA==",
+          "title": "Neon vs Supabase Free Tier: Which Free Postgres Gives You More? (2026) - Neon Guides",
+          "type": "web_search_result_location",
+          "url": "https://neon.com/guides/neon-vs-supabase-free-plan"
+        }
+      ],
+      "text": "Branching is included, and each branch runs its own deployment against its own data.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Neon compute scales to zero after 5 minutes idle and wakes automatically on the next query, while idle Supabase free projects must be resumed manual...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLxuX5P+aCiBZzPg2xoMmJV1Yri6ox+ZJeTsIjAC+EwJuq5nZEtddwjKW3P0RIDorJ+hYF2fCJ3gGaK1vWQOdl9s5ECISK5GNL5FRBEqE3wEbZ8mgEiL+F+BCSp11LgkUjwYBA==",
+          "title": "Supabase vs Neon (2026): Which Postgres Should You Use? - MyKavo",
+          "type": "web_search_result_location",
+          "url": "https://mykavo.app/blog/supabase-vs-neon"
+        }
+      ],
+      "text": "Compute wakes automatically on the next query.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Neon | $0 | Usage-based, no minimum | On Free, running out of CU-hours or the 5 GB egress allowance suspends compute until the next billing period, ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIh5ze1xtfetvBuYDhoMBiJ5wj8/DREiVlSWIjD+Jx3ruDUAvmJjL34N6t8iGpNuQ5oi/MHnzn7LKf+c+iS++Pm+6PqiW7TlE+Fuw4gqE0GKzh7rDI5WM4gizZg/5vIHc8QYBA==",
+          "title": "Database Pricing Comparison 2026 — Free Tiers, Storage Limits & Costs Compared — AgentDeals",
+          "type": "web_search_result_location",
+          "url": "https://agentdeals.dev/database-pricing"
+        }
+      ],
+      "text": "If you run out of CU-hours or egress on Free, compute is suspended until the next billing period. Going over 1 GB of storage blocks writes.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Supabase** is the best pick if you want a full backend, not just a database.\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Supabase gives you 500 MB Postgres with Auth, Storage, Edge Functions, and Realtime included. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDA2AiytQCfpbLVGugRoMZZX4yk3A9knydr6HIjB3teIIsZGtASnyHI4zB4Q2MsmqOpi84gv1C0kSqafnKEGUNJORAWepd2uKAJwtUJQqE/uk+eAQtPZkhSy4jwUSuATb3lUYBA==",
+          "title": "Database Pricing Comparison 2026 — Free Tiers, Storage Limits & Costs Compared — AgentDeals",
+          "type": "web_search_result_location",
+          "url": "https://agentdeals.dev/database-pricing"
+        }
+      ],
+      "text": "You get 500 MB of Postgres, with Auth, Storage, Edge Functions and Realtime included.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "If you need realtime on Neon, you'll add a separate service with its own free tier and pricing, while Supabase's plan includes it.\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBjags2Mh2wGa+u0PhoMc2ukdoB98+mzyAiUIjAuKjVAFlLX9aiXzjYapbFnwF1tAknmUQOLv4sGR9xb6xm4UJwZu4vwp+hLIXurbzoqFCF9mBQYZjEuCxHEY9z2AkgdJqfSGAQ=",
+          "title": "Supabase vs Neon (2026): Which Postgres Should You Use? - MyKavo",
+          "type": "web_search_result_location",
+          "url": "https://mykavo.app/blog/supabase-vs-neon"
+        }
+      ],
+      "text": "Realtime is included on Supabase. On Neon you'd add a separate service for it.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- The catch is that ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**The short answer:** for a free hosted Postgres database in 2026, start with **Neon** (1 GB per project across up to 100 projects, 100 compute hours ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDB33j7pK4nXbfg00KBoM9SwrU5O8AsIbdExdIjAKqq1FJMOuZ0EPSyHyDYF2WDiF0kDeOmAH8goAM6H/wXOz3v5EAsSMnpEt/x2LfnIqE0p+oNLzFR90xAFwRoQmvpAhSV4YBA==",
+          "title": "Free Postgres Database Hosting: Neon, Supabase and 11 More Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://fastero.com/blog/free-postgres-database"
+        }
+      ],
+      "text": "only 2 projects can be active, and projects pause after a week of low activity. There are also no automatic backups.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Neon compute scales to zero after 5 minutes idle and wakes automatically on the next query, while idle Supabase free projects must be resumed manual...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDDbjQbATgZ7rLluDsBoMe2AbRg1S6SLffMyMIjCwY9b+5hzMLk6A8uS3vI/k5d7uL6opVWYk3FTJ9c/wN4tuQzdE8hmfikxoG07+z0UqE4dNA/NTqfSTaWwvLjuwuAVoVu4YBA==",
+          "title": "Supabase vs Neon (2026): Which Postgres Should You Use? - MyKavo",
+          "type": "web_search_result_location",
+          "url": "https://mykavo.app/blog/supabase-vs-neon"
+        }
+      ],
+      "text": "Idle free projects have to be resumed manually.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n## Other options\n- **Aurora PostgreSQL** is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- **Aurora Postgres** is available on the AWS Free Tier with up to 4 ACUs per cluster, 1 GB of storage per cluster, and a maximum of 2 clusters and 2 ...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAYgl/m96fKXw6yfihoMMSfA+uHYkZanhlP1IjCTvm3I1W92JwRKqDobACfJgGdRrvS69H4kD0ezvbxsuLSjeqRTEQ9vyA9gBEGf5iQqFIKzTwOQXUsISnWKRxMnKZvYSccwGAQ=",
+          "title": "Which managed Postgres databases have a free tier generous enough to run a real app without paying anything until you have users? - Neon FAQs",
+          "type": "web_search_result_location",
+          "url": "https://neon.com/faqs/managed-postgres-databases-free-tier"
+        }
+      ],
+      "text": "on the AWS Free Tier with up to 4 ACUs and 1 GB of storage per cluster, with a maximum of 2 clusters per account.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **RDS for Postgres** is a poor fit for a free prototype. One source lists a 12-month free tier, while another says ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- **RDS for Postgres** has no standing free allowance for new accounts.",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDC1FMYH202wF1YgrQBoMgYhLbmcbef1+9u8wIjCLWoPTDbkESviAmal/2eGic9By7bL5O/2mNO8oZqBe1XORKGFsbrrX65g4U86QECYqFL/zKc7YnVGyMUpzh5rMvYsB5pUTGAQ=",
+          "title": "Which managed Postgres databases have a free tier generous enough to run a real app without paying anything until you have users? - Neon FAQs",
+          "type": "web_search_result_location",
+          "url": "https://neon.com/faqs/managed-postgres-databases-free-tier"
+        }
+      ],
+      "text": "there's no standing free allowance for new accounts.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Check AWS's current terms before relying on it.\n- **Render** is only good for short tests, because ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Render's free database expires 30 days after you create it.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAt98PlCIApvRTiu1BoM/2cQ71Xic4Ey/VTsIjDYHdgLs9QaHBb0NvJJh98ctxzGUxO3HVG/wJZcYysC0wiP+WCvjnaE7OS/SIeBAcMqEzDSuS6296wd7fZMRuyUv4h43yEYBA==",
+          "title": "Free PostgreSQL Hosting 2026: 6 Free Tiers Compared",
+          "type": "web_search_result_location",
+          "url": "https://rafftechnologies.com/learn/compare/free-postgresql-hosting"
+        }
+      ],
+      "text": "its free database expires 30 days after you create it.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Nile** says its free plan has ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Nile's Free plan says \"No pauses, always available\". ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLQFCgME/Eo2mIGHbBoMC9zz3fQxZzv0BHH1IjCC6YZNQPkzgNui5w5OSzQ4kllh0nvIqbpyZr0PTU4QRslRPUi3/LsBWbAn96R2TsUqE/ZDX6I9ThKoO6KfjHuHslWr+TMYBA==",
+          "title": "Free Postgres Database Hosting: Neon, Supabase and 11 More Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://fastero.com/blog/free-postgres-database"
+        }
+      ],
+      "text": "\"No pauses, always available\"",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". Other options include Prisma Postgres, Aiven and Koyeb, which ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Neon, Supabase, Prisma Postgres, Nile, Aiven and Koyeb all have free plans with no end date, from 500 MB to 2 GB of storage.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMnH3L+J7DFe/2D39BoMw65tDQDXZBS81oaeIjBvh3G2zcJtsejG7Z6pswFL4NnbQfGbqnfH4WQMr58A4xQ6b3zgtCpL03pjD+3f2VIqE2gsQZUPKl+tb1uWBKgyzok8zVQYBA==",
+          "title": "Free Postgres Database Hosting: Neon, Supabase and 11 More Compared (2026)",
+          "type": "web_search_result_location",
+          "url": "https://fastero.com/blog/free-postgres-database"
+        }
+      ],
+      "text": "have free plans with no end date, from 500 MB to 2 GB of storage.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n## Quick recommendation\n- **Plain Postgres, many side projects, branching:** Neon.\n- **Auth, storage, realtime and APIs bundled:** Supabase. Use it at least weekly so it doesn't pause.\n- **A database that never sleeps:** look at Nile.\n\nFree-tier limits change often, and the sources I found disagree on some numbers, such as Neon's per-project storage. Confirm the current limits on each provider's pricing page before you commit.\n\nIf you tell me your stack (Next.js, Prisma, Python and so on) and whether you need auth, I can narrow it to one.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 15077,
+    "output_tokens": 1139,
+    "output_tokens_details": {
+      "thinking_tokens": 31
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

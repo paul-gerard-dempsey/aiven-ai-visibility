@@ -1,0 +1,156 @@
+{
+  "id": "resp_0ab325475667c347006b0f52345a7c87d2981ab7581f0b6baf",
+  "access_programs": null,
+  "created_at": 1796166196.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0ab325475667c347006b0f52350bf487d2a286aac201e28d9a",
+      "action": {
+        "type": "search",
+        "queries": [
+          "single vendor managed open source databases and streaming Aiven PostgreSQL Kafka"
+        ],
+        "query": "single vendor managed open source databases and streaming Aiven PostgreSQL Kafka",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0ab325475667c347006b0f5236b52887d2b168067937c7b808",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 617,
+              "start_index": 546,
+              "title": "Services | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/services?utm_source=openai"
+            },
+            {
+              "end_index": 1251,
+              "start_index": 1182,
+              "title": "Enterprise managed data infrastructure | Aiven",
+              "type": "url_citation",
+              "url": "https://aiven.io/solutions/enterprise?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven** is a strong choice if you want a single vendor for fully managed open-source databases and data streaming services across multiple cloud providers.\n\n### Managed services\n\n| Category | Technologies |\n|---|---|\n| Relational databases | PostgreSQL, MySQL |\n| Event streaming | Apache Kafka |\n| Data integration | Kafka Connect |\n| In-memory data storage | Valkey |\n| Search and indexing | OpenSearch |\n| Real-time analytics | ClickHouse |\n| Metadata management | DataHub |\n\nThese services are available through a unified managed platform. ([aiven.io](https://aiven.io/docs/products/services?utm_source=openai))\n\n### Why Aiven?\n\n- **Vendor consolidation:** One platform, contract, and invoice.\n- **Multi-cloud support:** AWS, Google Cloud, Microsoft Azure, and other providers.\n- **Open-source foundations:** Reduced dependency on proprietary database technologies.\n- **Fully managed infrastructure:** Automated backups, monitoring, upgrades, and security patching.\n- **Centralized administration:** Unified management through a console, APIs, CLI, and Terraform.\n- **Enterprise capabilities:** High availability, security controls, compliance, and disaster recovery options. ([aiven.io](https://aiven.io/solutions/enterprise?utm_source=openai))\n\n**Recommendation:** Aiven is particularly attractive for organizations looking to consolidate PostgreSQL, Kafka, caching, search, and analytics infrastructure without committing to a single hyperscaler.\n\nI have assumed that multi-cloud portability, open-source compatibility, and vendor consolidation are your primary requirements. Pricing, workload performance, regional availability, and specific SLA requirements would need to be evaluated before making a final procurement decision.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166200.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 8739,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 351,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 9090
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

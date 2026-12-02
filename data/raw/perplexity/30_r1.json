@@ -1,0 +1,185 @@
+{
+  "background": false,
+  "completed_at": 1796163203,
+  "created_at": 1796163203,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_e0234a10-0604-438e-9ba8-9f8b091ea44b",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "How do I create a Kafka topic on Aiven with Terraform?"
+      ],
+      "results": [
+        {
+          "date": "2026-11-27",
+          "id": 1,
+          "last_updated": "2026-11-30",
+          "snippet": "aiven_kafka_topic | Resources | aiven/aiven | Terraform | Terraform Registry\n...\n# aiven_kafka_topic (Resource)\nCreates and manages an Aiven for Apache Kafka® topic.\nIf a refresh can't find this resource, it's removed from the state and a new create plan is generated.\n...\n```\nresource \"aiven_kafka_topic\" \"example\" {\nproject = aiven_kafka.example_kafka.project // e.g. \"my-project\".\nForce new\nservice_name = aiven_kafka.example_kafka.service_name // e.g. \"my-kafka\".\nForce new\ntopic_name = \"mytopic\" // Force new\npartitions = 3\nreplication = 3\n...\ntopic_description = \"Platform events\"\n...\nresource \"aiven_kafka\" \"example_kafka\" {\nproject = \"my-project\"\nplan = \"business-4\"\nservice_name = \"example-kafka\"\n...\nMinimum value: `1`.\n...\n- `topic_name` (String) Kafka topic name.\n...\n- `termination_protection` (Boolean, Deprecated) Client-side deletion protection that prevents the resource from being deleted by Terraform.\n...\nA typical scenario would be to create a topic with a replication factor of 3, set `min.insync.replicas` to 2, and produce with acks of `all`.\n...\nImport is supported using the following syntax:\n```\nterraform import aiven_kafka_topic.example PROJECT/SERVICE_NAME/TOPIC_NAME\n```\nWith Terraform 1.12 or later, you can also import using resource identity:\n```\nimport {\nto = aiven_kafka_topic.example\nidentity = {\nproject = \"PROJECT\"\nservice_name = \"SERVICE_NAME\"\ntopic_name = \"TOPIC_NAME\"\n}\n}",
+          "source": "web",
+          "title": "aiven_kafka_topic | Resources | aiven/aiven - Terraform Registry",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_topic"
+        },
+        {
+          "date": "2026-08-18",
+          "id": 2,
+          "last_updated": "2026-10-20",
+          "snippet": "Create Apache Kafka® topics | Aiven docs\n- Aiven for Apache Kafka®\n- Create Kafka topics\n# Create Apache Kafka® topics\nCreate topics in your Aiven for Apache Kafka® service to organize message streams between producers and consumers.\n...\nThe topic creation options shown in the Aiven Console depend on the Kafka service type.\n...\n> Create a topic named `orders` on `my-kafka-service` with three partitions.\n...\n- To create a diskless topic, use the Aiven Console or Aiven CLI and explicitly select\nthe diskless topic type.\n...\n- Console\n- CLI\n- Terraform\n- Classic Kafka service\n- Standard Kafka service\n1. In the Aiven Console, select the Aiven for Apache Kafka service.\n2. In the sidebar, click **Manage stream** > **Topics**.\n3. Click **Create topic**.\n4. Enter a name in the **Topic** field.\n5. Optional: Turn on **Enable advanced configurations** to set values such as replication, partitions, retention, and cleanup policy.\n6. Optional: Click **Add configuration** to add other Kafka topic parameters.\n7. Optional: Under **Tiered storage**, enable tiered storage for the topic.\n...\n8. Click **Create topic**.\n...\n3. Click **Create topic**.\n4. Enter a name in the **Topic** field.\n5. In **Topic type**, select one of the following:\n- **Classic topic**\n- **Diskless topic**\n...\n6. Optional: Turn on **Keep default settings** to configure advanced topic settings such as retention, cleanup policy, and message size limits.\n...\nCreate a **classic topic** if your workload requires compaction.\n7. Click **Create topic**.\nAfter creation, the topic appears on the **Manage stream** > **Topics** page.\n...\nWhen creating topics using the CLI, the required options depend on the topic type.\n- Classic topic\n- Diskless topic\nTo create a classic topic:\n```\navn service topic-create \\\nSERVICE_NAME \\\nTOPIC_NAME \\\n--project PROJECT_NAME \\\n--partitions PARTITION_COUNT \\\n--replication REPLICATION_FACTOR\n...\nTo create a diskless topic (Standard Kafka services only):\n```\navn service topic-create \\\n...\nTOPIC_NAME \\\n...\nUse the `--diskless-enable` flag to create a diskless topic.\n...\n`aiven_kafka_topic` resource.\n...\nEnable diskless in the `aiven_kafka` resource before defining topics with `aiven_kafka_topic`.\n...\nOpenSearch, PostgreSQL, MySQL, Grafana, Valkey, Thanos, Terraform, and Kubernetes are trademarks and property of their respective owners.",
+          "source": "web",
+          "title": "Create Apache Kafka® topics | Aiven docs",
+          "url": "https://aiven.io/docs/products/kafka/howto/create-topic"
+        },
+        {
+          "id": 3,
+          "last_updated": "2026-09-09",
+          "snippet": "# Aiven Terraform Provider\n> Automate infrastructure provisioning and management on the Aiven platform using Terraform.\n...\nCreate a `main.tf` file with the provider configuration:\n...\nterraform {\n...\nCreate a `terraform.tfvars` file (don't commit this!):\n...\n<Step title=\"Initialize Terraform\">\n...\nterraform init\n...\n### Create an Apache Kafka service\n```hcl theme={null}\nresource \"aiven_kafka\" \"kafka\" {\nproject      = \"my-project\"\nservice_name = \"my-kafka\"\ncloud_name   = \"google-europe-north1\"\nplan         = \"business-4\"\nkafka_user_config {\nkafka_version = \"3.6\"\nkafka {\nauto_create_topics_enable = true\n}\nkafka_connect = true\n}\n}\n# Create a Kafka topic\nresource \"aiven_kafka_topic\" \"orders\" {\nproject      = aiven_kafka.kafka.project\nservice_name = aiven_kafka.kafka.service_name\ntopic_name   = \"orders\"\npartitions   = 3\nreplication  = 2\nconfig {\nretention_ms = 604800000 # 7 days\n}\n}\n# Create a Kafka user\n...\n# Create ACL for the user\n...\ntopic        = aiven_kafka_topic.orders.topic_name\n...\n* Topics: `aiven_kafka_topic`",
+          "source": "web",
+          "title": "Aiven Terraform Provider",
+          "url": "https://aiven-aiven-docs.mintlify.app/tools/terraform"
+        },
+        {
+          "date": "2023-08-16",
+          "id": 4,
+          "last_updated": "2026-11-14",
+          "snippet": "Connect Apache Kafka® to OpenSearch® with Terraform\n...\n# Connect Apache Kafka® to OpenSearch® with Terraform\nUse Terraform to connect Apache Kafka® to OpenSearch®.\n...\nAs a use case, the data here is application logs going onto a Kafka topic, and being put into OpenSearch for short term storage and easy inspection, if needed.\n...\nAiven Terraform Provider\n...\nThe `init` command performs several different initialization steps in order to prepare the current working directory for use with Terraform.\nIn our case, this command automatically finds, downloads, and installs the necessary Aiven Terraform provider plugins.\n...\nThis command does not actually create any resource; this is more like a preview.\n...\nIf you're satisfied with the output of `terraform plan`, go ahead and run the `terraform apply` command which actually does the task or creating (or modifying) your infrastructure resources.\n...\nThis file creates three Aiven services - a Kafka service, a Kafka Connect service, and an OpenSearch service.\nTwo service integrations among these three services and a Kafka topic within the Kafka service will also be created from this Terraform file.\nTo validate, produce some messages on the Kafka topic and you should be seeing those appear on OpenSearch indices.\n...\n` terraform {\n...\n`# Kafka service\nresource \"aiven_kafka\" \"application-logs\" {\n...\n}\n# Kafka topic\nresource \"aiven_kafka_topic\" \"topic-logs-app-1\" {\nproject = var.project_name\nservice_name = aiven_kafka.application-logs.service_name\ntopic_name = \"logs-app-1\"\npartitions = 3\nreplication = 2\n}\n...\noffset_storage_topic = \"__connect_offsets\"\n...\n\"topics\" = aiven_kafka_topic.topic-logs-app-1.topic_name\n...\n`terraform plan -var-file=var-values.tfvars`",
+          "source": "web",
+          "title": "Connect Apache Kafka® to OpenSearch® with Terraform",
+          "url": "https://aiven.io:8443/developer/apache-kafka-to-opensearch-terraform"
+        },
+        {
+          "date": "2024-01-29",
+          "id": 5,
+          "last_updated": "2025-08-05",
+          "snippet": "# Configure Apache Kafka® with topics and an HTTP sink connector using Terraform\nUse an HTTP sink connector to feed data into Apache Kafka® and deploy it using Terraform.\n...\nThis article shows the Terraform configuration for setting up an Aiven for Apache Kafka® service, configuring a topic, and adding a Kafka Connector to send the data from the topic over HTTP using the [HTTP sink connector].\n...\nterraform {\n...\nThe sample Terraform file to create and connect all the services is shown below.\n...\nkafka {\nauto_create_topics_enable = true\n# Kafka topic, in the cluster defined above\nresource \"aiven_kafka_topic\" \"user_activity\" {\nproject = var.project_name\nservice_name = aiven_kafka.project_kafka.service_name\ntopic_name = \"user_activity\"\npartitions = 3\nreplication = 2\n...\n# Which topic (or topics) should the data come from?\n\"topics\" = aiven_kafka_topic.user_activity.topic_name\n...\nThere is a topic defined\n...\n`init` command performs several different initialization steps in order to prepare the current working directory for use with Terraform.\nIn our case, this command automatically finds, downloads, and installs the necessary Aiven Terraform provider plugins.\n`terraform init`\n...\nThis command does not actually create any resource; this is more like a preview.\n`terraform plan -var-file=var-values.tfvars`\n...\n`terraform plan`, go ahead and run the\n`terraform apply` command which actually does the task or creating (or modifying) your infrastructure resources.\n`terraform apply -var-file=var-values.tfvars`\n...\n`user_activity` topic (any JSON data is fine), and observe that this is then sent over HTTP.",
+          "source": "web",
+          "title": "Configure Apache Kafka® with topics and an HTTP sink connector using Terraform",
+          "url": "https://aiven.io/developer/kafka-with-http-sink"
+        },
+        {
+          "date": "2024-02-20",
+          "id": 6,
+          "last_updated": "2026-11-09",
+          "snippet": "A guide to Apache Kafka® tiered storage with Aiven and Terraform\n...\n# A guide to Apache Kafka® tiered storage with Aiven and Terraform\nA guide to what tiered storage is, and how you can start using it with Aiven for Apache Kafka® and Terraform.\n...\n## Aiven's tiered storage plugin\nTo follow along, you'll need to be registered with Aiven to create an Aiven for Apache Kafka service.\n...\n## Terraform script to create Aiven for Apache Kafka with tiered storage enabled\nIn this section, we show how to create an Aiven for Apache Kafka service and add a topic with enabled tiered storage using Aiven's Provider for Terraform.\nIf you don't have Terraform installed, follow the instructions from the Terraform documentation.\n...\nTo follow best practices, we'll split our Terraform script into several files to have a clean separation of concerns:\n...\n### Provider\nThis is where we'll define Aiven's Terraform provider and its specific version:\n...\n### Variables\nCreate **variables.tf** and add the following:\n...\nWith all of this done we can move to the core of our Terraform script and define the resources that we want to create.\n### Resources\nFirst, we want to create the Aiven for Apache Kafka service itself.\nWe need to specify the project that the service belongs to as well as other basic parameters.\nCreate kafka-resources.tf and add the following::\n...\n- Apache Kafka version should be at least 3.6.0\n- Enabled **tiered_storage** in **kafka_user_config**\n...\nNext, add the resources for a topic:\n...\nTo enable tiered storage for a topic make sure that you:\n- enabled **remote_storage_enable**,\n- set a limit to the local retention either by time (**local_retention_ms**) or by space (**local_retention_bytes**).\n### Planning and applying changes\nWe're ready to run the terraform script!\nFirst we need to run `terraform init`, then If you want to preview the changes that terraform will do, run\n...\nOnce your service is deployed you will be able to use additional tiered storage available for the topic.\n...\n## Wrap up\n`# Topic for Kafka\nresource \"aiven_kafka_topic\" \"sample_topic\" {\nproject = var.project_name\nservice_name = aiven_kafka.kafka1.service_name\ntopic_name = \"sample_topic_with_tiered_storage\"\npartitions = 3\nreplication = 2\nconfig {\nremote_storage_enable = true\nlocal_retention_ms = 300000 # 5 min\nsegment_bytes = 1000000 # 1 Mb\n}\n}`\n`terraform plan -var-file=variables.tfvars`\n`terraform apply -var-file=variables.tfvars`\n`terraform destroy -var-file=variables.tfvars`",
+          "source": "web",
+          "title": "A guide to Apache Kafka® tiered storage with Aiven and Terraform",
+          "url": "https://aiven.io/developer/kafka-tiered-storage-terraform"
+        },
+        {
+          "date": "2025-03-26",
+          "id": 7,
+          "last_updated": "2026-05-06",
+          "snippet": "# (Re)Create Apache Kafka® topics with Terraform\n...\nOften I'm working on more than one project at a time, so by using Terraform to create/recreate the setup, I can swiftly get going again when I return to the task.\nI've recently been working with Apache Kafka® quite a bit, using Terraform to recreate the topics that my application uses, and I'll be sharing my approach in this post.\n...\nAiven publishes a Terraform provider, which is great because it gives everything required to create, configure and delete services on the Aiven platform.\n...\n```\nterraform init\n```\n...\nfiles, and then create a file called\n...\nThis tells Terraform which provider to use (\n...\nIn a dev environment, it's tempting to allow Kafka to create the topics automatically when they're accessed.\nThis is ideal for prototyping but makes it difficult to keep track of the topics in use, and too easy to work with a slightly misspelled topic without realising.\nBeing able to quickly recreate a specific set of topics is very useful and Terraform lets us do that.\n...\nresource \"aiven_kafka\" \"project_kafka\" {\n...\ncloud_name = \"google-europe-west1\"\n...\nmaintenance_window_time = \"10:00:00\"\nkafka_user_config {\nkafka_version = \"3.2\"\nschema_registry = true\nkafka_rest = true\nkafka {\ndefault_replication_factor = 2\n}\n}\n...\nThe Aiven for Apache Kafka Terraform resource type has a lot of available configuration options.\n...\n## Define the desired topics\nThe topics are in a different file, using the resource name of the cluster already defined to set the service name for each topic:\n```\nresource \"aiven_kafka_topic\" \"user_activity\" {\nproject = var.project_name\nservice_name = aiven_kafka.project_kafka.service_name\ntopic_name = \"user_activity\"\npartitions = 3\nreplication = 2\nresource \"aiven_kafka_topic\" \"avatars\" {\nproject = var.project_name\nservice_name = aiven_kafka.project_kafka.service_name\ntopic_name = \"avatars\"\npartitions = 3\nreplication = 2\nresource \"aiven_kafka_topic\" \"event_logs\" {\nproject = var.project_name\nservice_name = aiven_kafka.project_kafka.service_name\ntopic_name = \"event_logs\"\npartitions = 3\nreplication = 2\n...\nFor more options on configuring the topic, visit the configuration documentation for this resource type.\n...\nWith the provider, variables, Aiven for Apache Kafka cluster and desired topics configured, Terraform can bring our dreams to life.\nStart by running the\n```\nterraform plan\n```\ncommand.\nSince we put the variables in a separate file we can use the\n```\n-var-file\n```\nswitch to specify it.\nYour command looks something like:\n```\nterraform plan -var-file=values.tfvars\n```\n...\nIf the plan outputs the expected value, then go ahead and use the\n```\napply\n```\ncommand to enact the changes:\n```\nterraform apply -var-file=values.tfvars\n```",
+          "source": "web",
+          "title": "(Re)Create Apache Kafka® topics with Terraform - Aiven",
+          "url": "https://aiven.io/developer/terraform-for-repeatable-topics"
+        },
+        {
+          "date": "2026-11-27",
+          "id": 8,
+          "last_updated": "2026-11-30",
+          "snippet": "aiven_kafka | Resources | aiven/aiven | Terraform | Terraform Registry\n...\nCreates and manages an Aiven for Apache Kafka® service.\n...\nServices cannot be powered on or off with Terraform.\n...\n- `aiven_kafka_topic_messages` (Boolean) Allow access to read Kafka topic messages in the Aiven Console and REST API.\n...\n- `auto_create_topics_enable` (Boolean) Enable auto-creation of topics.\n(Default: false).\n...\n- `log_preallocate` (Boolean) Should pre allocate file when create new segment?\n...\n- `name_strategy` (String) Enum: `record_name`, `topic_name`, `topic_record_name`.\n...\nDefault: `topic_name`.\n...\n- `topic_name` (String) The durable single partition topic that acts as the durable log for the data.\nThis topic must be compacted to avoid losing data due to retention policy.\n...\n- `create` (String)\n...\n```\nterraform import aiven_kafka.example_kafka PROJECT/SERVICE_NAME\n```",
+          "source": "web",
+          "title": "aiven_kafka | Resources | aiven/aiven - Terraform Registry",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka"
+        },
+        {
+          "date": "2026-11-27",
+          "id": 9,
+          "last_updated": "2026-11-30",
+          "snippet": "aiven_kafka_connect | Resources | aiven/aiven | Terraform | Terraform Registry\n...\n# aiven_kafka_connect (Resource)\nTo set up and integrate Kafka Connect:\n1. Create a Kafka service in the same Aiven project using the `aiven_kafka` resource.\n2. Create topics for importing and exporting data using `aiven_kafka_topic`.\n3. Create the Kafka Connect service.\n...\n# Create a Kafka service.\n...\n# Create a Kafka Connect service.\n...\n# Integrate the Kafka and Kafka Connect services.\noffset_storage_topic = \"__connect_offsets\"\n...\n## Schema\n### Read-Only\nServices cannot be powered on or off with Terraform.\n...\n## Import\nterraform import aiven_kafka_connect.example_kafka_connect PROJECT/SERVICE_NAME",
+          "source": "web",
+          "title": "aiven_kafka_connect | Resources - Terraform Registry",
+          "url": "https://registry.terraform.io/providers/aiven/aiven/latest/docs/resources/kafka_connect"
+        },
+        {
+          "date": "2026-10-31",
+          "id": 10,
+          "last_updated": "2026-11-20",
+          "snippet": "Creates and manages an Aiven for Apache Kafka® topic.\nIf this resource is missing (for example, after a service power off), it’s removed from the state and a new create plan is generated.\n...\nterraform {\nrequired_providers {\naiven = {\nsource = \"pulumi/aiven\"\n}\n}\n}\nresource \"aiven_kafka_topic\" \"example\" {\nlifecycle {\ncreate_before_destroy = true\n...\ntopic_description = \"Platform events\"\n...\ncreate_before_destroy = true\n...\ncreate_before_destroy = true\n...\ncreate_before_destroy = true\n...\n## Create Kafka Topic Resource\n...\nCreate = \"string\",\n...\nCreate: pulumi.String(\"string\"),\n...\nresource \"aiven_kafka_topic\" \"kafkaTopicResource\" {\nlifecycle {\ncreate_before_destroy = true\n}\npartitions = 0\nproject = \"string\"\nreplication = 0\nservice_name = \"string\"\ntopic_name = \"string\"\nconfig = {\ncleanup_policy = \"string\"\ncompression_type = \"string\"\n…\n...\nkey = \"string\"\n...\n_ {\ntimeouts = {\ncreate = \"string\"\ndelete = \"string\"\nread = \"string\"\nupdate = \"string\"\n}\n...\ntopic_description = \"string\"\n...\n.create(\"string\")\n...\n\"create\": \"string\",\n...\n```\nconst kafkaTopicResource = new aiven.KafkaTopic(\"kafkaTopicResource\", {\npartitions: 0,\nproject: \"string\",\nreplication: 0,\nserviceName: \"string\",\ntopicName: \"string\",\nconfig: {\ncleanupPolicy: \"string\",\ncompressionType: \"string\",\ndeleteRetentionMs: \"string\",\n…\ntags: [{\nkey: \"string\",\nvalue: \"string\",\n}],\ntimeouts: {\ncreate: \"string\",\n\"delete\": \"string\",\nread: \"string\",\nupdate: \"string\",\n},\ntopicDescription: \"string\",\n});\n...\ncreate: string\n...\nClient-side deletion protection that prevents the resource from being deleted by Terraform.\n...\nto = aiven_kafka_topic.example\n...\nA typical scenario would be to create a topic with a replication factor of 3, set min.insync.replicas to 2, and produce with acks of 'all'.\n...\nThis Pulumi package is based on the `aiven` Terraform Provider.",
+          "source": "web",
+          "title": "aiven.KafkaTopic",
+          "url": "https://www.pulumi.com/registry/packages/aiven/api-docs/kafkatopic/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "Use the Aiven provider’s `aiven_kafka_topic` resource. If your Kafka service already exists, reference its project and service name; otherwise, define the service too.\n\n```hcl\nterraform {\n  required_providers {\n    aiven = {\n      source  = \"aiven/aiven\"\n      # Optionally pin a tested provider version.\n    }\n  }\n}\n\nprovider \"aiven\" {\n  # Set AIVEN_TOKEN in your environment rather than committing a token here.\n}\n\nresource \"aiven_kafka_topic\" \"orders\" {\n  project      = \"my-project\"\n  service_name = \"my-kafka\"\n  topic_name   = \"orders\"\n\n  partitions  = 3\n  replication = 2\n\n  config {\n    retention_ms = 604800000 # 7 days\n  }\n}\n```\n\nThe topic resource requires the project, Kafka service name, topic name, partitions, and replication; topic settings can be supplied in `config`.[1]\n\nRun Terraform from the directory containing the configuration:\n\n```bash\nterraform init\nterraform plan\nterraform apply\n```\n\nReview the plan, then confirm the apply when prompted. If Terraform also creates the Kafka service, set the topic’s `service_name` to `aiven_kafka.<resource_name>.service_name` so Terraform can establish the dependency.[3]\n\n**Note:** Changing `topic_name` forces a new topic resource, so review plans carefully before applying.[1]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_ed514785-4e05-4494-9631-00c371572dd2",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.00056,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00015,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00173
+    },
+    "input_tokens": 6262,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 4479,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 301,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 6563
+  },
+  "user": null
+}

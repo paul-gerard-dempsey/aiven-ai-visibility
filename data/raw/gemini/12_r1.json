@@ -1,0 +1,853 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:49:53 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=22253",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Finding the \"cheapest reliable\" managed PostgreSQL hosting depends on whether you have **intermittent/low-traffic workloads** (where serverless or hobby tiers win) or **steady production workloads** (where fixed resource tiers are more cost-effective).\n\n---\n\n### Best Low-Cost & Reliable Managed Postgres Hosts\n\n#### 1. Neon — *Best for Serverless & Variable Workloads*\n* **Pricing:** Free Tier (1 GB storage, 100 CU-hours/mo); paid plan has no monthly minimums ($0.35/GB-month storage + ~$0.106/CU-hour).\n* **Why it’s reliable:** Built on a custom cloud-native architecture that separates compute and storage. Databricks acquired Neon and slashed pricing, making it one of the cheapest serverless databases on the market.\n* **Key Features:** Scale-to-zero when idle, database branching, point-in-time recovery (PITR).\n* **Best for:** Staging/dev environments, side projects, or apps with variable or low traffic.\n\n#### 2. Crunchy Bridge — *Best Pure Postgres Specialist*\n* **Pricing:** Hobby tier starts at **$9 – $10/month** (2 vCPU burstable, 0.5 GB RAM). Standard production tiers start around $35/mo.\n* **Why it’s reliable:** Run by Crunchy Data (longtime core PostgreSQL contributors). Unlike standard cloud providers, their entire support and engineering team consists of database experts.\n* **Key Features:** Runs on AWS, Azure, or GCP infrastructure. Built-in connection pooling (PgBouncer), automated backups, 100+ extensions (PostGIS, pgvector, etc.).\n* **Best for:** Teams who want standard, vanilla Postgres without cloud lock-in, backed by expert support.\n\n#### 3. Scaleway — *Cheapest Fixed Hardware (EU Region)*\n* **Pricing:** Starts at **~€11/month** (`DB-DEV-S`: 2 shared vCPUs, 2 GB RAM). Storage is billed separately at ~€0.10/GB.\n* **Why it’s reliable:** Scaleway is a major European cloud provider (headquartered in France) offering dedicated, isolated VMs for managed databases.\n* **Key Features:** Automated backups, easy high-availability (HA) upgrades, EU data residency (GDPR compliance).\n* **Best for:** European workloads needing fixed, predictable monthly costs without paying US hyperscaler premiums.\n\n#### 4. DigitalOcean Managed Databases — *Best All-Around Value for Production*\n* **Pricing:** Starts at **$15/month** (1 vCPU, 1 GB RAM, 10 GB SSD, 1 TB bandwidth included).\n* **Why it’s reliable:** Production-ready with automated daily backups, standby node failover options, and 7-day Point-In-Time-Recovery (PITR) included out of the box.\n* **Key Features:** Built-in connection pooling (PgBouncer), simple metrics/alerting dashboard, and zero bandwidth egress fees up to 1 TB.\n* **Best for:** Small-to-medium production apps that need hassle-free setup and flat, transparent billing.\n\n#### 5. Render — *Cheapest Basic App Integration*\n* **Pricing:** Free tier (expires after 90 days); paid plans start at **$6–$7/month** (256 MB RAM, 10 GB storage).\n* **Why it’s reliable:** Fully managed with point-in-time recovery on paid tiers.\n* **Best for:** Single-project developers already hosting their web services on Render who want everything under one roof.\n\n---\n\n### Quick Comparison Summary\n\n| Provider | Entry Price | Specs | Best Use Case |\n| :--- | :--- | :--- | :--- |\n| **Neon** | **$0** (Pay-as-you-go) | Serverless compute / 1 GB storage | Dev/staging, low/unpredictable traffic |\n| **Render** | **~$6 / mo** | 256 MB RAM, 10 GB storage | Small apps hosted on Render |\n| **Crunchy Bridge** | **~$10 / mo** | 2 cores (burstable), 0.5 GB RAM | Standard Postgres, expert DB support |\n| **Scaleway** | **~€11 / mo** | 2 vCPU, 2 GB RAM | Lowest cost per RAM/CPU (EU focused) |\n| **DigitalOcean** | **$15 / mo** | 1 vCPU, 1 GB RAM, 10 GB SSD | Reliable, simple, all-in-one production DB |\n\n---\n\n### Important Things to Watch Out For\n\n1. **Beware of Retired Platforms:** \n   * **ElephantSQL** was permanently shut down in 2024. Avoid old guides recommending it.\n2. **\"Semi-Managed\" vs. Fully Managed:**\n   * Options like **Fly.io** let you spin up a Postgres instance for ~$4/mo, but they explicitly designate Fly Postgres as *unmanaged*. You must handle your own high availability, maintenance, and complex rollbacks.\n3. **Hidden Costs of \"Cheap\" DBs:**\n   * **Egress & Storage:** Big clouds (AWS RDS, GCP Cloud SQL) start around $13–$15/mo, but networking transfer and IOPS can double the invoice unexpectedly.\n   * **High Availability (HA):** Adding a standby failover node doubles the price across nearly all providers.\n4. **Connection Limits:**\n   * Very cheap instances (e.g., <512MB RAM) often cap connection limits low (20–30 max connections). Choose a provider that includes **PgBouncer** (like DigitalOcean or Crunchy Bridge) if your app uses serverless functions or microservices.",
+            "thought": null,
+            "thought_signature": "EvwbCvkbAVjVB3vXpkreUdn_tyX_w_mCFmypGQFTkEcC9q6lERFN236wGxzJimCoWFC4UB9K7T5zgursLn55d80cn1mn2iL1vxR8GIGR9AIpvf666QG7nEIUpuvlUzO-VR_OUse30rpu2rkJ3NQD6_Dkhu1Xvwu8bYFv4Dl9aTa4t6D5X-4OveUaNdCVKa-J-XpfcVHhXlPHujL0RHUJyeprXBoJt1h7rH-OeFqVfnE8zXSYAtl5aWAX5YCQ6gtWsLF81MoK1JvIjXpczMhwBBzd0PkrL89XYjaGtcz1_9q2rxD5trlf8-hUUseatJsROB11j0HWeq-qeELX95dagdW4_UVqQE80kFmzEaJFuBFhkM_xHiixKkQif_42ytwBynFA_PyX6dKOnE_ZBpptbJ8GCnujS0fritS4kROJsynFlJQm5ej2kGMZ82moHzMljSimry5FTsopy5UcIS7zmuUuzpx9KaZj18yQ3dLyPci6zfD6RVL9-PC1IttIYLnxpzV3_XtfsCy6A2B2iagYmbYdxJB3cg3VoGBgg9WNedFzDD-njFl6Uc_GDSv7XSWhKSso4BHFutWGOdlA2h_ze3vYn3D24CBbdMCKjN712i2OrSGMKzM47JvFbM2dSU-3Lrnn5SKFxLNCQ5ELB2tjgPleV47xZAr9Zdrc_xfOb2vx30QusvH-0g1_SPAc4L7XFwFNO14GrknH9SbsCQpEYwq9ii2VPAK7gIveZ1pGBmIbNfNBfYgqE2D2vMkSmiscnuliVbkcozhrmmsGmHRdBuw4mEw1vblASKNprkAq4NfS24Dq4UW9p6Ddj3KN_DaD4Yuf2uBFeJjFZfv-a1xrzzG_d2jh368ZaOhvFGr3ysLWYJyBapgwapvDt86aBiQbcFRjGU5urGW1gIwCEH1R0w3fy9FDC8-VsztBCFDKSdqQ63nhvjgx-vNL2kO8v_6sdWMqzufLgubKJqBfsqhsSIM7_u0ffkTUTARyZnLGkUO3MVCQv9kji6KG5oWxdwwZQvVDX01TFsTCey5YdUJhbl8367SQt20qvi3x7-dTHVdF2d_knppy-m7U011lh_XxWlkSu5MZO8PQ1eWf_LtSOY-Y1d4SugBjKqxC6ho8Y8I6mcb9nhmNE8s39CJt6Se16UAVFygw5LP9vwO0X4Wx2G8rdA4y52VeV7EWjHon-ED_IEHZPhhZHixCBsBtQlTzQUKWTF2iCNyI6KImLfbK1lCnkZH1r7zZQPSO9Kbp5v48LXgT61GsKFnE_tj7Nu7ur-jlBj3-_C92o2b43yA2hFz3YTuEmgdou1-jOJeI2IwURoDvXWvKtXcDK2CqFQ58hptHCIRsoWjpjLESfJPwbbjvltLM65I2h6Gzt0DgeP02hwktZfngFgGhL-8m9_q65p9rHU3XN2pPn36jPYKyzE_6VpDgk7a9yAIEgYUds0EzziRpJ_PWvFwiGVV471Nq1vAulng5x2w_80wcWRpfJe8jedlC52PUAOvxGuSVE2p5Y2WITmxsp0uf37Rw5eWFrwCiCWs0qoQMdyr1w_Y1gWOtMwRpL5Y3Gyv-P5xQB4dFhGtiM2oHR6HNoyfYkJy5jRVkPbmyYdLJvPXB1cD6qD4Q_pZKGgTL1K58yAtGE4u0SEAEJ-gQbX5azLtrJaMu_roa_ouGu30tJpzDGuPvvYiSCa_HlMxpDJFQozS_Oa8XBBJbybYln_IMiMxPUnDpo4kQpmOYDg6M9aMKwk0M1kdcQI1wwyC9MeIzibxbQ7zYl1FVrTcup68c6ZYsrPzDN98eY2ApLaMDJBGOBA--TAxlSMNr1r2pTMBLUFabJElmnJqeUUvG4m0linh2ROiCX8MNdxLuQgqOJqq5oFuiMqONYOo4x65hc6uN9N0oKBFpIfzP6wJP_jHGTwW2DZvucWJ9L8RYRYnRevFu5MZREkgnzTDioweCAMIO9rN4QLoYcBko9juNgM51O0mMIywwRRpUtglDg2fSMafAR2jkpaboUe2EygygQBw-pNeIS7XvYDArlkDZrs-ew_N3kHDYAUsnvv2oDpTgY0FbK5XdJR9sXpHd1qWkdthzq7mkL4Efcrhyt8oQlPirb3kfQA3x2G1r4NFVwDSJUEcm2qoxQUgU9w7mA9_6t89VL0DybCoPy9eRRWZtxxvLtlkmDLyrr4XK3P6OkGTDHQISy4PTLorAVMNusy0yNbKYV5aa24c_M_vuH_dpXKZ0dsnx-JfQVLYxFj_a-eNkqCQ4zbsHbBoq233Hlint5zhD8OQpOL9ycpNJgRnDGV7zQFf2GrYGt_6Z98qKbu7D4Lk0dVWxv-_jUteh7RRbamxd6Z33NkfSAbRPdhdb6h8pxlROitmhGzT5_SU8yyLx82VH9kujOYfBDTQtUrUKe7K0q2g5Sni2sSe1YWjxEwr-kKMEAAHb5xzrEfnGsY39yK5EvwUkG2IysTi9EHC-LXCqC-eNQ4MyIiUJcMZ-uKvqBErOrPTD-7dHqWddIvneRsyoNg5vfbZZbBwtAGNGQDbwotGdDBKGoYvbBTPpaYnWSNgFGCWWW53Wl8ZcCqUrBAw3eVloMJxY8ml4fubWzZuB4Zg8ailY3b7fZkxUdNdrZUZO2syymq1ADrCbomfUMNswURo9tPNqAOnQt40Nu0S4BWGNSYQUJ75wZ0dPp4lrSIjWHBdpKNHVryHLPkx9QYcwPeRjTtNgTEYP2ygt51-CaJo_T--rR0r5WpmHsgHuyrby0LI8SYwQ_FlkUuNBF1CAzRwTamC12vxDSROloINgzofmzEb9QGCbrA5DjjrRM4MJxJsK1kQofQbRcaSPmhccn7tE_5Ycgcl4ikp1S6LP-nx4mGkush-aX7txe1pEEJdV9rua2EeXyblX2tZZoPVPmSvqQGw5_Ur1Ll6O9G-0avSNc1nNN0haZYI27glDxqLJKhODg504jl8adpJPws0duFcVmad4VHsF_eOicS8DKLVYHSuMJhAHr81q7MPuctzdMAIxzMuFU3CFt2KdH6en00rFF_rj90jtApDB6yPmZsFBdpKaYVl8f7ZiPT_P7ajO-nxw3HPz1h9lTbwkc7mDj0XVDGuR4FiFxo4EWz--kH9yr0SyWjgFQHdB7SdtdG-PeEIeK7MFCNMFZfK4M-7rATbyFrHpuZ0-AXgwJmEvQ0uwgNdKp6QsoCpQGKjCqKRyH0-bBmHFK_wjSvLoHoXZcEPAc3NHekCwpwWYyYrQuQx_q0iPwb8mxr4rmA7_7KXmW7tKr3LVXPeve0pM1DaMxJ7FeF_EjI76rNfpN_H4mUtP1ms70E8TkvXprjcJRywr1fFbopsgBtFIXBfPpe_9NDMUGECZY1LnpUuCv2MbsAU82pKfgaoPJacVQM4uL2c2EARs5CblCCe28m0CoICTILTlQbRHncneksGidU1zgUjAwTSS84h__ic0Zz2K4Tyf3uCeCvwLLoXJYRnGU0zZN0T7Iy0ujQWZdfDxwdMLPwhZ-vYkyWhu_uyRjKALBqgqUlRZsSTp6f9PNyb0nFCdC08bpCu7QBpClajxM1_rS-WPe-e2-XTb_PfLjI5opw9PHvLV8YP3NkDT_ePL-eGJJLBTL8rQkWYdxDwrXp8OEeV6nWlnlwvFO_oXLZd1pu7zGOn5QSu1LbBY5vZHWgFMjIVDwL-x8La3-shShbY77WIUk-5mKNG_P5hnlCdlZU89i_5B7PFnNKgRfYtE7coEwxiVCwji8fbMkZKb8vl_uMCQcqb6PctEp1I59vTkn6DUsBV8idGER_cE3Qy1nXyb_5zMM7M8f28M5I9ONdGJ1r-4QRgnuRvZo4kRgIVBxkAtauaqqdpSbtOEHY728EsTTXTb1XX4aqPwTqh5GxHDdigoxp7_GGTLOiqyV7oGTj7OPDMvSabtQgX4IpQd_4rVpNPHv6JWMrGN4TmZAP_6jTVoDMuDjeI4dC4fs5-mGfIvT1S89-Ac5qhnjf-HcanQiD22nIQezoVjqv1bKjs1TlBMdpbL4CuiaHQVxPmaV9OYgipknJuGVA-SXvnZ7UFYryLQYhq93lk4JRySOW36ajN4f8ktBkW-hi5q-uROJ70-NGdYmpaWj4HrE9Ku_DoYuQRZi68wrSTZRYPZ69NJjM2HtkUsO0c3tOU1idbUs4U6ayzQ0enu2_i4_fGLPgoRrfy6ZDoCQ6McBi2qH4g9Fu5beo0cQgvRDwSdvTxLkQUsdZyB8Tq28hCq_ijgDFT_9mm75vNVUGDN09i5ItDuJkrjVE1Dd4WsBCrjTm4g_mnOdhKYO-MLbyV6lPOWoXqi5NAfjdf1d9CStevrTBSJnCg04W2hPVHobHILg8YTJv1YnD1bOQhfl4LIWf_0NW1CDlbGtb9p6RvflhAhRcbO5sv7nGa9Bs3Kk02rJBmMpxXxV9rev865od08bjodjLVlmCcxtk-7JbPsKsYTIbUaSeLUfani352AQavvMEVYPGZzeHA6RNTxWQqLDSSrfxb9L-4EG4Zzkrumgalz9Tn8MLGyg9JVaOnE5aGfUycr2CqPPew03SPMSq6R-rXxzhqnwQS7ptxBjJ9hDO9ofTSUAn84jqFV3QfMLsWo0vVrt4tSPMl2I8zFZVwvQisJmqjvrkZAviMq-irak14EZpMyC93ncesM1tPnJQ7eczd9nD6UdmQjKJEBkUJbu0W8nBsVKJYEH69YuJpav_1VUe18P1H5xeYleDn_I4wWyF2rSEpTVj8a1l0fi5lYSzyxdJi75TEVBA2VrjbtdUGQ0n3Hz_sZ3A==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "clickhouse.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY2ie2a1gkKVRnI0iVOvUdoqL35rxXcE1sR41yhqms9g8o5WFb2aAAm17Cxvurn9H463Okh1g-yZwJDUek5V8Z_uMs6MQT-kkJ8gnmJgHMr2McDwg3LLo66yn4rrEKhz43AlpBhqD1FwWBwyUxVl4P4yE1kSXgl9KuWkqG3gjVbg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "encore.dev",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVQrOgymdunk_J8HO9eR3XQy5J87M4f03UgGYo2ztssGbJW3CQIxsHrHr8vfXpBMIvxfTaVL8app8kCe_5E4fISHSYmZ9c2xVrATgbt7sVrh4SRqNfmV3bwTQbOL8rWMeFXdTs0YrNSg=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "bytebase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA0LX3Yh2bjlaaaf-FIcOGpT5BNK6114vnmGzOwk7pFaf2oJbgXl2U89V9uoPezDpLO6GCz3ese7AqYxZjCXpQXZnyEP3lGPdo0t0wigQ0FC-MXJXoCbFPdkCTT5vuSD9ayV0go98QbiVLzj95tGe9qVfyWm40qrFOZFfYTn4i"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "sliplane.io",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLEzMSldCtdsUPoJ8fAGTCTHmfrFbPCPNmXk_0TzYL34BO0_Rvasj8pT_XRva3Kt81ZUFYssVvguuPtlGHtrBhjE4ApojB7cG1bE1AcLTrngREXBBmiCIioPwz3LjERnrIKbFvM1aa0tUKNBQrAQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "crunchybridge.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJXKivNipA_mVAaLUxnEJ3cHuPyWKT4yFmW93QoJhnCoqq9Pc0IFiV15K2snAqTXAUf1Wu9PXyBUtRQMftNGptia8yerN21mZs5utNz95Zc7TVkhIcb7e5TzpXhp-LFN1MmXqrTSoQ4HnC"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "7wdata.be",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIgGTbMZfHrRNfEPs1LsM5vkcU2pLxSJQcXjoE9wxUwpDLfwO6e7qXyHoFde0xO4p6tCSztdCMJpXdNj_vxNg69VM68tEmgaaOHSEMA5_6EInOD-xNnbYGyQX1"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "layerbase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG51nWAbB7RmXYZj9rWNK_KShbms7nhwWarfKEzRs-We7RXat6FI8OVBV1Xo3A2jt3J6GDCSxzg94QIz8PiN6zgek_700vxo70ig40VM5KKmeY50Z4CBs2Vyrkzf7s1Beg8nXvSrf9d2T54Q=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "crunchydata.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc11E9O7ONw_TDzHIY-iYydssP7fSR98JZFpLkKxK-CgVKvtPTlX5bKca0oLWMZq2gVzzSSiszhIqVc1oFMagOM1_1X6bx1H8VT3VxNSQJtUqrX_UWGAhmR2UsP8bRSgJ_yDUbmtN7Aw=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "hoststack.dev",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXjSOs9k5nSs34wmGrySMTb97yr92xs6bc7ItPX-aZsJVpSpTCR2RiAgjQ_C7fS2rdBlclCxFvRPwIIM-fIV3Mnv2krYIHHcSwxgVcEN0OgzZ55yF6R_pPmKXTaVDIo6E63Wd_KbiIlxBnV8LZ88F9"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "runsite.app",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnwMO2bXEfhvSTnEGYH7Q39DCXl6C8W36uxhGs3r65PH2hgNaHxdHPt6hIrmTquW360UhfRvGL7j9hCaTNWsaS3a-tlpjOAjeqWxOE-TcIl_M8OwZH_jDrKzQg_0lnirJdCKUD"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "scaleway.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEvR92be9EcxXfAbUkhctAcQuUhi7iMNV3dR_vUiwOCYsckiQnkiER0zhUMqJyAtZcpFMw-eIwjNqU5p6ABVsWpsesXIqVbT-2k9tBtYjATb0mlFy6Ykvi6wHlQQpV6RD9-B1SM00Xcsp4"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "hoststack.dev",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJz4XZDoRJx3WNKjHLUMLg8p_khKKx2JoTIaCQXMlzy74yo_abCTLDL5DqMeHV3mv-iytzawanpKNOXdKuvLDWcR5ek9vUS46IswSBT5C1_DrZOm7LubPnfRTAt6OFHWOO4xZ6Ja1xSKa3DRl_Okla_gn5lb3y"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "render.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2DwhhyXn0NmtfYueVPb4ShHkKM5LL7iBdUdtaOnUi_j7aRyNozF8zGxdXA1ugjDDOuue2t5j8iZkSVDZFPrkg1rFY4QM_9QN8e-7ygCR_dSHjnjYfq0zWD2KbhajJPltuza7OVtifkisnktJUPmAd"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": null,
+              "end_index": 251,
+              "part_index": null,
+              "text": "Finding the \"cheapest reliable\" managed PostgreSQL hosting depends on whether you have **intermittent/low-traffic workloads** (where serverless or hobby tiers win) or **steady production workloads** (where fixed resource tiers are more cost-effective)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 374,
+              "end_index": 506,
+              "part_index": null,
+              "text": "**Pricing:** Free Tier (1 GB storage, 100 CU-hours/mo); paid plan has no monthly minimums ($0.35/GB-month storage + ~$0.106/CU-hour)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 510,
+              "end_index": 613,
+              "part_index": null,
+              "text": "**Why it’s reliable:** Built on a custom cloud-native architecture that separates compute and storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 615,
+              "end_index": 725,
+              "part_index": null,
+              "text": "Databricks acquired Neon and slashed pricing, making it one of the cheapest serverless databases on the market"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3,
+              1
+            ],
+            "segment": {
+              "start_index": 729,
+              "end_index": 821,
+              "part_index": null,
+              "text": "**Key Features:** Scale-to-zero when idle, database branching, point-in-time recovery (PITR)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              1
+            ],
+            "segment": {
+              "start_index": 825,
+              "end_index": 916,
+              "part_index": null,
+              "text": "**Best for:** Staging/dev environments, side projects, or apps with variable or low traffic"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5,
+              6
+            ],
+            "segment": {
+              "start_index": 980,
+              "end_index": 1065,
+              "part_index": null,
+              "text": "**Pricing:** Hobby tier starts at **$9 – $10/month** (2 vCPU burstable, 0.5 GB RAM)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1067,
+              "end_index": 1112,
+              "part_index": null,
+              "text": "Standard production tiers start around $35/mo"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              7
+            ],
+            "segment": {
+              "start_index": 1116,
+              "end_index": 1200,
+              "part_index": null,
+              "text": "**Why it’s reliable:** Run by Crunchy Data (longtime core PostgreSQL contributors)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              7
+            ],
+            "segment": {
+              "start_index": 1202,
+              "end_index": 1305,
+              "part_index": null,
+              "text": "Unlike standard cloud providers, their entire support and engineering team consists of database experts"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              7
+            ],
+            "segment": {
+              "start_index": 1309,
+              "end_index": 1368,
+              "part_index": null,
+              "text": "**Key Features:** Runs on AWS, Azure, or GCP infrastructure"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              7,
+              6
+            ],
+            "segment": {
+              "start_index": 1370,
+              "end_index": 1471,
+              "part_index": null,
+              "text": "Built-in connection pooling (PgBouncer), automated backups, 100+ extensions (PostGIS, pgvector, etc.)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1475,
+              "end_index": 1578,
+              "part_index": null,
+              "text": "**Best for:** Teams who want standard, vanilla Postgres without cloud lock-in, backed by expert support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 1642,
+              "end_index": 1720,
+              "part_index": null,
+              "text": "**Pricing:** Starts at **~€11/month** (`DB-DEV-S`: 2 shared vCPUs, 2 GB RAM)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9,
+              8
+            ],
+            "segment": {
+              "start_index": 1722,
+              "end_index": 1765,
+              "part_index": null,
+              "text": "Storage is billed separately at ~€0.10/GB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              8
+            ],
+            "segment": {
+              "start_index": 1769,
+              "end_index": 1918,
+              "part_index": null,
+              "text": "**Why it’s reliable:** Scaleway is a major European cloud provider (headquartered in France) offering dedicated, isolated VMs for managed databases"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              8,
+              11
+            ],
+            "segment": {
+              "start_index": 1922,
+              "end_index": 2032,
+              "part_index": null,
+              "text": "**Key Features:** Automated backups, easy high-availability (HA) upgrades, EU data residency (GDPR compliance)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              8,
+              11
+            ],
+            "segment": {
+              "start_index": 2036,
+              "end_index": 2148,
+              "part_index": null,
+              "text": "**Best for:** European workloads needing fixed, predictable monthly costs without paying US hyperscaler premiums"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 2235,
+              "end_index": 2326,
+              "part_index": null,
+              "text": "**Pricing:** Starts at **$15/month** (1 vCPU, 1 GB RAM, 10 GB SSD, 1 TB bandwidth included)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 2330,
+              "end_index": 2496,
+              "part_index": null,
+              "text": "**Why it’s reliable:** Production-ready with automated daily backups, standby node failover options, and 7-day Point-In-Time-Recovery (PITR) included out of the box"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 2500,
+              "end_index": 2635,
+              "part_index": null,
+              "text": "**Key Features:** Built-in connection pooling (PgBouncer), simple metrics/alerting dashboard, and zero bandwidth egress fees up to 1 TB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 2639,
+              "end_index": 2742,
+              "part_index": null,
+              "text": "**Best for:** Small-to-medium production apps that need hassle-free setup and flat, transparent billing"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              9
+            ],
+            "segment": {
+              "start_index": 2799,
+              "end_index": 2912,
+              "part_index": null,
+              "text": "**Pricing:** Free tier (expires after 90 days); paid plans start at **$6–$7/month** (256 MB RAM, 10 GB storage)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              9
+            ],
+            "segment": {
+              "start_index": 2916,
+              "end_index": 2996,
+              "part_index": null,
+              "text": "**Why it’s reliable:** Fully managed with point-in-time recovery on paid tiers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 3000,
+              "end_index": 3119,
+              "part_index": null,
+              "text": "**Best for:** Single-project developers already hosting their web services on Render who want everything under one roof"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 3238,
+              "end_index": 3273,
+              "part_index": null,
+              "text": "| **Neon** | **$0** (Pay-as-you-go)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 3238,
+              "end_index": 3309,
+              "part_index": null,
+              "text": "| **Neon** | **$0** (Pay-as-you-go) | Serverless compute / 1 GB storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              1
+            ],
+            "segment": {
+              "start_index": 3238,
+              "end_index": 3350,
+              "part_index": null,
+              "text": "| **Neon** | **$0** (Pay-as-you-go) | Serverless compute / 1 GB storage | Dev/staging, low/unpredictable traffic"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              9
+            ],
+            "segment": {
+              "start_index": 3353,
+              "end_index": 3380,
+              "part_index": null,
+              "text": "| **Render** | **~$6 / mo**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 3353,
+              "end_index": 3408,
+              "part_index": null,
+              "text": "| **Render** | **~$6 / mo** | 256 MB RAM, 10 GB storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3
+            ],
+            "segment": {
+              "start_index": 3353,
+              "end_index": 3438,
+              "part_index": null,
+              "text": "| **Render** | **~$6 / mo** | 256 MB RAM, 10 GB storage | Small apps hosted on Render"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 3441,
+              "end_index": 3477,
+              "part_index": null,
+              "text": "| **Crunchy Bridge** | **~$10 / mo**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              4,
+              5
+            ],
+            "segment": {
+              "start_index": 3441,
+              "end_index": 3511,
+              "part_index": null,
+              "text": "| **Crunchy Bridge** | **~$10 / mo** | 2 cores (burstable), 0.5 GB RAM"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              7
+            ],
+            "segment": {
+              "start_index": 3441,
+              "end_index": 3550,
+              "part_index": null,
+              "text": "| **Crunchy Bridge** | **~$10 / mo** | 2 cores (burstable), 0.5 GB RAM | Standard Postgres, expert DB support"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 3553,
+              "end_index": 3585,
+              "part_index": null,
+              "text": "| **Scaleway** | **~€11 / mo**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              8
+            ],
+            "segment": {
+              "start_index": 3553,
+              "end_index": 3604,
+              "part_index": null,
+              "text": "| **Scaleway** | **~€11 / mo** | 2 vCPU, 2 GB RAM"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              8
+            ],
+            "segment": {
+              "start_index": 3553,
+              "end_index": 3643,
+              "part_index": null,
+              "text": "| **Scaleway** | **~€11 / mo** | 2 vCPU, 2 GB RAM | Lowest cost per RAM/CPU (EU focused)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 3646,
+              "end_index": 3679,
+              "part_index": null,
+              "text": "| **DigitalOcean** | **$15 / mo**"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 3646,
+              "end_index": 3709,
+              "part_index": null,
+              "text": "| **DigitalOcean** | **$15 / mo** | 1 vCPU, 1 GB RAM, 10 GB SSD"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              3
+            ],
+            "segment": {
+              "start_index": 3646,
+              "end_index": 3754,
+              "part_index": null,
+              "text": "| **DigitalOcean** | **$15 / mo** | 1 vCPU, 1 GB RAM, 10 GB SSD | Reliable, simple, all-in-one production DB"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 4106,
+              "end_index": 4184,
+              "part_index": null,
+              "text": "You must handle your own high availability, maintenance, and complex rollbacks"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1,
+              12
+            ],
+            "segment": {
+              "start_index": 4227,
+              "end_index": 4380,
+              "part_index": null,
+              "text": "**Egress & Storage:** Big clouds (AWS RDS, GCP Cloud SQL) start around $13–$15/mo, but networking transfer and IOPS can double the invoice unexpectedly"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2,
+              4,
+              8
+            ],
+            "segment": {
+              "start_index": 4387,
+              "end_index": 4491,
+              "part_index": null,
+              "text": "**High Availability (HA):** Adding a standby failover node doubles the price across nearly all providers"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 4524,
+              "end_index": 4621,
+              "part_index": null,
+              "text": "Very cheap instances (e.g., <512MB RAM) often cap connection limits low (20–30 max connections)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 4623,
+              "end_index": 4761,
+              "part_index": null,
+              "text": "Choose a provider that includes **PgBouncer** (like DigitalOcean or Crunchy Bridge) if your app uses serverless functions or microservices"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=crunchy+bridge+pricing+postgresql&client=app-vertex-grounding&safesearch=active\">crunchy bridge pricing postgresql</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=cheapest+managed+postgresql+hosting+2025+2026&client=app-vertex-grounding&safesearch=active\">cheapest managed postgresql hosting 2025 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=scaleway+managed+database+postgresql+pricing&client=app-vertex-grounding&safesearch=active\">scaleway managed database postgresql pricing</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "crunchy bridge pricing postgresql",
+          "cheapest managed postgresql hosting 2025 2026",
+          "scaleway managed database postgresql pricing"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "60APa-aVJqeE3boPv8zEuAE",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1797,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 827,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 827
+      }
+    ],
+    "thoughts_token_count": 1793,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4417,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

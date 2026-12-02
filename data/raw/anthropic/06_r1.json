@@ -1,0 +1,430 @@
+{
+  "id": "msg_011Chbi8XcRQCourYGCLzSwD",
+  "container": null,
+  "content": [
+    {
+      "id": "srvtoolu_01UkaGDwWXUE7mYdVyiqh4Wz",
+      "caller": null,
+      "input": {
+        "query": "best managed Kafka services enterprise comparison 2026"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "57 days ago",
+          "title": "Best Kafka management tools for 2026",
+          "type": "web_search_result",
+          "url": "https://factorhouse.io/articles/best-kafka-management-tools/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "66 days ago",
+          "title": "The Most Scalable Managed Apache Kafka Services: Top 7 in 2026",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-apache-kafka-services-top-5-options-in-2025/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "107 days ago",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        },
+        {
+          "encrypted_content": "Es8NCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDA6YYODLyrfJpqJeAxoM01pdOH41ah6r8cYBIjAxvHf6hDw5yN21RDZu2OuxMSbCLfPiCmRQj4vl7L1dvemq/mGQmy/RURn85ETScy0q0gwFRHgi0empA8StmrfA2XIRh4eD5OmJeVoAvJC4UWNpFqCrPYgrloWEl4KHfCmoIl00MnOWES+d3y0aWeHLNj/3dDpD7XELW6dDYLlWE24JFO2hJDDyQa9Tms6huGaVSblR0MQPbLeDVQyBa/Rg5BzLUmB/jbhPQwrcnTvzzI4sXIDtP8Xm34oBdVPXdqwrT1rkq92zdxcjNbu/A195Gb+S2HRm1JLXPZSY9DBntCDUBLlBxGCmR4F+kJZEEq0teqQRwA0blYfJqDBu34OylivVkhqVbCH0l/XhSKj0vqgCp27t4mjnZQcrKgwsMjmoRffhx4W2N2iLDPbIVfGxuSBbGMBGVIxvzjIS+u3NaD8a57HXLdlJt/b+3zJE6gxgRZZSJZAb9znashAWNEAn+ebCpUaYkL5vStijc9v7DbVnUphjLRKkY6ERdy5u3hssOysORpn4EgtXfWQoN9lDv9OYs8gQ1zrQDV/ytHULBtj4MyOfLISHL11Z4h2/Pg74aWc2ob7SgbZfLTkmjwMXRRVs6Q6tvZTT2Zi34D2GFv6JlOwCj0AUffRcN4EpxsWrlRftJE7ZWCNMj+V27UDAaXo5NvGq623MsFmDaDkejUmnic3/tZN1kqMPEZFRtAyayQgvJfGREVw4QY1TfNezZYreXaCi+5LOylbtlU7OXC71hgi1J7cTZTAwQSMjz3x6mXYSHqTwguBGUv8ZkdGkT5VZ/n6y/3zreACJDQdFNJXR2pmmtuYtHxORN5bNjECUdhXjh9PIRCdoZWVZpkL4rE+R5Tz27jZ7FovApajS14NNWMpHncLS1k0qisBiBf6qVSMGzo3yi1jxoEQns7aayrvj+sfYkfTZv3OdJ1bUs8uMXMQtEjQDWqDFLVH5nMRMPOBCIVeW+mQFl9lhwYoAtP2uv7SWySRVAOLAD3PqrY3ROO1qoX1ahGTxHcEdmkXgT9BN+2228zqAPLcPX7pk3BcUp+puuImq/TShofUnS9Wpx2hcE9S3Sl95zhSat4lX7NDedemyVWB/HFPi+ppzQ0oXaSUi1OWzA/uInAaYmOf0R7z982Hqbqj1M7wUk1kpn6hosknd5eFg5TKNDrGN9VuoOL8hkmiCGjtrFBktd6i4VEu893LiqR9vFQj0RxncSbSNCslYu2QRPsbtZOLE45hrOQUF/AuFJSaqZh/mJ9Qw7EoL6MH2bJ4+w4fJ/vskPbGjUlV4HQoKbHn/XBkJfY14VE6MCLjM5tQ5Oe39UkIMItkZfU8fKeE2YSVcQB5TxLkWZ8mUEdoUIK60IzPwkwjOXteK3FONMNQFaSCXlRTUDMCQ2rvwkHaluGrzyWtaDSJ7mBPPF6qRj1usDTJBwPEKlXhAEXYANQZqDG1YwHG0OlWg7ODM3q3cmmD6INvYXH4WRqZ6tZ88rP16+9pXEPo2YXVjwK0bOLAhuEAcdkIFGZvDhrdwjDBEpxprvYiv75JYRDN+qwUjUM/9aTw3CffAR/qOF0lUQj7ZPM9JYS4yDKJEPSVA1z2r9/N/45mtFI8eqBC8PvbWNMxd4F9oWrgw2pA22S158iCGo9bsLDL2hb1rc5SwXbmuyrE8N7Mi9diRyNXUavb/KvwKjzWj5MzLhdul16GXlVK0z9UNhme0J/Nd7Zvt3L6+qilArINFeFbhFYku3macNdU18x6cT40xCjYve29BXQuPDDONCKish6O+RSYYX8vpRo5zMKIE9YdG4aaHYvEiogxlyXydoL+K0PdWVNjYWJcBmU0h5nkwvPTaMbGDqc0X779xe/2Ujnixs5Jn2a18s4mKJzrpyE4FFpY93PqD2BFvTRidreRafhu7V3qPzJXG4bOr7pqfoOu4JD9y1JHmq/N5vzhcnOkLhIctfFVrwuhsL+yRBuvsYSisH1ZX9kDxpWPrmT8HWGXAzKoyKsZTiCW40l/O+akMf9xL1tTmi29pjUOXqZycqbYlh2FHMgbcYvSMDQk9r0sZF3WoOg1BDiR0c35Sfgqa0H8PEHveXvGzMmpQ51bBOSlbeCOxQkf4KoVe1CWJnxt0UItxpO2DUmR3ORla/3u0UaJjNc1oRLV9nZsO+isCF9uVK0NkBaDPfPfuVu9vloMhAMhMDcyNRvwltLfZ+0h3deWKOAf9WoAJCoAQQhlrH+z3GAM=",
+          "page_age": "216 days ago",
+          "title": "Kafka Alternatives Compared (2026): AutoMQ vs Confluent Cloud vs WarpStream vs Redpanda vs MSK and More",
+          "type": "web_search_result",
+          "url": "https://www.automq.com/blog/kafka-alternatives-compared-2026"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "19 days ago",
+          "title": "Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "30 days ago",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "type": "web_search_result",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "22 days ago",
+          "title": "Top 5 Managed Apache Kafka Services in 2026 - Inteca",
+          "type": "web_search_result",
+          "url": "https://inteca.com/business-insights/top-5-managed-kafka-services-in-2025/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "49 days ago",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "273 days ago",
+          "title": "Confluent Cloud vs Amazon MSK vs Red Hat by Inteca: Kafka Provider Comparison",
+          "type": "web_search_result",
+          "url": "https://inteca.com/business-insights/best-kafka-provider/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01UkaGDwWXUE7mYdVyiqh4Wz",
+      "type": "web_search_tool_result"
+    },
+    {
+      "signature": "CAQS0AUKEAgUGAI4AUIIdGhpbmtpbmcSDKLbANgk7ly7ztswhBoMQsYsLsmTayeABHPfIjD0gR5hUsAn1fuutHbRchGR/SfDJCO6mbAxP40eYma+7cLa/k2yMOgr4ugAfPiVxf8q7QSAVlhljYp0L0aersm6MgVfeoj897P5OlsDVuu3AKWHqBnvnHrRzJzsDPMmw8O2XyBcoljLUxd6FtJ1VWXWitfaANjdq3Bm8FqQT7YQevBe6I/cp51ry55sQ4hTBHAN3o5Ou4Z28GylzeGVbXaEapnKj4puxgjj3KmXQd/rRemlgUUBtqbKP9th+UDmKkpQa9tbulEGWJYNNMvZSfDo0zSyO5tIbfTm9tm5MyksIfFIMJBx9tZvzVPntVpskFqGraJUbUNu1r+5Q5C6CFBB1upYc/xlpI3+jYO44BQXNqR6NbZwzUf/bBaJeoBhvjngWCu74BX2omcVEyl/Caw2jtR7QdcTtrB4v1Rw9Hx9zdTwBBcG1Hogtxuhrb9o0vxIlrx4tS1zecpvR1eg5iC3iuwvf5DmoPJPbNFUjVPO4lVPIM79HMzMTdc6JvkkpSyCPo62pjSCvonnKcAeB4iTS7nucygQiLxfIH9RtxcJ5BjOiozYfz0pN01a7nHmUOoEsJHql8lQR3i9XW0a6mkLuYjWw+Aw1yhZM30aRzFySnMwKmqr1pFWJ4yFoV/oxO4lArep7wKLvsVxZkgjTbiBvMuYm+x5+DIL4ripE4ftjfJpy/Z32+9nZHJqqXTUkJCJ4NqqDFXYmH/65jLe54pQiJO0pkBziro87i0p92OtXslIiOjgCsQp/IuOiumHd3k0OqxGQt8gOfTH5rDGX8IeVMNP3KNpTDACUMBpgZNItO1JQW+0VAMsPTT7TP//odEwggpPb3irtGeDe2uajBt3tClv1fB/m44IkvMBbHsGFGs25+no1Ehs4x/QJX2tWC0YAQ==",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "citations": null,
+      "text": "There isn't one best platform. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "There is no single best managed Kafka service. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDExMHxH336dbS+AtHxoMgqWjm0R4QjiPS8AKIjD2WMquJEDRs9MVIfGbSOxsjUzc/raeFblzsYE58LcFMXNAEnZmJ2H8BVPf9PqqoRoqE+t1zFi3FU/Ref0YyfELWMcXDccYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "There is no single best managed Kafka service",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", and the right choice depends on your cloud footprint, how much of a platform you want, and your budget. These are the options that come up most often.\n\n## Top contenders\n\n**Confluent Cloud: the most complete platform**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**Confluent Cloud — The most feature-rich managed Kafka service**, with the broadest ecosystem of managed integrations.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDMf4+EDFEbu/jcpohxoMVRYZAcmZWR2/UvKeIjA+a/2X15fiXShJsZ6F9oxHcJYJc4SsFZd85vYMSigg8rJzmZol0H2cJ3iZ07cJrcIqE85gVieGu3KDhSY2tghygMs6vsoYBA==",
+          "title": "Kafka Alternatives Compared (2026): AutoMQ vs Confluent Cloud vs WarpStream vs Redpanda vs MSK and More",
+          "type": "web_search_result_location",
+          "url": "https://www.automq.com/blog/kafka-alternatives-compared-2026"
+        }
+      ],
+      "text": "It's described as the most feature-rich managed Kafka service, with the broadest ecosystem of managed integrations.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- It ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "** Confluent’s fully managed service runs on AWS, Microsoft Azure and Google Cloud. It offers five cluster types: Basic, Standard, Enterprise, Dedicat...",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBUYvGfbItV9j/9vfRoMB1xGw48jztUSGI6vIjCXajl0KC29En/8LQlIGmHTZgoruZ6P2vNxDBR4UEh/KljgFrtmVPwGVxgGBbXta74qFYZCu5scS6fp7WMSGmfWJTkf725+lRgE",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "runs on AWS, Azure and Google Cloud, and offers five cluster types: Basic, Standard, Enterprise, Dedicated and Freight.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- It's best if you want ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Confluent Cloud\n**Best for:** Kafka plus governance, Flink, and managed connectors\n\n### 3. ",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJB9AoGIi7zQE4clVRoMJMJ2FU4vo98D6yX5IjCWNKt4Jb/hvixKTdZ10VVCx1UljT2ybbPUTafHk8IoInBGkKcsQiVm4aO0kWmXv+AqFD8pfP+iltBrlkIe4BisS7+EFMYPGAQ=",
+          "title": "Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/"
+        }
+      ],
+      "text": "Kafka plus governance, Flink, and managed connectors.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- The main downsides are cost and lock-in. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Highly Scalable Apache Kafka Services at a Glance\n| Category  | Solution  | Best For  | Scalability Features  | Things to Consider  |\n| --- | --- |...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBIc1mOefzFvF0SJXxoMPXLOlqdoQHTnHdI5IjBeQKe949csBaj+2QcA2e1nBZNgY5sX9xEKudp5zgxRN6kY8cw1+xbWbinR6YFuFp4qE0sKej01Nsbf8dbqzhd/MC+mKwkYBA==",
+          "title": "The Most Scalable Managed Apache Kafka Services: Top 7 in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-apache-kafka-services-top-5-options-in-2025/"
+        }
+      ],
+      "text": "Costs rise with data volume, and some features are Enterprise-only.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Confluent Cloud\n- **Strengths:** Rich enterprise tooling, wide adoption, strong brand\n- **Challenges:** Premium pricing, some components now under pro...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBwd9mp+tXmPS0cJqxoM67ixR/QnXQhIUk8VIjC+qWgSgNzkku7upLf0SCAxNgqy1VLOqcTPU9f+32yo+oFvhaq+hy8KnejtRMHsIUAqE0j63LnvJSPRQGTQokrM1e0stHgYBA==",
+          "title": "Top 5 Managed Apache Kafka Services in 2026 - Inteca",
+          "type": "web_search_result_location",
+          "url": "https://inteca.com/business-insights/top-5-managed-kafka-services-in-2025/"
+        }
+      ],
+      "text": "Some components are also under a proprietary license.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Amazon MSK: best for AWS-centric shops**\n- It suits ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Amazon MSK | AWS-centric teams running Kafka beside native services | Express brokers, multi-AZ recovery, no-code AWS integrations | Dedicated brokers...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDDkBI5wHKZ0OmMdLmRoMOQwqlz4rBBS9cVrgIjCC1QaZOmK/o5/EhvCGoPmGwn29b8tyOZ5XEblp753o6HguOUSAyVL+TLyK7LIC2t8qE0AwysrCf7tB4rxslBvOQiT+8MUYBA==",
+          "title": "Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/"
+        }
+      ],
+      "text": "AWS-centric teams running Kafka beside native services, with Express brokers, multi-AZ recovery and no-code AWS integrations.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- It's ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Managed extras |\n\n| Confluent Cloud | Confluent’s Kafka service | AWS, Azure, Google Cloud | Via WarpStream BYOC | Connectors, Schema Registry, five...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLj0Tlsfo1W1mHwzSRoMz416VQnx90iDPT6cIjDbe0JUO/N2KIPEyDjVaFzpn4xCkEK+Qq8JwQGnOxNl4Vj8CbV0ldLbopajyOkzhgsqE9SCSYGFzRvJ9qwF9y44vPbmOhcYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "AWS only",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Amazon MSK | AWS-centric teams running Kafka beside native services | Express brokers, multi-AZ recovery, no-code AWS integrations | Dedicated brokers...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFamImj4NCt5Cwm6/hoMLFRF9qC9IXrJNw1tIjDW2NCew5nM3Ab2E8l60PbspXwIHwIVJGSriNhKZKB2zkSUQEqqzewePQnMINn7H5gqE61Sz3IA0CFcEgOmK2x+z9YretcYBA==",
+          "title": "Top 7 Managed Apache Kafka Solutions for Real-Time Data Streaming",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/"
+        }
+      ],
+      "text": "Dedicated brokers cost more for small or bursty loads.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Aiven for Apache Kafka: open-source Kafka across clouds**\n- It runs ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Managed extras |\n\n| Confluent Cloud | Confluent’s Kafka service | AWS, Azure, Google Cloud | Via WarpStream BYOC | Connectors, Schema Registry, five...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGF2iteed+Fgvu4VQxoMZyt8FIDnHfWScB6NIjAQVNCXN1L28Jbm6NIzg2r5K1XpSxRER2OqmtWHYpbNuCpAwBXsQWUItbBoUQgqclUqEwBEKSn5yJY94lfPAz32GWYa//QYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "Apache Kafka on AWS, Google Cloud and Azure, with BYOC, Karapace, Kafka Connect and diskless topics.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**NetApp Instaclustr: managed open-source Kafka with strong support**\n- It offers ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "NetApp Instaclustr for Apache Kafka | Teams wanting fully managed open source Kafka on any cloud or on-prem | High-availability SLAs, expert 24/7 supp...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBYGXpGvlDXpLwG//xoMZjjgzUVbyido5tvWIjB0gpEMMHVnEJVTaLsi3dU1i7hGdYVMfcZIP0IxqSF+tMSsyUkRy++jXpccqB8g1mIqE20+gHIACofU4OKg5aOJBxrvOMYYBA==",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        }
+      ],
+      "text": "high-availability SLAs, 24/7 expert support and no proprietary lock-in",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", and can run on any cloud or on-prem.\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Instaclustr Managed Kafka\n- **Strengths:** SLA-backed uptime, EU-hosting options, full open-source stack\n- **Challenges:** Less UI polish than Conflue...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIERactdth83uxv/AxoM5JixJBBOCxe7uDuzIjCZYvC9+O+Y67l7mwFJL5Nc9azf/HUTAAgCNDEYlQiKD0Pyw2eY2RrDLV8Y4sVo/2kqEw1/QLxbXlCKMVlWfeMNPWQaDDAYBA==",
+          "title": "Top 5 Managed Apache Kafka Services in 2026 - Inteca",
+          "type": "web_search_result_location",
+          "url": "https://inteca.com/business-insights/top-5-managed-kafka-services-in-2025/"
+        }
+      ],
+      "text": "It's popular among finance and government clients with strict compliance needs, but pricing is quote-based and the UI is less polished.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Redpanda Cloud: Kafka-compatible engine**\n- It runs ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Managed extras |\n\n| Confluent Cloud | Confluent’s Kafka service | AWS, Azure, Google Cloud | Via WarpStream BYOC | Connectors, Schema Registry, five...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDA6GOE87L7gG8BGefBoMEwMq2l4Gi7awvukmIjAjCIwn2+6rPJ8H0UIB2JDndZysEBzRxkJ7duDHbq0DbTggaPNfVTeLo1ehTjuILlwqE9CfuKuXh666fitTrNEYbSDNXnYYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "a Kafka API-compatible engine on AWS, Google Cloud and Azure, with BYOC and a serverless tier.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- It isn't Apache Kafka itself, and ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Its Kafka page lists a 99.99% availability SLA for standard deployments and up to 99.999% for enterprise deployments with dedicated ZooKeeper or KRaft...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGOrnLAkkz5tGo0qjRoMhyNrE2Q270yEFGVrIjAUmckOnKGVxuiiHh2sos5oBxfqsM//cncAUexZd6nhXjr6WEMsKJdeqhpk+j+A9DMqExKdMzoZABG2BYYzlSw4t+GuV5IYBA==",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        }
+      ],
+      "text": "Kafka API gaps are documented by Redpanda.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**WarpStream (object-storage based): cost-sensitive, high-volume streams**\n- It's recommended as the ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Best for fully managed open source: NetApp Instaclustr; broadest platform: Confluent Cloud; AWS-native: Amazon MSK; lowest-cost object storage: WarpSt...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJmr6MjT9+uxcggfBhoMsKffxkdkscWUkP4iIjAPbR2zJPv7rLEuWWCbcRNoO76p2iMerSCUDdmIPLqwJ5CaepbPk/cRdwD5wMUZWjEqE1Vo/dL0V3OMFTQBSO9+uc/po9YYBA==",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        }
+      ],
+      "text": "lowest-cost object storage option.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Confluent offers it as a BYOC option.\n\n**Axual: governance and on-prem/private cloud**\n- It's ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Managed extras |\n\n| Confluent Cloud | Confluent’s Kafka service | AWS, Azure, Google Cloud | Via WarpStream BYOC | Connectors, Schema Registry, five...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLshVsSWj5EdRySR7hoMHazkGPELNPqlCU6cIjAUgGxSTIsBQfngPdILj3Aqb5/+T/OMUvYvmZ//RBJD0MU4rOJ6/LIvNu+BM8mxQpAqE+7rXAG6evrQBiQYIqPDBC4zd8YYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "Apache Kafka on Strimzi, available on Axual Cloud, private cloud, or on-premises, with self-service and governance features.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n## Quick picks\n| Need | Pick |\n|---|---|\n| Fullest platform (connectors, Flink, governance) | Confluent Cloud |\n| All-in on AWS | Amazon MSK |\n| Open-source Kafka, multi-cloud, no lock-in | Aiven or Instaclustr |\n| Lowest cost at high volume | WarpStream or Aiven diskless |\n| Private cloud/on-prem with governance | Axual |\n\n## Caveats\n- **Source bias:** Many of the comparison articles are written by vendors. Instaclustr, AutoMQ and Inteca each rank themselves favorably, so treat the rankings as directional.\n- **Pricing claims:** One vendor claims Confluent Cloud is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- Confluent Cloud is priced 8–24x higher than open-source Kafka when factoring in data transfer and connector costs\n- Self-managed Kafka is 1–6x cheap...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDNzlDROwQ/86GvEYlxoMsDLgiiut/Wc6RE7GIjAg/yalrnrmfkgjIhVB5EPwyy3Zqn5kjwMblSPVaCMbvXtG2AIIIqwP5SsjVcghHX0qE4xB85ruExvNnbBKS8xfq7oWfAEYBA==",
+          "title": "Confluent Cloud vs Amazon MSK vs Red Hat by Inteca: Kafka Provider Comparison",
+          "type": "web_search_result_location",
+          "url": "https://inteca.com/business-insights/best-kafka-provider/"
+        }
+      ],
+      "text": "8–24x more expensive than open-source Kafka",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " once data transfer and connector costs are included. That figure comes from a competitor, so run your own total-cost model.\n- **What to test:** Before committing, check SLAs, networking (private link/peering), compliance certifications, and egress and connector costs against your own workload.\n\nI can go deeper on any of these, such as a head-to-head between Confluent and MSK, or the cost trade-offs of the object-storage options. It would help to know your cloud, throughput and compliance needs.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 14298,
+    "output_tokens": 1649,
+    "output_tokens_details": {
+      "thinking_tokens": 54
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:48:41 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=13953",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "For a side project using `pgvector`, the best choice depends on whether you just want a **pure serverless database** or an **all-in-one backend platform**.\n\nHere are the top managed PostgreSQL options for side projects, ranked by developer experience, features, and pricing:\n\n---\n\n### 1. **Neon** — *Best Overall for Pure Database & Serverless DX*\n[Neon](https://neon.tech) is a serverless Postgres provider that separates compute and storage. It is widely considered one of the best developer experiences for Postgres.\n\n* **Why it’s great for `pgvector`:**\n  * Full `pgvector` support (HNSW & IVFFlat index types out of the box).\n  * **Database Branching:** Create instant, copy-on-write database branches (like Git) for testing migrations, preview deployments, or experimental vector indices without messing with main data.\n  * **Scale-to-Zero:** Computes pause after inactivity so you don't burn through compute when you aren't working on your side project.\n  * **HTTP/Serverless Driver:** Native connection pooling and HTTP driver make querying vectors from Vercel/Netlify Edge Functions or Cloudflare Workers fast and effortless without connection limits.\n* **Free Tier / Pricing:**\n  * **Free Tier:** 1 GB database storage, 100 CU-hours compute/month, 10 database branches per project.\n  * **Paid:** Usage-based pay-as-you-go (Launch plan starts cheap if you scale beyond free).\n\n---\n\n### 2. **Supabase** — *Best if You Need Auth, Storage & APIs Built-In*\nIf your side project needs user login, file uploads (e.g., PDFs to chunk and embed), and a database, [Supabase](https://supabase.com) is the fastest way to ship. \n\n* **Why it’s great for `pgvector`:**\n  * Native `pgvector` extension support enabled in one click or via SQL (`CREATE EXTENSION vector;`).\n  * **Row-Level Security (RLS):** Allows restricting vector similarity searches strictly to the authenticated user using standard Postgres SQL policies.\n  * Auto-generated REST and GraphQL APIs for vector queries without needing a backend server.\n  * Built-in vector client SDKs (JS/TS, Python) and LangChain/LlamaIndex integrators.\n* **Free Tier / Pricing:**\n  * **Free Tier:** 500 MB database storage, up to 50k monthly active users. *(Note: Free projects automatically pause after 7 days of inactivity, though they wake up on the next request).*\n  * **Paid:** $25/month Pro Plan (removes auto-pause, adds 8 GB storage).\n\n---\n\n### 3. **Railway** — *Best All-in-One Infrastructure Platform*\nIf you are deploying a frontend (Next.js), backend API (FastAPI/Node), and database all on the same cloud dashboard, [Railway](https://railway.com) is an excellent option.\n\n* **Why it’s great for `pgvector`:**\n  * One-click Postgres deployment with extension support (`pgvector` built-in).\n  * Private networking: Your application service and Postgres database communicate over a fast, private internal network.\n  * Simple connection strings; zero config needed.\n* **Pricing:**\n  * Usage-based billing (no traditional \"free plan,\" but starts with a $5/mo usage credit/starter plan that easily covers small side projects).\n\n---\n\n### 4. **Tembo** — *Best for Advanced Postgres & Automated Embeddings*\n[Tembo](https://tembo.io) is a managed Postgres platform heavily focused on the Postgres extension ecosystem.\n\n* **Why it’s great for `pgvector`:**\n  * Offers specialized database \"stacks\" designed specifically for AI workloads.\n  * Includes extensions like `pg_vectorize`, which allows you to automate generating embeddings (via OpenAI, Hugging Face, etc.) trigger-style inside Postgres directly when a table row is updated.\n* **Pricing:**\n  * Offers a Free Hobby tier to test out specialized stacks.\n\n---\n\n### Summary Recommendation\n\n| Goal | Pick | Why |\n| :--- | :--- | :--- |\n| **Simple API / Edge / Serverless App** | **Neon** | Scales to zero, free 1GB storage, DB branching for PRs. |\n| **Full Stack App (Auth + Storage + DB)** | **Supabase** | RLS security on vectors, built-in Auth & APIs. |\n| **All-in-One Hosting (App + DB in one spot)** | **Railway** | Super simple setup, low cost, internal private network. |\n\n**Quick Tip for Side Projects using `pgvector`:**\nIf using **HNSW indexing** for fast vector searches, remember that HNSW indices build and reside in memory (RAM). For small side projects (< 100,000 embeddings), Neon or Supabase's free tiers will handle it easily. For large embedding sets (> 500k high-dimensional vectors), consider scaling up compute/RAM so your search query index stays cached in RAM.",
+            "thought": null,
+            "thought_signature": "ErcbCrQbAVjVB3uhp_JbSsT_syBhKF9VmeYWb-32K4g9bzffyagqGYWN8lm2W7v-SjFkfK_ywcALviCuHPI78ZDyrqJVegXk5jwsSyQqmCb9ZwIvR0Ynx8lj0BLfg7JAIS-_6pmMA1W-cpebQwscdVJzt-x2GXVP3tlowOSHEg92uwZReyCWrLrYlDSK96jsMyaUKqRazIUZXntm9AlrxDyAvZfA2v2kX90_mrjDtnOeidQUfI9CdZxnZgxK5BqiHJelxQ0hAa1r-PcAwWCKh-sodcbwExWNkz-tlaOXRpgKZiCIdEsF215YjCG5P9IvVlDitPmebWfdibOWUbvBMJtcm0W6nTM9pYTO1cxPhZAY0_veexAuJsEMhXuliy1dtMOU7bkr_ULpVquQ04QYSKm77RAopZJseSiMuITlzCKam_eiuw50kj63WmOcolOkrKzwgildxP1gQoFao1F9Kk06ImVdrK2mEV8SXh04UoGUEfy-Eodo7FzBQxl2FQQHVrtxJePOAE91Gf4VGERUzwWAj2KAS-f_xZWIbiVDtoahvCGfKbyi8Jqmj-uyjL-Qf8dQIjYv8bzwGEsO6EJyT0Jc-HHRdity8GdEBgA_wWuoM4al8RI-06bSIxo7FEEweERwORbyCQAqtfyN7NYudqItibhJa8khaf45s-GfV6BcOikO0Uf0bqCN8Arr6_DmcdX4tDuywM0-Zy-oZqKVbltyJBIZ4ZxuW8xXPio2MO1OGBWdUdUxw0Nb2qhbVPIkWDnh08EUMmL5l0VW5DueLQKoQ_84O5ZIZD0GtaBN_AK-cgwEtWiehvabfoDWbiiDXINel1GHZsAoRUs8t9kf6ShuTIdtIYYhbs8LWF7pPxxMFLOMOtXJnahlquiRr776Jk8cO55LEc1IuGlaSiqj_cGmfjVwu7dQLnhRibQS9-t4pd_m_bYpEXEnmgD1XNeeXtbYZkrv8O8S3Rmc9rIkZ9ffw3AMys06fHZuiQaZgNlpQ7hbD9w16ga3XE4cOZX43ZJfgtdTuvavGuaeepgL65HM-0hPZpNYar6cTJ11FE6pz9TtWPUtFCgddOXXDLXKXIC0nAXXmgPEfIW6HNOB6mpnXUVOeEEMc0ERJ_T2LRyGH05ueqRDSxz7bRtBzsUGOqT4hbntvae1Ww0VPkSm7Btk3H1ERoQ-FTcmSmLT_zw_avsIemg_svXM6_rP1vPh3IBAwXKjtU_wP3Xp3aT9Rs565pC3fEru8R8fu1X2No8plD_AoYq6MgSfrTxXtVbBkV84zsVAHHmFzjJZ4Z1SPNkBPYvuFo_QPsdbkXI2qfw0gfg7TvWNrGbQVUmKk5kXGCKe5FflRcWTu5fDFFbZS4bGEO1BZamMwp_5c81wSWLmTwgxFYtrYzW0KbxjgFrT6BaDl7cEHHRjPNxon6gk7qRQC_ZBlmszmKw5eNaAd8i4bEiDXWJNeg5jqMVITBF8q9cTrTARKlIOMW9oPdp8WizAcd-rhTNd12COl91JZRUNsBklxZc3MP6v_-4FcW56wAGblMgw2OwycYXV6F3V8uMDiknAWK0gX3CaaStxcP4B0xg12Eb4X3G46cN_GlVAGMTHWh6xANUI0mi28-1tDHy8ki7OCQj1Kj6O3P0dOacGR13TgiMRm8x-48yB6j1p_AnmKwZtK8p5hhq_f6S2GljzYvyFQkypkT6B5qzm-omnmNxRQTa_EB4bBq61ygPA5r1lj0Dykd6cbnMW2CYqHEyIWLkEhS0s2VmyrzueITAmrUsWXexzyDt24XeZBTeOLowfnhI5DWGLtEX7YKNAgAn13cM3N1bi9TSHtxJg5YKCLZUuzSnmliif4-juihgXPBrbboKCsezzeXNNK2yGPpvcE0ayfHF24zxP44LuD9VDy74Irdt-Ep_dmhgbR0gCTYnGLnhEmNndCpaGuF0Vj8viYEC3juVPH48SiLOYn4y5xvt1iwz22gpOzCCJq0MbxHM-lZRMAuQAUIMIb8o8TbZmTlgMl8ImrVDSwVXJbYCIi13rxFtBo2ghWLcTdvpW6SraMDqzNc9tFFU9tLLR8WM8aqCai-ykmXDZrZTpjuRdF8X3lfUz9rBOMZ6T20VA2JyZD4dPCSMYq79tHmE8tXx9KRngbXXQyktKFKAPblKntBAVmbdX2Bq-aViNhXOTRwCsWxKZSZ5PbovyqoxoUE1-uJqMzYq085JuTlx-1nSmWmw0ZCtGmbDyd7t9139PKKCURtrGESb2KK-5HyWB7h9gIsMf9Kvw3gldNuRih5KOt9kiJZCHFD26-OW5qFRlzCBccxqa_Q68yJ3I9bY4COzxBWNMBSIRzkkE16zF5RwG2NbWh7Tyjzyxoygwq2l-ilLsMx_36_WoTCmRHG7qnvuvLSFaNZs71WhHYVb4uQdhZD-wBlaC9AiJm-JHUR_m4wTB2O74Tf11yX2j6vaWqPhzNjAh7S5ECd6eaMGLb36j68GAfyVdTBLOj49dMC4I4TU8HPEyi_mYqf644GFePLRpfw5fL3oELPF0CHwevMontuo2_4VszG2FgLCxQXnCpnX-75C33_hsLx4GhU_hI9Q1mnG5gg3dJhrBqhMtjOLHFFRC1OArcF-PGbKu7D1sC6j1lFIyR_46haJi-X4EzdPjLxQClWE2K3WOXs0NUYVTzMsgpUvmDVg0RlTaBS0qCYDFIxL2h1TPLu-viHe9eLAnERMsLnB-2WOnK8obiNtzOPYVloDJ1CGWM3LpvSr3W2l9wU6FE714kc_w4mQvE-WES9jTG7Sl797ssxW672WlKN0E9PjqXHNciCfMalBd2Hf1CEyVhq_CK1pzeBZhskSOIqAWKlPZkJ1lPnmEYKXLuLgiwub0DsJ-rNhfXYo32wGYUSN9bUZtA8grQ3zSjPOd6a2SebaAndG8xczrHNRRWGzZeWfHTrq8o4GHcBsHajNssrdVNM81UHf-2DrTvCWV9wdKYU-o5Oax7CI6Tr2zm_H-ZAj2SZdtGf_Hcyp2kIJRzNe5nM3hAYXEO0q-UYD97pw0LL1ffBjz3WrSAgpmzBzNw6oTcfGJdEUtSND_8Dkdjzpk2UQntGpfxGmHQA0PApppJSEG337L9G4I2jsvzo0dyAdCKd_R8kLLvs3OxwDbv0C8x5GH3KIjOP8EoJcYThP3Smqz4j-94cDuvXA3PorCJPXj-UNytQMF1mkPxgAiQuiY2W2ZyDiTVhZSvhJpaaIucDsbElIUaanlk5UKEjgryV-Haj_5y4t3j77B6orYdlsxJb6rOd8e8OY3_2hEDLorpYqYanJkIqRBlRJ6sWZ-Oib6Jrc17GsnVnR44P4KxwPTfgyrgSDN2X64hu-_EQIAd-YojBQjIdunExkUjxn6lH9YBYzb5Ewtr6nuhx7FFNS4SfTOQgOQDkt7b24EmsenVI5SOAE3OgvKL8r0h0CWKWX3oUqLXS8nQgSK0V1TiGmPIpJQ5RdJOYZjfphXMVvsnT14JnFbAwd43n8X6GDT4Bxay8L-6RKlhFnJ9qejF0JZmE9JOpgXcX61TgwOKT2rGxD1sLFjXpFDe_cvk-9aVcZX639DY77u1AuNhbb4PqHpf-1zvsQSibMIIhi7Wa4T67rX8bNCAUc7vUOtVrhjVfx-cisX5d4715n8kQuqePo_7a9Yb_OCdtkHZB4TrU_kuffuxMw3rwDrzoTWxKhmQWLvInhxgyQ68ag0XDsvWfUypKpxoLPeRn4Z4A_Iy4MMOiI6CyfQgFQa-3OLr2MoLqE9O0u1shLl1k7nkunBN46DQKE2nlBKBUrumaI4cRHKShEhj1PCKbV3J9DZKAQnoxc9QyAY0kIahPvI_XuPQACJSHk6CauuwGrrJBSNvWDGfQ_zV0k3Gnq4_ZNAThi1dvjfs-4JtiorBArF61fPKbtCUv8GzlSTxVT37kRijCyidnGHVrnqbyn5v82JMwDde69vEhqC26dIFPY2RP5BNI6xIatAvOIQ4GB4wLNqXVilhcemaNZ7rdnaCwQP24bdlxNPiOUrvTzF9lu8uRIdjEhG2oqrq6EAVyezx01ejXJLUHlIfEcHW6sG4VC41DHynnXhd9i9tbolBjeF1HTCluiNxQBZiAh5lSHx61n796E4LfigvTPtVPc0lPgK9eKxlLkEjJVqV4dQj9NE2W2qXc-g-8P69MyPp_zd0PqirRoIe2FdNf7dmnXA9K8Cj_n3jhbpZcEFuvQZs5zw7G6JbRWsoOXI0F9V_gsMPAW9qIbDeAeMHe6zKI70s50XFzdiCNZmohLzrsHyPl6amY01NisHA1bdmPqo-U7Xh7De3P1Q2MvQGBy7hvx8QpuJU2x0uXMNGRhvNiGJT1UpPA_FIuuKF8lU_ex7CYEo_bIeEBAkgl2R_TL2Rnl65ynn6pZZKNEg4JAQgNVBkftCWoSmTj8IO320Hg6XNB9i_fR5IeLI3nTiwH5rqYnBvJgtUrFu3j9XWxHXUO7egRkK5gxVCyNLa_5ScPXDEgWGjpWBS5ULA1WljlmiMQYI2DNm6YImKOsq1sP5flNUPR3PYVfs0u0Dj6exBp0LZvgMEpPJGmmkd9PqK2I7stV7I7F6CTL-M59GsSghnUnIubZZc9FsnukDshtFHqzq1YOgxT-LY0F04WQKN9JzjwPJXlVP5wcOq2KBrO6J7rboP_rQsBgEET_yyaNFhQ==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "image_search_queries": null,
+        "grounding_chunks": [
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "neon.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNuQJ-NnD-CMv-dysofWg9ii0jDP0i4_y4OLqrQ-84fOoN6KEGl9ZQpzoHtksjapNnDPWCuhM9iSMjnRUzMi03hKzyJCX3Xt26fvs9I0s="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "cloudlesslabs.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE5Yvdhiwyjg9LyGfdqfvFqvJS9uxCguK2bVcmM7oI1uEoVj3AHSntEXZnNUEKre5vFI9HTx8mQdVJ-DCwWrAKPAvz8a623eGE8jJlmkrzzTpb84R6JSDZMXY7"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "koyeb.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgE0sJuqu9XpBdULTByRnSyuT1XECsbEaIuzEULjtM6WyalqwLCrRtoG5IhH5lMdV1uvFeboBnv92MpbvkftN1ITE_AqXCGqSRjqSdpmRBnH5CqDBOqVqqXPvZ77zbdzumCzBl-qZ49ea9vIXjRIgon1Q6O-ebjN9i8OQ="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "developersdigest.tech",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPQi_S4EZ3wiqbRye9QbkQFNzm2t29k6uVa3-zK7iCyDS1lv7hLofRq_x2gNe-6cqorbz-HlqKwhGVMUrd1tWKRDgtvLyyEkd9FpO-Np5wKlgAWVvJzZMaEGNI3R4Q53Uhni8arIW4qOzrZ3-unah2GHXRYmo-"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "irisbites.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs1qIsBIv9Uv_rDhqciOOKm98tjezzpY1Y8PckLQVWdFzsaMPPbfW-fU-pgO1t-M94sZtSR-NYz4E0nX9MUcezwG1r0GJOPJkuXFM1t5Vq3-eSOvISH9noeCI="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "neon.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY6laevyqJgl3z0uy7pvkY1pRCUbdPFn_U4QvEbNm3MHEQnhGSquhIG8LB6KHVwrSGLV1u3eZgLZxpm9P47_IvSGlBW9BKhY479nDD70oFUjJcpRFMF75bulOibgjh"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIGogbDSW3IPDU4wjDaPKuJjZt6ugCK8Qf1JxKRFqW3Sor4Jey5wumPFhBRpV7QaPQeze_JrYNkwzB4eRQlSEk4ZZEWw3o0zZQ77tcixjveUF5iqtXf6q1j3SzN_6dfO8IQzLfhDY8BxZMwBz2pM-bPwbG"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "dev.to",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7sQ7dUP6xVWT01BWQcJHzgn7NlVcL15MhYlxGSHZlO5Sqd1bOS1_8zJunDWMKSMSkFKSVdduomPgFrT2kldqg3lUlLnsjwGvwaq_lSxwne5PQIHMva_b1y-Yfgd1eyYAt0gosAwr_0zrEB8bMmBvuvsx745P-ZGpQKQ4knnHYRsUPjdPvXuhKMXo="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUOcdLaO2efZhVSVpJpAn9QxMcgQxu4oOXa43zUrFH48tIB-wGRg5ACpTH1O9V8wfylauEUGYt8rLh26urwsBAEgggtgKYG0hzQWcIzXCSDvd2gJBY56JYjuG171SyPOzwtXztOYQHDtNNoNPKr5oHX755"
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "supabase.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBGDPgziT7kHkkU-MUiGbkN7dYqVFu-io5t_VAL6owUt-aDq8HSI5W5hBeOtJNV_wqOuadwvlMDQZfuM80WXjGF2Qe6cD7wjskFAIHb2LKf6LPXne43MN8tQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "openapipricing.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8YLqMO4ccEH6z9UL_tuvW9Y6cGTnACN8XLEUi-pE3b4XwExeGnhZci3RvsS_BwNNua-JUSceXJDUOgfk8LdNSjzsQR_XbHlhwRDIw4wRMkWH1jzYwbgLZ-D3oYZ8R7QkPmRHUzykuUSML3SsoEtjOwIWGOnt3iQ=="
+            }
+          },
+          {
+            "image": null,
+            "maps": null,
+            "retrieved_context": null,
+            "web": {
+              "domain": null,
+              "title": "activepieces.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTkDBvOdGNmdrJDfBoLYz8pl871cE4tzNv3JHm0Ga6SxRfLnLcogXU4CpzkvhVQMuGY3OsvxYOs0BhFXnf20phKELaRRAUK3AieVpTerxUunaiY9Trxd-umYtiZs_ol82MJSJ6DxviqFKMmY2sBKlruUxZ8_7KFFSQxdASYoyo4-p8_BMLULs6ioA="
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 350,
+              "end_index": 444,
+              "part_index": null,
+              "text": "[Neon](https://neon.tech) is a serverless Postgres provider that separates compute and storage"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              2
+            ],
+            "segment": {
+              "start_index": 446,
+              "end_index": 520,
+              "part_index": null,
+              "text": "It is widely considered one of the best developer experiences for Postgres"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              3,
+              4
+            ],
+            "segment": {
+              "start_index": 566,
+              "end_index": 633,
+              "part_index": null,
+              "text": "Full `pgvector` support (HNSW & IVFFlat index types out of the box)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 639,
+              "end_index": 828,
+              "part_index": null,
+              "text": "**Database Branching:** Create instant, copy-on-write database branches (like Git) for testing migrations, preview deployments, or experimental vector indices without messing with main data"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              4
+            ],
+            "segment": {
+              "start_index": 834,
+              "end_index": 963,
+              "part_index": null,
+              "text": "**Scale-to-Zero:** Computes pause after inactivity so you don't burn through compute when you aren't working on your side project"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 969,
+              "end_index": 1163,
+              "part_index": null,
+              "text": "**HTTP/Serverless Driver:** Native connection pooling and HTTP driver make querying vectors from Vercel/Netlify Edge Functions or Cloudflare Workers fast and effortless without connection limits"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1196,
+              "end_index": 1294,
+              "part_index": null,
+              "text": "**Free Tier:** 1 GB database storage, 100 CU-hours compute/month, 10 database branches per project"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5
+            ],
+            "segment": {
+              "start_index": 1300,
+              "end_index": 1387,
+              "part_index": null,
+              "text": "**Paid:** Usage-based pay-as-you-go (Launch plan starts cheap if you scale beyond free)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1468,
+              "end_index": 1628,
+              "part_index": null,
+              "text": "If your side project needs user login, file uploads (e.g., PDFs to chunk and embed), and a database, [Supabase](https://supabase.com) is the fastest way to ship"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              8
+            ],
+            "segment": {
+              "start_index": 1675,
+              "end_index": 1771,
+              "part_index": null,
+              "text": "Native `pgvector` extension support enabled in one click or via SQL (`CREATE EXTENSION vector;`)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 1777,
+              "end_index": 1924,
+              "part_index": null,
+              "text": "**Row-Level Security (RLS):** Allows restricting vector similarity searches strictly to the authenticated user using standard Postgres SQL policies"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              7,
+              6
+            ],
+            "segment": {
+              "start_index": 1930,
+              "end_index": 2018,
+              "part_index": null,
+              "text": "Auto-generated REST and GraphQL APIs for vector queries without needing a backend server"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              9
+            ],
+            "segment": {
+              "start_index": 2024,
+              "end_index": 2104,
+              "part_index": null,
+              "text": "Built-in vector client SDKs (JS/TS, Python) and LangChain/LlamaIndex integrators"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              11
+            ],
+            "segment": {
+              "start_index": 2137,
+              "end_index": 2207,
+              "part_index": null,
+              "text": "**Free Tier:** 500 MB database storage, up to 50k monthly active users"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              11
+            ],
+            "segment": {
+              "start_index": 2209,
+              "end_index": 2319,
+              "part_index": null,
+              "text": "*(Note: Free projects automatically pause after 7 days of inactivity, though they wake up on the next request)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              10,
+              11
+            ],
+            "segment": {
+              "start_index": 2326,
+              "end_index": 2394,
+              "part_index": null,
+              "text": "**Paid:** $25/month Pro Plan (removes auto-pause, adds 8 GB storage)"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              0,
+              5,
+              4
+            ],
+            "segment": {
+              "start_index": 3753,
+              "end_index": 3861,
+              "part_index": null,
+              "text": "| **Simple API / Edge / Serverless App** | **Neon** | Scales to zero, free 1GB storage, DB branching for PRs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              6
+            ],
+            "segment": {
+              "start_index": 3865,
+              "end_index": 3970,
+              "part_index": null,
+              "text": "| **Full Stack App (Auth + Storage + DB)** | **Supabase** | RLS security on vectors, built-in Auth & APIs"
+            },
+            "rendered_parts": null
+          },
+          {
+            "confidence_scores": null,
+            "grounding_chunk_indices": [
+              5,
+              10
+            ],
+            "segment": {
+              "start_index": 4261,
+              "end_index": 4360,
+              "part_index": null,
+              "text": "For small side projects (< 100,000 embeddings), Neon or Supabase's free tiers will handle it easily"
+            },
+            "rendered_parts": null
+          }
+        ],
+        "retrieval_metadata": null,
+        "search_entry_point": {
+          "rendered_content": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Neon+Postgres+pgvector+free+tier&client=app-vertex-grounding&safesearch=active\">Neon Postgres pgvector free tier</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Supabase+pgvector+free+tier&client=app-vertex-grounding&safesearch=active\">Supabase pgvector free tier</a>\n  </div>\n</div>",
+          "sdk_blob": null
+        },
+        "web_search_queries": [
+          "Neon Postgres pgvector free tier",
+          "Supabase pgvector free tier"
+        ],
+        "google_maps_widget_context_token": null,
+        "retrieval_queries": null,
+        "source_flagging_uris": null
+      },
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "rEAPa4eYA8e7kdUPxoK6oAQ",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1337,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 585,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 585
+      }
+    ],
+    "thoughts_token_count": 1420,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3342,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

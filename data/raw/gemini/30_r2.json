@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 22:07:42 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=10394",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "To create a Kafka topic on Aiven using Terraform, you use the official **Aiven Terraform Provider** (`aiven/aiven`) and the `aiven_kafka_topic` resource.\n\nBelow is a step-by-step guide with a complete code example.\n\n---\n\n### Prerequisites\n1. **Aiven API Token**: Generate an API token from the [Aiven Console](https://console.aiven.io/) under **User Profile > Tokens**.\n2. **Terraform CLI**: Installed on your local machine.\n\n---\n\n### Step 1: Define the Terraform Configuration\n\nCreate a file named `main.tf` with the following configuration:\n\n```hcl\nterraform {\n  required_version = \">= 1.0.0\"\n  required_providers {\n    aiven = {\n      source  = \"aiven/aiven\"\n      version = \"~> 4.0\" # Use the latest 4.x version\n    }\n  }\n}\n\n# 1. Configure the Aiven Provider\nprovider \"aiven\" {\n  api_token = var.aiven_api_token\n}\n\n# Variable for your API token (passed securely via environment or terraform.tfvars)\nvariable \"aiven_api_token\" {\n  type        = string\n  description = \"Aiven API Token\"\n  sensitive   = true\n}\n\n# Variable for your Aiven Project Name\nvariable \"project_name\" {\n  type        = string\n  description = \"The name of your Aiven project\"\n}\n\n# Variable for your Aiven Kafka Service Name\nvariable \"kafka_service_name\" {\n  type        = string\n  description = \"The name of your existing Aiven Kafka service\"\n}\n\n# 2. Create the Kafka Topic\nresource \"aiven_kafka_topic\" \"my_topic\" {\n  project      = var.project_name\n  service_name = var.kafka_service_name\n  topic_name   = \"orders-v1\"\n  partitions   = 3\n  replication  = 3\n\n  # Optional Advanced Kafka Topic Configurations\n  config {\n    cleanup_policy = \"delete\"\n    retention_ms   = \"604800000\" # 7 days in milliseconds\n    min_insync_replicas = \"2\"\n  }\n}\n```\n\n---\n\n### Step 2: Supply Variables\n\nYou can supply your variables via a `terraform.tfvars` file or environment variables.\n\n#### Option A: Using `terraform.tfvars` (do not commit to version control)\nCreate a file named `terraform.tfvars`:\n```hcl\naiven_api_token    = \"aiven-api-token-here\"\nproject_name       = \"my-aiven-project\"\nkafka_service_name = \"my-kafka-service\"\n```\n\n#### Option B: Using Environment Variables (Recommended)\nYou can set your token in the environment to avoid writing it to disk:\n```bash\nexport TF_VAR_aiven_api_token=\"your-aiven-token\"\nexport TF_VAR_project_name=\"my-aiven-project\"\nexport TF_VAR_kafka_service_name=\"my-kafka-service\"\n```\n\n---\n\n### Step 3: Run Terraform Commands\n\n1. **Initialize Terraform** (downloads the Aiven provider):\n   ```bash\n   terraform init\n   ```\n\n2. **Preview the changes**:\n   ```bash\n   terraform plan\n   ```\n\n3. **Apply the changes**:\n   ```bash\n   terraform apply\n   ```\n\n---\n\n### Key Parameter Explanations\n\n| Parameter | Required | Description |\n| :--- | :--- | :--- |\n| `project` | Yes | The Aiven project where the Kafka service resides. |\n| `service_name` | Yes | The name of the Aiven Kafka service. |\n| `topic_name` | Yes | The exact name of the topic in Kafka. |\n| `partitions` | Yes | Number of partitions for the topic. |\n| `replication` | Yes | Replication factor (cannot exceed the number of Kafka nodes in your cluster plan). |\n| `config` | No | Nested block for Kafka topic configs (`cleanup_policy`, `retention_ms`, `max_message_bytes`, etc.). |\n\n---\n\n### Creating the Kafka Service and Topic together\nIf you don't already have an existing Kafka service, you can provision both the Kafka service and the topic in the same file:\n\n```hcl\nresource \"aiven_kafka\" \"kafka_service\" {\n  project                 = var.project_name\n  cloud_name              = \"aws-us-east-1\"\n  plan                    = \"business-4\"\n  service_name            = \"my-kafka-cluster\"\n  maintenance_window_dow  = \"monday\"\n  maintenance_window_time = \"10:00:00\"\n}\n\nresource \"aiven_kafka_topic\" \"my_topic\" {\n  project      = var.project_name\n  service_name = aiven_kafka.kafka_service.service_name # Reference the created service\n  topic_name   = \"events-v1\"\n  partitions   = 3\n  replication  = 3\n}\n```",
+            "thought": null,
+            "thought_signature": "EqcXCqQXAVjVB3twiGnxUZwal5ERtaOmOhmFhF027osVU4953Tmu71JDAUzq3H_GjZwcQfwRgOlJK-Sxb8AOUPR17U6IeRZfHx3dRH7m9w_sFnHUV92fhDOz5IzZOahv1lbq9zoteTpjPQ-nwbhJqyUhCECyKD4GNCWcfWw91vGY8z8O1XohItYJdF0GxvxYXaeTBVmU1dC7wIqHDEUAPp5gGw22-OLJy8klbQ-XDJ-mj2aScmGmUS8dsC7ZDxFA4bQeVq9kRg78pxU0Uhxzt4y0nsh67IdioofSXp6Dm63YTySpT5OfyMLwHRTeXFrX8s-RPZjcUn-t0X0YWuTQTPDxlTPqJd59Ws654hO5dWsC6hd5EznOxx4gLuUWrExPAoyWd6MXuiS1Les313sTFhxTPBoM1Xo2o3jTb2HKHGQ7kCLLbZu7qBY70pXTpsHUSE66oHmIlMRjbIZw6eS7bm4HvxGDsdIP6z37_EjZe5jhOBvKWGNj2IPFk2ofXEDmChEANNGVQiQgJBIeYaIiFi_kCOh-euxHLIW9LhRz8XlnzptW7oWmCs5Fa8F_lCgiHk_Tz37RJtsOg85bufrLHQNmQvQlzsbyUYiAoffYhFFSzN5lzROaiVIjDzmu7Jbe8fh70996UqZEx6wyk97_gqVys5zclTjWFmwF229LygGYFsx2x3ZhqbNLZbtdoFL7O4dYQhdEmQgNQWJGt4-Bz3lgqKsx9EZu7U4dHsTIlHoG2D3BeY8Rart_VWS9KnaD8ZRQY206KbciK9aURt-dW-046P0JmlCdzpUnsE6j0bU_8XbabDBMXFIKCoO_S8aqp0H3jqrbiDEb-WFr7dHldQdzQBo5fBC7VR0PBvyHjIhIj8tSzK0o9oj5G0AgRoXt3WhZciVD0_aqLeh6yq-zuXLyizakP8L05v8w5rTx8xp8H56_rHYvOtOfcByxqa5B1A9cxz5O-h8EjEfrBpA-yFLWYxlJnjDZYbYbuSuHmQMIDoAU3nJEmUJ4ErCNeaM-yaMFolBwbA5uRCixexSd00AgxWkUFSt6NDnU1BX5Ol3XPukRvYMmSTvERcuEKei4K4Ym4_j4W-kXt8wuwktu_hz1H-ZyNBnxAY_17FvVYpGw_QYFJZaNftUS-dv2EIXD0hZwwCwGSmbX503wD3ntyR_9V3knM7cjOkN6E88u8YPMEcrCgYw9H6akjVn4shVI0ovYPv_J69-cwUAsJCnoer8qxrtrmqDFIf5UR_uLFQ-oySB6mZAUQvIG-xfpU5JCYcxQRaqSB_er30F4O4H92lErA0zlGMWV3WjRWWdqcTnGsjGWlxrchw3cnrHDBR6HiJ7ix6Uj8P14_Z1NuzXUpIFPkX6W5lfwIDxWg0ksFlyddaJSkVGqHiYulUJwcr8I2JkmNpS3x7NY21676jaop-ZZ19GRr14QtWt3dT5P2MNM80aUSQ-AmxVqyhETCVuL8bAZmfjzBUFNSfYtjcAibI-2I-GS0RdrWxTWi-300FLd9oYb1y-QqHCqWjlKnzpeloiU6-trNZUL5dBcKvrt48b2xpe7Wv4OjY8XTFt8H6xaKE6bQ4A9CMgkVjy9Cb_qwINL9rVeoYnJXg6jSS_12MslogTjUmIoJ_ezhdL_IC4Ek5wj3MfeyYeSiLfR6OJHqFTjx89W5b93q-hu-bfSujsW256JaGGISpqpJfYFf3-9uCX94kfyI5b-jTo1yV3VTIsWwoIXtcKQ3kSRgcqE74rgO6qzYgjD5-JtIIm5N0Md2Aw310I7_F6bBgFfUyTg8BK25Nno_uH18cu9MjgdJ2MttIIqJYieyNYXIaluSo7qhk5W3rU5rRGsw9ShZGuHpjnpvSsyiOt43CLNeOPmNImk8rhtSw1j9alXll__XrAHds8w-OzqvXf7WoNq6Pijhouq3xoU7IKNIb4U5nqeYBGPz10dakl4V3atKIG21hSqNXeXaWDsfjCYx_bBy1Nrfe12rp6D63PTl9CWSeAshDUL7-FTdN05s-AdEjJHhtghvB2W8o6dbaIKd4olXQyzJ6C-pYWzlzCd9hxKhbgqpKZgTFZP83YHwcVmTXWpshXt5hdViTd-QIDUoPuZt9Yb4njR3s6EqkJgjZtXTM8kU-KuG9CH0AyGSgNhCHdF_zLz4OUWniUwfEUL3wJj2o376rNHPZ0oAeSfyNRTwsq6SdvEvoGSHuWhtQorAQxBMvpTGpNJs3Y7xi4M8X7N8LT9tyBGlBnn2YI9ksRKp9_p1qnLVM6rJfkTYkWd9sXTxOBuyOS_s715mwFH23RuP3WGaYxvshllSYyQxVmvgiXe4fkJ6ERYwySotTGf4t6vU1rHCq2addUV015_T7NIxa9zQeMr2A16pO2zk6lqe0zwNIcTnuAuuNc_Pt47Jd_ckhom3LJNNp-X53enz9BUGqpl7b4_RVRl65Zyu8vzTIbsQFQxhEVkyjzhmT-mU3zAmhUP3y58IZ-alkbnwaOHBpNHgu6GdCxm1_Io_-KjNumqHXaDHSpQomZAPbH2LK8jge03K1A_i3ICOjXPrCCN9aGiwsZVZmP21-b1oMkZ5X5gs4_9Qn1zASoMLaaaBEU-MJwev1Epwb_VKg7_owBr6hdcIm9cA_p5bvnUhr3RQ4foC9HCF1Gc32Av6QQjBYj_ueNkvNQBMRmqSrn-iTVapIHg5zg8q6G8feqNxTotrZOUi09UB6ebWG1Orhe_NO1_sfL6wrSjzrGWpvzS5kgRLLm8G4kagAcxaa8tnnjZykF_9xGD16J3npB68YqJZRC0uPvPoppBLe7jFTx6tCEMS_FktXuGAZukBhOSs-KuPh-CieMRThksFEMGPn-4I9Lq3OkVXt5uKSalZKSdKfQhupKH8PHjWPjuZXvJlNzStBbfx3cDpMBl2AnP4n4twpBfGk3RRCSG_MUZYZYfz6GOykMLLSos_2E97NDNwxxJqF9wVI2z0A4X-oxJo1QLXXn5duKZqCYUUMuF91s_PZ7YN3bK9MyeWeEEOHQdYjyz_nNRqmIYIxf4oNZP_LvbJv4AWkQ39yBX63owuIFZwGlkL92WgpQpJ46dySuVL1jHHm3kE8xnyp3zrBrmZzRtcW4FSEpuRusZcKzl5xFYE4PXtuG7EbWZjGAcC0Gk8nmXnkUduDbP_DX8VJ7flQWP4Y5U9AWJrdQEdnkywYl_slGegGc7L2etyXJYd--IWcWB2HslnusE4xpC2ObtMUv5j8r9xwTfGA9lq06ftYwIiu4lMuF3AFJR9OHtOtKJv_cgu8WG7tQWVnYtt9BjoUXszdiQGTK3vv6WgeFOkH_pPX608-0jaDyJfiYPmf7KUvWsP4mMT7_HcujiMwLMgAP1s8icmrtpYj24ZMAmS9ssOC2boy5FvR9UZToBYfjiYp8m0Eh4FAj2TWnUtNVRSF8Z3gzzyt4hH8GCKtuAiFhPhA2zwfbTuSwtQuJ4JN8AsOJdERLGB8bpYibHIcvkvuPgqAJ73qJ5ddk5kifVkLYGku-j55b81m18KB2rE3B_NAI0GdB4Gd3uW0Q7tSXSzHdlr9XmWfKSZEjH-YBX2ojExw4plfVstuJvS2GP0Thip0SYRiJsx5KXu2Fe19zGpF89yUxmJregkFNzjBffACp6zZnOOcffir62I8toPRvs8BaimpOZjsRoPLE8K5yypDkUWGYClx-iE98xU96YQjMHevn8YAacjLHfOi-Vig1AQ-zsCy84DR_eiMi5x0aMkoUJbuvEcCrdtOAzBn1A1JP2tCWwpmv9TxNDD8TZidGZ1QRvgt5AItKGTj2GdrLSms97aqZmR-xnRtVRnzbXdyrHigayKfaT-9YFpqTL-UBonup8KJf3P2ctimdRW7RNO1KX8ujvP_bxcQ93gWL8jVVwdG3Tz2BYTvkGBWtDukXf2Q_MugcM5SSeQwMZWPSShh6Wf8UgnnHa8tSn2z8FU5EpoXVVTMV8JVOAxY7mDTHKFQ==",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "I0UPa7iAM_ud28oPsPugwAI",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1176,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 14,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 14
+      }
+    ],
+    "thoughts_token_count": 768,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1958,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

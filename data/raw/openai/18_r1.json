@@ -1,0 +1,209 @@
+{
+  "id": "resp_02f3d45f38e49df9006b0f514382d887d28320e774400a7d3c",
+  "access_programs": null,
+  "created_at": 1796165955.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_02f3d45f38e49df9006b0f5144b6d487d2b22b17e6b29b4fc8",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed postgres EU hosting SOC 2 GDPR Aiven Crunchy Bridge Supabase Neon AWS RDS compliance EU regions",
+          "managed PostgreSQL EU SOC 2 GDPR Scaleway OVHcloud Azure Google Cloud PostgreSQL compliance"
+        ],
+        "query": "managed postgres EU hosting SOC 2 GDPR Aiven Crunchy Bridge Supabase Neon AWS RDS compliance EU regions",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_02f3d45f38e49df9006b0f5147462487d28234e671e20b1f76",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:aiven.io SOC 2 GDPR PostgreSQL regions Aiven",
+          "site:neon.com SOC 2 GDPR regions Frankfurt Neon",
+          "site:aws.amazon.com RDS SOC 2 GDPR regions Frankfurt PostgreSQL",
+          "site:crunchydata.com Crunchy Bridge SOC 2 GDPR regions"
+        ],
+        "query": "site:aiven.io SOC 2 GDPR PostgreSQL regions Aiven",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_02f3d45f38e49df9006b0f5149c8ec87d2a564ac4ee8ef5a2f",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:neon.com/docs regions Frankfurt Neon AWS",
+          "site:docs.aws.amazon.com Amazon RDS compliance validation SOC GDPR",
+          "site:aws.amazon.com RDS PostgreSQL Frankfurt region GDPR AWS"
+        ],
+        "query": "site:neon.com/docs regions Frankfurt Neon AWS",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_02f3d45f38e49df9006b0f514c339c87d2bd83158226957dc7",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 875,
+              "start_index": 800,
+              "title": "Data infrastructure that meets your data residency and sovereignty requirements | Aiven",
+              "type": "url_citation",
+              "url": "https://aiven.io/solutions/data/sovereignty?utm_source=openai"
+            },
+            {
+              "end_index": 1540,
+              "start_index": 1473,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/pricing/postgresql?utm_source=openai"
+            },
+            {
+              "end_index": 1945,
+              "start_index": 1880,
+              "title": "Security at Supabase",
+              "type": "url_citation",
+              "url": "https://supabase.com/security?utm_source=openai"
+            },
+            {
+              "end_index": 2325,
+              "start_index": 2229,
+              "title": "Neon Security and Compliance: SOC 2 Type II, ISO 27001, GDPR, HIPAA",
+              "type": "url_citation",
+              "url": "https://neon.com/security?a=05c6db78-d4a7-4a26-a2e2-62f30feaea55&utm_source=openai"
+            },
+            {
+              "end_index": 2710,
+              "start_index": 2593,
+              "title": "Compliance validation for Amazon RDS - Amazon Relational Database Service",
+              "type": "url_citation",
+              "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/RDS-compliance.html?utm_source=openai"
+            }
+          ],
+          "text": "For **fully managed PostgreSQL with SOC 2 Type II, GDPR compliance support, and EU data residency**, I would shortlist Aiven, Supabase, Neon, and AWS RDS.\n\nThe best choice depends on whether you require only EU data residency or full European data sovereignty.\n\n## Recommended providers\n\n| Provider | SOC 2 Type II | GDPR support | Example EU locations | Best for |\n|---|---|---|---|---|\n| **Aiven** | Yes | Yes | Germany, France, Finland | EU data sovereignty |\n| **Supabase** | Yes | Yes | Germany, Ireland, France, Sweden | SaaS and application backends |\n| **Neon** | Yes | Yes | Germany | Serverless PostgreSQL |\n| **AWS RDS** | Yes | Yes | Germany, Ireland, France, Sweden | Enterprise infrastructure |\n\nSources: Official provider security, compliance, and regional availability documentation. ([aiven.io](https://aiven.io/solutions/data/sovereignty?utm_source=openai))\n\n## Which provider I would choose\n\n### 1. Aiven — Best for European data sovereignty\n\n- Finnish-headquartered provider.\n- SOC 2 Type II and ISO 27001.\n- European infrastructure options through UpCloud and OVHcloud.\n- Automated backups and point-in-time recovery.\n- High availability, private networking and Terraform integration options.\n- EU-only deployment options.\n\n**Pricing:** Published starting prices are $12/month for Hobbyist, $75/month for Startup, and $180/month for Business with high availability. The cheaper Free and Developer plans do not guarantee selection of a specific region. ([aiven.io](https://aiven.io/pricing/postgresql?utm_source=openai))\n\n### 2. Supabase — Best for SaaS startups\n\nA good option if you need more than just PostgreSQL, including authentication, object storage, APIs and realtime functionality. Supabase provides a DPA, SOC 2 Type II assurance, encryption and selectable EU hosting regions. Point-in-time recovery is available as a paid add-on on eligible plans. ([supabase.com](https://supabase.com/security?utm_source=openai))\n\n### 3. Neon — Best for serverless PostgreSQL\n\nSuitable for variable workloads, modern web applications and development environments that benefit from database branching and usage-based compute. Neon offers SOC 2 Type II, ISO 27001, ISO 27701, GDPR support and hosting in Frankfurt. ([neon.com](https://neon.com/security?a=05c6db78-d4a7-4a26-a2e2-62f30feaea55&utm_source=openai))\n\n### 4. AWS RDS — Best for enterprise infrastructure\n\nSuitable if your application already runs on AWS or you require granular infrastructure and security controls. RDS supports EU regions, encryption, Multi-AZ deployments and SOC audit reports through AWS Artifact. ([docs.aws.amazon.com](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/RDS-compliance.html?utm_source=openai))\n\n## Compliance checklist\n\nBefore signing with any provider, obtain confirmation of the following:\n\n- Current SOC 2 Type II audit report covering the managed PostgreSQL service.\n- GDPR Article 28 Data Processing Agreement (DPA).\n- Contractual EU data residency guarantees.\n- EU-only backups, snapshots and read replicas.\n- Location of logs, telemetry and monitoring data.\n- Subprocessor list and international data transfer safeguards.\n- Restrictions on non-EU personnel accessing customer data.\n- Encryption at rest and in transit.\n- Private networking and database audit logging.\n- Automated backups and point-in-time recovery.\n- Data retention and permanent deletion policies.\n- Security incident notification commitments.\n\n## Final recommendation\n\n| Your requirement | My choice |\n|---|---|\n| EU-based provider and European sovereignty | **Aiven + UpCloud** |\n| Enterprise B2B SaaS | **Aiven** |\n| Rapid application development | **Supabase** |\n| Serverless and variable workloads | **Neon** |\n| Existing AWS infrastructure | **AWS RDS** |\n\n**My default recommendation is Aiven on UpCloud infrastructure within the EU**, particularly if compliance is driven by enterprise customer requirements.\n\nI've assumed you want SOC 2 **Type II**, rather than Type I, and that you're selecting a production database for a commercial application. No workload or budget was specified.\n\nI verified publicly available provider documentation, but have not independently reviewed their confidential audit reports or negotiated contractual guarantees. EU hosting alone does not guarantee GDPR compliance or European data sovereignty, and a provider's SOC 2 attestation does not automatically extend to your application.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796165969.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 3
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 20940,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 1206,
+    "output_tokens_details": {
+      "reasoning_tokens": 192
+    },
+    "total_tokens": 22146
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

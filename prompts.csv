@@ -1,0 +1,31 @@
+id,group,product,audience,branded,text
+1,Kafka · developer,kafka,developer,no,How do I set up managed Kafka for an event-driven app?
+2,Kafka · developer,kafka,developer,no,What's the cheapest way to run hosted Kafka for a small startup?
+3,Kafka · developer,kafka,developer,no,Best managed Kafka with Kafka Connect and a schema registry included
+4,Kafka · developer,kafka,developer,no,I'm building Node.js microservices — which Kafka-as-a-service should I use?
+5,Kafka · developer,kafka,developer,no,Which managed Kafka service is easiest to get started with?
+6,Kafka · decision maker,kafka,decision_maker,no,What are the best enterprise managed Kafka platforms?
+7,Kafka · decision maker,kafka,decision_maker,no,Which managed Kafka providers offer bring-your-own-cloud deployment?
+8,Kafka · decision maker,kafka,decision_maker,no,"Managed Kafka that runs on AWS, Azure and GCP for a multi-cloud strategy"
+9,Kafka · decision maker,kafka,decision_maker,no,How can we cut our managed Kafka costs without self-hosting?
+10,Postgres · developer,postgres,developer,no,Best managed Postgres for a side project with pgvector
+11,Postgres · developer,postgres,developer,no,Where should I host a PostgreSQL database for a new SaaS app?
+12,Postgres · developer,postgres,developer,no,Cheapest reliable managed PostgreSQL hosting
+13,Postgres · developer,postgres,developer,no,Best Postgres hosting for a Django app
+14,Postgres · developer,postgres,developer,no,Managed Postgres with a free tier for prototyping
+15,Postgres · decision maker,postgres,decision_maker,no,Multi-cloud managed Postgres with no vendor lock-in
+16,Postgres · decision maker,postgres,decision_maker,no,Enterprise managed PostgreSQL providers compared
+17,Postgres · decision maker,postgres,decision_maker,no,What are the alternatives to our cloud provider's own managed Postgres?
+18,Postgres · decision maker,postgres,decision_maker,no,"Managed Postgres with SOC 2 and GDPR compliance, hosted in the EU"
+19,ClickHouse,clickhouse,mixed,no,Easiest hosted ClickHouse for real-time analytics
+20,ClickHouse,clickhouse,mixed,no,Where can I run ClickHouse without managing servers?
+21,ClickHouse,clickhouse,mixed,no,Best way to stream Kafka data into ClickHouse for real-time dashboards
+22,ClickHouse,clickhouse,decision_maker,no,"Managed ClickHouse for an enterprise, deployed in our own cloud account"
+23,Platform,platform,decision_maker,no,"Which data platform runs Kafka, Postgres and ClickHouse across AWS, GCP and Azure?"
+24,Platform,platform,decision_maker,no,Single vendor for managed open-source databases and streaming
+25,Platform,platform,decision_maker,no,How do we avoid cloud vendor lock-in for databases and streaming?
+26,Platform,platform,decision_maker,no,Fully managed open-source data platform for a European company
+27,Branded · accuracy,platform,mixed,yes,What is Aiven and how much does it cost?
+28,Branded · accuracy,platform,developer,yes,"Does Aiven have a free tier, and what are its limits?"
+29,Branded · accuracy,kafka,decision_maker,yes,Aiven vs Confluent for managed Kafka
+30,Branded · agent journey,kafka,developer,yes,How do I create a Kafka topic on Aiven with Terraform?

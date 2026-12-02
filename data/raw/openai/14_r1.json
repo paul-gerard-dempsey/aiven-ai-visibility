@@ -1,0 +1,186 @@
+{
+  "id": "resp_0ed7a5ac241f020f006b0f32fe611c87d2bbfbc808eb4c060a",
+  "access_programs": null,
+  "created_at": 1796158206.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0ed7a5ac241f020f006b0f32ff0aac87d2a29931f5d0971820",
+      "action": {
+        "type": "search",
+        "queries": [
+          "managed postgres free tier Neon Supabase Aiven free PostgreSQL pricing Render 30 days official"
+        ],
+        "query": "managed postgres free tier Neon Supabase Aiven free PostgreSQL pricing Render 30 days official",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_0ed7a5ac241f020f006b0f3301d47087d28dd0f1055764ea53",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:neon.com pricing free 100 CU hours 1 GB",
+          "site:supabase.com pricing free 500 MB paused",
+          "site:render.com docs free postgres 30 days",
+          "site:aiven.io docs free postgresql inactivity power off"
+        ],
+        "query": "site:neon.com pricing free 100 CU hours 1 GB",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0ed7a5ac241f020f006b0f3303a30087d29b88232204adc885",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 835,
+              "start_index": 750,
+              "title": "Neon gives you 100 projects for free, with 1 GB of Postgres storage each - Neon",
+              "type": "url_citation",
+              "url": "https://neon.com/blog/neon-free-plan-1-gb-per-project?utm_source=openai"
+            },
+            {
+              "end_index": 1317,
+              "start_index": 1232,
+              "title": "Neon gives you 100 projects for free, with 1 GB of Postgres storage each - Neon",
+              "type": "url_citation",
+              "url": "https://neon.com/blog/neon-free-plan-1-gb-per-project?utm_source=openai"
+            },
+            {
+              "end_index": 1840,
+              "start_index": 1735,
+              "title": "Pricing & Fees | Supabase",
+              "type": "url_citation",
+              "url": "https://supabase.com/pricing?sid=822889c0-432b-4f8b-b8c5-1b27d1fe6826&utm_source=openai"
+            },
+            {
+              "end_index": 2296,
+              "start_index": 2223,
+              "title": "Free PostgreSQL® Database, No Credit Card - Aiven",
+              "type": "url_citation",
+              "url": "https://aiven.io/free-postgresql-database?utm_source=openai"
+            }
+          ],
+          "text": "**Neon is my default recommendation for managed PostgreSQL with a free tier for prototyping.** Supabase and Aiven are also strong alternatives, depending on your requirements.\n\nAs of December 1, 2026, these are the free-tier offerings:\n\n| Provider | Free storage | Free tier limitations | Best for |\n|---|---:|---|---|\n| [Neon](https://neon.com) | 1 GB/project | 100 compute-unit hours/month/project | General-purpose prototyping |\n| [Supabase](https://supabase.com) | 500 MB/project | 2 active projects, pauses after inactivity | Full-stack applications |\n| [Aiven](https://aiven.io) | 1 GB | 20 connections, one instance | Traditional managed PostgreSQL |\n| [Render](https://render.com) | 1 GB | Expires after 30 days | Temporary demos |\n\nSources: ([neon.com](https://neon.com/blog/neon-free-plan-1-gb-per-project?utm_source=openai))\n\n### 1. Neon — Best overall for prototyping\n\n- Up to 100 free projects.\n- 1 GB database storage per project (20 GB combined).\n- Serverless compute with automatic scaling.\n- Database branching.\n- 10 branches per project.\n- Six-hour instant restore window.\n- Standard PostgreSQL connectivity.\n- Usage-based paid plans with no monthly minimum.\n\n**Downside:** Cold starts and monthly compute limits. ([neon.com](https://neon.com/blog/neon-free-plan-1-gb-per-project?utm_source=openai))\n\n### 2. Supabase — Best for building an MVP\n\n- 500 MB PostgreSQL database per project.\n- Built-in authentication.\n- Automatically generated APIs.\n- Realtime subscriptions.\n- 1 GB file storage.\n- 50,000 monthly active users.\n- Web-based database management interface.\n- Paid plans starting at $25/month.\n\n**Downside:** Projects pause after a week of inactivity, and automatic backups aren't included in the free tier. ([supabase.com](https://supabase.com/pricing?sid=822889c0-432b-4f8b-b8c5-1b27d1fe6826&utm_source=openai))\n\n### 3. Aiven — Best for conventional PostgreSQL hosting\n\n- 1 GB storage.\n- 1 GB RAM.\n- 1 CPU.\n- Dedicated virtual machine.\n- Automated backups.\n- Supports extensions such as `pgvector` and PostGIS.\n- No credit card required.\n- Paid plans starting at $5/month.\n\n**Downside:** Limited to 20 connections, no built-in connection pooling, and prolonged inactivity can trigger shutdown. ([aiven.io](https://aiven.io/free-postgresql-database?utm_source=openai))\n\n### Which one should you choose?\n\n| Use case | Recommendation |\n|---|---|\n| Just need a PostgreSQL connection string | Neon |\n| FastAPI, Django, Flask or Spring Boot | Neon or Aiven |\n| Next.js or serverless applications | Neon |\n| SaaS MVP with authentication | Supabase |\n| AI application with vector search | Neon or Supabase |\n| Traditional dedicated database instance | Aiven |\n| Multiple experimental projects | Neon |\n| Low-cost upgrade path | Aiven |\n\n**My recommendation: Start with Neon.** Create a database, copy its connection string into your environment variables, and connect using your preferred PostgreSQL driver or ORM.\n\n```env\nDATABASE_URL=postgresql://user:password@host/dbname?sslmode=require\n```\n\nI'm assuming you're building a small, low-traffic prototype without strict uptime or regional hosting requirements. If you need continuously running compute or predictable dedicated resources, Aiven may be the better choice.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796158215.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 16891,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 850,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 17741
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

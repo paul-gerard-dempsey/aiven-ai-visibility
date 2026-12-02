@@ -1,0 +1,207 @@
+{
+  "id": "resp_0bf278445e829de6006b0f51d32f2487d283b760fe7965f74a",
+  "access_programs": null,
+  "created_at": 1796166099.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_0bf278445e829de6006b0f51d3ee1c87d2a5d9b541f8290a14",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:clickhouse.com Kafka ClickHouse real time dashboards Kafka Connect sink ClickPipes Kafka engine materialized views exactly once",
+          "site:clickhouse.com docs Kafka ClickPipes delivery semantics Kafka Connect sink connector"
+        ],
+        "query": "site:clickhouse.com Kafka ClickHouse real time dashboards Kafka Connect sink ClickPipes Kafka engine materialized views exactly once",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "ws_0bf278445e829de6006b0f51d619c887d2b81c6031d74ce045",
+      "action": {
+        "type": "search",
+        "queries": [
+          "site:clickhouse.com/docs clickpipes kafka at least once delivery semantics",
+          "site:clickhouse.com/docs kafka connect sink exactlyOnce async insert batch clickhouse kafka engine",
+          "site:clickhouse.com/docs incremental materialized view summingmergetree insert batch 1000 10000"
+        ],
+        "query": "site:clickhouse.com/docs clickpipes kafka at least once delivery semantics",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_0bf278445e829de6006b0f51d8615c87d2a5a23485e7e6fd32",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1198,
+              "start_index": 1111,
+              "title": "Top 10 best practices tips for ClickHouse | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/blog/10-best-practice-tips?utm_source=openai"
+            },
+            {
+              "end_index": 2399,
+              "start_index": 2320,
+              "title": "Integrating ClickHouse with Kafka | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/integrations/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 4472,
+              "start_index": 4354,
+              "title": "Announcing a New Official ClickHouse Kafka Connector | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/blog/kafka-connect-connector-clickhouse-with-exactly-once?utm_source=openai"
+            },
+            {
+              "end_index": 5756,
+              "start_index": 5645,
+              "title": "Getting started with ClickHouse? 13 mistakes and how to avoid them | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/blog/common-getting-started-issues-with-clickhouse?utm_source=openai"
+            },
+            {
+              "end_index": 7263,
+              "start_index": 7152,
+              "title": "Getting started with ClickHouse? 13 mistakes and how to avoid them | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/blog/common-getting-started-issues-with-clickhouse?utm_source=openai"
+            },
+            {
+              "end_index": 8521,
+              "start_index": 8434,
+              "title": "Top 10 best practices tips for ClickHouse | ClickHouse",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/blog/10-best-practice-tips?utm_source=openai"
+            },
+            {
+              "end_index": 10045,
+              "start_index": 9910,
+              "title": "Real-time analytics platforms: a practical comparison for 2026",
+              "type": "url_citation",
+              "url": "https://clickhouse.com/resources/engineering/real-time-analytics-platforms-a-practical-comparison?utm_source=openai"
+            }
+          ],
+          "text": "The best way to stream Kafka data into ClickHouse for real-time dashboards is to use **ClickPipes or the official ClickHouse Kafka Connect Sink, combined with incremental materialized views for real-time aggregations.**\n\nThis architecture minimizes ingestion latency, infrastructure complexity, and dashboard query times without requiring a separate stream processing framework.\n\n## 1. Recommended architecture\n\n```text\nApplications / IoT / Microservices\n                │\n                ▼\n           Apache Kafka\n                │\n                ▼\n    ClickPipes / Kafka Connect Sink\n                │\n                ▼\n      ClickHouse Raw Events Table\n                │\n       Incremental Materialized Views\n                │\n                ▼\n       Pre-aggregated Metrics Tables\n                │\n                ▼\n    Grafana / Superset / Custom Dashboard\n```\n\nStore raw events for historical analysis and debugging, while serving frequently accessed dashboard metrics from pre-aggregated tables. ClickHouse performs these aggregations as data arrives rather than waiting for scheduled processing jobs. ([clickhouse.com](https://clickhouse.com/blog/10-best-practice-tips?utm_source=openai))\n\n## 2. Choosing the right ingestion method\n\n| Method | Operational complexity | Best for |\n|---|---|---|\n| ClickPipes | Very low | ClickHouse Cloud |\n| Kafka Connect Sink | Low–medium | Self-hosted production environments |\n| Kafka Table Engine | Low | Simple ingestion pipelines |\n| Apache Flink | High | Complex stateful stream processing |\n| Custom Kafka Consumer | High | Specialized ingestion requirements |\n| Vector | Low–medium | Logs and observability |\n\n**My recommendation:**\n\n- **ClickHouse Cloud:** Use ClickPipes. Fully managed ingestion without maintaining additional connector infrastructure.\n- **Self-hosted ClickHouse:** Use the official Kafka Connect Sink. Supports independent scaling and exactly-once delivery when appropriately configured.\n- **Small deployments:** Use the native Kafka Table Engine with materialized views.\n- **Complex streaming transformations:** Use Apache Flink for stateful processing, event-time windows, or stream-to-stream joins.\n- **Logs and telemetry:** Consider Vector.\n\nClickHouse provides native Kafka integration alongside managed and connector-based ingestion options. ([clickhouse.com](https://clickhouse.com/integrations/kafka?utm_source=openai))\n\n## 3. Implementation example\n\nThe following example uses append-only application events with a dashboard displaying request volume, error rates, and average response times.\n\n### Step 1: Kafka event format\n\n```json\n{\n  \"event_id\": \"evt-123456\",\n  \"event_time\": \"2026-12-01 10:30:00\",\n  \"service\": \"payment-api\",\n  \"status_code\": 200,\n  \"latency_ms\": 125\n}\n```\n\nKafka topic: `application_events`\n\n### Step 2: Create the ClickHouse raw events table\n\n```sql\nCREATE TABLE application_events\n(\n    event_id String,\n    event_time DateTime64(3, 'UTC'),\n    service LowCardinality(String),\n    status_code UInt16,\n    latency_ms UInt32,\n    ingested_at DateTime64(3, 'UTC') DEFAULT now64(3)\n)\nENGINE = MergeTree()\nPARTITION BY toYYYYMM(event_time)\nORDER BY (service, event_time, event_id)\nTTL toDateTime(event_time) + INTERVAL 30 DAY;\n```\n\nThis schema uses monthly partitions, service-oriented sorting, and automatic expiration of raw events after 30 days. Adjust the sorting key based on your most common dashboard filters.\n\n### Step 3: Configure Kafka Connect\n\nInstall the official ClickHouse Kafka Connect Sink plugin and create a connector with a configuration similar to this:\n\n```json\n{\n  \"name\": \"clickhouse-sink\",\n  \"config\": {\n    \"connector.class\": \"com.clickhouse.kafka.connect.ClickHouseSinkConnector\",\n    \"tasks.max\": \"4\",\n    \"topics\": \"application_events\",\n    \"hostname\": \"clickhouse-server\",\n    \"port\": \"8443\",\n    \"database\": \"default\",\n    \"username\": \"kafka_ingest\",\n    \"password\": \"${secrets:clickhouse_password}\",\n    \"ssl\": \"true\",\n    \"exactlyOnce\": \"true\",\n    \"key.converter\": \"org.apache.kafka.connect.storage.StringConverter\",\n    \"value.converter\": \"org.apache.kafka.connect.json.JsonConverter\",\n    \"value.converter.schemas.enable\": \"false\",\n    \"consumer.override.max.poll.records\": \"10000\"\n  }\n}\n```\n\nThe connector supports exactly-once ingestion using consistent batches, state tracking, and ClickHouse insert deduplication. ([clickhouse.com](https://clickhouse.com/blog/kafka-connect-connector-clickhouse-with-exactly-once?utm_source=openai))\n\nThis is an illustrative configuration. The secret provider, TLS endpoint, consumer override policy, and exactly-once prerequisites must be configured for your deployment.\n\n### Step 4: Create a pre-aggregated metrics table\n\nInstead of scanning millions of raw events every time a dashboard refreshes, maintain one-minute aggregates.\n\n```sql\nCREATE TABLE service_metrics_1m\n(\n    minute DateTime('UTC'),\n    service LowCardinality(String),\n    requests UInt64,\n    errors UInt64,\n    total_latency UInt64\n)\nENGINE = SummingMergeTree()\nPARTITION BY toYYYYMM(minute)\nORDER BY (service, minute)\nTTL minute + INTERVAL 365 DAY;\n```\n\n### Step 5: Create an incremental materialized view\n\n```sql\nCREATE MATERIALIZED VIEW service_metrics_mv\nTO service_metrics_1m\nAS\nSELECT\n    toDateTime(toStartOfMinute(event_time)) AS minute,\n    service,\n    count() AS requests,\n    countIf(status_code >= 500) AS errors,\n    sum(latency_ms) AS total_latency\nFROM application_events\nGROUP BY minute, service;\n```\n\nEvery incoming batch automatically updates the aggregated metrics table. There is no need for a scheduled job. Incremental materialized views operate on newly inserted data blocks. ([clickhouse.com](https://clickhouse.com/blog/common-getting-started-issues-with-clickhouse?utm_source=openai))\n\n### Step 6: Query from Grafana\n\n```sql\nSELECT\n    minute AS time,\n    service,\n    sum(requests) AS request_count,\n    sum(errors) AS error_count,\n    round(\n        100.0 * sum(errors) / sum(requests), 2\n    ) AS error_rate,\n    round(\n        sum(total_latency) / sum(requests), 2\n    ) AS avg_latency_ms\nFROM service_metrics_1m\nWHERE minute >= now() - INTERVAL 1 HOUR\nGROUP BY minute, service\nORDER BY minute;\n```\n\nThis query operates on aggregated data rather than individual events. The `sum()` operations also ensure correct results before background table merges complete.\n\n## 4. Performance tuning\n\nUse these as initial tuning targets rather than guaranteed performance figures.\n\n| Parameter | Recommended starting point |\n|---|---|\n| Kafka partitions | 4–12 |\n| Connector tasks | 2–8, not exceeding partitions |\n| Insert batch size | 10,000–100,000 rows at sufficient volume |\n| Ingestion flush interval | 1–3 seconds |\n| Dashboard refresh | 2–5 seconds |\n| Aggregation granularity | 1 second to 1 minute |\n| Raw data retention | 7–30 days |\n| Aggregated data retention | 90–365 days |\n| End-to-end freshness target | Under 5 seconds |\n| Dashboard query latency target | Under 200 ms |\n\nClickHouse recommends batching inserts, ideally between 10,000 and 100,000 rows when throughput permits. Excessively small inserts create too many data parts and increase background merge pressure. ([clickhouse.com](https://clickhouse.com/blog/common-getting-started-issues-with-clickhouse?utm_source=openai))\n\nFor lower-volume streams, prioritize a time-based flush rather than waiting indefinitely to fill a large batch.\n\n## 5. Handling duplicates and reliability\n\nThis is one of the most important considerations when building production dashboards.\n\n| Requirement | Approach |\n|---|---|\n| Exactly-once ingestion | Official Kafka Connect Sink with exactly-once mode |\n| Duplicate event identification | Stable event IDs |\n| Eventual row deduplication | ReplacingMergeTree |\n| Malformed messages | Dead-letter queue |\n| Failed inserts | Retry with backoff |\n| Historical replay | Kafka offset management |\n| Late-arriving events | Event-time-based aggregation |\n| Schema evolution | Avro or Protobuf with Schema Registry |\n\n**Important:** Using `ReplacingMergeTree` on the raw events table does not automatically prevent duplicate counts in downstream incremental materialized views.\n\nThe materialized view processes records when they are inserted. If duplicates are removed later during background merges, the aggregated metrics are not automatically corrected. For accuracy-sensitive dashboards, ensure deduplication before aggregation or implement a reconciliation strategy. ([clickhouse.com](https://clickhouse.com/blog/10-best-practice-tips?utm_source=openai))\n\nExactly-once connector delivery also does not remove logical duplicates originally published by producers.\n\n## 6. Monitoring the pipeline\n\nMonitor all three layers of the architecture.\n\n| Component | Key metrics |\n|---|---|\n| Kafka | Consumer lag, partition throughput, retention |\n| Kafka Connect | Failed records, task status, batch latency |\n| ClickHouse | Insert latency, active parts, merge backlog, disk usage |\n| Dashboard | Query latency, concurrency, data freshness |\n| End-to-end pipeline | Event delay, ingestion delay, duplicate rate |\n\nA simple ingestion-delay monitoring query:\n\n```sql\nSELECT\n    service,\n    quantile(0.50)(\n        dateDiff('millisecond', event_time, ingested_at)\n    ) AS p50_delay_ms,\n    quantile(0.95)(\n        dateDiff('millisecond', event_time, ingested_at)\n    ) AS p95_delay_ms\nFROM application_events\nWHERE ingested_at >= now() - INTERVAL 5 MINUTE\nGROUP BY service;\n```\n\n## 7. When should you use Apache Flink?\n\nFor most real-time dashboards, you do not need Flink.\n\n```text\nKafka → ClickHouse → Materialized Views → Grafana\n```\n\nThis is sufficient for request counts, sales metrics, error rates, application monitoring, time-series analysis, and many business intelligence dashboards.\n\nIntroduce Flink when you need stateful processing, complex sessionization, event-time watermarks, stream-to-stream joins, or sophisticated event correlation. ([clickhouse.com](https://clickhouse.com/resources/engineering/real-time-analytics-platforms-a-practical-comparison?utm_source=openai))\n\n```text\nKafka → Flink → Kafka → ClickHouse → Grafana\n```\n\nAvoid introducing another distributed system unless your processing requirements justify it.\n\n## Final recommendation\n\nFor a production-grade, self-hosted real-time analytics platform, I would choose:\n\n| Layer | Technology |\n|---|---|\n| Event streaming | Apache Kafka |\n| Schema management | Schema Registry + Avro |\n| Ingestion | Official ClickHouse Kafka Connect Sink |\n| Raw storage | MergeTree |\n| Pre-aggregation | Incremental Materialized Views |\n| Metrics storage | SummingMergeTree / AggregatingMergeTree |\n| Dashboard | Grafana |\n| Infrastructure monitoring | Prometheus + Grafana |\n\nFor ClickHouse Cloud, replace Kafka Connect with ClickPipes if its delivery guarantees meet your requirements.\n\n**Assumptions and limitations:** I've assumed append-only events, a dashboard freshness requirement of a few seconds, and no complex stateful transformations. The example SQL and connector configuration have not been executed against your environment. Partition counts, retention periods, batch sizes, and latency targets are illustrative and should be validated against your event volume, message size, infrastructure, and dashboard concurrency.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166118.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 2
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 16932,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 2464,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 19396
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

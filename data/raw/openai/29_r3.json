@@ -1,0 +1,193 @@
+{
+  "id": "resp_00b397327489d000006b0f52fa572c87d2925f0b0ffa66e9d4",
+  "access_programs": null,
+  "created_at": 1796166394.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_00b397327489d000006b0f52fb022c87d2870afd7deccb19c4",
+      "action": {
+        "type": "search",
+        "queries": [
+          "Aiven Kafka vs Confluent Cloud managed Kafka pricing features tiered storage BYOC official",
+          "site:confluent.io cloud pricing Kafka clusters Flink connectors",
+          "site:aiven.io kafka pricing managed apache kafka features"
+        ],
+        "query": "Aiven Kafka vs Confluent Cloud managed Kafka pricing features tiered storage BYOC official",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_00b397327489d000006b0f52fd8a9c87d2a420e4e667bd4de1",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 1751,
+              "start_index": 1683,
+              "title": "Aiven for Apache Kafka® | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 2478,
+              "start_index": 2410,
+              "title": "Aiven for Apache Kafka® | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 2814,
+              "start_index": 2737,
+              "title": "Confluent Cloud, a Fully Managed Apache Kafka® Service",
+              "type": "url_citation",
+              "url": "https://www.confluent.io/confluent-cloud/?utm_source=openai"
+            },
+            {
+              "end_index": 3911,
+              "start_index": 3843,
+              "title": "Aiven for Apache Kafka® | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 4831,
+              "start_index": 4754,
+              "title": "Confluent Cloud, a Fully Managed Apache Kafka® Service",
+              "type": "url_citation",
+              "url": "https://www.confluent.io/confluent-cloud/?utm_source=openai"
+            },
+            {
+              "end_index": 5160,
+              "start_index": 5092,
+              "title": "Aiven for Apache Kafka® | Aiven docs",
+              "type": "url_citation",
+              "url": "https://aiven.io/docs/products/kafka?utm_source=openai"
+            },
+            {
+              "end_index": 5817,
+              "start_index": 5763,
+              "title": "Managed Apache Kafka as a service | Aiven",
+              "type": "url_citation",
+              "url": "https://aiven.io/kafka?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven is a strong choice for managed Kafka as infrastructure. Confluent is a stronger choice for Kafka as an enterprise data streaming platform.**\n\nBoth remove the operational burden of running Kafka, but they differ significantly in architecture, pricing, ecosystem, flexibility and vendor lock-in.\n\n## 1. Side-by-side comparison\n\n| Feature | Aiven | Confluent Cloud |\n|---|---|---|\n| Core offering | Managed Apache Kafka | Complete data streaming platform |\n| Kafka implementation | Upstream-oriented Apache Kafka | Cloud-optimized Kafka engine (Kora) |\n| Cloud providers | AWS, Azure, GCP | AWS, Azure, GCP |\n| Pricing | Usage-based and traditional fixed plans | Consumption and capacity-based |\n| Cost predictability | Relatively good, workload dependent | More pricing dimensions to monitor |\n| Scalability | Very good | Excellent |\n| Kafka configuration control | Generally greater, particularly Classic | More abstracted |\n| Vendor lock-in | Lower | Higher when using proprietary features |\n| Schema Registry | Karapace, open-source | Confluent Schema Registry |\n| Managed connectors | Good | Excellent |\n| Stream processing | Kafka Streams and external processing | Integrated serverless Apache Flink |\n| Data governance | Basic to moderate | Advanced |\n| Cross-region replication | MirrorMaker 2 | Cluster Linking |\n| Tiered/object storage | Supported | Supported |\n| Enterprise security | Strong | Strong, with richer governance |\n| Open-source alignment | Excellent | Good at the Kafka API level |\n| Other managed databases | PostgreSQL, MySQL, ClickHouse, Valkey, OpenSearch | Primarily streaming-focused |\n\nSources: Aiven and Confluent official product documentation. ([aiven.io](https://aiven.io/docs/products/kafka?utm_source=openai))\n\n## 2. Pricing and total cost of ownership\n\n**Potential advantage: Aiven**\n\nHistorically, Aiven's biggest advantage was its straightforward, infrastructure-based pricing model. However, that distinction has narrowed in 2026.\n\nAiven now offers two Kafka architectures:\n\n- **Standard Kafka:** Usage-based sizing, diskless topics and object storage.\n- **Classic Kafka:** Fixed infrastructure plans, local broker storage and optional tiered storage, primarily available to existing customers.\n \nNetworking is also metered under the newer pricing model. Consequently, older comparisons describing Aiven as entirely fixed-price are no longer necessarily accurate. ([aiven.io](https://aiven.io/docs/products/kafka?utm_source=openai))\n\nConfluent pricing can involve cluster capacity, ingress, egress, storage, connectors, stream processing, governance and support. Its consumption model can be attractive for smaller or variable workloads, but costs require careful monitoring as usage grows. ([confluent.io](https://www.confluent.io/confluent-cloud/?utm_source=openai))\n\nMy expected cost advantage by workload, subject to actual quotes:\n\n| Workload | Potential advantage |\n|---|---|\n| Small development environment | Aiven |\n| Small, variable production workload | Either |\n| Large, sustained Kafka traffic | Aiven |\n| High consumer fan-out | Benchmark both |\n| Long message retention | Benchmark both |\n| Heavy use of managed integrations | Confluent |\n| Complex streaming transformations | Confluent |\n| Kafka-only infrastructure | Aiven |\n| Enterprise-wide streaming platform | Confluent |\n\nConfluent may have a higher infrastructure bill while delivering a lower overall cost if its integrated services replace significant engineering work.\n\n## 3. Performance and scalability\n\n**Potential advantage: Confluent**\n\nConfluent has invested heavily in its cloud-native Kafka engine, Kora, with capabilities around elasticity, automated scaling and storage management. Aiven's newer diskless architecture also separates storage from compute, making this comparison less clear-cut than it used to be. ([aiven.io](https://aiven.io/docs/products/kafka?utm_source=openai))\n\n| Performance dimension | Preferred starting point |\n|---|---|\n| Rapidly changing traffic | Confluent |\n| Predictable, sustained traffic | Either |\n| Automatic scaling | Confluent |\n| Broker-level configuration flexibility | Aiven Classic |\n| Standard Apache Kafka behavior | Aiven |\n| Large-scale event streaming | Either |\n| Low-latency workloads | Benchmark both |\n\nI would not select either vendor based exclusively on advertised throughput. Test p99 producer latency, consumer lag, partition scaling, historical replay performance and availability during failures.\n\n## 4. Developer experience and ecosystem\n\n**Winner: Confluent**\n\nConfluent's biggest differentiator is everything surrounding Kafka. Its platform integrates managed connectors, Schema Registry, Apache Flink, monitoring, governance and enterprise streaming capabilities. ([confluent.io](https://www.confluent.io/confluent-cloud/?utm_source=openai))\n\nAiven provides the essential Kafka ecosystem, including Kafka Connect, Schema Registry, REST APIs and managed MirrorMaker 2. It is particularly attractive if you already operate your own application-level stream processing or data integration infrastructure. ([aiven.io](https://aiven.io/docs/products/kafka?utm_source=openai))\n\nFor example, if your architecture looks like this:\n\n```text\nMicroservices\n      |\n    Kafka\n      |\nConsumer microservices\n      |\n   PostgreSQL\n```\n\nI would lean toward Aiven.\n\nIf your architecture looks like this:\n\n```text\nDatabases / SaaS / CDC\n          |\n    Managed Connectors\n          |\n         Kafka\n          |\n     Apache Flink\n          |\n   Governed Data Streams\n          |\n  Snowflake / Applications\n```\n\nI would lean toward Confluent.\n\n## 5. Vendor lock-in\n\n**Winner: Aiven**\n\nAiven's emphasis on open-source components makes it attractive for organizations prioritizing portability. ([aiven.io](https://aiven.io/kafka?utm_source=openai))\n\nConfluent supports standard Kafka clients, so basic producers and consumers are generally portable. The greater migration complexity comes from adopting its broader proprietary platform capabilities.\n\n| Component | Aiven lock-in | Confluent lock-in |\n|---|---|---|\n| Kafka producers/consumers | Low | Low |\n| Schema Registry | Low | Low–moderate |\n| Kafka Connect | Low | Moderate |\n| Stream processing | Low with external tools | Moderate |\n| Data governance | Low | Higher |\n| Cross-cluster replication | Low | Moderate–high |\n| Management APIs | Moderate | Moderate |\n\nThese are qualitative assessments of migration complexity, not measured vendor benchmarks.\n\n## 6. Overall scorecard\n\nThe following scores are my qualitative assessment, rather than results from independent performance testing.\n\n| Category | Aiven | Confluent |\n|---|---:|---:|\n| Cost efficiency potential | 9/10 | 7/10 |\n| Cost predictability | 8/10 | 7/10 |\n| Scalability | 9/10 | 10/10 |\n| Operational simplicity | 9/10 | 9/10 |\n| Configuration flexibility | 9/10 | 7/10 |\n| Open-source portability | 10/10 | 7/10 |\n| Connector ecosystem | 8/10 | 10/10 |\n| Stream processing | 7/10 | 10/10 |\n| Data governance | 7/10 | 10/10 |\n| Enterprise features | 8/10 | 10/10 |\n| Multi-database ecosystem | 10/10 | 5/10 |\n\n## 7. Which should you choose?\n\n**Choose Aiven if:**\n\n- Kafka is primarily your messaging or event backbone.\n- You are building event-driven microservices.\n- Infrastructure cost optimization is a priority.\n- You want to minimize vendor lock-in.\n- You already manage stream processing independently.\n- You want Kafka, PostgreSQL, Redis-compatible caching and other databases under a single managed service provider.\n\n**Choose Confluent if:**\n\n- Kafka is a strategic enterprise-wide data platform.\n- You need extensive managed source and sink connectors.\n- You want managed Apache Flink.\n- You have complex data governance and compliance requirements.\n- You have multiple teams producing and consuming shared data streams.\n- Reducing internal data engineering effort is more important than minimizing the Kafka bill.\n\n## 8. What to compare before signing a contract\n\nRequest quotes from both vendors using the same workload assumptions.\n\n| Parameter | Example workload |\n|---|---|\n| Cloud | AWS |\n| Availability zones | 3 |\n| Average ingress | 20 MB/s |\n| Peak ingress | 100 MB/s |\n| Average egress | 60 MB/s |\n| Consumer fan-out | 3x |\n| Retention | 7 days |\n| Monthly ingress | ~52 TB |\n| Monthly egress | ~156 TB |\n| Retained data | ~12 TB |\n| Partitions | 1,000 |\n| Private networking | Required |\n| Availability SLA | 99.99% |\n| Support | 24/7 production |\n\nMake sure the quotes include storage, network transfer, private connectivity, schema registry, connectors, disaster recovery and support.\n\n**My recommendation:** For a greenfield project that simply needs reliable, production-grade managed Kafka, I would evaluate Aiven first. For an enterprise data streaming platform involving CDC, data integration, real-time processing and governance, I would evaluate Confluent first.\n\nI've assumed you're comparing fully managed production services rather than self-hosted Kafka. Without your throughput, retention, cloud region, latency requirements and negotiated pricing, there is no definitive cost or performance winner.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166410.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10846,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 2037,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 12883
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

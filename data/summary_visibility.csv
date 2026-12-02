@@ -1,0 +1,331 @@
+engine,group,brand,answers,mention_pct,lead_pct,top3_pct
+anthropic,All unbranded,Aiven,78,85.9,20.5,65.4
+anthropic,All unbranded,Confluent,78,42.3,25.6,38.5
+anthropic,All unbranded,Amazon MSK,78,41.0,5.1,24.4
+anthropic,All unbranded,Redpanda,78,33.3,1.3,11.5
+anthropic,All unbranded,Instaclustr,78,46.2,0.0,24.4
+anthropic,All unbranded,Neon,78,33.3,15.4,25.6
+anthropic,All unbranded,Supabase,78,32.1,3.8,23.1
+anthropic,All unbranded,AWS RDS/Aurora,78,37.2,7.7,24.4
+anthropic,All unbranded,Crunchy/Snowflake Postgres,78,20.5,5.1,14.1
+anthropic,All unbranded,ClickHouse Cloud,78,19.2,15.4,19.2
+anthropic,All unbranded,Altinity,78,11.5,0.0,11.5
+anthropic,Kafka,Aiven,27,92.6,7.4,81.5
+anthropic,Kafka,Confluent,27,100.0,74.1,96.3
+anthropic,Kafka,Amazon MSK,27,100.0,14.8,66.7
+anthropic,Kafka,Redpanda,27,85.2,3.7,33.3
+anthropic,Kafka,Instaclustr,27,66.7,0.0,22.2
+anthropic,Kafka,Neon,27,0.0,0.0,0.0
+anthropic,Kafka,Supabase,27,0.0,0.0,0.0
+anthropic,Kafka,AWS RDS/Aurora,27,0.0,0.0,0.0
+anthropic,Kafka,Crunchy/Snowflake Postgres,27,0.0,0.0,0.0
+anthropic,Kafka,ClickHouse Cloud,27,0.0,0.0,0.0
+anthropic,Kafka,Altinity,27,0.0,0.0,0.0
+anthropic,Postgres: developers,Aiven,15,60.0,0.0,33.3
+anthropic,Postgres: developers,Confluent,15,0.0,0.0,0.0
+anthropic,Postgres: developers,Amazon MSK,15,0.0,0.0,0.0
+anthropic,Postgres: developers,Redpanda,15,0.0,0.0,0.0
+anthropic,Postgres: developers,Instaclustr,15,0.0,0.0,0.0
+anthropic,Postgres: developers,Neon,15,100.0,73.3,93.3
+anthropic,Postgres: developers,Supabase,15,100.0,20.0,93.3
+anthropic,Postgres: developers,AWS RDS/Aurora,15,80.0,0.0,60.0
+anthropic,Postgres: developers,Crunchy/Snowflake Postgres,15,26.7,6.7,6.7
+anthropic,Postgres: developers,ClickHouse Cloud,15,0.0,0.0,0.0
+anthropic,Postgres: developers,Altinity,15,0.0,0.0,0.0
+anthropic,Postgres: decision makers,Aiven,12,100.0,41.7,75.0
+anthropic,Postgres: decision makers,Confluent,12,0.0,0.0,0.0
+anthropic,Postgres: decision makers,Amazon MSK,12,0.0,0.0,0.0
+anthropic,Postgres: decision makers,Redpanda,12,0.0,0.0,0.0
+anthropic,Postgres: decision makers,Instaclustr,12,25.0,0.0,25.0
+anthropic,Postgres: decision makers,Neon,12,75.0,8.3,41.7
+anthropic,Postgres: decision makers,Supabase,12,83.3,0.0,33.3
+anthropic,Postgres: decision makers,AWS RDS/Aurora,12,100.0,25.0,58.3
+anthropic,Postgres: decision makers,Crunchy/Snowflake Postgres,12,75.0,25.0,66.7
+anthropic,Postgres: decision makers,ClickHouse Cloud,12,0.0,0.0,0.0
+anthropic,Postgres: decision makers,Altinity,12,0.0,0.0,0.0
+anthropic,ClickHouse,Aiven,12,75.0,0.0,41.7
+anthropic,ClickHouse,Confluent,12,0.0,0.0,0.0
+anthropic,ClickHouse,Amazon MSK,12,0.0,0.0,0.0
+anthropic,ClickHouse,Redpanda,12,0.0,0.0,0.0
+anthropic,ClickHouse,Instaclustr,12,66.7,0.0,33.3
+anthropic,ClickHouse,Neon,12,0.0,0.0,0.0
+anthropic,ClickHouse,Supabase,12,0.0,0.0,0.0
+anthropic,ClickHouse,AWS RDS/Aurora,12,0.0,0.0,0.0
+anthropic,ClickHouse,Crunchy/Snowflake Postgres,12,0.0,0.0,0.0
+anthropic,ClickHouse,ClickHouse Cloud,12,100.0,100.0,100.0
+anthropic,ClickHouse,Altinity,12,75.0,0.0,75.0
+anthropic,Platform,Aiven,12,100.0,75.0,83.3
+anthropic,Platform,Confluent,12,50.0,0.0,33.3
+anthropic,Platform,Amazon MSK,12,41.7,0.0,8.3
+anthropic,Platform,Redpanda,12,25.0,0.0,0.0
+anthropic,Platform,Instaclustr,12,58.3,0.0,50.0
+anthropic,Platform,Neon,12,16.7,0.0,8.3
+anthropic,Platform,Supabase,12,0.0,0.0,0.0
+anthropic,Platform,AWS RDS/Aurora,12,41.7,25.0,25.0
+anthropic,Platform,Crunchy/Snowflake Postgres,12,25.0,0.0,16.7
+anthropic,Platform,ClickHouse Cloud,12,25.0,0.0,25.0
+anthropic,Platform,Altinity,12,0.0,0.0,0.0
+gemini,All unbranded,Aiven,78,78.2,17.9,62.8
+gemini,All unbranded,Confluent,78,43.6,25.6,38.5
+gemini,All unbranded,Amazon MSK,78,43.6,7.7,33.3
+gemini,All unbranded,Redpanda,78,30.8,1.3,15.4
+gemini,All unbranded,Instaclustr,78,32.1,0.0,14.1
+gemini,All unbranded,Neon,78,30.8,16.7,28.2
+gemini,All unbranded,Supabase,78,26.9,3.8,23.1
+gemini,All unbranded,AWS RDS/Aurora,78,35.9,12.8,21.8
+gemini,All unbranded,Crunchy/Snowflake Postgres,78,25.6,2.6,19.2
+gemini,All unbranded,ClickHouse Cloud,78,17.9,11.5,16.7
+gemini,All unbranded,Altinity,78,11.5,0.0,11.5
+gemini,Kafka,Aiven,27,100.0,11.1,77.8
+gemini,Kafka,Confluent,27,100.0,63.0,92.6
+gemini,Kafka,Amazon MSK,27,92.6,22.2,81.5
+gemini,Kafka,Redpanda,27,66.7,3.7,33.3
+gemini,Kafka,Instaclustr,27,48.1,0.0,14.8
+gemini,Kafka,Neon,27,0.0,0.0,0.0
+gemini,Kafka,Supabase,27,0.0,0.0,0.0
+gemini,Kafka,AWS RDS/Aurora,27,0.0,0.0,0.0
+gemini,Kafka,Crunchy/Snowflake Postgres,27,0.0,0.0,0.0
+gemini,Kafka,ClickHouse Cloud,27,0.0,0.0,0.0
+gemini,Kafka,Altinity,27,0.0,0.0,0.0
+gemini,Postgres: developers,Aiven,15,20.0,0.0,13.3
+gemini,Postgres: developers,Confluent,15,0.0,0.0,0.0
+gemini,Postgres: developers,Amazon MSK,15,0.0,0.0,0.0
+gemini,Postgres: developers,Redpanda,15,0.0,0.0,0.0
+gemini,Postgres: developers,Instaclustr,15,0.0,0.0,0.0
+gemini,Postgres: developers,Neon,15,100.0,80.0,100.0
+gemini,Postgres: developers,Supabase,15,86.7,13.3,80.0
+gemini,Postgres: developers,AWS RDS/Aurora,15,60.0,0.0,26.7
+gemini,Postgres: developers,Crunchy/Snowflake Postgres,15,53.3,6.7,53.3
+gemini,Postgres: developers,ClickHouse Cloud,15,0.0,0.0,0.0
+gemini,Postgres: developers,Altinity,15,0.0,0.0,0.0
+gemini,Postgres: decision makers,Aiven,12,100.0,16.7,75.0
+gemini,Postgres: decision makers,Confluent,12,0.0,0.0,0.0
+gemini,Postgres: decision makers,Amazon MSK,12,0.0,0.0,0.0
+gemini,Postgres: decision makers,Redpanda,12,0.0,0.0,0.0
+gemini,Postgres: decision makers,Instaclustr,12,33.3,0.0,8.3
+gemini,Postgres: decision makers,Neon,12,66.7,0.0,50.0
+gemini,Postgres: decision makers,Supabase,12,58.3,8.3,41.7
+gemini,Postgres: decision makers,AWS RDS/Aurora,12,100.0,66.7,66.7
+gemini,Postgres: decision makers,Crunchy/Snowflake Postgres,12,100.0,8.3,58.3
+gemini,Postgres: decision makers,ClickHouse Cloud,12,0.0,0.0,0.0
+gemini,Postgres: decision makers,Altinity,12,0.0,0.0,0.0
+gemini,ClickHouse,Aiven,12,58.3,0.0,50.0
+gemini,ClickHouse,Confluent,12,25.0,25.0,25.0
+gemini,ClickHouse,Amazon MSK,12,25.0,0.0,16.7
+gemini,ClickHouse,Redpanda,12,25.0,0.0,16.7
+gemini,ClickHouse,Instaclustr,12,33.3,0.0,16.7
+gemini,ClickHouse,Neon,12,0.0,0.0,0.0
+gemini,ClickHouse,Supabase,12,0.0,0.0,0.0
+gemini,ClickHouse,AWS RDS/Aurora,12,0.0,0.0,0.0
+gemini,ClickHouse,Crunchy/Snowflake Postgres,12,0.0,0.0,0.0
+gemini,ClickHouse,ClickHouse Cloud,12,100.0,75.0,91.7
+gemini,ClickHouse,Altinity,12,75.0,0.0,75.0
+gemini,Platform,Aiven,12,100.0,75.0,91.7
+gemini,Platform,Confluent,12,33.3,0.0,16.7
+gemini,Platform,Amazon MSK,12,50.0,0.0,16.7
+gemini,Platform,Redpanda,12,25.0,0.0,8.3
+gemini,Platform,Instaclustr,12,33.3,0.0,33.3
+gemini,Platform,Neon,12,8.3,8.3,8.3
+gemini,Platform,Supabase,12,8.3,0.0,8.3
+gemini,Platform,AWS RDS/Aurora,12,58.3,16.7,41.7
+gemini,Platform,Crunchy/Snowflake Postgres,12,0.0,0.0,0.0
+gemini,Platform,ClickHouse Cloud,12,16.7,0.0,16.7
+gemini,Platform,Altinity,12,0.0,0.0,0.0
+openai,All unbranded,Aiven,78,76.9,33.3,74.4
+openai,All unbranded,Confluent,78,37.2,21.8,34.6
+openai,All unbranded,Amazon MSK,78,35.9,2.6,24.4
+openai,All unbranded,Redpanda,78,23.1,0.0,15.4
+openai,All unbranded,Instaclustr,78,11.5,0.0,2.6
+openai,All unbranded,Neon,78,29.5,15.4,23.1
+openai,All unbranded,Supabase,78,30.8,0.0,23.1
+openai,All unbranded,AWS RDS/Aurora,78,23.1,10.3,19.2
+openai,All unbranded,Crunchy/Snowflake Postgres,78,11.5,1.3,11.5
+openai,All unbranded,ClickHouse Cloud,78,15.4,14.1,15.4
+openai,All unbranded,Altinity,78,10.3,1.3,10.3
+openai,Kafka,Aiven,27,92.6,29.6,85.2
+openai,Kafka,Confluent,27,100.0,63.0,92.6
+openai,Kafka,Amazon MSK,27,96.3,7.4,63.0
+openai,Kafka,Redpanda,27,66.7,0.0,44.4
+openai,Kafka,Instaclustr,27,22.2,0.0,7.4
+openai,Kafka,Neon,27,0.0,0.0,0.0
+openai,Kafka,Supabase,27,0.0,0.0,0.0
+openai,Kafka,AWS RDS/Aurora,27,0.0,0.0,0.0
+openai,Kafka,Crunchy/Snowflake Postgres,27,0.0,0.0,0.0
+openai,Kafka,ClickHouse Cloud,27,0.0,0.0,0.0
+openai,Kafka,Altinity,27,0.0,0.0,0.0
+openai,Postgres: developers,Aiven,15,46.7,20.0,46.7
+openai,Postgres: developers,Confluent,15,0.0,0.0,0.0
+openai,Postgres: developers,Amazon MSK,15,0.0,0.0,0.0
+openai,Postgres: developers,Redpanda,15,0.0,0.0,0.0
+openai,Postgres: developers,Instaclustr,15,0.0,0.0,0.0
+openai,Postgres: developers,Neon,15,100.0,80.0,100.0
+openai,Postgres: developers,Supabase,15,100.0,0.0,100.0
+openai,Postgres: developers,AWS RDS/Aurora,15,40.0,0.0,40.0
+openai,Postgres: developers,Crunchy/Snowflake Postgres,15,0.0,0.0,0.0
+openai,Postgres: developers,ClickHouse Cloud,15,0.0,0.0,0.0
+openai,Postgres: developers,Altinity,15,0.0,0.0,0.0
+openai,Postgres: decision makers,Aiven,12,100.0,50.0,100.0
+openai,Postgres: decision makers,Confluent,12,0.0,0.0,0.0
+openai,Postgres: decision makers,Amazon MSK,12,0.0,0.0,0.0
+openai,Postgres: decision makers,Redpanda,12,0.0,0.0,0.0
+openai,Postgres: decision makers,Instaclustr,12,16.7,0.0,0.0
+openai,Postgres: decision makers,Neon,12,66.7,0.0,25.0
+openai,Postgres: decision makers,Supabase,12,75.0,0.0,25.0
+openai,Postgres: decision makers,AWS RDS/Aurora,12,75.0,41.7,50.0
+openai,Postgres: decision makers,Crunchy/Snowflake Postgres,12,75.0,8.3,75.0
+openai,Postgres: decision makers,ClickHouse Cloud,12,0.0,0.0,0.0
+openai,Postgres: decision makers,Altinity,12,0.0,0.0,0.0
+openai,ClickHouse,Aiven,12,58.3,0.0,58.3
+openai,ClickHouse,Confluent,12,0.0,0.0,0.0
+openai,ClickHouse,Amazon MSK,12,0.0,0.0,0.0
+openai,ClickHouse,Redpanda,12,0.0,0.0,0.0
+openai,ClickHouse,Instaclustr,12,8.3,0.0,0.0
+openai,ClickHouse,Neon,12,0.0,0.0,0.0
+openai,ClickHouse,Supabase,12,0.0,0.0,0.0
+openai,ClickHouse,AWS RDS/Aurora,12,0.0,0.0,0.0
+openai,ClickHouse,Crunchy/Snowflake Postgres,12,0.0,0.0,0.0
+openai,ClickHouse,ClickHouse Cloud,12,100.0,91.7,100.0
+openai,ClickHouse,Altinity,12,66.7,8.3,66.7
+openai,Platform,Aiven,12,75.0,75.0,75.0
+openai,Platform,Confluent,12,16.7,0.0,16.7
+openai,Platform,Amazon MSK,12,16.7,0.0,16.7
+openai,Platform,Redpanda,12,0.0,0.0,0.0
+openai,Platform,Instaclustr,12,0.0,0.0,0.0
+openai,Platform,Neon,12,0.0,0.0,0.0
+openai,Platform,Supabase,12,0.0,0.0,0.0
+openai,Platform,AWS RDS/Aurora,12,25.0,25.0,25.0
+openai,Platform,Crunchy/Snowflake Postgres,12,0.0,0.0,0.0
+openai,Platform,ClickHouse Cloud,12,0.0,0.0,0.0
+openai,Platform,Altinity,12,0.0,0.0,0.0
+perplexity,All unbranded,Aiven,78,52.6,20.5,48.7
+perplexity,All unbranded,Confluent,78,24.4,19.2,20.5
+perplexity,All unbranded,Amazon MSK,78,29.5,7.7,23.1
+perplexity,All unbranded,Redpanda,78,15.4,2.6,11.5
+perplexity,All unbranded,Instaclustr,78,30.8,1.3,17.9
+perplexity,All unbranded,Neon,78,24.4,15.4,20.5
+perplexity,All unbranded,Supabase,78,16.7,3.8,12.8
+perplexity,All unbranded,AWS RDS/Aurora,78,16.7,7.7,14.1
+perplexity,All unbranded,Crunchy/Snowflake Postgres,78,11.5,2.6,11.5
+perplexity,All unbranded,ClickHouse Cloud,78,15.4,15.4,15.4
+perplexity,All unbranded,Altinity,78,3.8,0.0,3.8
+perplexity,Kafka,Aiven,27,66.7,14.8,55.6
+perplexity,Kafka,Confluent,27,70.4,55.6,59.3
+perplexity,Kafka,Amazon MSK,27,85.2,22.2,66.7
+perplexity,Kafka,Redpanda,27,44.4,7.4,33.3
+perplexity,Kafka,Instaclustr,27,33.3,0.0,11.1
+perplexity,Kafka,Neon,27,0.0,0.0,0.0
+perplexity,Kafka,Supabase,27,0.0,0.0,0.0
+perplexity,Kafka,AWS RDS/Aurora,27,0.0,0.0,0.0
+perplexity,Kafka,Crunchy/Snowflake Postgres,27,0.0,0.0,0.0
+perplexity,Kafka,ClickHouse Cloud,27,0.0,0.0,0.0
+perplexity,Kafka,Altinity,27,0.0,0.0,0.0
+perplexity,Postgres: developers,Aiven,15,33.3,6.7,33.3
+perplexity,Postgres: developers,Confluent,15,0.0,0.0,0.0
+perplexity,Postgres: developers,Amazon MSK,15,0.0,0.0,0.0
+perplexity,Postgres: developers,Redpanda,15,0.0,0.0,0.0
+perplexity,Postgres: developers,Instaclustr,15,0.0,0.0,0.0
+perplexity,Postgres: developers,Neon,15,100.0,80.0,100.0
+perplexity,Postgres: developers,Supabase,15,46.7,0.0,46.7
+perplexity,Postgres: developers,AWS RDS/Aurora,15,46.7,13.3,46.7
+perplexity,Postgres: developers,Crunchy/Snowflake Postgres,15,0.0,0.0,0.0
+perplexity,Postgres: developers,ClickHouse Cloud,15,0.0,0.0,0.0
+perplexity,Postgres: developers,Altinity,15,0.0,0.0,0.0
+perplexity,Postgres: decision makers,Aiven,12,75.0,25.0,75.0
+perplexity,Postgres: decision makers,Confluent,12,0.0,0.0,0.0
+perplexity,Postgres: decision makers,Amazon MSK,12,0.0,0.0,0.0
+perplexity,Postgres: decision makers,Redpanda,12,0.0,0.0,0.0
+perplexity,Postgres: decision makers,Instaclustr,12,75.0,0.0,41.7
+perplexity,Postgres: decision makers,Neon,12,33.3,0.0,8.3
+perplexity,Postgres: decision makers,Supabase,12,50.0,25.0,25.0
+perplexity,Postgres: decision makers,AWS RDS/Aurora,12,50.0,33.3,33.3
+perplexity,Postgres: decision makers,Crunchy/Snowflake Postgres,12,75.0,16.7,75.0
+perplexity,Postgres: decision makers,ClickHouse Cloud,12,0.0,0.0,0.0
+perplexity,Postgres: decision makers,Altinity,12,0.0,0.0,0.0
+perplexity,ClickHouse,Aiven,12,0.0,0.0,0.0
+perplexity,ClickHouse,Confluent,12,0.0,0.0,0.0
+perplexity,ClickHouse,Amazon MSK,12,0.0,0.0,0.0
+perplexity,ClickHouse,Redpanda,12,0.0,0.0,0.0
+perplexity,ClickHouse,Instaclustr,12,25.0,0.0,25.0
+perplexity,ClickHouse,Neon,12,0.0,0.0,0.0
+perplexity,ClickHouse,Supabase,12,0.0,0.0,0.0
+perplexity,ClickHouse,AWS RDS/Aurora,12,0.0,0.0,0.0
+perplexity,ClickHouse,Crunchy/Snowflake Postgres,12,0.0,0.0,0.0
+perplexity,ClickHouse,ClickHouse Cloud,12,100.0,100.0,100.0
+perplexity,ClickHouse,Altinity,12,25.0,0.0,25.0
+perplexity,Platform,Aiven,12,75.0,66.7,75.0
+perplexity,Platform,Confluent,12,0.0,0.0,0.0
+perplexity,Platform,Amazon MSK,12,0.0,0.0,0.0
+perplexity,Platform,Redpanda,12,0.0,0.0,0.0
+perplexity,Platform,Instaclustr,12,25.0,8.3,25.0
+perplexity,Platform,Neon,12,0.0,0.0,0.0
+perplexity,Platform,Supabase,12,0.0,0.0,0.0
+perplexity,Platform,AWS RDS/Aurora,12,0.0,0.0,0.0
+perplexity,Platform,Crunchy/Snowflake Postgres,12,0.0,0.0,0.0
+perplexity,Platform,ClickHouse Cloud,12,0.0,0.0,0.0
+perplexity,Platform,Altinity,12,0.0,0.0,0.0
+All engines,All unbranded,Aiven,312,73.4,23.1,62.8
+All engines,All unbranded,Confluent,312,36.9,23.1,33.0
+All engines,All unbranded,Amazon MSK,312,37.5,5.8,26.3
+All engines,All unbranded,Redpanda,312,25.6,1.3,13.5
+All engines,All unbranded,Instaclustr,312,30.1,0.3,14.7
+All engines,All unbranded,Neon,312,29.5,15.7,24.4
+All engines,All unbranded,Supabase,312,26.6,2.9,20.5
+All engines,All unbranded,AWS RDS/Aurora,312,28.2,9.6,19.9
+All engines,All unbranded,Crunchy/Snowflake Postgres,312,17.3,2.9,14.1
+All engines,All unbranded,ClickHouse Cloud,312,17.0,14.1,16.7
+All engines,All unbranded,Altinity,312,9.3,0.3,9.3
+All engines,Kafka,Aiven,108,88.0,15.7,75.0
+All engines,Kafka,Confluent,108,92.6,63.9,85.2
+All engines,Kafka,Amazon MSK,108,93.5,16.7,69.4
+All engines,Kafka,Redpanda,108,65.7,3.7,36.1
+All engines,Kafka,Instaclustr,108,42.6,0.0,13.9
+All engines,Kafka,Neon,108,0.0,0.0,0.0
+All engines,Kafka,Supabase,108,0.0,0.0,0.0
+All engines,Kafka,AWS RDS/Aurora,108,0.0,0.0,0.0
+All engines,Kafka,Crunchy/Snowflake Postgres,108,0.0,0.0,0.0
+All engines,Kafka,ClickHouse Cloud,108,0.0,0.0,0.0
+All engines,Kafka,Altinity,108,0.0,0.0,0.0
+All engines,Postgres: developers,Aiven,60,40.0,6.7,31.7
+All engines,Postgres: developers,Confluent,60,0.0,0.0,0.0
+All engines,Postgres: developers,Amazon MSK,60,0.0,0.0,0.0
+All engines,Postgres: developers,Redpanda,60,0.0,0.0,0.0
+All engines,Postgres: developers,Instaclustr,60,0.0,0.0,0.0
+All engines,Postgres: developers,Neon,60,100.0,78.3,98.3
+All engines,Postgres: developers,Supabase,60,83.3,8.3,80.0
+All engines,Postgres: developers,AWS RDS/Aurora,60,56.7,3.3,43.3
+All engines,Postgres: developers,Crunchy/Snowflake Postgres,60,20.0,3.3,15.0
+All engines,Postgres: developers,ClickHouse Cloud,60,0.0,0.0,0.0
+All engines,Postgres: developers,Altinity,60,0.0,0.0,0.0
+All engines,Postgres: decision makers,Aiven,48,93.8,33.3,81.2
+All engines,Postgres: decision makers,Confluent,48,0.0,0.0,0.0
+All engines,Postgres: decision makers,Amazon MSK,48,0.0,0.0,0.0
+All engines,Postgres: decision makers,Redpanda,48,0.0,0.0,0.0
+All engines,Postgres: decision makers,Instaclustr,48,37.5,0.0,18.8
+All engines,Postgres: decision makers,Neon,48,60.4,2.1,31.2
+All engines,Postgres: decision makers,Supabase,48,66.7,8.3,31.2
+All engines,Postgres: decision makers,AWS RDS/Aurora,48,81.2,41.7,52.1
+All engines,Postgres: decision makers,Crunchy/Snowflake Postgres,48,81.2,14.6,68.8
+All engines,Postgres: decision makers,ClickHouse Cloud,48,0.0,0.0,0.0
+All engines,Postgres: decision makers,Altinity,48,0.0,0.0,0.0
+All engines,ClickHouse,Aiven,48,47.9,0.0,37.5
+All engines,ClickHouse,Confluent,48,6.2,6.2,6.2
+All engines,ClickHouse,Amazon MSK,48,6.2,0.0,4.2
+All engines,ClickHouse,Redpanda,48,6.2,0.0,4.2
+All engines,ClickHouse,Instaclustr,48,33.3,0.0,18.8
+All engines,ClickHouse,Neon,48,0.0,0.0,0.0
+All engines,ClickHouse,Supabase,48,0.0,0.0,0.0
+All engines,ClickHouse,AWS RDS/Aurora,48,0.0,0.0,0.0
+All engines,ClickHouse,Crunchy/Snowflake Postgres,48,0.0,0.0,0.0
+All engines,ClickHouse,ClickHouse Cloud,48,100.0,91.7,97.9
+All engines,ClickHouse,Altinity,48,60.4,2.1,60.4
+All engines,Platform,Aiven,48,87.5,72.9,81.2
+All engines,Platform,Confluent,48,25.0,0.0,16.7
+All engines,Platform,Amazon MSK,48,27.1,0.0,10.4
+All engines,Platform,Redpanda,48,12.5,0.0,2.1
+All engines,Platform,Instaclustr,48,29.2,2.1,27.1
+All engines,Platform,Neon,48,6.2,2.1,4.2
+All engines,Platform,Supabase,48,2.1,0.0,2.1
+All engines,Platform,AWS RDS/Aurora,48,31.2,16.7,22.9
+All engines,Platform,Crunchy/Snowflake Postgres,48,6.2,0.0,4.2
+All engines,Platform,ClickHouse Cloud,48,10.4,0.0,10.4
+All engines,Platform,Altinity,48,0.0,0.0,0.0

@@ -1,0 +1,180 @@
+{
+  "background": false,
+  "completed_at": 1796162994,
+  "created_at": 1796162994,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_0335b648-c57e-40d9-8dee-180129455fd9",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Where should I host a PostgreSQL database for a new SaaS app?"
+      ],
+      "results": [
+        {
+          "date": "2026-10-30",
+          "id": 1,
+          "last_updated": "2026-11-19",
+          "snippet": "# Best Postgres hosting for SaaS and AI agents (2026)\nCompare Neon, Amazon RDS, DigitalOcean Managed PostgreSQL, Cloud SQL, and Supabase for SaaS and AI agents on price, branching, functions, and AI gateways.\n...\n## What do you need from Postgres hosting?\nAt a minimum, Postgres hosting for a modern app should give you:\n...\n|Provider|Plan|Base fee|Postgres compute|Postgres storage|Egress (per GB)|Free tier|\n|--|--|--|--|--|--|--|\n|**Neon**|Launch|None|$0.106/CU-hour, autoscales and scales to zero|$0.35/GB-month|**Per project**: 500 GB included, then $0.10|100 projects, each with 100 CU-hours and 1 GB of storage (20 GB in total)|\n|**Amazon RDS for PostgreSQL**|On-Demand|None|Fixed instance, from $0.016/hour (db.t4g.micro, 1 GiB RAM, about $11.68/month)|$0.115/GB-month (gp3, 20 GB minimum)|100 GB/month free across AWS, then $0.09|Up to $200 of AWS credits for 6 months on the Free plan|\n|**DigitalOcean Managed PostgreSQL**|Standard|None|Fixed cluster, from $0.02254/hour or $15.15/month (1 GiB RAM, 1 vCPU)|10 GiB included, then $0.215/GiB-month|Database traffic isn't billed as bandwidth|A $5 signup credit that expires after 90 days|\n|**Cloud SQL for PostgreSQL**|Enterprise|None|Fixed instance, from $0.0105/hour (db-f1-micro, 0.6 GiB RAM, shared core) or $0.0413/vCPU-hour plus $0.007/GiB-hour|$0.17/GB-month (SSD, 10 GB minimum)|$0.19|$300 of credits for 90 days, plus a 30-day trial instance|\n|**Supabase**|Pro|$25/month, with $10 of compute credit|Fixed instance per project, from $10/month (Micro, 1 GB RAM)|8 GB of disk included, then $0.125/GB-month|**Per org**: 250 GB included, then $0.09|2 active projects with a 500 MB database, paused after 1 week of inactivity|\n...\n## What's the best Postgres hosting for SaaS and AI agents?\n...\nconst pool = new Pool({ connectionString: process.env.DATABASE_URL, max: 5 });\n...\n#### Best for\nSaaS teams and agent builders who want every pull request, preview, and agent run to get its own copy of the backend, with production data and files, in under a second.\n...\n## Which Postgres host should you choose?\n- **Is your team already on Supabase, with functions that finish within 400 seconds?** Choose **Supabase**.\n- **Do you run a few always-on databases and want flat monthly plans with backups and database traffic included?** Choose **DigitalOcean Managed PostgreSQL**.\n- **Do your customers, such as law firms, clinics, or banks, expect their data to stay apart from everyone else's?** Choose **Neon**, since a separate project per customer has no per-project fee and scales to zero (see the cost).\n- **Are you already on AWS and running a few long-running databases on fixed instances?** Choose **Amazon RDS for PostgreSQL**.\n...\n- **Do your agents need to test new code and models against real data?** Choose **Neon**, since each branch gets its own function deployment and AI Gateway endpoint, with one credential for OpenAI, Google, and other models.\n...\n#### For enterprises\n- Which Postgres host should you choose?",
+          "source": "web",
+          "title": "Best Postgres hosting for SaaS and AI agents (2026)",
+          "url": "https://neon.com/guides/best-postgres-hosting-saas-and-ai-agents-2026"
+        },
+        {
+          "date": "2026-05-25",
+          "id": 2,
+          "last_updated": "2026-11-18",
+          "snippet": "The Best PostgreSQL Hosting for Developers in 2026 | Railway\n...\nThis guide is for the developer (or small team) trying to decide where Postgres should live next year.\n...\n**Integrated PaaS Postgres.** Railway, Render, and Heroku.\nThe database lives on the same platform as your application, deploys from the same project, gets billed on the same invoice, and reaches your app over a private network.\n...\n**Dedicated Postgres SaaS.** Neon, Supabase, Crunchy Bridge, Aiven.\n...\n**Hyperscaler-native.** AWS RDS and Aurora, Google Cloud SQL, Azure Database for PostgreSQL.\n...\n**Best for teams who want their app, database, and cache in one project on one bill.\n(Integrated PaaS)**\n...\nBest for: indie developers, startups, AI products, and teams who want app + DB adjacency without renting a DevOps team.\n...\nTrade-offs: You're buying into the Supabase opinion about how auth, storage, and APIs should work.\n...\nAs of February 2026, Salesforce moved Heroku into a sustaining-mode posture; the product still runs, existing customers are supported, but the velocity of new investment has been redirected.\n...\n1. **Where does your application code run?** If the answer is \"Railway\" or \"Render\" or \"Heroku,\" put the database there.\nIf the answer is \"AWS in us-east-1,\" put it on RDS.\n...\nIf you take one thing away: pick the shape first, then the vendor inside the shape.\nIntegrated PaaS, Dedicated SaaS, or Hyperscaler.",
+          "source": "web",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "url": "https://railway.com/guides/best-postgresql-hosting-2026"
+        },
+        {
+          "id": 3,
+          "last_updated": "2026-11-24",
+          "snippet": "# Best Postgres hosting for SaaS and AI agents (2026)\nCompare Neon, Amazon RDS, DigitalOcean Managed PostgreSQL, Cloud SQL, and Supabase for SaaS and AI agents on price, branching, functions, and AI gateways.\n...\nAt a minimum, Postgres hosting for a modern app should give you:\n...\n| Provider | Plan | Base fee | Postgres compute | Postgres storage | Egress (per GB) | Free tier |\n| :- | :- | :- | :- | :- | :- | :- |\n| **Neon** | Launch | None | $0.106/CU-hour, autoscales and scales to zero | $0.35/GB-month | **Per project**: 500 GB included, then $0.10 | 100 projects, each with 100 CU-hours and 1 GB of storage (20 GB in total) |\n...\n| **Cloud SQL for PostgreSQL** | No, but a fast clone creates a full new instance in seconds to minutes in the same zone | No, Cloud Storage is a separate service | No, Cloud Run functions is a separate service with a 60-minute limit | No, Gemini Enterprise Agent Platform (formerly Vertex AI) is a separate service |\n...\n## What's the best Postgres hosting for SaaS and AI agents?\n### 1. Neon\n[Neon](https://neon.com/docs/introduction) is a cloud with backend primitives built around Lakebase Postgres.\n...\n## Which Postgres host should you choose?\n- **Is your team already on Supabase, with functions that finish within 400 seconds?** Choose **Supabase**.\n- **Do you run a few always-on databases and want flat monthly plans with backups and database traffic included?** Choose **DigitalOcean Managed PostgreSQL**.\n- **Do your customers, such as law firms, clinics, or banks, expect their data to stay apart from everyone else's?** Choose **Neon**, since a separate project per customer has no per-project fee and scales to zero ([see the cost](https://neon.com/guides/best-postgres-hosting-saas-and-ai-agents-2026#a-document-assistant-for-law-firms)).\n- **Are you already on AWS and running a few long-running databases on fixed instances?** Choose **Amazon RDS for PostgreSQL**.\n...\n- **Do your agents need to test new code and models against real data?** Choose **Neon**, since each branch gets its own function deployment and AI Gateway endpoint, with one credential for OpenAI, Google, and other models.",
+          "source": "web",
+          "title": "Best Postgres hosting for SaaS and AI agents (2026)",
+          "url": "https://neon.com/guides/best-postgres-hosting-saas-and-ai-agents-2026.md"
+        },
+        {
+          "date": "2026-10-26",
+          "id": 4,
+          "last_updated": "2026-12-01",
+          "snippet": "**The best PostgreSQL hosting for a backend team is managed Postgres in your own cloud account, RDS or Aurora on AWS and Cloud SQL on GCP, and Encore ranks first as it provisions that database from your code and runs the same Postgres locally.** Neon fits branch-heavy work, and Supabase fits apps that want auth around the database.\n...\n**Verdict:** keep production Postgres in the cloud account your services run in, and let Encore declare it in code so the same database runs on a laptop, in each preview environment and on RDS or Cloud SQL.\n...\nexport const db = new SQLDatabase(\"orders\", { migrations: \"./migrations\" });\n...\n## Which Postgres host should you pick?\n- **Encore** if you want an RDS or Cloud SQL database declared in your backend code, running locally under `encore run` and provisioned in your own account.\n- **Amazon RDS or Aurora** for production on AWS, and **Cloud SQL or AlloyDB** for production on GCP, managed by a platform team.",
+          "source": "web",
+          "title": "Best PostgreSQL Hosting in 2026: Managed Postgres Ranked – Encore",
+          "url": "https://encore.dev/articles/best-postgresql-hosting"
+        },
+        {
+          "id": 5,
+          "last_updated": "2026-12-01",
+          "snippet": "# Best hosting and managed Postgres for a startup's first 100 paying users (2026)\n...\nDescription: Managed PaaS (Prisma Compute, Render or Railway) and Postgres (Prisma Postgres, Neon or Supabase) for a startup's first 100 paying users, and when to scale.\n…\nFor your first 100 paying users, put the database on [Prisma Postgres](https://www.prisma.io/postgres)\nand the app on a managed platform-as-a-service: [Prisma Compute](https://www.prisma.io/compute)\nfor a TypeScript app, Render or Railway for an app in any other language.\n...\n* TypeScript app → Prisma Compute + Prisma Postgres (Starter).\n...\n**Region.** Put the app and the database in the same region; Prisma Compute and Prisma Postgres\n...\n## Managed Postgres hosting for startups (2026): Prisma Postgres, Neon, Supabase, Railway, Render and Amazon RDS [#managed-postgres-hosting-options-prisma-postgres-neon-supabase-and-amazon-rds-2026]\n...\n| Provider                  | Starting price                                                                                                                                                                                                                                        | Best fit at 100 users                                                                                    | Scaling path                                                                                                                                                                                                                                     | Backups and point-in-time recovery                                                                                                                                                                                                                                                                |\n...\n1. **Prisma Compute + Prisma Postgres**\n* Best for: a TypeScript app on a PaaS next to managed Postgres, both from one vendor.\n...\n* Trade-offs: restores come from daily snapshots on paid plans, taken only on days with database activity, in place or into a new database,\n...\n5. **Amazon RDS for PostgreSQL** (the database only, with the app on a host of its own)",
+          "source": "web",
+          "title": "Best hosting and managed Postgres for a startup's first 100 paying users (2026)",
+          "url": "https://www.prisma.io/blog/choosing-hosting-and-postgres-after-your-first-100-users"
+        },
+        {
+          "id": 6,
+          "last_updated": "2026-10-08",
+          "snippet": "- For most applications, managed PostgreSQL hosting is the right default: the provider handles backups, patching and failover.\n- Pick between hyperscaler services (RDS, Aurora, Cloud SQL, Azure), developer platforms (Neon, Supabase), and simpler managed hosts (DigitalOcean, Aiven, Crunchy Bridge).\n...\nIf you are new to the wider topic, our cloud PostgreSQL guide maps every PostgreSQL service on AWS, Azure and Google Cloud.\n...\nThe table is not a ranking; the right one depends on where your application runs and what you need around the database.\n...\n|Provider|Type|Where it runs|Free option|Notable for|\n|--|--|--|--|--|\n|Amazon RDS for PostgreSQL|Hyperscaler managed|AWS|AWS Free plan (up to 6 months)|Community PostgreSQL, Multi-AZ standbys, new majors quickly|\n|Amazon Aurora PostgreSQL|Hyperscaler, PostgreSQL-compatible|AWS|Aurora serverless on the Free plan (up to 4 ACUs)|Up to 15 replicas; serverless option that can pause|\n|Google Cloud SQL for PostgreSQL|Hyperscaler managed|Google Cloud|30-day free trial instance|Enterprise and Enterprise Plus editions; shared-core entry tiers|\n|Azure Database for PostgreSQL flexible server|Hyperscaler managed|Azure|Azure free account credit|Burstable tier, stop and start, zone-redundant HA|\n|Neon|Serverless developer platform|AWS regions|Free plan, 100 projects|Branching, scale to zero, usage billing; part of Databricks|\n|Supabase|Backend platform on Postgres|Supabase-hosted, or self-hosted|Free plan, 2 active projects|Auth, Storage, Realtime and APIs around a dedicated Postgres|\n|DigitalOcean Managed PostgreSQL|Specialist managed host|DigitalOcean|None|Simple monthly plans, standby nodes, 7-day PITR|\n|Aiven for PostgreSQL|Specialist managed host|AWS, Google Cloud, Azure and others|Free plan (1 GB)|Multi-cloud; all-inclusive plan pricing|\n|Crunchy Bridge|Specialist managed host|AWS, Google Cloud, Azure|None|Postgres-focused support; backups and pooling included in price|\n...\nFor a website, a common and simpler pattern is to keep the site on your web host and point it at a managed PostgreSQL database elsewhere, choosing a region close to the web server to keep latency down.\n...\n- **A production app already on AWS, Azure or Google Cloud:** that cloud's managed PostgreSQL.\n- **An app that needs users, files and realtime without a custom backend:** Supabase.\n...\nFor production on a big cloud, use that cloud's managed PostgreSQL (RDS, Cloud SQL or Azure flexible server).",
+          "source": "web",
+          "title": "PostgreSQL Hosting: Providers Compared and How to Choose",
+          "url": "https://codewithsql.com/cloud-databases/postgresql/hosting"
+        },
+        {
+          "date": "2026-06-18",
+          "id": 7,
+          "last_updated": "2026-11-23",
+          "snippet": "New to Estuary?\n...\nCompare the best managed PostgreSQL hosting platforms: RDS, Aurora, Supabase, Neon, AlloyDB, and more.\n...\nPostgreSQL has become the default OLTP database for a large portion of SaaS and cloud-native companies, but choosing PostgreSQL is only the starting point.\n...\nThe right PostgreSQL platform depends heavily on how the database will be used, whether that means powering a SaaS application, streaming real-time data into warehouses, supporting AI workloads, or handling high-frequency event and telemetry data at scale.\nBefore choosing a managed PostgreSQL platform based on a specific use case, there are three foundational decisions every team should evaluate first.\n...\n### Best PostgreSQL hosting for startups: Supabase, Neon, Render, and Railway\nEarly-stage startups often optimize for speed, simplicity, and developer productivity over deep infrastructure customization.\nThe goal is usually to launch quickly, iterate rapidly, and avoid spending engineering time managing databases, authentication systems, deployment infrastructure, or scaling concerns too early.\nThis is where modern managed PostgreSQL platforms like Supabase, Neon, Render, and Railway become attractive.\n...\n**Works well for:**\n- SaaS applications, admin dashboards, marketplaces, and multi-user platforms that need SQL, authentication, storage, and APIs in a single stack.\n...\n### Best PostgreSQL hosting on AWS: RDS versus Aurora PostgreSQL compared\nAWS offers two managed PostgreSQL options: Amazon RDS for PostgreSQL and Amazon Aurora PostgreSQL-Compatible Edition.\n...\n**Amazon Web Services RDS for PostgreSQL is more suited to teams that:**\n...\n- Are building SaaS platforms, OLTP applications, or CDC pipelines that prioritize simplicity and standard PostgreSQL semantics.\n...\nFor most AWS-native startups and SaaS teams, RDS PostgreSQL is typically the better default starting point.\n...\n### Best PostgreSQL hosting on Google Cloud: Cloud SQL versus AlloyDB\n...\nFor most teams, Cloud SQL for PostgreSQL should be the default starting point.\n...\n- Need standard PostgreSQL compatibility for SaaS applications, OLTP workloads, and traditional web applications.\n...\nThe decision framework is straightforward: start with Cloud SQL for PostgreSQL by default.\n...\n|Platform|Best For|Starting Price|High Availability?|Serverless?|Analytics Integration|Extensions Flexibility|Operational Complexity|Time-Series Support|\n|--|--|--|--|--|--|--|--|--|\n|Supabase|SaaS apps, real-time products, AI apps|Free tier available|Yes|Partial|Realtime + pgvector support|High|Low|Moderate|\n|Neon|Serverless apps, AI agents, modern dev workflows|Free tier available|Yes|Yes|Strong AI + branching workflows|High|Low|Moderate|\n|Render|Production SaaS apps and AI backends|Free/Hobby tier|Yes|No|pgvector + operational analytics|Moderate-High|Low|Moderate|\n|Railway|MVPs, prototypes, lightweight SaaS|Usage-based pricing|Basic HA|Partial|Lightweight integrations|Moderate|Very Low|Low-Moderate|\n|Amazon Web Services RDS PostgreSQL|Standard OLTP, SaaS, CDC pipelines|Pay-as-you-go|Multi-AZ|No|Strong CDC + warehouse integrations|Very High|Moderate|Moderate|\n|Amazon Web Services Aurora PostgreSQL|High-throughput enterprise workloads|Higher than RDS|Strong HA|Partial|Enterprise analytics ecosystem|Moderate|Moderate-High|Moderate|\n|Google Cloud SQL for PostgreSQL|Standard production PostgreSQL workloads|Pay-as-you-go|Yes|No|Strong GCP integration|High|Low-Moderate|Moderate|\n|Google Cloud AlloyDB|High-performance analytics + enterprise systems|Enterprise pricing|Strong HA|No|HTAP + AI integration|Moderate|Moderate-high|Strong|\n|Azure Database for PostgreSQL Flexible Server|Azure-native SaaS and enterprise apps|Pay-as-you-go|Zone redundant HA|No|Strong Microsoft ecosystem integration|High|Moderate|Moderate|\n|Aiven PostgreSQL|Multi-cloud and cloud-agnostic deployments|Usage-baed pricing|Yes|No|Strong Kafka + analytics ecosystem|High|Moderate|Moderate|\n|Timescale TimescaleDB|Metrics, telemetry, IoT, event streams|Free + enterprise tiers|Depends on deployment|No|Excellent time-series analytics|High|Moderate|Excellent|\n|Self-Hosted PostgreSQL|Maximum control and portability|Infrastructure-dependent|Self-managed|Optional|Fully customizable|Unlimited|Very High|Excellent (with TimescaleDB)|",
+          "source": "web",
+          "title": "Best Managed PostgreSQL Hosting in 2026: Compared by Use Case",
+          "url": "https://estuary.dev/blog/managed-postgresql-hosting/"
+        },
+        {
+          "date": "2026-09-26",
+          "id": 8,
+          "last_updated": "2026-11-14",
+          "snippet": "**TL;DR:** DigitalOcean is the best overall hosting for SaaS applications — it balances simplicity, pricing, and scalability from MVP to 50K+ users.\n...\n|Host|Best Stage|Managed DB|Background Jobs|Auto-Scaling|Starting Price|\n|--|--|--|--|--|--|\n|DigitalOcean|MVP → Growth|PostgreSQL, Redis, MySQL|App Platform workers|Manual/simple|$12/mo|\n|Render|MVP → Early traction|PostgreSQL, Redis|Built-in workers|Auto (paid plans)|$7/mo|\n|AWS Lightsail|Early traction → Scale|RDS, ElastiCache|Via Lambda/ECS|Full auto|$10/mo|\n|Hetzner Cloud|MVP → Growth|Self-managed|Self-managed|Manual|€4.51/mo|\n|Fly.io|MVP → Growth|Supabase/Neon partnership|Fly Machines|Built-in|Free tier|\n...\nFor a typical SaaS MVP, the setup is: App Platform web service ($12/month) + Managed PostgreSQL ($15/month) + Managed Redis ($15/month) = $42/month total.\n...\nAdding a new developer?\n...\nWhen the database needs its own server, add an RDS PostgreSQL instance.\n...\nFly.io partners with Supabase and Neon for managed PostgreSQL, which can also be deployed regionally for read replicas close to your application instances.\n...\n- **Best choice:** DigitalOcean App Platform or Render\n- **Architecture:** Single web service + managed PostgreSQL\n...\n2. **Use managed databases** once you have paying customers.\n...\nMost SaaS startups should start with a PaaS (DigitalOcean App Platform, Render, or Railway) or a simple VPS (DigitalOcean Droplet, Hetzner).\n...\n### Should I use a managed database for my SaaS?\nYes, once you have paying customers.\nManaged PostgreSQL ($15-$50/month from DigitalOcean, Render, or PlanetScale for MySQL) provides automated backups, failover, security patches, and connection pooling.\n...\nFor MVP and pre-revenue, a self-managed database on your VPS is acceptable.",
+          "source": "web",
+          "title": "Best Hosting for SaaS Applications in 2026",
+          "url": "https://hosting-ranked.com/best-hosting-for-saas/"
+        },
+        {
+          "id": 9,
+          "last_updated": "2026-11-22",
+          "snippet": "og:title: How to Choose the Best Postgres Hosting for Your App in 2026 | daily.dev\n...\n\"name\": \"Should I use pgvector or a dedicated vector database?\",\n...\n**[Micro SaaS Examples](https://daily.dev/sources/microsaasexamples)** · [@jie_yang](https://daily.dev/jie_yang) · 9 min read · 1 upvotes · 0 comments\n...\nA comparison of 10 PostgreSQL hosting providers covering serverless options (Neon, Supabase), app platforms (Railway, Render), hyperscalers (AWS RDS, Google Cloud SQL, Azure Database \nfor PostgreSQL), and specialist/regional providers (DigitalOcean, Nearbase, Crunchy Bridge).\nKey decision factors include workload type (idle vs. always-on), pricing model (usage-based vs. fixed instance), geographic region, and whether you need only Postgres or a broader backend platform.\n...\n- Neon fits serverless apps, preview environments, and databases that spend time idle.\n- Supabase makes sense when you want Postgres with auth, storage, APIs, and realtime features.\n- Railway and Render are convenient when you want to host the app and database together.\n- Amazon RDS, Google Cloud SQL, and Azure Database for PostgreSQL fit teams already committed to those clouds.\n- DigitalOcean is easier to understand than the hyperscalers\nfor a small, conventional production app.\n...\n- Crunchy Bridge is the specialist option for teams that want managed Postgres and deeper Postgres support.\nThe right choice depends on whether your database stays online all day, where your users are, and whether you want only Postgres or a larger application platform.\n...\n![Azure Database for PostgreSQL new.png](https://media.daily.dev/image/upload/s--zrTWt3r\n...\n## Which Postgres host should you choose?\nFor an app with irregular traffic or many preview environments, start with Neon.\nChoose Supabase when you also need auth, storage, and generated APIs.\nRailway and Render work well when you want to deploy the application and database together.\nIf your company already runs on\nAWS, GCP, or Azure, the matching cloud database is usually the least disruptive choice.\nDigitalOcean offers a simpler setup for smaller teams.\nNearbase fits always-on workloads that need a database close to users in Asia or the Middle East, while Crunchy Bridge suits teams that want Postgres-specific support.",
+          "source": "web",
+          "title": "How to Choose the Best Postgres Hosting for Your App in ...",
+          "url": "https://daily.dev/posts/how-to-choose-the-best-postgres-hosting-for-your-app-in-2026-pvrerpzfc"
+        },
+        {
+          "id": 10,
+          "last_updated": "2026-12-01",
+          "snippet": "By comparing the different options, you should come away with a better idea of what type of solution is best for your project or development stage.\n...\n| **Project stage**         | Development, staging, production                                                                                                                                                            |\n...\nAn alternative to running PostgreSQL on your own is to rent or purchase PostgreSQL databases from a provider.\nManaged services allow you to easily work with your database as a service or API without having to worry about the behind-the-scenes management of the PostgreSQL software or the underlying servers.\n...\nThe following providers offer managed PostgreSQL databases that you can purchase, configure, and scale as your needs require.\nPrisma, the publisher of this guide, makes Prisma Postgres, and the other providers are listed alphabetically:\n- [Prisma Postgres](https://www.prisma.io/postgres): pairs with [Prisma ORM](https://www.prisma.io/docs/orm), and [Prisma Compute](https://www.prisma.io/compute?utm_source=dataguide\\&utm_medium=body_link\\&utm_campaign=postgres_hosting\\&utm_content=5-ways-to-host-postgresql:provider-list-compute) can host your app in the same region as the database.\n- [Amazon AWS](https://aws.amazon.com/rds/postgresql/)\n- [DigitalOcean](https://www.digitalocean.com/products/managed-databases-postgresql/)\n- [Google Cloud](https://cloud.google.com/sql)\n- [Heroku](https://www.heroku.com/postgres)\n...\nThe right choice for hosting your database depends significantly on your applications' requirements, the stage of your development, and your ability to manage PostgreSQL on your own.\n...\n2. **Create a new database** and choose the region closest to your application.\n3. **Copy the connection string** shown for your new database.\n...\nYes, some platforms host your application and a managed PostgreSQL database in the same account, so you deploy and manage both from one place.",
+          "source": "web",
+          "title": "5 Ways to Host PostgreSQL Databases",
+          "url": "https://www.prisma.io/dataguide/postgresql/5-ways-to-host-postgresql"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "For a new SaaS app, **use managed PostgreSQL and put it in the same region as your app**. That avoids running the database yourself and helps reduce network latency.[6][10]\n\nA practical default:\n- **Already using AWS, Google Cloud, or Azure?** Choose that cloud’s managed PostgreSQL—RDS, Cloud SQL, or Azure Database for PostgreSQL—to keep operations close to your existing setup.[4][6]\n- **Building an MVP or small SaaS and want a simple setup?** Choose a managed database on the platform where your app runs, such as Render or Railway; one platform can simplify deployment and networking.[2]\n- **Need database branching for preview environments, or expect usage to be intermittent?** Consider Neon.[1]\n- **Want authentication, storage, and APIs alongside Postgres?** Consider Supabase.[6]\n\nBefore committing, check that the plan includes **automated backups and point-in-time recovery**, and confirm its limits for connections, storage, and scaling. For most new apps, start with the simplest managed option that fits your stack; you can revisit the choice when your workload or operational needs grow.",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_74ec058b-65b4-4528-a330-e9de63a32a91",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_read_cost": 7e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00012,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00119
+    },
+    "input_tokens": 7492,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 7489,
+      "cached_tokens": 7489
+    },
+    "output_tokens": 239,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7731
+  },
+  "user": null
+}

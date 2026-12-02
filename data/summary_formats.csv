@@ -1,0 +1,61 @@
+slice,format,titled_citations,pct
+group: All,Comparison or best-of list,795,47.6
+group: All,Tutorial or how-to,140,8.4
+group: All,Documentation,100,6.0
+group: All,Product or pricing page,520,31.1
+group: All,Other article,115,6.9
+group: Kafka,Comparison or best-of list,315,52.1
+group: Kafka,Tutorial or how-to,58,9.6
+group: Kafka,Documentation,37,6.1
+group: Kafka,Product or pricing page,164,27.1
+group: Kafka,Other article,31,5.1
+group: Postgres: developers,Comparison or best-of list,183,57.7
+group: Postgres: developers,Tutorial or how-to,18,5.7
+group: Postgres: developers,Documentation,8,2.5
+group: Postgres: developers,Product or pricing page,93,29.3
+group: Postgres: developers,Other article,15,4.7
+group: Postgres: decision makers,Comparison or best-of list,177,62.3
+group: Postgres: decision makers,Tutorial or how-to,7,2.5
+group: Postgres: decision makers,Documentation,6,2.1
+group: Postgres: decision makers,Product or pricing page,65,22.9
+group: Postgres: decision makers,Other article,29,10.2
+group: ClickHouse,Comparison or best-of list,65,25.4
+group: ClickHouse,Tutorial or how-to,32,12.5
+group: ClickHouse,Documentation,37,14.5
+group: ClickHouse,Product or pricing page,109,42.6
+group: ClickHouse,Other article,13,5.1
+group: Platform,Comparison or best-of list,55,26.4
+group: Platform,Tutorial or how-to,25,12.0
+group: Platform,Documentation,12,5.8
+group: Platform,Product or pricing page,89,42.8
+group: Platform,Other article,27,13.0
+owner: Aiven,Comparison or best-of list,0,0.0
+owner: Aiven,Tutorial or how-to,1,1.0
+owner: Aiven,Documentation,13,12.6
+owner: Aiven,Product or pricing page,89,86.4
+owner: Aiven,Other article,0,0.0
+owner: Tracked competitors,Comparison or best-of list,209,38.9
+owner: Tracked competitors,Tutorial or how-to,38,7.1
+owner: Tracked competitors,Documentation,50,9.3
+owner: Tracked competitors,Product or pricing page,240,44.7
+owner: Tracked competitors,Other article,0,0.0
+owner: Other vendors and consultancies,Comparison or best-of list,318,54.1
+owner: Other vendors and consultancies,Tutorial or how-to,62,10.5
+owner: Other vendors and consultancies,Documentation,17,2.9
+owner: Other vendors and consultancies,Product or pricing page,191,32.5
+owner: Other vendors and consultancies,Other article,0,0.0
+owner: Third-party publishers,Comparison or best-of list,181,85.4
+owner: Third-party publishers,Tutorial or how-to,9,4.2
+owner: Third-party publishers,Documentation,0,0.0
+owner: Third-party publishers,Product or pricing page,0,0.0
+owner: Third-party publishers,Other article,22,10.4
+owner: Community and reference,Comparison or best-of list,33,36.3
+owner: Community and reference,Tutorial or how-to,8,8.8
+owner: Community and reference,Documentation,16,17.6
+owner: Community and reference,Product or pricing page,0,0.0
+owner: Community and reference,Other article,34,37.4
+owner: Other sites,Comparison or best-of list,54,38.8
+owner: Other sites,Tutorial or how-to,22,15.8
+owner: Other sites,Documentation,4,2.9
+owner: Other sites,Product or pricing page,0,0.0
+owner: Other sites,Other article,59,42.4

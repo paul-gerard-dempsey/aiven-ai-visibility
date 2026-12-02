@@ -1,0 +1,394 @@
+{
+  "id": "msg_011ChbiU1E7qt3Kx9LL8K9Je",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSnAUKEAgUGAI4AUIIdGhpbmtpbmcSDH8vQNrNetuvdsSN3RoMHE9waGlaxcyJHoIdIjCJSahZ5+X/M6Fmzw/ug4cAc6h2UFaS+In18FcRxwJ3JopmV1StPqNv9alLW1LTJicquQR62sz/j6CkFRVDYighXDzgZjaQ7wI61IzEtQ4nu0RsRtt571u5OUcxtrXBBi/i4ao4dfi+7OC2FxSggGEpbS+3IuVLE+R/k5KfJodfvISYQySKyO+66I8GiLiQmQGoCdsM8OGmXIv+VxEX2S5ibjOJ+ZbPY7Y1XmUPnr03pF4LBUlabJcJk9pYGdcNIijqT4CeskV6TALncRpt067gqrdA+lgW3QnfV6XGO1YkzqDtNh2YpgmRDsH+DglQhl+WwgVu/64ZfCtyw+cJeVrAlKaRpnv98SOwvnpbO6RvfW9OrsLpkQkqFmsdXQyzUCyqY0lSCgLz9KsXtJ+XiBspYsuyZQqJDk0R06yUCAVfpDV1yaT/5Qnsos0dX6vazytmwccbT9RmqvSuPhUiyERDpppiEW3M+BH3Y013dTfanH1OdmNJh32KquoPdXNCbFSODbVKi/+PvDyhqrjyEmygEwP1Nc4edmrtBVB9Y1CBFjblireOM/DnMeu8cuA8/ElrYd5ilxstYwpYJwocjlZ+3OvaoTl44X7jEGdxzsQLLUCMY3qMMRMf8wUXy48ZL9Gdur1yjLRwAZMRxmFQEb+NGB+7mWQ0UhOUtFZD+cpDHuMSiBF0wmmP7YMzvrtsOvtBnJCdj3iZn1fm7dVlRt1wcztRUb7pM8Irx5s6FNhunNxjlnf2R9f30KFzRj/v5xCOvPT2DuQoJVn0Z6nY0lV6rc3dhPbqIE+SSKQ61FHSTQ2AHLnPNtZnPBC2rxgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01XzQ7catm1iPNwAw5LihPiz",
+      "caller": null,
+      "input": {
+        "query": "best managed Postgres hosting for Django 2026"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": "6 days ago",
+          "title": "Best Django Hosting Providers in 2026 (Compared) · Learn",
+          "type": "web_search_result",
+          "url": "https://fly.io/learn/django-hosting/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "104 days ago",
+          "title": "Best Django Hosting 2026: Measured Sizing and Real Costs",
+          "type": "web_search_result",
+          "url": "https://findstack.com/resources/best-django-hosting"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "141 days ago",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "type": "web_search_result",
+          "url": "https://blog.railway.com/p/best-postgresql-hosting-2026"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "249 days ago",
+          "title": "7 Best Managed PostgreSQL Hosting Providers: (Oct 2026)",
+          "type": "web_search_result",
+          "url": "https://hostadvice.com/postgresql-hosting/managed/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "132 days ago",
+          "title": "Best PostgreSQL Hosting 2026: Compared by Use Case",
+          "type": "web_search_result",
+          "url": "https://swyftstack.com/blog/best-postgresql-hosting-providers"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "116 days ago",
+          "title": "Django Hosting: 7 Options Compared (2026) • Granite.so",
+          "type": "web_search_result",
+          "url": "https://granite.so/hosting/django"
+        },
+        {
+          "encrypted_content": "Eo0FCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDOWFdI3QDLm2a3U7WBoMxC9mVGuKo4NQXikcIjByNB0oSczXrDwrIh1p035J4geEm98ofqo49dol3D1g6fbRnBOjtZdNIfWHaLeFR+MqkASXIIOgWUvTMiXUs910o486UqS6dDrrJS7Aa+2ic3ki/kDJ57VvfVt9PsPxjlXZzXfMxweIz+K4tNiQFDKj2RWAvodzmLUAJ8aezOvWXwteyhZ3UImchLYXr0q1Gou9Cz1JnXW6H7lZ/tq5d8dvTaEMJGQLCcDpp8R8WgWZFBYRI+UhidYy8Yp8QjyeeRZqPZDYNYmqVKQB7VhI7DhcDE2NPF/LLcCuHAd9vy0N0cbKzzcQkzIqG3Wq/FH2yachmZboCoZUAyQP2WHvQThkqwWcgoPK164AIkgyA3wrvK2JOkJ0a+hdUAVG3MSS2aKdr3GEeGtylOilgPHUFXvRvkkWNFS9903aMLBUb7f88ja8YEgU40aVcy8fHRnfBn571f+lVauppHmQOj2ZE/oGkNhGNBLoSugK/Fm6QDMTMe1Ue7Ai+nDGmqDjPxdHef8AP6vLVvxov7Y+RrJBNxdZzJOZSZKHaXSO7HwPVn+6IbNvQ3EaE2kmMV+g8LmbJA4Bx4/Sb6DFRObfVtpNo6XPteFRgtjgjCJbOTTDWtUJLly36EJt6i6AiKn9YNR4Pf+F076zVOfZCbgg0e3yjJZOxhwzxKT8x6JYamG29v/c/nzi5/nItptbXshhlsOsiwB6GSHFOEtT9WcC00f8KP41uDhuaT6d4OGef63DiSnkiwCYH7lzO3BQeovu3SZzsfzd/uwYAw==",
+          "page_age": "126 days ago",
+          "title": "Best PostgreSQL Hosting in 2026: 16 Providers Reviewed",
+          "type": "web_search_result",
+          "url": "https://nearbase.dev/blog/best-postgres-hosting/"
+        },
+        {
+          "encrypted_content": "EuINCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDA/Gs0le0Bf2UPjLtBoMys3wWZH/9Tio3kQUIjDyvRDUbt7gynbgR8nrlGbQA+O46NMDItxnSB8CxXcFYmjitcYfBN62NROAmaJXLBgq5Qz5isOdzFTA+l5K0ErXq5Jo2t/O9kVICE1XR4RqWGa4BWlH070mMfoHDwqJfaAIbrij7VPJDoNdamPf1nJqa5KzmCeTPyEV6vVoJoAjM3DZEKQeuf9xrXzAmki7+INw+K/JikeHcDEh/2/LS3sVXyUee9HLx9LMwU7HLQRPMA56H75wo3aoGvpG+xg9Lolp601WSuQVX5zTRJeyOWQcdXDB4/kc5NRi2EW8cjm60fzZj47N9QwEDY8XUGhEtUjZ3iK2qrvb/a0w4k4kZL/PbC+YHFb1EThDyhF59F4QwTJ0EvABDNW9hFFjRTAZ9AMZTK305cu8LcJMbWPyRYzdnVcoKsSYo6H4vq2+MeJAXMaHRmzfbgdVapCrAr5hVRm4UVDes+CvblCUD67jmW3aoh9yzGkzebbxC3+JzrcN333UlKFq/OgoDYUh+WMT6Bq/iYUQ1SMpcTCdKGs3eirNeudDEBcUZkfuGEW+9zPeTBBil9XTAn1iQQYZdq3mobIr8dq+2LemTAHKFSjenuA3Lx/ATtMxSX5CIX7C99HelB691FPtdNIyyyBDbY6w2z2kAeL/wn71Fp7YVAuwR5GfdVZ9fujY3ZntQmbvB82qb1jhj5NS5yLpOWKjWpSNS4QXMqXx72PVUIYKeN6XCVUKZIStNQB0Zz//fJ4lOVOEm0mDjXTvdgyd78vF7iuvam6vtCiEMy8fIw6Wb/D4U3SvpUqLST3Rnvhq4ASs3bPBDJS4fm3YO1og7FPtlg7M+HXYNA/Cc3ilfBsKnyhClpJsAC2Pmu6uJbaxB/3GoMx6CDcf5Ygf5ez8fZ/OliPH75v1rRBC1SmD/AHTew0I8suI6Drtj6OQnOY8hbkXhpYo1Imwnvh+T6wH3OgGak4ZZPXNCD15nBc6fq09K0ErlbU9AtxWEbnOTV+OyEly2Pv0yVzC/9GE3NhU9HtzuBFfDptlSS9pOqTDoeHs8UURIsEpbaM4+5JBEqSAIf7ZXg9ex71SzAA9pMXc8hfuIKPjV/OTtBFiDxdliWS2EnLcu4olpM9c0OB+qz/F45x+BgPnFZMX+2ijFwRDp5aDdo43CQzNey39c7mkswDwRdAaCOx3rbIw8kHeuBiu7awsFBAsLP+sOkuyPJqj7sW/Y0ly4obHpKgnT8ej49X+hJpwASJM+mNZ+gZMUGGSf1s1eFZ5srgFAc/IWpN9IT68WYUS4FPPDNjkprQOXWBtw07gS7n2Uy4jc3vB4spy7MygqNe7mYayyh5HeWDDyb1EPRHLH6oaAfqW5tesqYtXw/lmqejrOhUxWM6hlAIOiS4BDgQf61rBsjMqFlhBTgYo11LUQV9Yl8xqk/b3ncuvMEgwrrQnAm05Bo+vmfPBDuSmYlvKfxKj/g828MLOz4QkBwk//lkyyHn73cXHIzt21wE1TFy+TbBp6eYJf3z9PubY+bxD4Ce9Uj4NDdsmzldpVo/ed8AQso5E3mif1ltUQolVDyyDWAQevKhwk1NLLmLdl0mZ7dcwFIAYNsnmULtn2OdmDb8XpMIx9FwNNpxucjK0XVT0hCwXhwLC1PUR+jDRb0I3m9gQJgqcs57Kb9iFIVasYsCSW2uscskRffj9xX3MslFTznRvyuhtYUQt4eP7ti+IcojYr9bW2MUAvRIoRzI3AM9gX+NtHvaGslFwwIxu4O+0aFtqJLV1+ZqrLB0qO7uKJei96ENBbdeS3oCqDOYdVZH4KmRXgfiSHbvGmmTtNU8Edc/k7Qn2wkcj2AEjfbulGTxlVhqeYE3qyMQEPkKZ4Lp5FjxmIGQ6+ieokqKYYAOPZLAlp/rdckq4lrrMMicrHoA4FcMqzQYNj0RN/svuI8J+VNwarRRE7M/iZ2bRyVnSSGQqNsvN4s0+iqfk/PiShI04a1jhUbyDy4g+CAzUxB3Vmud0ov24higNMAi+Gpy19NGNgPGojBoMC3DkouWJmtzEy9BwHQzJ6+D6WhUXskAinW4mtyNmFWk7V9FMvi4T925LiyUWlvL2iE3oaMhh+lBPsJ2ntTdCydY4ecVxJZN7ZfW4f9HicRei1GO2BgYhCXdFsypHhHxwc4BozKqm8itCUNqhPj631eXqA95E0HgaX4dxg5cvOD7MDVx7BCJyqXa6z2qxROPlHPrFLB3z9X6GmraTiRXCkdzywlneLU0ImuhC5La9wRgD",
+          "page_age": "221 days ago",
+          "title": "Best Django Hosting Providers (2026)",
+          "type": "web_search_result",
+          "url": "https://howtohosting.guide/best-managed-hosting-django/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "330 days ago",
+          "title": "Best Django Hosting Providers in 2026 2026 - HotFrameworks",
+          "type": "web_search_result",
+          "url": "https://hotframeworks.com/hosting/best-django-hosting-providers/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01XzQ7catm1iPNwAw5LihPiz",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "There isn't one best option. It depends on how much ops work you want to take on and on your budget. Here's how the main choices compare.\n\n## Managed Postgres with a simple setup (most Django apps)\n\n- **Render** is a good fit if you want a Git-push PaaS. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Managed Postgres with autoscaling storage, daily backups, point-in-time recovery on paid tiers, and read replicas. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDNTM2KSLDYuXqnc0QBoMEOkrpeOHEAXgtqaZIjAn7L59M/W+prOrv3Nwm7ZJXk547oN+HaGDfcshIGO97xoGVgbD5UCaHJ0s8gLAwb0qE9CyNCkDgzSai2DiarSkHuiZsmIYBA==",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://blog.railway.com/p/best-postgresql-hosting-2026"
+        }
+      ],
+      "text": "It offers managed Postgres with autoscaling storage, daily backups, point-in-time recovery on paid tiers, and read replicas.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Predictable instance-based pricing, which some teams prefer over Railway's usage-based model. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDElYHCOaCjBMGVSx4RoMaAJ8OBiDPgy4c5TZIjBd29A0Za232BX2iLta+ZIECTP9dse3Ks/dyS74B/u0q70kf1yLpy9emjUd3nItyNUqE5PWUayqeORRCaZ1QutGb8orShoYBA==",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://blog.railway.com/p/best-postgresql-hosting-2026"
+        }
+      ],
+      "text": "Pricing is predictable and instance-based.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " One comparison puts ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "\",\"acceptedAnswer\":{\"text\":\"As of 1 September 2026, around $30 on Render for a web service, a worker, a small Postgres and a Key Value broker.",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDA/D6PIQXomXVMhaohoMVTVLv+b4Z+ytQjACIjAqweTTyw3ug55KawSzXfPOdRqZJkw738Z1haVS/5d/Y2Rg7R9CVof71OO+yrPBRjkqFDngx3f/X+SZE/n5n6Gx66nNVRm3GAQ=",
+          "title": "Django Hosting: 7 Options Compared (2026) • Granite.so",
+          "type": "web_search_result_location",
+          "url": "https://granite.so/hosting/django"
+        }
+      ],
+      "text": "a web service, a worker, a small Postgres and a Key Value broker at around $30 a month on Render.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **DigitalOcean** is the usual all-rounder. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Best Django hosting, ranked\n\n| DigitalOcean | Cloud / PaaS | \\~$6/mo | Full (your server) | Managed Postgres | Trial credit |\n\nBest developer cloud\n...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDCoDKjlWdCNHTX7jnxoMpH1ynSH2ZC7InD3mIjCqKH4hts5c4YCDmarh1/2TTYNKN5gCAupsAnLm2wbAzPrZ+QuAikuQQbKBxDWWYFYqE0KJZhIZqvhIYs1Z1X7ACXhRvA8YBA==",
+          "title": "Best Django Hosting Providers in 2026 2026 - HotFrameworks",
+          "type": "web_search_result_location",
+          "url": "https://hotframeworks.com/hosting/best-django-hosting-providers/"
+        }
+      ],
+      "text": "It has well-regarded deployment tutorials and managed PostgreSQL. App Platform is there if you'd rather push to Git.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " One caveat on price: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## DigitalOcean – Best Developer Experience for Django\nManaged PostgreSQL now starts at **USD 15.15/mo** (1 vCPU, 1 GiB RAM, 10 GiB storage) after Dig...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJM7qKMNUognxuSvfRoMJI1dsOZGDCAWIdaJIjDFoKUW3+XFibI2LuHYFBJ6AZOU2FaYKfy+KgXrjrWP7lNy0HYgvYMq621wJtU38toqE4F3wHdqpb/1eepzyUoAEPm25wEYBA==",
+          "title": "Best Django Hosting Providers (2026)",
+          "type": "web_search_result_location",
+          "url": "https://howtohosting.guide/best-managed-hosting-django/"
+        }
+      ],
+      "text": "managed Postgres starts at about $15.15 a month (1 vCPU, 1 GiB RAM, 10 GiB storage)",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", and ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "**The managed Postgres add-on is the thing to price carefully** — $30/month for the HA tier, more than the droplet. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDNXTEkJlBoHm4VsUVhoMfIs752tL2PIuRFdjIjD3brBdi63tOzwW+pRAjCHFh9P7mx7dw+GOrNlD+F1L4fmxuaC8i6pD4oTej7qXLfcqE+gfO5Z/CUfdbx76j2tqzQg4is4YBA==",
+          "title": "Best Django Hosting 2026: Measured Sizing and Real Costs",
+          "type": "web_search_result_location",
+          "url": "https://findstack.com/resources/best-django-hosting"
+        }
+      ],
+      "text": "the HA tier is $30 a month, which is more than the droplet itself.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Fly.io** now has its own Managed Postgres, but it costs more at the start. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "The database is usually the larger line item: Render Postgres starts at $6,^[6] Heroku Essential-0 at $5, and DigitalOcean’s development database at $...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJqHaegZFeB2RA6IsBoMGPqMkxEbUjopSa1vIjBw0hKJjteDwFPYDTfrzYBXYZTK74agNYi6QzdUl9CT04L9LuuWWrP0j8xnQmnSq2IqExTShSRb3WpNqmdI74WIRc77Jw8YBA==",
+          "title": "Best Django Hosting Providers in 2026 (Compared) · Learn",
+          "type": "web_search_result_location",
+          "url": "https://fly.io/learn/django-hosting/"
+        }
+      ],
+      "text": "It starts at $38 a month for a highly available cluster with automatic backups and failover.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Fly.io wrote that source, so it's biased.\n- **Railway** has usage-based pricing and a good developer experience. Its Postgres backups are ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Provider comparison\n| Provider  | Model  | Entry price  | Backups  | The catch  |\n| --- | --- | --- | --- | --- |\n| Neon  | Serverless, usage-based...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPpShWcAj5HduDI85hoMriEC0NAXYPBNEX9/IjDd5CNMPUP3f6cuj53VwZJFZZv6urz31Qp6jVTqStGsUYVVmTmx8p8sa5NL4D5wIKQqE4Rt13LHxE5NOhV2EM+pfRvGaQQYBA==",
+          "title": "Best PostgreSQL Hosting 2026: Compared by Use Case",
+          "type": "web_search_result_location",
+          "url": "https://swyftstack.com/blog/best-postgresql-hosting-providers"
+        }
+      ],
+      "text": "manual or limited",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", so it suits side projects better than serious production.\n\n## Best pure Postgres quality\n\n- **Crunchy Bridge** is the \"boring, correct\" choice. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Crunchy Bridge\nCrunchy Data has people on staff who write parts of Postgres core. Crunchy Bridge is their managed offering, and the operational rigor ...",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGhiiSP3JArLhQ+GiRoMZnr4HL/tXa2Hto9gIjCY71Iva9tPpShWdJD7Wbd6ylvak4nytGb6Qxr/WlNvAFm5YwTPiv6snsFHZC5V84wqFT4g5ab4CLG4LaBDlzQF9UxlDmixAhgE",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://blog.railway.com/p/best-postgresql-hosting-2026"
+        }
+      ],
+      "text": "Crunchy Data has people on staff who write parts of Postgres core, and the operational rigor shows in strong defaults and good observability.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It's a good pick if the database is the critical part and you're hosting the app elsewhere.\n- **Aiven** is an option ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Aiven for PostgreSQL: one flat plan across three clouds\n#### Best for\nChoose Aiven once your workload passes the $5 to $12 entry tiers. ",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDK2sOryX24o6EJKOghoMz8hfVaR1IaCN6kLpIjAdOvebplSx8YTKQ73fRyOJQyr6ng0TKO8mLX+RZiUpwQ6JtCcWDdedCAEVrdz0AwoqE8tMDE3NeOW8etb6xe0hE3j9jV0YBA==",
+          "title": "Best PostgreSQL Hosting in 2026: 16 Providers Reviewed",
+          "type": "web_search_result_location",
+          "url": "https://nearbase.dev/blog/best-postgres-hosting/"
+        }
+      ],
+      "text": "once your workload passes the $5 to $12 entry tiers",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", and it's multi-cloud.\n\n## If you're already on a big cloud\n\n- **AWS RDS** or **Google Cloud SQL**. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "If you're running on GKE or Cloud Run, putting your database here is the correct default for the same reason RDS is correct on AWS.",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFUxzKyI3Yc6NvNU8hoMFUC5qyHF4LN2N20CIjBfyCLwg2yMS1SCSYZu8Ah6vJ91tssZFZa00pbqBJD8wD7ow8xRFwi0NdtoCpXfI0IqFEfOuZZmbGQl/8bqEYZuVaLBqeJfGAQ=",
+          "title": "The Best PostgreSQL Hosting for Developers in 2026",
+          "type": "web_search_result_location",
+          "url": "https://blog.railway.com/p/best-postgresql-hosting-2026"
+        }
+      ],
+      "text": "If you're on GKE or Cloud Run, putting your database in Cloud SQL is the correct default",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ", and RDS is the equivalent on AWS. They take more setup (VPC and IAM) and Multi-AZ roughly doubles the cost.\n\n## Cheapest option\n\n- **A VPS such as Hetzner running everything yourself.** One 8GB VPS with gunicorn, Celery, Redis and Postgres ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## What we’d actually buy\n**One 8GB VPS running everything** — gunicorn, Celery, Redis and Postgres — is the cheapest arrangement by a wide margin, an...",
+          "encrypted_index": "EpIBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDNUSCrvDB3xdPPXY/hoMmcQMH8YB1Hf2QzNAIjDeYKlxyDfCYfFJotQ94NDtWhaBkzRpQygJnBQbj6ptke+ryYvRy0Ourmmu/brIK8kqFkbPnkXqOWXKnusSrAIsLgeTAKSLwDMYBA==",
+          "title": "Best Django Hosting 2026: Measured Sizing and Real Costs",
+          "type": "web_search_result_location",
+          "url": "https://findstack.com/resources/best-django-hosting"
+        }
+      ],
+      "text": "is the cheapest arrangement by a wide margin, but you own the backups and the patching.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Watch out for backups that skip attached volumes. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Two caveats: cloud instance availability has been limited since June, and backups exclude attached Volumes — **the second one matters a lot if you put...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFoSY23LqnUwy0paChoM3qb6CB0boN2NtyfFIjDAlcbGRxSzxrOtgmP7vifITsn1W26jLAnzGGZTh/dAJUuddbk+czpEc/GrRSr6Wt8qE+iyFo6fzcSMdUGy41iDQWrCYFAYBA==",
+          "title": "Best Django Hosting 2026: Measured Sizing and Real Costs",
+          "type": "web_search_result_location",
+          "url": "https://findstack.com/resources/best-django-hosting"
+        }
+      ],
+      "text": "Hetzner backups exclude attached Volumes, which matters if you put Postgres on one.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Whatever you choose, test your restores.\n\n## Serverless / dev workloads\n\n- **Neon** works for spiky or dev workloads. Its catches are ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Provider comparison\n| Provider  | Model  | Entry price  | Backups  | The catch  |\n| --- | --- | --- | --- | --- |\n| Neon  | Serverless, usage-based...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDDwIhhfbHcpsTlWwDxoMXfeQSkzraFc7wbaUIjARWUtoDrykJcgLCqWBXYpkc/j9CsFrkxyhUwiS7O/OGcGhykNLn8irBGBFI+ue+FcqE6sSat3VDRW6lDLmvMtzxmWJd5YYBA==",
+          "title": "Best PostgreSQL Hosting 2026: Compared by Use Case",
+          "type": "web_search_result_location",
+          "url": "https://swyftstack.com/blog/best-postgresql-hosting-providers"
+        }
+      ],
+      "text": "always-on compute getting expensive, and cold starts.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Cold starts and Django's persistent connections don't always work well together.\n- **Supabase** works if you want a full backend platform. Its Pro plan has a ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Provider comparison\n| Provider  | Model  | Entry price  | Backups  | The catch  |\n| --- | --- | --- | --- | --- |\n| Neon  | Serverless, usage-based...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIt8gNoV3amqTYd5rRoMud63VmqQl1daRaTgIjBtLWi+zd8uGk47DlbT/VNqX2GhWVNzC7mQzu1mjkp/jb5LibrsaNJj9APVmZWC2KUqE953ggRRdgxcIw2e9twumNMTEucYBA==",
+          "title": "Best PostgreSQL Hosting 2026: Compared by Use Case",
+          "type": "web_search_result_location",
+          "url": "https://swyftstack.com/blog/best-postgresql-hosting-providers"
+        }
+      ],
+      "text": "$25 a month floor.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n## My recommendation\n\n- **Small to medium app, minimal ops:** Render or DigitalOcean (App Platform plus Managed Postgres).\n- **Production where the data matters most:** Crunchy Bridge, or RDS/Cloud SQL if you're already on that cloud.\n- **Tight budget and comfortable with Linux:** a Hetzner or DO droplet with Postgres and automated off-box backups, such as pgBackRest or WAL-G.\n\nDjango-specific tips:\n- Set `CONN_MAX_AGE` or use a pooler like PgBouncer. Many managed hosts cap connections.\n- Parse `DATABASE_URL` with `dj-database-url`.\n- Keep the app and database in the same region to avoid latency.\n\nMost of these sources are vendor blogs or affiliate-style comparison sites, so treat the rankings with some skepticism. Tell me your budget, traffic and whether you use Celery, and I can narrow it to one pick.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 13404,
+    "output_tokens": 1667,
+    "output_tokens_details": {
+      "thinking_tokens": 21
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

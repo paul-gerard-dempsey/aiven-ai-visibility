@@ -1,0 +1,324 @@
+{
+  "id": "msg_011ChbiBHnnuVvyQEc1ZXJcP",
+  "container": null,
+  "content": [
+    {
+      "id": "srvtoolu_012baYr7qu7upc3haNKMvJzq",
+      "caller": null,
+      "input": {
+        "query": "managed Kafka bring your own cloud BYOC providers"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Bring Your Own Cloud (BYOC) Streaming",
+          "type": "web_search_result",
+          "url": "https://www.redpanda.com/data-streaming/bring-your-own-cloud-byoc"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "685 days ago",
+          "title": "Redpanda Cloud: No-Compromise Kafka Cloud",
+          "type": "web_search_result",
+          "url": "https://www.redpanda.com/redpanda-cloud"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "808 days ago",
+          "title": "Deployment Options for Apache Kafka: Self-Managed, Fully-Managed / Serverless and BYOC (Bring Your Own Cloud) - Kai Waehner",
+          "type": "web_search_result",
+          "url": "https://www.kai-waehner.de/blog/2024/09/12/deployment-options-for-apache-kafka-self-managed-fully-managed-serverless-and-byoc-bring-your-own-cloud/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "StreamNative BYOC",
+          "type": "web_search_result",
+          "url": "https://streamnative.io/deployment/byoc"
+        },
+        {
+          "encrypted_content": "EtAKCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPYPys78XFFfj0GQ7hoMC0rs6HLN9QT82iPuIjDhbzn0Yaf/jvgOqOUb+l0O5kHNzM9V96KX/WonX3iXvZWbK/HAcY466fXr2rqLLvcq0wlJcKtJqVmJsYl2gCvAK7VbL6PTRYVwYXsOZIVxg62M03RIyLvMgJ548cnyQHNOrwDWz8ZuwDjM8JQSHNG99rgaKnVZC9npUTEofwv86aiRyX0hbCRT38KdLfk3VnJTXRWbnG8n+Fgn8qbw72ruRRcT6d91LIAqWclqcibyASBMii/A7fSobFor0Jwpios7cVlXS1Nph0XHkpZIPjdBDFWC1PZuFguLIGfdwXm6oXrR+ngp9NWk90gnHbOk1rM068THGGGdxUMwyGwECgYh03tvOan5LGcstUCIwx5WxR2fIsH5ssb1qSI+RGqc/kU197D8OOSsk43Ji+NtX5NjrJeuPOQDgv0w1qk2ZCS5s94sXUFcUY4bpSUDGptkCnXbmyd0t75QQDCVmLJiDT1LyrqD4+YbsY5fS/aGWkH5RJ2GtjyWVyWhoQCtkJrd5uD/6hKX8y4CKVHuO21gk/OG5VVYxYpQBRukcdCzF6E3ampqK34+mLY5XMhlb6nWzQ/r9ZcQkGMR+R5K96LyU7Jqvvo0Vrd1WY1qo+9ESd0l7QdUoyCiUQVBmmuYKDHsI/y2dOsuykY9ehlGpVZh7jIMmDP/bY+2uNwfx0cfsM/8O+FLebDMU4NZR/JYcgAqDv9aZMnB9U+k9hKCjT8WdTFRR9IpUDWi0nUw5d5PH7mXAPL4mhrBs8pGcRIQMkoxesjhaqyeofdaHxf0b3pengptkShUvBXZsAm8BqO0hfYkfm0jFR7pdnPl0V+Qw+lzaS6ctS4akteWUtUO/WtM7+F0nG1gOUS6gIvcoApqlFFHwGw7FKi81U8eLV4OF1wHl/Lbm8Jzetjls3s5Ihm5qYTXbH/TtiBiUhET643K+VPnUffv9PQXSSHcNDCb/8D7vISU6zJYnAdSCy4AX05NLg/u5fwLvrhC8v16Eocn7oANv7UOfMVL72Ftc4sOohRaxDnxgyk0EHCoEPCljoPk0GfF46+Xz4tvepwFETu9oT8YJuVBsnywtVuPOqVY5w3fOxjbmDUHDLE5i0p0UtLvHPNbmuXP0JJ/1OPuMqmnmsL/tYhlST/2VWytu5997HppCW6MJqdfBPwA4h9RlzlJGNOnhFD52gok8vI4//J6iLWoNZUnO3DB883BDs6r1YJCY2KuiTzoVFelX/e1PsUCfOikQpJiPFJBf1Ktexecxj+HI97DKspvohcn9za1qL/irZcHB4ZBQWzkPypbkJmRHKEQrnjn8/5At1YuVsn/GqoRVibU3ZToxcsEbjqBkZJNdR0Be3/T548U0271uI3nJev4N/ynDgtUhBD2xFQOiUzSSJjQ9KuVJGoJl/hfml1hKykO1nFaitRylVwKokPR0z3J0iUKZKBmDWlx/360EQ4K7XxLenU3b573V7J9lX/S9SKjNEznVyOd78heAefJifNOPNCg5q1b7Ciev88lh38OhSAptewQer0EvQSNOvsfyVedd/bRTWEvkKqUGppD957YDquKXLsd4aRoykG/KGIetlaMo1eJtXBh+WtyHmgebws0Od52BZ1UVvLI1PYvZdhndTx104DCIXKRPDTtSKDIW6dGc2qIiUlqcmTq3bdN0SSpC4X+PtbpmAo0ELWv+bz/fJcbfSRdB8jAzayjidLCy1SpAJ9acBgD",
+          "page_age": null,
+          "title": "StreamNative BYOC — Enterprise-Grade Data Streaming, Fully Managed in Your Cloud",
+          "type": "web_search_result",
+          "url": "https://streamnative.io/cloud/byoc"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "574 days ago",
+          "title": "BYOC Kafka Streaming - No Disks, No Ops",
+          "type": "web_search_result",
+          "url": "https://www.warpstream.com/bring-your-own-cloud-kafka-data-streaming"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "19 days ago",
+          "title": "Bring Your Own Cloud (BYOC): Is it the best of both worlds?",
+          "type": "web_search_result",
+          "url": "https://www.redpanda.com/blog/deploy-redpanda-clusters-cloud-aws-gcp"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "30 days ago",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "type": "web_search_result",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "47 days ago",
+          "title": "Kafka BYOC Options: WarpStream, Redpanda, Aiven, AceMQ",
+          "type": "web_search_result",
+          "url": "https://acemq.com/compare/kafka-byoc-options/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "49 days ago",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "tool_use_id": "srvtoolu_012baYr7qu7upc3haNKMvJzq",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "Several managed Kafka and Kafka-compatible providers offer BYOC. Some run real Apache Kafka and others run their own engine that speaks the Kafka protocol.\n\n**Real Apache Kafka**\n- **Aiven**: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "A BYOC option runs Classic Kafka in your own cloud account.\n\nIt supports AWS, Azure and Google Cloud, plus managed mirroring with MirrorMaker 2.\n\n",
+          "encrypted_index": "EpIBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDDmDKhirPw6a4A+rGxoMhIli+yCBB/lUM70kIjCcZ6O50gxIpK7EDjXFCzQdTlhcb3djhiofRdmU7DWnEAWDohG/OdNLTclONDrGGf4qFnVsqhn3W8hCfbD1MAZFeIY2QQesq7YYBA==",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "its BYOC option runs Classic Kafka in your own cloud account on AWS, Azure and Google Cloud",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ".\n- **NetApp Instaclustr**: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Instaclustr renamed its Run In Your Own Account model to BYOC and its customer-managed infrastructure model to On-Premises. BYOC deploys managed clust...",
+          "encrypted_index": "EpIBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDANHk3JN3pTUwSCfSRoMUSiOiDXbTCZ2GKj0IjA560EwcDNVhTJ7shYcVoaQpsRESKx+umO/9b8bwrLTrj//N+nlZ07/6LYI5JusqjsqFmUm7qk+WaDIqsvpJOCiC/nk08/YPFkYBA==",
+          "title": "Kafka BYOC Options: WarpStream, Redpanda, Aiven, AceMQ",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/kafka-byoc-options/"
+        }
+      ],
+      "text": "it renamed its \"Run In Your Own Account\" model to BYOC. BYOC deploys managed clusters in your cloud account on AWS, GCP or Azure. A separate On-Premises model covers infrastructure you own, including private cloud and data centres.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **AceMQ**: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "AceMQ operates Apache Kafka in your own cloud account, Kubernetes cluster or data centre as managed services at Tier 3.",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLPQ6Cw4iB9M4fZVVhoMjbICm4w0xjwyDNJmIjDH5HQIiZKsE9mI4FJrl6s+AiKaEB8xu9ftn4PQu9OEuL4MgtuxHj5doRxbo3iVRZ8qFIcyHwkiY6fnr1kFuJec0ub2TfGQGAQ=",
+          "title": "Kafka BYOC Options: WarpStream, Redpanda, Aiven, AceMQ",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/kafka-byoc-options/"
+        }
+      ],
+      "text": "it operates Apache Kafka in your own cloud account, Kubernetes cluster or data centre as a managed service.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Kafka-compatible engines (not Apache Kafka underneath)**\n- **Redpanda**: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Redpanda BYOC (Bring Your Own Cloud) is a fully managed, Kafka-compatible streaming data platform that runs inside your own cloud account (AWS, GCP, A...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDO31iwJlkn39KgZGABoM7ZG6v1e//v0B+YwwIjA1gSk6PDgRLHPaKU9p624LhKJUSND9O6xSHS27+H8YxwsGGWpaQe1op6JL4h8NzCAqE3DFqIVy5jl8t+nWjWtYjh82TaAYBA==",
+          "title": "Bring Your Own Cloud (BYOC) Streaming",
+          "type": "web_search_result_location",
+          "url": "https://www.redpanda.com/data-streaming/bring-your-own-cloud-byoc"
+        }
+      ],
+      "text": "BYOC is a fully managed, Kafka-compatible streaming platform that runs inside your own cloud account (AWS, GCP, Azure).",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It also splits the planes: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "The separation of the control plane (in **Redpanda Cloud**) and data plane (in your own cloud) allows the system to run as usual when the control plan...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDK4o5VTSPaALa3AgGBoMWqLJ3XQKOheheBD8IjB+WX9Kb2hD5bWk+k0wgCAUB7EVae26598CbpKuDgsyof6wl0V8e4qkDucfOrVgKKQqE45FxhTaXgtcpDnFlggiJT0rXNAYBA==",
+          "title": "Bring Your Own Cloud (BYOC): Is it the best of both worlds?",
+          "type": "web_search_result_location",
+          "url": "https://www.redpanda.com/blog/deploy-redpanda-clusters-cloud-aws-gcp"
+        }
+      ],
+      "text": "the control plane is in Redpanda Cloud and the data plane is in your own cloud, so the system keeps running if the control plane goes down.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **WarpStream (now part of Confluent)**: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- WarpStream provides BYOC, meaning **single-tenant service so that a customer has its own “instance” of Kafka** (to use the protocol, it is not Apach...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHAwJjJb+HRHCeTYvRoMBEtzhf9CrUc605TqIjBjbPRQaBlfpIgliLtW2gq038vUZEouHajgDrDuCya4K78HVXFys1ggd2iOQ05oLFAqFGZDX2zI6ohL9Gwq+OOyNfzLMfHjGAQ=",
+          "title": "Deployment Options for Apache Kafka: Self-Managed, Fully-Managed / Serverless and BYOC (Bring Your Own Cloud) - Kai Waehner",
+          "type": "web_search_result_location",
+          "url": "https://www.kai-waehner.de/blog/2024/09/12/deployment-options-for-apache-kafka-self-managed-fully-managed-serverless-and-byoc-bring-your-own-cloud/"
+        }
+      ],
+      "text": "it is single-tenant, so each customer has its own Kafka \"instance\", but it uses the Kafka protocol and is not Apache Kafka under the hood.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It supports ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "\",\"acceptedAnswer\":{\"text\":\"WarpStream supports AWS, GCP, Azure, Vultr, IBM, MinIO, Fly.io, Oracle, DigitalOcean, Cloudflare, and any S3-compatible ob...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJnq2hDyKbvZ98xdIBoMPopDxQGGozAqPv8RIjCiojITWf5cyNzGs3Dz3RW5RO8wLV64Okq6H0awOBv6QkXbzVMZrnQu87VOgPv8SnIqE84pEsH/Tl3fKkMKvteP0+cmTqoYBA==",
+          "title": "BYOC Kafka Streaming - No Disks, No Ops",
+          "type": "web_search_result_location",
+          "url": "https://www.warpstream.com/bring-your-own-cloud-kafka-data-streaming"
+        }
+      ],
+      "text": "AWS, GCP, Azure, Vultr, IBM, MinIO, Fly.io, Oracle, DigitalOcean, Cloudflare, and any S3-compatible object store.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **StreamNative**: it ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Enterprise-grade Data Streaming, Fully Managed in Your Cloud Run Pulsar- and Kafka-compatible streaming in your own AWS, Google Cloud, or Azure accoun...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIVmljD7WF0QoV28URoMhNu7edgqlmOfWvajIjCv3CW/5qhZ8ffp+Oh+xejMur1NmSRGqDIoSTgw/J8yuTNgu7yV3E3hoXeb75tNjOQqE172Yr+Mj1O0psQmL6aBaZ1m4mEYBA==",
+          "title": "StreamNative BYOC",
+          "type": "web_search_result_location",
+          "url": "https://streamnative.io/deployment/byoc"
+        }
+      ],
+      "text": "runs Pulsar- and Kafka-compatible streaming in your own AWS, Google Cloud, or Azure account",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "BYOC deploys in your own AWS, Google Cloud, Azure or Alibaba account, and you can choose the region within those clouds.\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEES6KiRgdpVT9jYMBoMVztc6ke4dHjQO3mTIjA07bmimukCfqrfhzFutk76tk0g18l9dMvp5h6BX6y04h9wI3NaJTYAoywUs5vd100qFE+BjLTPGRhvI6JFuwO0U4DNwO8eGAQ=",
+          "title": "StreamNative BYOC",
+          "type": "web_search_result_location",
+          "url": "https://streamnative.io/deployment/byoc"
+        }
+      ],
+      "text": "Alibaba is also supported.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Confluent**\n- Confluent Cloud itself isn't BYOC. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "For data that must stay in your account, Confluent sells WarpStream BYOC as a separate product (Confluent on BYOC).\n\n",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDK9t8KA0Hf/f0+4CzBoMI+bIt99C+n+gYhgSIjCXh2RaTRyE+FGeHXqd4h6DqONSL2qndV8C5SxWHN8+Pk/e+acYXvAzMhzl60qXU1IqFGszKIhOhF5kCIGlPYMC5JM5uCG9GAQ=",
+          "title": "Best Managed Apache Kafka Services Compared - OSO",
+          "type": "web_search_result_location",
+          "url": "https://oso.sh/blog/best-managed-kafka-services/"
+        }
+      ],
+      "text": "For data that must stay in your account, Confluent sells WarpStream BYOC as a separate product.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**Not BYOC**\n- **Amazon MSK**: ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Bring your own cloud (BYOC) | Not Confluent Cloud itself; Confluent's BYOC offer is WarpStream, a Kafka-protocol-compatible engine | Not BYOC: the b...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAXWCoakEwdgXiUGdxoMxYGF4l11s3CqFY1lIjCAsB5on8pha1v1v8TR0XwIrXJMVAkM9++m9hRISn8SZNXHXi1KtNS0KkYq7Q7+iAgqE9Gdh1Ahlk+s72bcC0/Kk32ydloYBA==",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        }
+      ],
+      "text": "the brokers sit in your AWS account, but AWS runs them as its own service",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". Comparison sites treat it as a baseline rather than true BYOC.\n\nCheck the details with each vendor before you decide. The BYOC models differ in how much access the vendor has to your account and in which clouds and regions are supported. I found these details mostly in vendor and consultancy comparison pages.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 15149,
+    "output_tokens": 1074,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

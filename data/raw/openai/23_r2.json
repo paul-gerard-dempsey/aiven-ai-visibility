@@ -1,0 +1,149 @@
+{
+  "id": "resp_03a4df19ada72a47006b0f521a281c87d295deff7019e82e90",
+  "access_programs": null,
+  "created_at": 1796166170.0,
+  "error": null,
+  "incomplete_details": null,
+  "instructions": null,
+  "metadata": {},
+  "model": "chat-latest",
+  "object": "response",
+  "output": [
+    {
+      "id": "ws_03a4df19ada72a47006b0f521b636487d2b48105a4b43d279d",
+      "action": {
+        "type": "search",
+        "queries": [
+          "data platform Kafka Postgres ClickHouse AWS GCP Azure Aiven"
+        ],
+        "query": "data platform Kafka Postgres ClickHouse AWS GCP Azure Aiven",
+        "sources": null
+      },
+      "status": "completed",
+      "type": "web_search_call"
+    },
+    {
+      "id": "msg_03a4df19ada72a47006b0f521d6bc087d29af9bd7536422d89",
+      "content": [
+        {
+          "annotations": [
+            {
+              "end_index": 835,
+              "start_index": 786,
+              "title": "Aiven - Your AI-ready Open Source Data Platform",
+              "type": "url_citation",
+              "url": "https://aiven.io/?utm_source=openai"
+            }
+          ],
+          "text": "**Aiven** is the data platform you're looking for. It provides fully managed open-source data services across Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Azure.\n\nIts core offerings include:\n\n- **Apache Kafka** — real-time event streaming and data pipelines.\n- **PostgreSQL (Postgres)** — relational databases and transactional workloads.\n- **ClickHouse** — high-performance, real-time analytical workloads (OLAP).\n- **OpenSearch** — search and log analytics.\n- **Valkey** — in-memory caching.\n- **MySQL** — relational database management.\n\nAiven provides unified management, automated backups, infrastructure provisioning, monitoring, scaling, and security. It also supports Bring Your Own Cloud (BYOC), allowing services to run within your own cloud account. ([aiven.io](https://aiven.io/?utm_source=openai))\n\nI've verified the platform against Aiven's official website. Individual service and deployment availability may vary by cloud region and subscription plan.",
+          "type": "output_text",
+          "logprobs": []
+        }
+      ],
+      "role": "assistant",
+      "status": "completed",
+      "type": "message",
+      "phase": null
+    }
+  ],
+  "parallel_tool_calls": true,
+  "temperature": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "external_web_access": null,
+      "filters": null,
+      "search_context_size": "medium",
+      "user_location": {
+        "city": null,
+        "country": "US",
+        "region": null,
+        "timezone": null,
+        "type": "approximate"
+      },
+      "return_token_budget": "default",
+      "search_content_types": [
+        "text"
+      ]
+    }
+  ],
+  "top_p": 0.98,
+  "background": false,
+  "completed_at": 1796166174.0,
+  "conversation": null,
+  "image": {
+    "context_compression": "disabled"
+  },
+  "input_transformations": [],
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "moderation": null,
+  "previous_response_id": null,
+  "prompt": null,
+  "prompt_cache_diagnostics": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+    "context": "current_turn",
+    "effort": "medium",
+    "generate_summary": null,
+    "mode": "standard",
+    "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "status": "completed",
+  "text": {
+    "format": {
+      "type": "text"
+    },
+    "verbosity": "medium"
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "cached_tokens": null,
+      "cached_tokens_details": null,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      }
+    },
+    "web_search": {
+      "num_requests": 1
+    }
+  },
+  "top_logprobs": 0,
+  "truncation": "disabled",
+  "usage": {
+    "input_tokens": 10739,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 4352,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 214,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 10953
+  },
+  "user": null,
+  "billing": {
+    "payer": "developer"
+  },
+  "frequency_penalty": 0.0,
+  "presence_penalty": 0.0,
+  "store": true
+}

@@ -1,0 +1,186 @@
+{
+  "background": false,
+  "completed_at": 1796163179,
+  "created_at": 1796163179,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_5a905970-af34-49fd-b9f3-7bf783bf2586",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Does Aiven have a free tier, and what are its limits?"
+      ],
+      "results": [
+        {
+          "date": "2026-11-06",
+          "id": 1,
+          "last_updated": "2026-11-07",
+          "snippet": "Service pricing | Aiven docs\n# Service pricing\n...\n### Free tier ​\nThe Free tier is available for the following service types:\n- Aiven for Apache Kafka®\n- Aiven for OpenSearch®\n- Aiven for PostgreSQL®\n- Aiven for Valkey™\nYou don't need a credit card to create a free service\nand you can use them indefinitely free of charge.\nFree services do not have any time limitations.\nHowever, Aiven reserves the right to:\n- Power off free services with no initial usage within the first few hours after\nthe service is running.\nYou can\npower them back on at any time.\n- Power off free services with no continuative activity on the service.\nA notification is sent before the service is powered off.\nYou can\npower them back on at any time.\n- Shut down services if Aiven believes they violate the\nacceptable use policy.\n- Change the cloud provider, region, or configuration at any time.\nYou can run free services alongside a free trial\nwithout affecting your trial credits.\nFree services also continue running after\nyour trial has expired.\nYou can upgrade your free service to a paid plan at any time\nby adding a payment method to the project's billing group.\n### Developer tier ​\nDeveloper tier plans, pricing, and limits vary by product.\n...\nAiven for Apache Kafka® has a separate Developer tier paid plan for development and testing, with its own throughput, storage, retention, and pricing.\n...\nThe Aiven for ClickHouse Developer tier includes:\n- Single node\n- 2 shared vCPUs\n- 4 GB RAM\n...\n- Basic tier support\nLimitations of the Aiven for ClickHouse Developer tier are:\n- DigitalOcean only\n- No VPC peering\n- No static IPs\n- No storage expansion or tiered storage\n- No high availability or SLA\n- No forking\n...\nThe Aiven for OpenSearch Developer tier includes:\n- Single node\n- 1 CPU per virtual machine\n...\nLimitations of the Aiven for OpenSearch Developer tier are:\n- No choice of cloud provider or specific cloud region\n- Cannot create the service in a VPC\n- No static IPs\n- No dynamic disk scaling\n- No forking\n...\nThe Developer tier is available for Aiven for PostgreSQL® and Aiven for MySQL® services,\n...\nLimitations of the Developer tier are:\n- No choice of cloud provider or specific cloud region\n- Cannot create the service in a VPC\n...\nLimitations of the Aiven for Valkey Developer tier are:\n- No choice of cloud provider or specific cloud region\n- Cannot create services in VPCs\n- No static IPs\n- No integrations\n- No forking\n...\nAiven offers a free trial for 30 days with credits you can use to explore\nthe Aiven Platform.\n...\nTrials include:\n- Up to 10 VMs\n- 1 Virtual Private Cloud (VPC)\n- Up to 10 VPC peering connections",
+          "source": "web",
+          "title": "Service pricing | Aiven docs",
+          "url": "https://aiven.io/docs/platform/concepts/service-pricing"
+        },
+        {
+          "date": "2026-04-15",
+          "id": 2,
+          "last_updated": "2026-11-10",
+          "snippet": "Free Cloud Database & Streaming: Kafka, PG & OpenSearch\n# Aiven Free Tier\nDeploy fully managed PostgreSQL®, Apache Kafka®, OpenSearch® and Valkey® in minutes.\nAlways free, and using the same infrastructure as our paid plans.\n## What Is the Aiven Free Tier?\nGet the full Aiven experience without a credit card.\nThe Free Tier gives you always-on, managed infrastructure for learning, building prototypes, and running small workloads.\nAlways-free plans\nNo 30-day trial, no expiry\n...\nBuilt on the same infrastructure and platform as paid plans, with capped resources\n...\nEvery free managed database ships with managed infrastructure, monitoring, and automated upgrades with no configuration required.\n| |Best for|Free resources|Link|\n|--|--|--|--|\n|##### PostgreSQL|###### Apps & analytics|1GB Storage, 1GB RAM, network costs|→ View Free PostgreSQL|\n|##### Apache Kafka|###### Event streaming|Up to 250 kb/s data IN and OUT, retention up to 3 days|→ View Free Kafka|\n|##### OpenSearch|###### Vector search, RAG & AI agents|20GB Storage, 4GB RAM, up to 20 shards|→ View Free OpenSearch|\n|##### Valkey|###### Caching, message queuing, session storage|1GB RAM, network costs|→ View Free Valkey|\n...\nThe Aiven Free Tier is always free: there's no trial period and no expiry date.\nYou can keep using your free services for as long as you like.\n...\nYes, it’s free forever.\nNo credit card or payment details are required, and you will never be charged automatically.\n...\nPaid plans offer more compute, storage, higher-availability configurations, and priority support.\nFree Tier services use the same underlying infrastructure but with capped resources.\n### What are the resource limits of Aiven Free Tier (CPU, RAM, storage)?\nResource limits vary by service.\nEach service page (PostgreSQL, Valkey, OpenSearch, Kafka) lists the exact CPU, RAM, and storage allocations available on the free plan.\n### Are there usage or traffic limits?\nYes.\nFree Tier services include capped throughput and connection limits appropriate for development and small workloads.\n...\nEach Aiven account can run one free service per service type (for example, one free PostgreSQL, one free OpenSearch, one free Kafka).",
+          "source": "web",
+          "title": "Free Cloud Database & Streaming",
+          "url": "https://aiven.io/free-tier"
+        },
+        {
+          "date": "2026-10-21",
+          "id": 3,
+          "last_updated": "2026-11-30",
+          "snippet": "# Plans & Pricing\n...\n## Valkey™\nAmazon Web ServicesDigitalOceanGoogle CloudMicrosoft AzureOVHUpCloud\n- ### Free\n$0/month\n- 1 dedicated VM\n- 2 CPU per VM\n- 1 GB RAM per VM\n- Cannot select a specific cloud or region\n- No integrations or connection pooling\n...\nData retention is only limited by storage, with the exception of Free plan.\n...\n|Valkey™|Free$0/month|Hobbyiststarting from$25/month|Startupstarting from$25/month|Businessstarting from$50/month|Premiumstarting from$75/month|\n|--|--|--|--|--|--|\n|Dedicated VMs|1|1|1|2|3|\n|CPU per VM|2|2|2-32|2-32|2-32|\n|RAM per VM|1 GB|1 GB|1-256 GB|1-256 GB|1-256 GB|\n|Clouds|Limited|Amazon Web Services, DigitalOcean, Google Cloud, OVH, UpCloud|Amazon Web Services, DigitalOcean, Google Cloud, OVH, UpCloud|Amazon Web Services, DigitalOcean, Google Cloud, OVH, UpCloud|Amazon Web Services, DigitalOcean, Google Cloud, OVH, UpCloud|\n|All networking cost included| | | | | |\n|Seamless upgrade/downgrade to other plans| | | | | |\n|One-click version upgrade| | | | | |\n|Performance graphs| | | | | |\n|Data encrypted on disk and network| | | | | |\n|Automatic backups to a remote location| | | | | |\n|Backups|Single backup only for disaster recovery|Single backup only for disaster recovery|1 day|3 days|13 days|\n|Continuous verified data restoration| | | | | |\n|VPC peering in AWS, GCP, and Microsoft Azure| | | | | |\n|High availabilityAutomatic failover to another node in case of a node failure| | | | | |\n|SupportOffers three additional support tiers with separate charge that include faster response times and phone support|Support via documentation|Support through email with best-effort responses during the same or next business day|Support through email with best-effort responses during the same or next business day|Support through email with best-effort responses during the same or next business day|Support through email with best-effort responses during the same or next business day|\n| |Get building|Get building|Get building|Get building| |\n...\n## Frequently asked questions\n### Why does Aiven have different pricing plans?\n|Environment or workload|Recommended plan type|When to select|\n|--|--|--|\n|Learning, demos, tutorials|Free|A real Aiven experience at no cost.|\n|Development|Developer|Affordable, non-production managed service. Ideal for experimenting and prototyping.|\n|Production|Startup|Best for lightweight staging or smaller workloads.|\n|Production|Business|Choose the Business plan when high availability and greater throughput matter.|\n|Production|Premium|Optimized performance, speed, and availability for enterprise-grade work.|\n...\n### Does Aiven offer a free plan?\nYes.\nFree plans are available for PostgreSQL®, OpenSearch, Kafka, and Valkey™.\nThey are ideal for learning, prototypes, demos, and early evaluation before moving to a paid plan.\nFree plans include capped resources and access to the Aiven experience, including management through the Console, CLI, API, Terraform Provider, plus metrics and logs.\nFree plans do not have any time limitations.\nHowever, Aiven reserves the right to shut down services if we believe they violate the acceptable use policy or are unused for an extended period of time.\n...\nIf you need more memory or access to more advanced features, try a free 30-day trial.\n...\n### How does Aiven pricing compare to service-specific vendors?\nIf you use Confluent for Kafka, you still need a separate contract for your database, your search layer, and your caching layer, each with its own support line, pricing model, and renewal cycle.",
+          "source": "web",
+          "title": "Aiven - Your AI-ready Open Source Data Platform",
+          "url": "https://aiven.io/pricing/valkey?cloud=Amazon+Web+Services&region=aws-us-east-1"
+        },
+        {
+          "date": "2023-12-14",
+          "id": 4,
+          "last_updated": "2026-11-10",
+          "snippet": "Free PostgreSQL® Database, No Credit Card - Aiven\n# Free managed PostgreSQL® database\n...\n## What's included\nAiven offers a fully managed, always-free PostgreSQL cloud database.\nIt includes 1GB of storage, 1GB of RAM, and 1 CPU per virtual machine.\nIt requires no credit card to sign up, has no time limits, and includes automated backups, network costs, and popular extensions like PostGIS.\n...\n## Free plan limits at a glance\n- 1 GB storage, 1 GB RAM, 1 CPU per VM\n- Single-node (no high availability)\n- Support via documentation only (no ticket or chat support)\n- Service powers off after a period of inactivity (you'll be notified by email and in-platform beforehand)\n...\nGive each service its own dedicated Postgres instance to test integrations and data flows in isolation from production.\n...\n## Free PostgreSQL® tier resource limits\nWith Aiven's free hosted PostgreSQL® plan, you operate on an exclusive virtual machine, ensuring there is no sharing of resources and no disturbances from other users.\n...\n|Feature| |\n|--|--|\n|Dedicated VMs|1|\n|CPU per VM|1|\n|RAM per VM|1 GB|\n|Total storage|1 GB|\n|Cloud|Selected cloud regions around the world|\n|All networking costs included|✓|\n|Seamless upgrade to other plans|✓|\n|One-click version upgrade|✓|\n|Performance graphs|✓|\n|Data encrypted on disk and network|✓|\n|Backups for disaster recovery|✓|\n|AI-driven optimization recommendations|✓|\n|Support|Support via documentation|\n...\nYes.\nAiven offers a free tier with no hidden fees, allowing you to use a managed PostgreSQL instance with defined resource limits at zero cost.\n...\n### What limitations does Aiven’s free PostgreSQL® plan have?\nThe free plan includes 1 GB storage, 1 GB RAM, and 1 CPU on a single node (no high availability), with support via documentation.\nIt's free indefinitely with no time limit, but the service is automatically powered off after a period of inactivity — you'll be notified in advance by email and in the Aiven platform.\nIt isn't recommended for high-traffic production workloads; upgrade for more resources, high availability, and full support.",
+          "source": "web",
+          "title": "Introducing free plans for PostgreSQL®, MySQL and Redis",
+          "url": "https://aiven.io/free-postgresql-database"
+        },
+        {
+          "date": "2026-10-21",
+          "id": 5,
+          "last_updated": "2026-11-21",
+          "snippet": "# Plans & Pricing\n...\n## Apache Kafka®\n- ### Free\n$0/month\nExplore Aiven-managed Kafka at no cost, the real service, not a sandbox.\n- Up to 250 KiB/s throughput\n- Retention up to 3 days\n- Up to 5 topics, each with two partitions\n- Schema Registry and REST proxy included\n...\nData retention is only limited by storage, with the exception of Free plan.\n...\n|Apache Kafka®|Free|Developer|Professional|\n|--|--|--|--|\n|Dedicated VMs| | | |\n|Cloud Deployment|Limited|Limited|Region specific: AWS, Azure, GCP|\n|Diskless topics| | |From 10 MB/s ingress|\n|One click version upgrade| | |From 10 MB/s ingress|\n|Performance graphs| | | |\n|Data encrypted on disk and network| | | |\n|Kafka REST| | | |\n|Schema RegistryRegistry for storing Kafka message schemas| | | |\n|High availabilityAutomatic failover to another node in case of a node failure| | | |\n|99.99% availabilityPercentage of time the service is guaranteed to be available and operational| | | |\n|VPC peering in AWS, GCP, and Azure| | | |\n|Kafka ConnectIncluded in the base Kafka cluster. A separate Kafka Connect service is available to all plans| | | |\n|Kafka Tiered StorageOffload data from local disks to object storage in the cloud| | | |\n|Support|Basic|Basic|Advanced and Premium|\n...\n|Environment or workload|Recommended plan type|When to select|\n|--|--|--|\n|Learning, demos, tutorials|Free|A real Aiven experience at no cost.|\n|Development|Developer|Affordable, non-production managed service. Ideal for experimenting and prototyping.|\n|Production|Startup|Best for lightweight staging or smaller workloads.|\n|Production|Business|Choose the Business plan when high availability and greater throughput matter.|\n|Production|Premium|Optimized performance, speed, and availability for enterprise-grade work.|\n...\n### Does Aiven offer a free plan?\nYes.\nFree plans are available for PostgreSQL®, OpenSearch, Kafka, and Valkey™.\nThey are ideal for learning, prototypes, demos, and early evaluation before moving to a paid plan.\nFree plans include capped resources and access to the Aiven experience, including management through the Console, CLI, API, Terraform Provider, plus metrics and logs.\nFree plans do not have any time limitations.\nHowever, Aiven reserves the right to shut down services if we believe they violate the acceptable use policy or are unused for an extended period of time.\n...\nIf you need more memory or access to more advanced features, try a free 30-day trial.\n...\nIf you use Confluent for Kafka, you still need a separate contract for your database, your search layer, and your caching layer, each with its own support line, pricing model, and renewal cycle.",
+          "source": "web",
+          "title": "Your AI-ready Open Source Data Platform",
+          "url": "https://aiven.io:8443/pricing/kafka"
+        },
+        {
+          "date": "2022-04-04",
+          "id": 6,
+          "last_updated": "2026-11-24",
+          "snippet": "- Solo developers, students, and side projects: the Free tier (no credit card) and the Developer tier, which gives you always-on managed services sized for development, prototyping, and MVPs on a small, predictable monthly fee.\nCurrent per-service prices are on the pricing page.\n- Startups: eligible startups can receive up to $100,000 in Aiven credits for 12 months, plus access to technical experts.\n...\n- Shipping faster.\n...\nDojo processes its weekly payment transactions on Aiven.\n...\n### Which tiers are available, and what does it cost?\nYou can deploy your first service in under 10 minutes — no infrastructure setup, no configuration files, no cloud account required to start.\n- Free: PostgreSQL, Kafka, OpenSearch and Valkey.\nNo credit card required, no time limit.\nServices may power off after long periods of inactivity.\n- Developer: From $5/month for PostgreSQL & MySQL (dedicated single VM: 1 CPU, 1 GB RAM, 8 GB storage) as well as OpenSearch, or $35/month for Kafka.\nBasic support, always-on.\nBuilt for side projects, MVPs, and dev environments.\n- Startup: Small production workloads with backup retention and basic high-availability options.\n- Business: Recommended for production.\n...\nExact pricing for every service, plan, and cloud region is at aiven.io/pricing.",
+          "source": "web",
+          "title": "Aiven",
+          "url": "https://aiven.io/"
+        },
+        {
+          "date": "2026-09-08",
+          "id": 7,
+          "last_updated": "2026-10-20",
+          "snippet": "Aiven for PostgreSQL® free tier | Aiven docs\n- Aiven for PostgreSQL®\n# Aiven for PostgreSQL® free tier\nUse Aiven for PostgreSQL® for free.\nYou don't need a credit card to sign up\nand you can use it indefinitely free of charge.\n## Features and limitations ​\nFree PostgreSQL services include:\n- A single node\n- 1 CPU per virtual machine\n- 1 GB RAM\n- 1 GB disk storage\n- Monitoring for metrics and logs\n- Backups\n- Support for PostgreSQL extensions\nThere are some limitations of the free tier:\n- Cannot create a service in a VPC\n- Cannot fork a service to a free plan\n- No static IPs\n- No integrations\n- No connection pooling\n- `max_connections` limit set to `20`\n- No support services\n- Only one service of each service type in your\norganization\n- Not covered under Aiven's 99.99% SLA\nFree services do not have any time limitations.\n...\n- Power off free services with no initial usage within the first few hours after\n...\nYou can upgrade your free service to a paid plan at any time by adding\na payment method to the project's billing group.",
+          "source": "web",
+          "title": "Aiven for PostgreSQL® free tier",
+          "url": "https://aiven.io/docs/products/postgresql/concepts/pg-free-tier"
+        },
+        {
+          "date": "2026-10-21",
+          "id": 8,
+          "last_updated": "2026-10-31",
+          "snippet": "# Plans & Pricing\n...\n## OpenSearch®\nAmazon Web ServicesDigitalOceanGoogle CloudMicrosoft AzureOVHUpCloud\n- ### Free\n$0/month\n- 4GB RAM\n- 20GB total cluster storage\n- Max 20 shards\n- Cannot select a specific cloud or region\n- No Role Based Access Control (RBAC) or import from custom repositories\n- ### Developer\n...\nData retention is only limited by storage, with the exception of Free plan.\n...\n|OpenSearch®|Free$0/month|Developer$40/month|Startupstarting from$90/month|Businessstarting from$275/month|Premiumstarting from$1,140/month|\n|--|--|--|--|--|--|\n|Dedicated VMs|1|1|1|3|6-15|\n|CPU per VM|2|2|2-16|2-16|4-16|\n|RAM per VM|4 GB|4 GB|4-64 GB|4-64 GB|8-64 GB|\n|Total cluster storage|20 GB|30 GB|80 GB-5.12 TB|240 GB-15.36 TB|1.05 TB-76.8 TB|\n|Clouds|DigitalOcean|DigitalOcean|Amazon Web Services, DigitalOcean, Google Cloud, Microsoft Azure, OVH, UpCloud|Amazon Web Services, DigitalOcean, Google Cloud, Microsoft Azure, OVH, UpCloud|Amazon Web Services, DigitalOcean, Google Cloud, Microsoft Azure, OVH, UpCloud|\n|All networking cost included| | | | | |\n|Seamless upgrade/downgrade to other plans| | | | | |\n|One-click version upgrade| | | | | |\n|Performance graphs| | | | | |\n|Data encrypted on disk and network| | | | | |\n|VPC peering in AWS, GCP, and Microsoft Azure| | | | | |\n|Role Based Access Control Support (RBAC)| | | | | |\n|Backups| |1 day|3 days|14 days|30 days|\n|Service forks| | | | | |\n|99.99% availabilityPercentage of time the service is guaranteed to be available and operational| | | | | |\n|High availabilityAutomatic failover to another node in case of a node failure| | | | | |\n|Dynamic disk sizingAdd or remove additional storage to meet your growing business needs| | |Available at an additional cost|Available at an additional cost|Available at an additional cost|\n|SupportOffers three additional support tiers with separate charge that include faster response times and phone support|Support via documentation|Support through email with best-effort responses during the same or next business day|Support through email with best-effort responses during the same or next business day|Support through email with best-effort responses during the same or next business day|Support through email with best-effort responses during the same or next business day|\n| | |Get building|Get building|Get building| |\n...\n|Environment or workload|Recommended plan type|When to select|\n|--|--|--|\n|Learning, demos, tutorials|Free|A real Aiven experience at no cost.|\n|Development|Developer|Affordable, non-production managed service. Ideal for experimenting and prototyping.|\n|Production|Startup|Best for lightweight staging or smaller workloads.|\n|Production|Business|Choose the Business plan when high availability and greater throughput matter.|\n|Production|Premium|Optimized performance, speed, and availability for enterprise-grade work.|\n...\n### Does Aiven offer a free plan?\nYes.\nFree plans are available for PostgreSQL®, OpenSearch, Kafka, and Valkey™.\nThey are ideal for learning, prototypes, demos, and early evaluation before moving to a paid plan.\nFree plans include capped resources and access to the Aiven experience, including management through the Console, CLI, API, Terraform Provider, plus metrics and logs.\nFree plans do not have any time limitations.\nHowever, Aiven reserves the right to shut down services if we believe they violate the acceptable use policy or are unused for an extended period of time.\n...\nIf you need more memory or access to more advanced features, try a free 30-day trial.\n...\nIf you use Confluent for Kafka, you still need a separate contract for your database, your search layer, and your caching layer, each with its own support line, pricing model, and renewal cycle.",
+          "source": "web",
+          "title": "Your AI-ready Open Source Data Platform",
+          "url": "https://aiven.io/pricing/opensearch?cloud=DigitalOcean"
+        },
+        {
+          "date": "2026-03-03",
+          "id": 9,
+          "last_updated": "2026-11-17",
+          "snippet": "From free hobby projects to $5/month developer setups and enterprise-scale clusters, Aiven for PostgreSQL® scales with you.\n...\nProduct Advocate at Aiven\n...\n- Aiven for PostgreSQL offers three tiers that scale with you: Free, Developer, and Professional, so you can move up or down as your needs change.\n- The Free tier gives you a real PostgreSQL instance with 1 CPU, 1GB of RAM, and 1GB of storage, at no cost, ideal for learning and prototyping.\n...\nThat depends on what you're doing!\n- **If you’re a student, a hobbyist, or just want to prototype a quick idea**, then you should start with our Free tier.\nIt’s a completely free-forever way to get a real PostgreSQL instance running in minutes, and it’s often a good place to start regardless of your end goal.\n...\n## What does the Free tier do for me?\nThe Free tier is designed for **learning and exploration**.\nIt provides a single-node PostgreSQL instance with 1 CPU, 1GB of RAM, and 1GB of storage.\nIt’s perfect for learning SQL, trying out that AI-inspired idea, or testing.\n*Note:* Free services may be powered off after a period of inactivity to save resources, but you can always power them back on.\n...\n*Note* the Hobbyist tier doesn't provide high availability, has limited cloud choice, and only supports backup for disaster recovery.\n...\n- **Choose Free** if 1GB of data is enough, and if losing the connection occasionally or having a 20-connection limit doesn't matter.\n...\n- **Downgrading:** As long as your data fits within the smaller disk limits, you can move back down to save costs.",
+          "source": "web",
+          "title": "However you Postgres, we've got you covered",
+          "url": "https://aiven.io/blog/however-you-pg-weve-got-you-covered"
+        },
+        {
+          "date": "2026-03-13",
+          "id": 10,
+          "last_updated": "2026-10-20",
+          "snippet": "Aiven for Valkey™ free tier | Aiven docs\n# Aiven for Valkey™ free tier\nUse Aiven for Valkey™ for free.\nYou don't need a credit card to sign up\nand you can use it indefinitely free of charge.\n## Features and limitations ​\nFree Valkey™ services include:\n- A single node\n- 1 CPU per virtual machine\n- 1 GB RAM\n- `maxmemory` set to 50%\n- Monitoring for metrics and logs\n- Backups\nThere are some limitations of the free tier:\n- Cannot create the service in a VPC\n- No static IPs\n- No integrations\n- No forking\n- No support services\n- Only one service of each service type in your\norganization\n- Not covered under Aiven's 99.99% SLA\nFree services do not have any time limitations.\n...\n- Power off free services with no initial usage within the first few hours after",
+          "source": "web",
+          "title": "Aiven for Valkey™ free tier",
+          "url": "https://aiven.io/docs/products/valkey/concepts/valkey-free-tier"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "Yes. Aiven offers an **always-free tier** for PostgreSQL, Apache Kafka, OpenSearch, and Valkey. It requires no credit card, has no expiry, and generally allows one free service of each type per organization.[1][2]\n\n| Service | Free-tier limits |\n|---|---|\n| PostgreSQL | 1 CPU, 1 GB RAM, 1 GB storage; single node; maximum 20 connections.[4][7] |\n| Apache Kafka | Up to 250 KiB/s throughput, up to 3 days’ retention, and up to 5 topics with 2 partitions each.[2][5] |\n| OpenSearch | 4 GB RAM, 20 GB storage, up to 20 shards; no choice of cloud or region.[2][8] |\n| Valkey | 1 CPU, 1 GB RAM; `maxmemory` capped at 50%.[3][10] |\n\nFree services have feature restrictions—for example, limited cloud/region options, no high availability or SLA, and documentation-only support. Aiven may also power off services that are inactive; you can turn them back on.[1][7]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_8120566b-c13f-4e94-8a8d-74ec555126fc",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.0007,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 0.00012,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00184
+    },
+    "input_tokens": 7348,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 5565,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 243,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 7591
+  },
+  "user": null
+}

@@ -1,0 +1,280 @@
+{
+  "id": "msg_011ChbisZZhDJJwnTkrxfn3Z",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQSxwYKEAgUGAI4AUIIdGhpbmtpbmcSDGuyI9ozNym5S5YH5xoMbZlbb1F2EnAaIMmJIjBkQMpTjDdg/WGkwlye1YaRE94NRHP5R5TSPWA8bFxTvmD+wDtTbgbXccp7IKgmssAq5AV/S7mCuoxPXUoXWZo0Ni5IxhR5UE2srpiskIJ6lGnyGHR1Q/mBB+dTYBqIRyOyf7I1JfhIYs5AT1w4x6OFr10HCX/u/U/5+GaXSecnz6fmNX1xVjZgRd6GbAV/wO2jYqVdgCuKr6R7trOhh14X8peweZ8C0kh8AQIqeikprpDgUgpDj896Y+yWOH3EihNAWscHYaMVoVfLArnH0Kr3TbuCoFTUWB7vgohdSKKsRU/KvFkgSIr+TMOoNj9mk10aIYvowlhHN1c5s1TdzNwnuk7AiIAm7X+KBqlzBHLOwLwlFrpqBpEiX+yn5bGATFHSQE98VMzuLcPIm+FUPSKsUiDCx6j3Kr4F8N8FAcnxfuEntEZdswZqSpuE5/fQSwj+Ip1+IHggbd+Ihw3m76vJyq/NH2BltN67Y7BUfgpVg/pkX+8FoPaPrk+BQp8rMX0I1agnj2QUBrK0+HlPYvnjP35Eb9OL4OFXnwbjBCHV4nbo9I9+o3w02u35nIP22d6l/7xcxyN9Yd/x7X3a8GtxQ51z1CVA4WHKEcAm6XdQjHbUupXB7MDT4TYEq/ectQQokZy5P7SQNqqdRGroYh1BlQlD/Tjq0bhVB99szXAVzm5pEUiT1B6YE4+/VmwT3Fo0Uin/neGWZLyFhD5D8NZrF4ox3oGyavPR3eEcbl3bFYfaZLDDUeSlIP5V76PzojPOFdJnAHQ0j4w1JXh8r+vUs+JqI0RbX/P6yBHGqEGeyfdLiUrU2Z28kjrpPX6f1Hs5ooH3UIsesRvTh2Qq30H9rJFMR6IkCm9KTN3dBTkWB2OgAbJuucV46vP/XYh0dH7zYSpB4xCn2hIq9cC/xhMUEEVc7vRdUrhENwsH81a6hTU83aWjrLIh1M2To0aztYPj7/XSluFaTytZQTP5Hz12TL4Ox+YuPaHGij5HiNAh3fem1hwooaxMhjy4C9U0xU/QIEimZ0GDd2LDqs73t27xMZYiR30FVBgB",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01FqJ9Qyc2oRVsJLriWKEAnB",
+      "caller": null,
+      "input": {
+        "query": "ClickHouse Kafka ingestion options ClickPipes Kafka Connect sink Kafka table engine"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Integrating Kafka with ClickHouse",
+          "type": "web_search_result",
+          "url": "https://clickhouse.com/docs/en/integrations/data-ingestion/kafka/code/connectors"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Integrating Kafka with ClickHouse - ClickHouse Documentation",
+          "type": "web_search_result",
+          "url": "https://clickhouse.com/docs/integrations/kafka"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "25 days ago",
+          "title": "Kafka to ClickHouse: 4 Ways to Stream Topics, Compared",
+          "type": "web_search_result",
+          "url": "https://estuary.dev/blog/kafka-to-clickhouse/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "648 days ago",
+          "title": "clickhouse-docs/docs/integrations/data-ingestion/kafka/index.md at main · ClickHouse/clickhouse-docs · GitHub",
+          "type": "web_search_result",
+          "url": "https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/integrations/data-ingestion/kafka/index.md"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "339 days ago",
+          "title": "Simplifying Real-Time Data Pipelines: How ClickHouse Replaced Flink for Our Kafka Streams",
+          "type": "web_search_result",
+          "url": "https://medium.com/towards-data-engineering/simplifying-real-time-data-pipelines-how-clickhouse-replaced-flink-for-our-kafka-streams-13f6f4e1e097"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "613 days ago",
+          "title": "Part 1: How do you usually ingest data from Kafka to ClickHouse?",
+          "type": "web_search_result",
+          "url": "https://www.glassflow.dev/blog/part-1-kafka-to-clickhouse-data-ingestion"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "357 days ago",
+          "title": "ClickHouse Kafka Integration: A Complete Guide for 2026 - Clickhouse kafka integration a complete guide",
+          "type": "web_search_result",
+          "url": "https://copyprogramming.com/howto/how-should-i-connect-clickhouse-to-kafka"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "88 days ago",
+          "title": "Real-Time Analytics for Consumer Goods: 4 Proven ClickHouse + Kafka Patterns",
+          "type": "web_search_result",
+          "url": "https://chistadata.com/real-time-analytics-consumer-goods-clickhouse-kafka/"
+        },
+        {
+          "encrypted_content": "EsgNCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDH1SnnRW7lT/Dp/pyhoM7l9QiNX+DlUjyol4IjCa5i/GDT0E1/YK9RTrK3YXpSeejyQy7FTWGsQIstSGVtHm0iJT2IHEgTctZNo++z4qywwg86srCFpzkii0hGfTTBxXyj9/zMKZ482d5h1bg3awRe+h69qbvYjaUQYvJX23daf5iPhtz9qkjwcFMp/AG4a0dzxkai44SQORhlqu9WmKTllkPbjKOqh7r7nMW9CgMvmCNdUJK6MxhOiHPNR029IINsU7giY/y6mFx5SQOTxaN6Wd1RzImu/jrlAFR4m+7bQMYbtndYUWSwNlMt6L4L5ZHdFqa2dIovGM96gxjGzjUnYaj5WpPLTtAYZqkdZ5BYsEJhOHMqWhE6X6W02xAXoRSjMyWkCqyTx5K97qV9I04RhnGT7xoNFJuBR47RZeFf4I2B8gIT4NNQ1xXErQvHJRH8MlyLGfLiia7PS/rsfg7BQqkhejVXwssd/0G7h5PLy1syBmTvtn6ChXP7A0iMJxKPYnwbIfJ+5BAYeG7s1MBs6gPY99RSq/8yNPf6eE8ksKuztNPXupvHvWI6dk6VunQfLCO2GPCj/Je4bgxixmzB0VveUOxYf52K6ut4GsZtMz3Rt+pAipe2hLg4uxTOcKbRlK6WEY+LX05CsM8/ySLD2B8hy8k5lFvo9xSjX5yE9eo7vVFv8Sx8HHe4ItzAdY+Y0LRWCt1LV2ntDPHy9s1J6NDIKSI2DZPROqxHNEQgtU1OChqxFc6WSx19H/plP6jveXwG+nn0hczwVjwvdRiQESXpPkiz86ap07xG9auYsUkDfFJDaTlGCMaOQLA79y+1r35ynsuq3PqL62QUzb8/lx0g+L/0LPJrad9/XlIkPv311jBzoeQnH5yRj0SzQ2lesnQJ06U27IfijBlfF4CqG//DNAXfRgm9Qs+fq3R88OB2xSZciQGOVdJ8smd64RjzjEFYelSNb6RiGeIvn/Ba8ac9rplmXiVxCh6PfNketxHHDGb6WPTdM0Dqr98eFaF1M/4EcvHsmC9yZnp0OxrBYtbyiyXa1dMD4QrHxeAovnC6xIwWNSZga2Zmbxe7CSTOob/mpyDBsacz6SJtp5m0a4e3idQAFrqT7NQ48XFEAFwaSg0v7AwPkeOekQBSdl2GGXFsmCAT1RJypbfMz+KFsPdwhvB7/T+44KVu2cPPQaV6+wxp+yYX6J/G0dM5GoatiHPB4xWUZ5U/+iNAfPUg+rnc4d8fRL/BNpDQz0NM83l2uPm5VCYUyjLiiknFjgPzv5n4rgaphgv2o7CsdKusaNAATJN1+nZLjZ1kX5+KP8JWgfNNA3kOIGm3BPK0D9cHy50sd52tbkEHVaF99OZIWtJjMG+exneNK3xpw1o5FGasO7mgoKjqJUMvVvIyLRK7cy7TuHTuKJNhQdZyZxJiYvdy92QgIAvRFuWN88/zSLo8DFQZ48fNe57cUSysdEuDyyGhRWo59o3Xl6MQ/7X35BhSWnzxnEl2VBHsJQzDUYebVaR2XofdHZysMwcXChfPMmojdPSEGO+aLTA9Od/AXI8UFwEkCQrvwdeiePGT11C5B0+qf4yiZN3sGth1Z+AQ78XB8ZhL6idVd9mCN5LY2wToJ59RQwFyZ9MrdaO4VqWzD/FEtI5mKstAGjbg4di6feC/3k0+YwLr0G/aIri7uSHTcY3KZqXbqNAVl3U+eb/kA6MP7sy0bH5BnCqShWVuRc3EkWO7+y3VNRJX5cRPpTHqZpsgGXdVg6k16fBsKahpm93atG5yx/QqTBb71fPNtA8Lo2zCkqM/Um1vYdkpY5gUBG0+35gms1DQXuiLq0LtFHaq+YT21ji2jY1iwR1nxxuPg+q2xr/G1/bU7j+YcpkZHEy0fkoeZ229Vf7w/SddzqRD07jrqYLyWc1ViUA8vorj2k2ebliQ0ehM0YPIQnEFMVNzmglDw6MwcS3AfbgGd0Oe/UMPwh7EE+fyFj5sA7JAjrUpPCLItgx0kghG+k+LPwZwZiX8JwfeVMtfkWPJuq4fd6+MIANLNsBl6R4uliEudvyfvWA/MS7reIvoL33sU/b9rLRpUJLGgqIxhfYeZ323G1xBhllHje7GXgugSy4jBUnKUZg8WQNpO+MelDcLKL3v/QFDROaRBpOEr0yWkpZRhXXSEWcb0rHV5jTig2GOQwEDyuJeGxpo6ONABozYr6YGj5C7wNxiwAudd1YNW+VMyCJhJIet9yx+vww2FNANBX2bVxFVAYAw==",
+          "page_age": "80 days ago",
+          "title": "Unlock Insights: Connect ClickHouse to Kafka for Success",
+          "type": "web_search_result",
+          "url": "https://chistadata.com/connect-clickhouse-to-kafka/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "616 days ago",
+          "title": "Kafka to ClickHouse: 3 Ingestion Methods Compared",
+          "type": "web_search_result",
+          "url": "https://www.glassflow.ai/blog/kafka-to-clickhouse"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01FqJ9Qyc2oRVsJLriWKEAnB",
+      "type": "web_search_tool_result"
+    },
+    {
+      "signature": "CAQSogYKEAgUGAI4AUIIdGhpbmtpbmcSDBTlu1KkauG9LNvEUxoMdEuLfHbmszE8dTdGIjBtHQ8rSTBIdc2aKGgM6hod+8DHyE5V4YAFjrPiwo6zI/APUS0+vP5WeVmiUff5Nw8qvwW3TOCAr80FpmR1avmoFZNVP/3Tm+zvKiKYsItClf+KJyqMLgQ234pBycj1zBoj8lkdtIQAfauLrrHLLbNHOtMgTiZEm14BP45XKsg/CFszTOk2cFVnpSXdZp7o+vx571hn4ZWTtiVIGbZ1HoDIO9t+Lp4IOrw2NXz7J2VhkV5S63mB9I2nL8ulDAnTW4fsuIvpwm8qwoO49FDIA+0OpZ2DSiHcb1SY8c8lKHjvG0nDT8Ucd1eZUG6vRYXdouh+izvPpGf257wmtwremIh5g4CjZwKqNDV+8o7oASdbRgZG3yYmtxsbU375osyVBZgLx55rj0US07APIUM2X0toWB+zCUH3/i+je6s5GSu/F0L5UPB6fNtOu6DrzyLqnqq5TyQAhPJ/VAFk/cSVuXH8dAkJJC2RfMH++kGeuFdTMOglf3FE3SKDFHq6wsfZZCd4X5WIFpl2O5PD6jjrHUQybEh9p3iW3P+1SUyaQuz1sarIrJLVphWiTc8o8IPT0cRWyVjhZZ4SqgbaWSazt0iUAyq28vGoy6SSr6hgKxhVjjfRQXF+LyBM1R3Q9Ucy2EgEgvEeH1Gy8vIC6F6hgZfJ5DvbVPrPLFL8FV+froS6eK6Ljcsy3ycc/N0FOdsiByxsYIye9ZuT4warISbbmFVEj8bg+iq0GeXm1k5szYGoLJLOFOqoOgK4RIdGsv/d/p4uGhY7gdyzqclusR/V6rD54A9g0NhvRclRTCJDj9Q676ETJ6FY7mmZ520VE6O3wRuIkOVqgzuB1WXHyqu5pbXk6qipXPKVYaD9ikNjWQ8UmHXo4fH/JeNxLi1nP6GqXpB4VidLUFqzpftjtx+hFGEDZw28FA3EWtij6A7Q6xI46ttUOSIX5EU57+vyOBlUOud3zw/pleVpyb/1uQvwEztYNDzZCc3YYlk1FBfehIn8LCdHGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "citations": null,
+      "text": "# Streaming Kafka into ClickHouse for real-time dashboards\n\nThe best option depends on where ClickHouse runs. The ingestion method matters less than the table design behind it.\n\n## 1. Pick the ingestion path\n\n| Your situation | Use |\n|---|---|\n| ClickHouse Cloud | **ClickPipes** |\n| Self-hosted, want the simplest setup | **Kafka table engine + materialized view** |\n| Existing Kafka Connect, or you need exactly-once or independent scaling | **Kafka Connect sink** |\n\n- **ClickPipes (Cloud).** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| ClickPipes for Kafka | • Scalable architecture for high throughput and low latency• Exactly-once semantics• Built-in monitoring and schema managemen...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFSGmR4SD/RB+nHhMRoMAxnB4zo4u3NxaGbPIjAxjw+1erYOJOuezuLihoQiAymE6vvSsZfSaeh85xvYbLECdGE36FxhGosea7G+goAqE40D3zMyZYLV4iMs08imtCkMAxEYBA==",
+          "title": "Integrating Kafka with ClickHouse - ClickHouse Documentation",
+          "type": "web_search_result_location",
+          "url": "https://clickhouse.com/docs/integrations/kafka"
+        }
+      ],
+      "text": "It offers a scalable architecture for high throughput and low latency, exactly-once semantics, built-in monitoring and schema management, and private networking via PrivateLink.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It's the lowest-effort route if you're on Cloud.\n- **Kafka table engine (self-hosted).** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "This is the recommended option if you’re self-hosting ClickHouse and need a **low entry barrier** option, or if you need to **write** data to Kafka.\n\n",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEUGqQAcXLRD+lGHchoMXxrDeECQDIYV4iuKIjDg80IqGpFycV0Qt+UeNNmOp9Pgt2xyMY1ZLWWQxpjFQksyzq+woYfyUvBbSiGK/WcqE0YVYqOtZUrDKS5cylTLg4w2r2cYBA==",
+          "title": "Integrating Kafka with ClickHouse - ClickHouse Documentation",
+          "type": "web_search_result_location",
+          "url": "https://clickhouse.com/docs/integrations/kafka"
+        }
+      ],
+      "text": "The docs recommend it if you self-host and want a low entry barrier, or if you need to write data back to Kafka.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " The tradeoffs are ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Kafka Connect Sink | • Exactly-once semantics<br>• Allows granular control over data transformation, batching and error handling<br>• Can be deploye...",
+          "encrypted_index": "EpEBCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDFNmDXUUarUWFYmybhoMBCcRA3vhJNr5PEsMIjANkmSNHMA6pXCQNZaiGdEILsKSuz1wRmr1yuT4pOuWf5SRBt+oMea+XRhjVp6gPCgqFe+Nn2B6YRdFAa8POQgk0AccUoh0yRgE",
+          "title": "clickhouse-docs/docs/integrations/data-ingestion/kafka/index.md at main · ClickHouse/clickhouse-docs · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/integrations/data-ingestion/kafka/index.md"
+        }
+      ],
+      "text": "at-least-once semantics, limited horizontal scaling of consumers, no way to scale independently of the ClickHouse server, and limited error handling and debugging.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Kafka Connect sink.** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| ✅ | ✅ |  |\n| Kafka Connect Sink | Cloud, BYOC, Self-hosted |  | ✅ |  |\n| Kafka table engine | Cloud, BYOC, Self-hosted |  | ✅ | ✅ |\n\n### Kafka Conne...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAiny4bPtMDZsKAp7BoMa2QUJdUDGstEmrleIjBAm4I/8rYqYeLz/jICX3m7Akg+fT/pWgvtWeFWNOlaCWuCy5kD00ODAnw3S5Qp+8EqE56p3iIDxUjPM71vSeyeJgvgXJ8YBA==",
+          "title": "Integrating Kafka with ClickHouse - ClickHouse Documentation",
+          "type": "web_search_result_location",
+          "url": "https://clickhouse.com/docs/integrations/kafka"
+        }
+      ],
+      "text": "The docs recommend it if you want high configurability or already use Kafka Connect.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It offers ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Kafka Connect Sink | • Exactly-once semantics<br>• Allows granular control over data transformation, batching and error handling<br>• Can be deploye...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBJ+mHmiGGnfUEel5RoM3Jo99IAsPAcQvNK+IjAsc2JEdhk3XwprGvZZ3eCFzdgZ7jbPZPkQLQS5kvVuPuakWnu1NFdwtGLdhhp9eokqE/JO967bLwTaGeoRdc75qNHusOEYBA==",
+          "title": "clickhouse-docs/docs/integrations/data-ingestion/kafka/index.md at main · ClickHouse/clickhouse-docs · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/integrations/data-ingestion/kafka/index.md"
+        }
+      ],
+      "text": "exactly-once semantics, granular control over transformation, batching and error handling, and deployment in private networks.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " The cost is that it's ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "| Kafka Connect Sink | • Exactly-once semantics<br>• Allows granular control over data transformation, batching and error handling<br>• Can be deploye...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDJVy2OtQm5uUCuhr+RoMYA9XvBljpn6eEQziIjCbwV38k10EinPm9NEfV6MQevKsJNcIxcs+ThOd1045np+IGCVEdMJC/Yeq4XcMLgAqEyuLB9wBGEfNuEGwfzvFTtDr+9cYBA==",
+          "title": "clickhouse-docs/docs/integrations/data-ingestion/kafka/index.md at main · ClickHouse/clickhouse-docs · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/ClickHouse/clickhouse-docs/blob/main/docs/integrations/data-ingestion/kafka/index.md"
+        }
+      ],
+      "text": "operationally complex and needs Kafka Connect expertise.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "This approach separates your ingestion infrastructure from your query workloads, making it ideal when you already have Kafka Connect deployed or want ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDATdwlmzLt6TcTfgkhoMJj3pTXhPXkwdQudTIjDnwK6OLrRD6RqJd6On1vTNpGkxO2FkZbeqV+ufmHuO66vihm3egzssCULG33jM9EIqEw81Ti3m2PdmNIyx0qY7JVgDrnIYBA==",
+          "title": "ClickHouse Kafka Integration: A Complete Guide for 2026 - Clickhouse kafka integration a complete guide",
+          "type": "web_search_result_location",
+          "url": "https://copyprogramming.com/howto/how-should-i-connect-clickhouse-to-kafka"
+        }
+      ],
+      "text": "It also separates ingestion from query workloads, so you can scale them independently.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n## 2. Design for the dashboard\n\nThese points come from general ClickHouse practice, not the search results.\n\n- **Pipeline shape.** Use Kafka → raw MergeTree table, with materialized views feeding pre-aggregated tables. Dashboards then query small rollups instead of scanning raw events.\n- **Aggregation engines.** Use `AggregatingMergeTree` or `SummingMergeTree` for rollups such as per-minute counts or uniques. Store `-State` aggregate functions and read them with `-Merge`.\n- **Ordering key.** Put the columns your dashboards filter on first, usually tenant or metric and then time. Partition by day or month, not finer.\n- **Batching.** ClickHouse prefers fewer, larger inserts. Tune batch size and flush interval to match your freshness target. Sub-second to a few seconds is usually realistic, and forcing smaller batches creates too many parts.\n- **Types and TTL.** Use `LowCardinality(String)` for repetitive strings, and `DateTime64` for event time. Add a TTL on raw data if you only need rollups long term.\n- **Duplicates.** At-least-once delivery can produce duplicates. Either use the exactly-once options, or make the sink idempotent with `ReplacingMergeTree`. Remember that `FINAL` or dedup logic costs query time.\n- **Errors.** Don't let one bad message stall the pipeline. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "\"name\": \"clickhouse-pos-sales-sink\",\n\n\"connector.class\": \"com.clickhouse.kafka.connect.ClickHouseSinkConnector\",\n\n| Criterion | Kafka table engine (in...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDO7sMk0RQaiJrgw1ERoMApUCnEiMKhUr3UbGIjBmS+dP+sbbQGsL3v5q03L1ljFVGaQJJiUaqLoNOeNdF7pj/E8GGYdlktk3zwztog0qE9qhOMfqPuo6UDviaNvaUddHaT0YBA==",
+          "title": "Real-Time Analytics for Consumer Goods: 4 Proven ClickHouse + Kafka Patterns",
+          "type": "web_search_result_location",
+          "url": "https://chistadata.com/real-time-analytics-consumer-goods-clickhouse-kafka/"
+        }
+      ],
+      "text": "The Kafka engine can route bad messages to a dead-letter table with `kafka_handle_error_mode = 'stream'`, while Kafka Connect uses a DLQ topic and `errors.tolerance`.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- **Dashboard queries.** Query the rollups, not the raw data. Consider a refreshable materialized view or query caching for heavy panels.\n\n## Recommendation\n\n- **On Cloud:** ClickPipes into a raw table, with materialized views for rollups.\n- **Self-hosted, small team:** the Kafka engine with materialized views, and several consumers (`kafka_num_consumers`) to match your partitions.\n- **Larger setup with strict delivery guarantees:** Kafka Connect sink, so ingestion scales separately from the database.\n\nIf you tell me where ClickHouse runs, your event volume and your freshness target, I can sketch the DDL for the Kafka table, the materialized view and a rollup table.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 14818,
+    "output_tokens": 1671,
+    "output_tokens_details": {
+      "thinking_tokens": 139
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

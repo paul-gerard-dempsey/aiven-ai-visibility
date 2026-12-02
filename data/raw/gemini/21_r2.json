@@ -1,0 +1,86 @@
+{
+  "sdk_http_response": {
+    "headers": {
+      "x-gemini-service-tier": "standard",
+      "content-type": "application/json; charset=UTF-8",
+      "vary": "Origin, X-Origin, Referer",
+      "content-encoding": "gzip",
+      "date": "Tue, 01 Dec 2026 21:59:32 GMT",
+      "server": "scaffolding on HTTPServer2",
+      "x-xss-protection": "0",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "server-timing": "gfet4t7; dur=16328",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "transfer-encoding": "chunked"
+    },
+    "body": null
+  },
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "media_resolution": null,
+            "code_execution_result": null,
+            "executable_code": null,
+            "file_data": null,
+            "function_call": null,
+            "function_response": null,
+            "inline_data": null,
+            "text": "Streaming data from Kafka into ClickHouse for real-time dashboards is one of the most common and powerful analytics architectures. Because ClickHouse thrives on bulk writes and fast columnar aggregation, the goal of your ingestion pipeline is to **batch writes properly** while delivering **sub-second or low-second query latency**.\n\nHere are the **4 best ways** to achieve this, ranging from native zero-code options to enterprise-grade pipelines, followed by crucial optimization rules for dashboards.\n\n---\n\n### 1. ClickHouse Native Kafka Engine + Materialized View\n**(Best for: Self-hosted, low-to-medium complexity, no extra infra required)**\n\nClickHouse has a built-in Kafka engine. It directly pulls messages from Kafka topics and uses a **Materialized View (MV)** to push transformed/parsed data into a standard `MergeTree` table.\n\n#### Architecture Flow:\n`Kafka Topic` → `Kafka Engine Table (Buffer)` → `Materialized View` → `MergeTree Target Table`\n\n#### How to Set It Up:\n\n1. **Create the Kafka Engine Table** (acts as a stream consumer):\n   ```sql\n   CREATE TABLE default.kafka_ingest_raw (\n       timestamp UInt64,\n       user_id UUID,\n       action String,\n       value Float64\n   ) ENGINE = Kafka\n   SETTINGS kafka_broker_list = 'kafka:9092',\n            kafka_topic_list = 'user_events',\n            kafka_group_name = 'clickhouse_consumer_group',\n            kafka_format = 'JSONEachRow',\n            kafka_num_consumers = 2;\n   ```\n\n2. **Create the Target Table** (where your data actually lives permanently):\n   ```sql\n   CREATE TABLE default.user_events (\n       event_time DateTime,\n       user_id UUID,\n       action LowCardinality(String),\n       value Float64\n   ) ENGINE = MergeTree()\n   ORDER BY (action, event_time);\n   ```\n\n3. **Create the Materialized View** (transforms and pushes data asynchronously):\n   ```sql\n   CREATE MATERIALIZED VIEW default.mv_kafka_to_user_events \n   TO default.user_events AS\n   SELECT\n       toDateTime(timestamp) AS event_time,\n       user_id,\n       action,\n       value\n   FROM default.kafka_ingest_raw;\n   ```\n\n* **Pros:** Zero third-party dependencies, built-in, low latency.\n* **Cons:** Harder to scale consumers dynamically; error handling (e.g., bad JSON records) can freeze or stall consumption if not configured carefully.\n\n---\n\n### 2. Official ClickHouse Kafka Connect Sink Connector\n**(Best for: Enterprise production, Schema Registry integration, high scale)**\n\nIf you already run a Kafka ecosystem with Kafka Connect, the official **ClickHouse Kafka Connect Sink** (developed by ClickHouse) is the industry standard for production workloads.\n\n* **How it works:** Kafka Connect workers pull events, batch them, and issue HTTP/TCP bulk `INSERT` statements to ClickHouse.\n* **Features:**\n  * Native support for **Confluent Schema Registry** (Avro, Protobuf, JSON Schema).\n  * Built-in batching logic to prevent \"too many parts\" errors in ClickHouse.\n  * Exactly-once / At-least-once delivery guarantees.\n* **Pros:** Decouples ClickHouse from Kafka logic; highly scalable; easy monitoring via JMX metrics.\n* **Cons:** Requires managing a Kafka Connect cluster.\n\n---\n\n### 3. Managed Ingestion (ClickPipes)\n**(Best for: ClickHouse Cloud users)**\n\nIf you use **ClickHouse Cloud**, use **ClickPipes**. \n\n* It is a fully managed, serverless ingestion tool built right into the ClickHouse Cloud UI.\n* Connects directly to Apache Kafka, Confluent Cloud, Redpanda, or MSK.\n* Automatically handles batching, deduplication, auto-scaling, and bad-data dead-letter queues (DLQ) without writing consumer code or managing infrastructure.\n\n---\n\n### 4. Stream Processors: Vector / Redpanda Connect (Benthos) / Apache Flink\n**(Best for: Complex stream transformations, data enrichment, deduplication before ClickHouse)**\n\nIf you need to join streams, clean data heavily, or deduplicate events *before* writing to ClickHouse, place a lightweight stream processor between Kafka and ClickHouse.\n\n* **Vector (by Datadog) or Redpanda Connect (formerly Benthos):** Extremely fast, lightweight rust/go-based collectors that ingest from Kafka and write native bulk inserts into ClickHouse.\n* **Apache Flink:** Best if you require stateful windowing, multi-stream joins, or complex event processing before ClickHouse ingestion.\n\n---\n\n### Best Practices for Real-Time Dashboards on ClickHouse\n\nRegardless of which ingestion method you choose, follow these optimization rules to keep your dashboards lightning-fast:\n\n#### A. Configure Batching Properly\nClickHouse creates data \"parts\" on every write. Writing 1 record at a time will quickly trigger `Too many parts` errors and crash your ingestion.\n* Target **batch sizes of 10,000 – 100,000 rows per insert**, or batch every **1 to 3 seconds**.\n* If using the native Kafka engine, adjust ClickHouse server settings:\n  * `stream_flush_interval_ms = 1000` (flushes buffers every second for real-time dashboards).\n\n#### B. Pre-Aggregate Data with `AggregatingMergeTree`\nQuerying raw events across millions of rows on every dashboard refresh will waste CPU. Create a second Materialized View that rolls up metrics in real-time.\n\nExample for a real-time metrics dashboard:\n```sql\n-- Target table storing pre-aggregated state\nCREATE TABLE default.dashboards_hourly_stats (\n    event_hour DateTime,\n    action LowCardinality(String),\n    total_events SimpleAggregateFunction(sum, UInt64),\n    unique_users AggregateFunction(uniq, UUID)\n) ENGINE = AggregatingMergeTree()\nORDER BY (action, event_hour);\n\n-- Real-time rollup view\nCREATE MATERIALIZED VIEW default.mv_hourly_stats\nTO default.dashboards_hourly_stats AS\nSELECT\n    toStartOfHour(event_time) AS event_hour,\n    action,\n    sumSimpleState(1) AS total_events,\n    uniqState(user_id) AS unique_users\nFROM default.user_events\nGROUP BY event_hour, action;\n```\nNow, your dashboard queries hit `dashboards_hourly_stats` using `uniqMerge(unique_users)`, scanning 99% fewer rows while staying 100% up to date.\n\n#### C. Handle Deduplication\nReal-time streaming can introduce duplicate events (at-least-once delivery).\n* Use **`ReplacingMergeTree`** if you need deduplication based on a primary key (e.g., `event_id`).\n* Use the query modifier `FINAL` carefully, or prefer query-time deduplication techniques:\n  ```sql\n  SELECT * FROM my_table FINAL WHERE event_time >= now() - INTERVAL 1 HOUR;\n  ```\n\n---\n\n### Summary Recommendation\n\n| Use Case | Recommended Solution |\n| :--- | :--- |\n| **Simple / Bootstrap setup** | Native Kafka Engine + Materialized View |\n| **Enterprise / Standard Kafka Ecosystem** | Kafka Connect ClickHouse Sink Connector |\n| **ClickHouse Cloud** | ClickPipes |\n| **Heavy ETL / Transformations** | Vector or Redpanda Connect → ClickHouse |",
+            "thought": null,
+            "thought_signature": "EtssCtgsAVjVB3ukHQcsVoGT4tRVGRUSOUaR3SRHpKvHe0xuCSjlOvCAlxhCtl9qS3N7XEGnVNGcfmMJWvqAZ4Plb2I6gSmTPyK5CGEza8f5SwkcUz8iwBWKAxjXAPfbsaZOJR0lfLzxK5-nO_7_iv-4s8vpWtovB-mgC7NomCuRP0L8M1O03hHwA-kM5Bly9XBxScaA_tOmmIwUqXY0KH6mbn27wBlKPTGZHTiF_STVAnX0V8kMkBhlPdGBaeShO3_GjSsVAzbIznalpj21wcGsAllQfFjBasY5uB9YwEsHg0qqHlNCrAvBVyKYJKuH79QwQ5ewQAkzL3ZOtCfTsk1iTcWFygL_9zhgzg-VmXuKJ61y6S3p2GXl7VNAeyxQTFfSnpJ9C0_Jm0qlLMzvPKChBZ4emDQZuLsBch3PO8R43n_i8Of_mb8SWCydRPwXRZDKhmOOyKH-IDnClTWQRpart4SobJD7f0-FEJPtt6U38HVz5AM-rH3jfb8M0kvR3RkY4x1iir9Mnpf4Sl7JBb9w7nmMhpj2kER-TOYIW_69BAB6WCSHT6gOyAlF3RIEUu11Bj66d6EbOXj2tJTXYil5LojZPqO6q37iqMIEJQ1sGR8Jc5eqRO53NagcE623Eb20BFiiY0SigVz1Ian5vRRslt6VYSeDmbkGTc_IMmPe2SmVf08Yr6ds3M4NPv50yyWLo-GgymI5v1mAcQ002hkqFrItGL2xaiWr8ZFPPTewPm1RVbzbLnbVtgrAqLe47Z1nSmiRV35PmAtxzFvf8UgytI74cQc5BkIrqcNpSo2mlGIXlKZviBLDforbcjxLFdBROYuR1eFe3ctOAPN43_RW5c3AKtgUbXeksiN3nqllhcSXmXtKD1f6vj_cerb5Sv3mmyOMDB-jLAV2xVBoYzWw-vwqEst_3m-SBMPfJNIiqmFkKsMtRJTDRiD0Uhzg-VNy7T3D25Ijt7Cf7IQTiwvu0-9Vp96Ap4F09vStY2p29Rrua1C40H2Uc8Id4QA_ioGwjprgA2l8IlXaqXjRxgWkr_IgBYoD8wO5nIjjTeOD4tempmGjewZQJSQD122woqFrq7uLKZ_d-WH0caTyb3cegamP4DQbQWSOoW2e-cBOQ1OZTjk4oc1tf2IR6Py5lhtL6yMrYWswl96s6HcLdddFsWwvHTL0gl4KNajsjPeoVHn9gNqls0iYMbKm9G49wZhIbb7T4VdGxHYP837ZlOjzprA_DUDJLMIiB6U2oJuNtCeS_k4JgovZbeYx-q0I8Ru0ihvKanub2qrdb8YLqeuWI_-o041xNylbIHDuWZp2N2O5QSOG5iBGZniLTOUCgWvxCqn6LY4duzwJ9KAnAIme_g_-NQ68yOK3I9Ukp4SAjICpmq2a6J2OiN8r0r6QXbnirlND4j_FbnJgWrnuV9q13jmVKRW00bjbgV8bDYASXbGAxPfRkKhUneie0hyJU2CpBmvYdM_bGO8aHEkanMpLMqI271GcepxzjwWPGLxw39Qz378E5gY2iero7ngNBZk4zVeelC7RB758ir7phDCof9J1wUF4m26S4N4wzbshHOholDZ_osCt60DT23PnMvjjK9Mq_hffyJ-IT2ozixYiKaAl8FKAgLuy0KJdG1VP-Ne6XxGD4wEAuPtobo__5jzJCAKnsRl5h9LV3X8JH54Z4BqmWe7Ak9vXxooLXoLvK7JWLxRzF8bcoHTEXvZSURxUrxJh_UbFmGhF9CAC_tDGvCfcdSkV1rl_gUk3a75v-_hIHUKNpEtsN4SjdP7vhtO0-bAh_d-aqfs-ZteA1CXY9Q0BNhWBRLq2zSOIvA3Pzthx7WkW9559S2sB3SmsmkYKiZBSkF-KF97WhI8P_UTrEehfMsfhfFRlI4gIDZiaWEb87E70fmr__7_iszss1g7IvB9qWs0vBm4DpqctrkyBE_tI_7SSyd620ulZHn0rfEJ__8kcFI6cAdRZkxdvICJ_WkhS_Bq_I-44-FckRxFL0srEWNzr0_OzBfQUTQ5d0KLkYgnRKq1i5VS5STX33UVq8LnaQYm3r1NrbDSUtvgM4XpCE8yy0_bLMvoSQOEaaUsdSbYM1Q3NZdKALB0YPA3psIjvnTe7V_mDjOoEbl9DkdXma2zCAMcDGF0RtB685xrN-dBS3OgH1obnFCK7XU6fdLUeWQKSx7ZOaudqpKJQoxmOWI3_y03sfHuQMT_03aqHe_QwUiikEKK_Tk6rHqBj8IOodQX6G-Szfxv8x9ckkl3RzjCqOo2uwyAYYUoKaIfvu3T0T4wVN0tmfiX9Z23rqcPCFbJNfGYEKfYFrj5s9ml7wezVJpvt4BNyXvkRVI-pN0z8cISXVOAJilagXA5jS02X4jUaRaiCzRcX0_9Y_54YHjHMkBPaU83VlbrpalyXhMsgEiAuoRaea9GdjpYxWvjVtgwoKMlS4q7Vufk2u_JlIDFpZFktIKQlIPVOs7CsZxjnBFfo0MR_fFcyWy8sA6bwebHbF2g0BdUZ9y3aruFK5K30qL56keqjcRyuBZKrtjhHsiTVSGS2uCC8TdVsXEABME2q8rChh-pqdqLQq2KAa1hSQU5JqmvxpULyutDh2JtBVZqwzPzhhs6nCWC6QPqlLHhEVkjw-qnW0MDWTSkp14IYzHVvOhfy-aCBYdIOul17LLEOIpmiLJv-UsPXaofijAUnLanP5HhSh7pVib8eHM4nGyTAtB3bKaPZo8pK4LWwO8rvmSaSeNr5dtq8j4jsRd-8QOPJf-XvxTeNsc29nbjPhANH5WXVPYuUjPY6eH1nMUt2QVUlbRiuJ24qzhMEm5NN5nXTJdImEYvkmfg6kxjWbcqsybxQ0oSARcvr3dSOlev7Qlb-AnPSfyBLhsaBZARbVE2YUGITt4YquHnKqCXaQipRwTkexRWa1WRUmL-Usq36WLwUli9YdI_srBs6LaWS2MNtobu5_XyNu5q0OFIUt7V04U8IU7MpVtY9ZLFYxFjKfwx4N9cZVYqEI5oS7oBdts5pq6U5ZpHNDphcs4-x2tqb3EY3XGq_kFoSbc6NnBhk5ODRru9b1cD6uv3gy0AoW1ivWYjDE5UyVwZ0Fx5cbaKn-OfWjHdsN6Bnnsj9PHUh68N7DR7K_bTXHEP5OW9qZMRxsHINLzN6Se-lf3Teu61IWASdO0MmgmJxgg6zsb4IekMNf5wYiZ9Uc4DKNoEFIrbPpb_d5ccicoOlQlRVFMaJfK1AxPZyLyq7LscFKWWSRJxQOqJ-CfEgZP2T5nWfCB7SVq2bN0Pa9g_7kBzZ5HNhdvxEwALkTBVx8fdmkzdldvM8fJGfjkheamfa2LYREbBCQMRh_9kMXk0SFCjeXp6UFUfitaszBBCDtTM-81I1Ba2FGqnNOXUckg2QWvqkQZ7vcbbbk6-RqXCaR9kP-qW1Y-4-i3UEUu1C1fWwGsP-DWI4hMvUmSXTYZAqjBv5GrxLVTkJf5qvPQIZ_G9ZQyV_je2WbxS1F_TS9DmmhhasCrJrB3mKOd4jOBxhANmS1RptVPPvTcpa-tzKRn6KiJHYjCS0cABeeE1UmDdZsOL0QpMLbKW-TIkJIYeNVMxALCkmaR6gR9pCuo9UWXQf_J5IYqPz4FPqJhtbLP8hyQ1vk01Xap6_pjZ4NMbK38Ko_pc3XhxAar6E4Nm720PMmM--afUYRWKlWh7QKvieYswUeBiTlC5T42xjV-P88GieJdJsYT2hKu7XI_NLLLwSpNroppL2JV8g4XHReAJFZ8m0U78DVpogSUwIZlF_0WJr9Ox_N0DB85plvNJjTda6Ssx9q2m66fNfmMPxK-F0kfU0iw0hASAZsbYjrDmVOmoQqyerLJfxGfNCZuNq9ju0MkDqKgAYHnSmM9OCUsn7Vbfw3yvIzocDGB_Hm-NFm9apyFWNqiDVcsJbJuwoUKy8BZfBZiBrch1ow7euaIMmk4qJIn6mtdu7k20dLpjhIfvkXjTNpZ5pYuRa-HjoDn3P34ONWa4I2iZ7DnMDIQ6pGL7o8BtGAZzbMrJ8Jp_8rniXmUV7O1crASMKmE5o7wcjoRWg5qu-7PO7b2fK6eyV6LZTR_F5dI_dK8fBthtlzf11mKmaqXPxEvvHzM-Tcreyb43pcTcWS0Y_B4BDOBJ1pyJ91JRSCOs-Kl6xEH3Um1zGv_J6F8pT54jl0qYXjGQy9qsVCNEm5UFYvKxZCjCjqCz4HNZpHGARueaacA2GyYB7TXECKU1g_G-BWdUEXTLEp2s8jbZZtTI_vmUwXNKcmeAWLPUPAJciRBLhoZrjx121faA37xQvwdWuFITqCVjv_P-uxLHuaW4V6vuqhe6n5CCSkkrRVEMWDRPLRWbIW_c993Honry3wxPienSIhFBggmv3kspHcf5hqX1OSEWvokuEXxUn2tDW8Xl2Zj5PzDoYfNsm_JnP3LpKg_Fy3-vKFwpCk3MA_gfYITWO-46JANde1rMqALNDbKgnm_GKayBziy7K5aTuohYBmNW082FsAzvOcevx50vd23tcTmCovEwB4UZ9xYyQSb-O0d3jTogEA1F2EpwEiZGsUwnFwR4PucrlE_oBYU0t-nrMNRg9J6US4O0cmzv53ANuUOlglMD6KL2u4imDJCiBYbINJUEPNaRR326mApg_rj1muzCE9hDlUvdeVF47Cjz_Kpt1J4kFUzF3kCoc9pkiPmpHbe86aRttiU5hcp7Kye8ve8avJ3PwAfZkKxkzj2rAq_yZ23cZ0AdWDp5rNsCsEw0wTFqJ7tD2rQY0PkM5NKmKqyefrUFaCmh6DmB4e_d_-arI_c2oeEmwT0Wc5l4ml_DV6MpR67CMSseK3CVTCaaUbwOogJhhQ1SeDQahxykdxSJD12AuFimDH6bAloLON-QTVaFFhW7faaHS7uiG57CWSIq2hB2YiAxlr8xMUhuc0yhHtPPIV1tbMynneFF0xWyyV41KHyT2nK6gDG-dwwrUCUdWCaism1sim1z7MwZ7iS-fWQOGXdKO1rH8m54WJKj9IHlox301wvnUJvpox1FJ3VAK62PLC_hesULzGKw11qb3Bw1_DD6rPfsm5XMt67kTP-uFLwycfyolp524oK2PrHQ5hPlmJ6JjBio_TP6zhEPRMPRRTrR_aNDu4MhUzpVS40AGO0lrVtg40K2PhLz_B4wTw5ziGF8_AEXXY7vBgBn7CJ1dOZAGGfS7SvF56D_xKSt3AxOLm56FRe-hpIkof9pl09b7w_5BOdR5NdjiP3XZj9d_L1yvv-cdDYBoWi-qFXZ-sot5rbAAwUQ7TtertiDvw9XiDtqyI1n72eKn5gIpmZzRSW9QzTWVSpISEdyJX_vJtZie-Fi19xhM4635qGXmnmcfCIxLq_pa7ci6Z0ekvaEbcEvGfy5A34OkorN5EC85Sh0bHKLMyYt0IOr5Q5XbYPlddU-8eJBdQH8M2ZofaFTGnXndL30b68J99YXylkChd82osdjV06Xph_l8YjFJN157vc5KCmdcE9TUkljn4DJEiJ2aT51dvnVWiLPePYrNkHjC_codFuF_zf-dODQ91y9_VsoAKJbeFeKysIWi8oekHr4KmL0qxmNMj86AVGL_Ui_8n_ldjgjQE5Na6bYD3YYR5CO9WZWO90brwqwd1YdNkuXrhSBypvV2FDmy1k295BcCr5R2uivUc2Yhbs3vILoXEBU5hahOliUo34nIlNCXkIz6PI9CR-8CmcbcUaojNC9iV-lOolw6SYNdZXmS4pBk0V7a6D7u2fkrgv2E-5DHcIlS41bkz8_z3iB2UePN0-6t6g3O38458y5oIM7ZpKIYSMNCgv0bbXpkX3SzMfb0HKpjEuYqai7csrRJEOO1EzuVWVZDb1GHsR9GsLebeWHvsPeAeIzOUnvyaJEXQVQdx1rgE3kY6NokoCn00qZapxt_e5xMkWRpva_H6Crm9Va6OinXhE1u-D0d0aJT5pXRaJIMOG3WMKu9-IcEnlI62yYywu6YitZ4hav2IN-WgQqKM3g-Lw_cMskCwme1vmUh586tWuxBjsPtLZMKRMqYx0BMyoWtoJymmMaJNhcgOSuQFY66LlsbAN0JNR7SJ1F80N8gqWM52pGlogL35uyj9UzU3XR2pxf_86xJSkTCiDtghmQikzwQocI5J3bbIs7srwGUdA6J8nWFjV19NjnFe3AjBsxjzIYEvqoJmPaVgFYrciKrqpGzBK4Q16waVgAeEmRCq5TjpzbI3pBSIrYjWkxeFt7Sl1Wadeb_EU8lTTJKPHnYqH0WH1n8rVvG_3U-T_FZgf5efjVIWdKA_wZMUQn-_htrLGSFmwdEr1qUfrnXL7Kj3k56w4e3mdeNAIswDjbR-Q0pFS9YH30VUrNa868kUko-3R2fO8FXPvVPMDZrWLAsT0UWS3zbJlBlDDeonor_nrTH6jF-J2btuXIcex1D5n1Gciw20kexUXJtmed9B7YgMSOcQ1yH8kw7XcTo6IqN753H63NB9R-Z4ooNUJVUQ5f8GnQBOncA1j2pMImYsGhdUEhu2YCnXZMkJipI8E5B0-xwp5fWo5g4mmeLrPH1efQWVqXrzOYGOKERFr4VUoLbQn1GiJaJTbOZSanJuI5cF2x6OVPQaaZVoTEQHYFjJrhcaqLzkYw-tbfvVLalHLQe3o95QkYAp9tX4X0dEwxAtZoiZquuK1Pc0__4QZailD6pcVF7k-ese8IldeFtSA8UJXm-KPHIZpD1TnFuO6H6r_y3A2khzVGofrL5-aagVFSGelGifp41et3T4YXOEC1cPGheBAd93DQigixTwJfrQA6dnPJheNIHYjteJrNswNuT2xxk-yUOfPmSdfOe7SXnsaMjTLFr5dVQvtKqinx1eI9fSsfLRE26nM-D5HxbQyyTCWkMUB7hGlOUvLxoDdxneJNk3cGR6w8nbccutD2JEw1jbUcbkVwqfeSSNEuY1JQP2bqxdtbOBe0KwE8vfZMkYY3LFE16tFN-ofRPePH5XpTiEDuJzIxmUxktdhBvGLrLFsvrEodMUBWEaN80AzrvvGoUGOVTSaqL2UPDFcDramQhlJi_Sk-oGzsrkn4VetnVGCl8nouobUUEVXHwq4EVgPVCu2p9A-RwezbC0YrV7j_CT8EQIGaKHf-eU5LiCnGJkf99g67pBWI24XcFmDBz50BmtssVK0tw2Sw3xkiktM9Ykkibm3q4OBq_E2soNwrNATlxoc16DAaGm7H0nlcR_KyGi-xys-JFSQ8YFRm9DsyOpg45yqCIbYz-ykRTrxGdrOg5KnV0nkfhr-ow68W0LeC1SFwRhWYjJyr8AOMUUd5NUda0NuKdL8vmqrFeKHMoLmqvazN7u38ma05imNJh-RXy29k4mPKecsfSRrjTAafr2f1tiYf5_1I79JbFEfQNL_Zdp264T30CEl1ytMqEvIkOBMaTCJe9lTlu16xf_50eBOz-oU_w5ibQMuM0Re_S4zGHMiLn8w-fsPaYqiYr5Mlmuak5kiJgNkuIEH_T-mnOXiBAaONxX_NPfNftqcMpoN6yxt3MImhYvsSkr4KXq6j00h8gr_8d5AQu-lpzUcW3wX5N3gWJRcdyFm7T3gPQevlJodl86VqvJM499p2QY2J5bJB2kkhvW3flqMmSxZY=",
+            "video_metadata": null,
+            "tool_call": null,
+            "tool_response": null,
+            "part_metadata": null,
+            "audio_transcription": null,
+            "media_processing": null,
+            "speech_metadata": null,
+            "document_metadata": null,
+            "spreadsheet_metadata": null,
+            "audio_metadata": null
+          }
+        ],
+        "role": "model"
+      },
+      "citation_metadata": null,
+      "finish_message": null,
+      "token_count": null,
+      "finish_reason": "STOP",
+      "grounding_metadata": null,
+      "avg_logprobs": null,
+      "index": 0,
+      "logprobs_result": null,
+      "safety_ratings": null,
+      "url_context_metadata": null,
+      "continuation_token": null
+    }
+  ],
+  "create_time": null,
+  "model_version": "gemini-3.6-flash",
+  "prompt_feedback": null,
+  "response_id": "M0MPa-m7Muq6vdIPxff20QU",
+  "usage_metadata": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 1665,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 15,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 15
+      }
+    ],
+    "thoughts_token_count": 1362,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 3042,
+    "traffic_type": null
+  },
+  "model_status": null,
+  "automatic_function_calling_history": [],
+  "parsed": null
+}

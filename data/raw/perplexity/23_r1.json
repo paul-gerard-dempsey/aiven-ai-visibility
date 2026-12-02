@@ -1,0 +1,185 @@
+{
+  "background": false,
+  "completed_at": 1796163128,
+  "created_at": 1796163128,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_e478e3bd-0578-417d-87c3-2fefa80cde68",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Which data platform runs Kafka, Postgres and ClickHouse across AWS, GCP and Azure?"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "last_updated": "2026-12-01",
+          "snippet": "ClickHouse Cloud - Fast, Efficient, Effortless | ClickHouse\n...\n# Fast. Efficient. Effortless.\nClickHouse Cloud: the fastest, most cost-efficient way to build real-time analytics, observability, and AI-powered data applications.\n...\nAvailable on all three major cloud marketplaces.\n...\n## Global availability of ClickHouse Cloud\n- AWS\n- GCP\n- Azure\n- BYOC only\n...\n## ClickPipes\nClickPipes is an integration engine, only available in ClickHouse Cloud, that makes ingesting massive volumes of data from a diverse set of sources as simple as clicking a few buttons.\nWith support for Apache Kafka, AWS S3, PostgreSQL, MongoDB, GCS, MySQL and more.",
+          "source": "web",
+          "title": "ClickHouse Cloud - Fast, Efficient, Effortless",
+          "url": "https://clickhouse.com/cloud"
+        },
+        {
+          "date": "2026-07-22",
+          "id": 2,
+          "last_updated": "2026-10-22",
+          "snippet": "Enterprise managed data infrastructure | Aiven\nEnterprise program\n# Production-ready data & AI infrastructure in minutes\nDeploy fully managed Kafka, PostgreSQL, ClickHouse, Valkey, and OpenSearch on any cloud with a 99.99% SLA, SOC2 Type II certification, a dedicated account team, and no infra ops required.\n## We maintain the infrastructure, so you can focus on shipping\nAiven runs the open source tools your builders already know, Kafka, PostgreSQL, OpenSearch, Clickhouse and Valkey fully managed on any major cloud, with the certifications procurement will ask for.\n...\n## Everything enterprise teams need from a data platform\nPrivateLink and VPC peering on AWS, GCP, and Azure.\n...\nDeploy services on AWS, GCP, and Azure from a single account.\n...\nManaged Kafka, PostgreSQL, OpenSearch, Valkey, and ClickHouse run under one platform and operational model.\n...\n## Frequently asked questions\n### Does Aiven offer a 99.99% SLA for managed Kafka?\nYes, across all services including Apache Kafka®, PostgreSQL®, and OpenSearch®.\n...\n### Can I run Aiven across multiple clouds in a single account?\nYou can deploy services on AWS, GCP, and Azure from a single Aiven account and manage them through one console, one API, and one Terraform provider.",
+          "source": "web",
+          "title": "Enterprise managed data infrastructure | Aiven",
+          "url": "https://aiven.io:8443/solutions/enterprise"
+        },
+        {
+          "date": "2026-08-08",
+          "id": 3,
+          "last_updated": "2026-10-27",
+          "snippet": "Best for: NetApp Instaclustr (compliance), ClickHouse Cloud (official service), Altinity (control), Tinybird (analytics APIs).\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Dedicated managed platform|NetApp Instaclustr for ClickHouse|Compliance-focused open source ClickHouse|99.99% SLA, SOC 2/ISO/HIPAA, 24×7 support, cloud or on-prem|Can run multiple open source technologies|\n|Dedicated managed platform|ClickHouse Cloud|The official, serverless managed service|Compute/storage separation, autoscaling, multi-AZ HA|Cloud cost at scale; coarse autoscaling|\n|Dedicated managed platform|Altinity.Cloud|Raw open source ClickHouse with expert support|BYOC/BYOK, any version, 24/7 ClickHouse-expert support|Fewer built-in integrations; guided onboarding|\n|Dedicated managed platform|Tinybird|Real-time analytics APIs on managed ClickHouse|SQL-to-API, streaming ingestion, SOC 2/HIPAA|Limited customization; cost at high volume|\n|Cloud platform / hosting|Elestio|Low-cost managed ClickHouse on any cloud|Dedicated VMs, all-inclusive pricing, ISO/SOC 2/HIPAA|Less deep customization|\n|Cloud platform / hosting|Alibaba Cloud ApsaraDB for ClickHouse|Real-time OLAP for Alibaba Cloud users|Hot/cold tiering, resource isolation, auto scaling|Some engines unsupported; limited tuning|\n|Cloud platform / hosting|Tencent Cloud TCHouse-C|High-concurrency analytics for Tencent Cloud users|MPP speed, one-click scaling, VPC isolation, HA|Region fixed at purchase; China/APAC focus|\n...\nProviders should offer:\n...\n- Support for open standards and major data platforms (such as Kafka, Spark, or BI tools), which reduces integration friction and shortens time to value.\n...\n**Key features include:**\n- **Deployment flexibility:** Clusters run in a customer’s own AWS or Azure account, in Instaclustr’s account, or on-premises, supporting cloud, hybrid, and on-prem environments from one platform.\n...\nClickHouse Cloud is the managed service from ClickHouse Inc., the company behind the open source database.\nIt runs on AWS, GCP, and Azure, with a Bring Your Own Cloud tier for AWS and GCP.\n...\n- **Managed ingestion with ClickPipes:** A managed ingestion layer connects sources such as Apache Kafka, Amazon S3, PostgreSQL, MongoDB, GCS, and MySQL without operating separate pipelines.\n...\nClusters run in Altinity’s cloud or in a customer’s own cloud or Kubernetes through Bring Your Own Cloud and Bring Your Own Kubernetes models, across AWS, GCP, Azure, and Hetzner.\n...\n- **Data integration and real-time writes:** Built-in integration ingests from many sources and supports real-time writes from Flink, Spark, and Kafka, plus synchronization from DataWorks and DTS.",
+          "source": "web",
+          "title": "Best Enterprise ClickHouse as a Service Providers: Top 7 in 2026",
+          "url": "https://www.instaclustr.com/education/clickhouse/best-enterprise-clickhouse-as-a-service-providers-top-7-in-2026/"
+        },
+        {
+          "date": "2022-04-04",
+          "id": 4,
+          "last_updated": "2026-11-24",
+          "snippet": "Aiven - Your AI-ready Open Source Data Platform\n# Your data foundation for production AI.\n...\nOne control plane across AWS, GCP, Azure and BYOC.\n...\n## Aiven Data & AI Cloud\nEvery data service your apps and agents need; streaming, transactional, analytics, search, caching, context and runtime - fully managed, open, on any cloud.\n...\n- OpenSearch\n- Kafka\n- PostgreSQL\n- DataHub\n...\n- Kafka\n- ClickHouse\n- PostgreSQL\n- Valkey\n...\n#### Apache Kafka®\n...\n#### PostgreSQL®\nTransactional data, the default place to start building AI.\n#### ClickHouse®\nReal-time analytics for AI systems at scale.\n...\nAiven is an open data platform for production AI.\n...\nYou pick the services you need (PostgreSQL, Apache Kafka, ClickHouse, OpenSearch, DataHub, and others), choose a cloud provider and region, and Aiven has them running in minutes.\n...\nSame network, same governance, no separate infrastructure to stand up.\n...\n- One workflow across clouds.\nThe same console, API, Terraform provider, and Kubernetes operator work on AWS, GCP, Azure, DigitalOcean, UpCloud and OVHcloud.\n...\nAiven currently supports:\n- Databases: PostgreSQL, MySQL, Valkey (Redis-compatible)\n- Streaming: Apache Kafka\n- Analytics: ClickHouse\n...\n### Which cloud providers does Aiven run on?\nAiven runs on AWS, Google Cloud, Microsoft Azure, DigitalOcean, UpCloud and OVHcloud, across more than 100 regions worldwide.\n...\nWith BYOC, your data never leaves your environment: Aiven's control plane manages the service, but all compute and storage live in your own AWS, GCP, or Azure account.",
+          "source": "web",
+          "title": "Aiven",
+          "url": "https://aiven.io/"
+        },
+        {
+          "date": "2026-10-26",
+          "id": 5,
+          "last_updated": "2026-12-01",
+          "snippet": "# The Best PostgreSQL Hosting in 2026\n**The best PostgreSQL hosting for a backend team is managed Postgres in your own cloud account, RDS or Aurora on AWS and Cloud SQL on GCP, and Encore ranks first as it provisions that database from your code and runs the same Postgres locally.** Neon fits branch-heavy work, and Supabase fits apps that want auth around the database.\n...\n## When does Aiven fit?\nAiven\nAiven runs managed Postgres alongside Kafka, ClickHouse, OpenSearch and other open source data services on AWS, GCP, Azure and other clouds, with one console and billing account for all of them.",
+          "source": "web",
+          "title": "Best PostgreSQL Hosting in 2026: Managed Postgres Ranked – Encore",
+          "url": "https://encore.dev/articles/best-postgresql-hosting"
+        },
+        {
+          "date": "2023-07-25",
+          "id": 6,
+          "last_updated": "2026-11-20",
+          "snippet": "Aiven Platform: Managed Database and Data Streaming Services | AWS Marketplace\n1. AWS Marketplace\n...\n3. Software as a Service (SaaS)\n...\n# Aiven Platform: Managed Database and Data Streaming Services\n...\nAiven's Platform provides AWS users a comprehensive set of popular open source data technologies, such as PostgreSQL®, Apache Kafka®, ClickHouse® and OpenSearch®, as a fully managed service.\n...\n## Product video\nAiven enables organizations to leverage the best open source data technologies, including PostgreSQL®, Apache Kafka®, OpenSearch®, and ClickHouse® across multiple clouds including AWS.\n...\nThe Aiven Platform supports the following managed data technologies:\nAiven for Apache Kafka®\n...\nAiven for ClickHouse®\n...\nAiven for PostgreSQL®\n...\n## Comparison\n**Aiven Platform: Managed Database and Data Streaming Services**\nBy Aiven\n...\n#### Overview\nSupports multiple open source data technologies including PostgreSQL, Apache Kafka, ClickHouse, OpenSearch, MySQL, Grafana, Valkey, and Dragonfly through a single integrated platform\n...\n## Customer reviews\n### Ratings and reviews\n#### How was the initial setup?\nWe use Azure for the public cloud deployment.\n...\n#### What is most valuable?\nThe best features Aiven Platform offers in my experience are the easily managed databases and data services, automatic backups and recovery, high scalability and performance, real-time monitoring and alerts, and the multi-cloud support which includes AWS, Google Cloud, and Azure, alongside simple setup and maintenance.",
+          "source": "web",
+          "title": "Aiven Platform: Managed Database and Data Streaming Services - AWS",
+          "url": "https://aws.amazon.com/marketplace/pp/prodview-fx7pxfq5uaxha"
+        },
+        {
+          "date": "2026-08-16",
+          "id": 7,
+          "last_updated": "2026-10-27",
+          "snippet": "# How to Evaluate Managed ClickHouse Solutions and Top 7 Solutions Compared\nBest for open-source-first regulated teams: Instaclustr for ClickHouse; the official service: ClickHouse Cloud; no lock-in: Altinity; analytics APIs: Tinybird.\n...\n## Managed ClickHouse Solutions at a Glance\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Independent providers|Instaclustr for ClickHouse|Running ClickHouse alongside Kafka and Postgres on one platform|BYOC or hosted, 24/7 support, broad compliance coverage|Fully managed, version of the Apache 2.0-licensed open source ClickHouse. No lock in.|\n|Independent providers|ClickHouse Cloud|The official managed ClickHouse from its creators|Sub-second queries, autoscaling, ClickPipes ingestion, BYOC|Usage-based costs need monitoring; data modeling learning curve|\n|Independent providers|Altinity.Cloud|Open source ClickHouse with no lock-in and hands-on support|Run any ClickHouse version, BYOC option, 24/7 expert support|Limited built-in integrations; guided, not self-serve, onboarding|\n|Independent providers|Tinybird|Developers building real-time analytics APIs on managed ClickHouse|SQL-to-REST endpoints, Git workflows, ingestion, AI tooling|A managed platform, not a raw cluster; fewer low-level controls|\n|Cloud platform services|OVHcloud Managed ClickHouse|Usage-billed managed ClickHouse with EU data sovereignty options|Up to 99.99% HA in 3-AZ regions, Terraform, many BI connectors|Full HA only in 3-AZ regions; entry plan has no SLA|\n|Cloud platform services|Tencent Cloud TCHouse-C|High-concurrency real-time analytics in Asia-Pacific regions|MPP performance, hot/cold tiering, broad data integration|Region is fixed after purchase; ecosystem tied to Tencent Cloud|\n|Cloud platform services|Alibaba Cloud ApsaraDB for ClickHouse|Enterprise real-time analytics on Alibaba Cloud and in China|Storage-compute separation, hot/cold tiering, data integration|Some open source engines and syntax are restricted|\nNo lock in.|\n...\n## Notable Managed ClickHouse Solutions\n### 1. Instaclustr for ClickHouse\n**Best for:** Running ClickHouse alongside Kafka and Postgres on one platform\n...\nInstaclustr for ClickHouse is a fully managed and hosted service on the NetApp Instaclustr Managed Platform.\n...\nIt is available on AWS and Azure, with horizontal scaling, built-in redundancy, and an availability SLA of up to 99.99% on enterprise deployments.\n...\n### 2. ClickHouse Cloud\nClickHouse Cloud is the managed service built by the company that develops the open source ClickHouse database.\nIt runs on AWS, GCP, and Azure, and uses a cloud-native architecture that separates storage and compute so each scales independently.\n...\n- **ClickPipes ingestion:** A managed ingestion engine loads data from sources including Apache Kafka, Amazon S3, PostgreSQL, MongoDB, GCS, and MySQL through a guided setup.\n...\n### 3. Altinity.Cloud\nYou can run it in Altinity’s cloud on AWS, GCP, Azure, or Hetzner in any region, or in your own cloud account through a bring-your-own-cloud model on managed or self-provided Kubernetes.",
+          "source": "web",
+          "title": "How to Evaluate Managed ClickHouse Solutions and Top 7 ...",
+          "url": "https://www.instaclustr.com/education/clickhouse/how-to-evaluate-managed-clickhouse-solutions-and-top-7-solutions-compared/"
+        },
+        {
+          "date": "2026-11-25",
+          "id": 8,
+          "last_updated": "2026-12-01",
+          "snippet": "# Best Postgres hosting providers for startups in 2026: 8 managed PostgreSQL options compared\n### Postgres that grows into analytics\nOur fully managed PostgreSQL service is backed by local NVMe storage and integrated with ClickHouse Cloud.\n...\nClickHouse Managed Postgres extends the dedicated-database model into a unified data stack: Postgres for OLTP and ClickHouse for OLAP, connected by ClickPipes and `pg_clickhouse` and managed through ClickHouse Cloud.\n...\n## Postgres hosting providers comparison table #\n|Provider|Operating model|Best fit when|Pricing|What drives the bill|HA, recovery, and read scaling|Path to analytics|\n|--|--|--|--|--|--|--|\n|ClickHouse Managed Postgres|Dedicated database service with integrated ClickHouse analytics|Production applications need local-NVMe Postgres performance and an integrated route to ClickHouse analytics|Hourly pricing based on the full local-NVMe VM configuration; rates vary by tier, region, architecture, and instance family. Use the pricing calculator|Tier, full VM configuration, HA standbys, read replicas; a separate ClickHouse service for analytics|HA: up to two standbys; recovery: daily backups and PITR, with seven-day retention on Scale; read scaling: independently sized replicas via WAL shipping|Managed ClickPipes CDC plus `pg_clickhouse` query access to ClickHouse|\n|Neon|Dedicated database service|Smaller-scale or latency-tolerant applications prioritize branch-per-PR workflows and serverless compute|Launch: $0.106 per CU-hour and $0.35 per GB-month; Scale: $0.222 per CU-hour and $0.35 per GB-month|CU-hours, database storage, history storage, branches, read replicas, network transfer|HA: multi-AZ storage with compute replacement; recovery: one-day history by default, configurable up to seven days on Launch and 30 days on Scale; read scaling: replicas using shared storage|Read replicas or external CDC|\n|Crunchy Bridge|Dedicated database service|A required extension or PostgreSQL setting is unavailable from ClickHouse Managed Postgres|AWS East sample: Standard-16 is $280/month; storage is $0.10 per GB-month; HA doubles the cluster price|Instance size, region, storage, HA, replicas|HA: available on production plans; recovery: ten-day PITR history; read scaling: read replicas|Separate Crunchy Data Warehouse cluster with managed logical replication, read replicas, or external CDC|\n|Aiven|Multi-service managed open-source data platform|One provider is required for PostgreSQL plus services such as Kafka, Flink, OpenSearch, and ClickHouse across clouds|DigitalOcean `do-nyc` Business-4 example: $0.25/hour, or $180 for 720 hours, for two VMs and 80 GB total storage|Service plan, cloud, region, VM size, HA topology, additional storage, replicas, private connectivity|HA: one standby on Business; recovery: 14-day PITR; read scaling: read-only replicas|Remote PostgreSQL access from Aiven for ClickHouse; isolated CDC requires a Kafka and Kafka Connect pipeline|\n|DigitalOcean|Dedicated database service|Packaged resource plans and a smaller operational surface are preferred|Basic Regular with 6 vCPUs, 16 GiB RAM, and the 290-GiB minimum storage: $244.35/month per node|Node plan, storage, number of standby and read-only nodes|HA: up to two standbys; recovery: daily backups and seven-day PITR; read scaling: standby or read-only nodes|Read-only nodes or external CDC|\n|Amazon RDS|Hyperscaler service|The application and operations are standardized on AWS|Use the RDS for PostgreSQL pricing page and calculator|Instance hours, deployment topology, storage, IOPS, backups, replicas, transfer, RDS Proxy|HA: Multi-AZ deployment; recovery: automated backups and PITR; read scaling: read replicas or readable Multi-AZ standbys, depending on topology|Read replicas, Redshift zero-ETL for supported configurations, or external CDC|\n|Amazon Aurora|Hyperscaler service|AWS-native distributed storage, failover, and read scaling are non-negotiable|Use the Aurora pricing page and calculator|Provisioned or ACU compute, storage, I/O pricing model, replicas, backups, transfer|HA: multi-AZ storage with an Aurora Replica required for fast failover; recovery: continuous backups and PITR; read scaling: up to 15 replicas|Aurora Replicas, zero-ETL to Redshift or SageMaker for supported configurations, or external CDC|\n|Google Cloud SQL|Hyperscaler service|The application and operations are standardized on Google Cloud|Use the Cloud SQL pricing page and calculator|Edition, CPU, memory, region, storage, HA, backups, replicas, egress|HA: synchronous writes to regional disks with automatic zonal failover; recovery: automated backups and PITR; read scaling: direct replicas, cascading replicas, or Enterprise Plus read pools|BigQuery federation or Datastream CDC to BigQuery|\n...\n## 4. Aiven: Managed open-source data services across multiple clouds #\n### Best for #\nChoose Aiven when your team specifically needs one provider for a broad open-source data stack across clouds, including PostgreSQL alongside services such as Kafka, Flink, OpenSearch, and ClickHouse.\n### How it works #\nAiven provides a common control plane for multiple managed open-source data services across AWS, Azure, Google Cloud, DigitalOcean, OVH, and UpCloud, with service and region availability varying by product.",
+          "source": "web",
+          "title": "8 Best Postgres Hosting Providers for Startups (2026)",
+          "url": "https://clickhouse.com/fr/resources/engineering/postgres-hosting-startups-2026"
+        },
+        {
+          "date": "2026-11-13",
+          "id": 9,
+          "last_updated": "2026-12-01",
+          "snippet": "# 8 Crunchy Bridge alternatives for managed PostgreSQL in 2026\n...\nCrunchy Bridge, Crunchy Data's managed PostgreSQL service, is a strong fit for teams that value close-to-upstream PostgreSQL compatibility, extension flexibility, and parameter control.\n...\n## TL;DR #\n...\n- **Shortlist ClickHouse Managed Postgres** for verified I/O-bound OLTP where local NVMe is material.\nWhen analytical isolation is required, provision a separate ClickHouse service in the same ClickHouse Cloud platform and connect it with ClickPipes.\n- **Shortlist Amazon RDS, Amazon Aurora, Google AlloyDB, or Azure Flexible Server** when the operating model of AWS, GCP, or Azure is a primary buying requirement.\nAlloyDB also provides in-service columnar acceleration for supported analytical queries, while Aurora provides a distributed-storage architecture within AWS.\n- **Shortlist Neon** when branching, preview environments, or idle suspension are decisive for smaller-scale or latency-tolerant development workflows.\n- **Shortlist Timescale** when Postgres-native time-series modeling, compression, retention, and continuous aggregates are the primary requirements.\n...\n## Which Crunchy Bridge alternative fits your managed PostgreSQL workload? #\n|**Provider**|**Best for**|**Sustained I/O / storage architecture**|**HA, durability, and read scaling**|**Analytics isolation**|**Operating model, IAM, regions, and workflow**|**Cost, compatibility, support, and migration risk**|\n|--|--|--|--|--|--|--|\n|**Crunchy Bridge**|Stay when close-to-upstream PostgreSQL compatibility, extension flexibility, parameter control, or Crunchy Data Warehouse when those requirements are decisive|AWS deployments use gp3 primary storage|Managed HA, backups, recovery, and read-scaling options depend on the selected deployment|Crunchy Data Warehouse supports PostgreSQL-to-DuckDB execution for eligible queries and a separate PostgreSQL-to-Iceberg replication pattern|Multi-cloud managed PostgreSQL with a Postgres-focused operating model|Pricing varies by instance size, region, storage, and HA; HA doubles the cluster price on production plans. Broad extension and parameter flexibility can reduce migration pressure when the current deployment already fits.|\n|**ClickHouse Managed Postgres**|Verified I/O-bound OLTP where local NVMe is material; use a separately provisioned ClickHouse service when separate analytical serving is required|Local NVMe physically colocated with compute|Evaluate production workloads with two synchronous standbys; distinguish no-standby benchmark configs from durability-sensitive production topologies|ClickPipes provides configured, eventually consistent initial load plus continuous incremental synchronization of selected PostgreSQL tables to a separately provisioned ClickHouse service; OLTP remains in ClickHouse Managed Postgres|ClickHouse Managed Postgres and provisioned ClickHouse services are managed through the same ClickHouse Cloud platform and control plane; check region availability|Metered VM and tier, plus separate ClickHouse compute and storage charges within ClickHouse Cloud; extension and parameter audit required; Postgres migration via ClickPipes, pg_dump and pg_restore, or native logical replication|\n|**Amazon RDS**|AWS-native PostgreSQL when IAM, networking, procurement, required regions, or an established AWS operating model is decisive|AWS EBS block storage classes such as gp3/io2 with provisioned IOPS and throughput limits|Multi-AZ synchronous standby or Multi-AZ DB cluster; automated backups; point-in-time recovery; read replicas for read scaling|Read replicas for reporting traffic or logical replication to an external analytics target|AWS-native IAM, KMS, CloudWatch, VPC, procurement, and broad regional footprint|Instance, EBS, IOPS, backup, and replica billing; RDS extension restrictions; logical replication; cross-cloud egress risk|\n|**Amazon Aurora**|AWS teams prioritizing distributed storage scaling, managed failover, read-replica scaling, or Serverless v2|Distributed Aurora storage volume decoupled from compute|Multi-AZ shared storage replication; Aurora Replicas serve reads and failover; automated backups; point-in-time recovery|Aurora Replicas isolate row-oriented read traffic; eligible zero-ETL integrations can provide paths to Redshift or SageMaker Lakehouse; logical replication remains another external analytics option|AWS-native cluster model with provisioned or Serverless v2 compute, IAM, VPC, KMS, and AWS regions|Instance or ACU, storage, and I/O unless I/O-Optimized is used; Aurora compatibility and custom-storage migration considerations|\n|**Google AlloyDB**|GCP-native PostgreSQL when in-service columnar acceleration, GCP operations, or Vertex AI integration is decisive|Google Cloud distributed storage architecture|Regional primary and standby with automatic failover; read pool instances; automated backups|AlloyDB columnar engine for supported analytical queries plus read pools for read isolation|GCP-native IAM, VPC, Cloud Monitoring, regional placement, and Vertex AI integrations|vCPU, RAM, storage, backup, and read pool costs; extension and flag compatibility checks; tune columnar engine|\n|**Azure Flexible Server**|Azure-native PostgreSQL when VNet integration, Entra ID, procurement, compliance, or an established Azure operating model is decisive|Azure storage and IOPS tiers|Same-zone or zone-redundant synchronous standby; automated backups; async read replicas|Read replicas for row-oriented reporting; Fabric Mirroring for selected tables into Microsoft Fabric; or logical replication to other external analytics systems. Do not assume a fixed mirroring freshness SLA.|Azure-native VNet, Entra ID, maintenance windows, stop/start controls, and Azure regional compliance coverage|Compute, storage, IOPS, backup, HA, and read-replica costs; extension restrictions; logical replication or pg_dump; VNet constraints|\n|**Neon**|Smaller-scale or latency-tolerant development workflows where branching, preview environments, or idle suspension is decisive|Decoupled compute and storage with copy-on-write branching|Decoupled durable storage with branch restore; read replicas; plan-specific HA and failover behavior|Read replicas and isolated branches for testing isolation; external ETL for OLAP|Serverless compute and scale-to-zero behavior where supported by plan, copy-on-write branching, workflow APIs|Compute-hours, storage, branching limits; extension and session-behavior audit; validate sustained-load cost, cold-start behavior, and p95/p99 latency|\n|**Timescale**|Postgres-native time-series workloads where hypertables, compression, retention, and continuous aggregates are decisive and the workload fits the single-writer model|Managed Postgres with hypertables and time-series compression|Plan-specific HA replicas, automated backups, and read replicas|Continuous aggregates, compression, retention, and tiering support recurring time-series analytics; read-query isolation depends on replica configuration|Instance-based managed service optimized for time-series modeling; check cloud and region support by plan|Compute, storage, HA, and replica costs; TimescaleDB model compatibility; hypertable conversion may be required for tables that need Timescale-specific features|\n|**Aiven for Postgres**|Teams that want PostgreSQL and several managed open-source data services from one provider across supported clouds|Storage varies by selected cloud provider, plan, and region|Standby-node HA on eligible plans; automated backups; separate read replicas on eligible configurations|Service integrations or logical replication to Aiven for ClickHouse or Kafka pipelines|Multi-cloud control plane with API, Terraform, unified open-source services, and cloud region selection|Hourly plan by cloud and region; approved-extension and parameter audit; logical replication|\n...\n## 8 Crunchy Bridge alternatives compared #\nAmazon RDS for PostgreSQL addresses AWS-native managed Postgres, while Amazon Aurora PostgreSQL addresses distributed storage scaling.\nGoogle AlloyDB for PostgreSQL covers GCP mixed workloads, and Azure Database for PostgreSQL Flexible Server covers Azure-native Postgres.\n...\n## Aiven for PostgreSQL as a multi-cloud alternative to Crunchy Bridge #\n### Best for #\n- Platform engineering teams that want to manage Postgres, Kafka, Redis, ClickHouse, and other data services under a single, unified control plane.\n- Teams seeking PostgreSQL and several managed open-source data services from one provider across supported clouds, and prepared to own cross-service integration, networking, access control, recovery design, and combined cost.\n...\n### Overview #\nAiven for PostgreSQL is a fully managed open-source data platform providing PostgreSQL alongside other managed open-source engines.\n### Aiven for PostgreSQL vs. Crunchy Bridge: key differences #\nAiven offers deployment on major cloud providers with a unified API and Terraform provider, treating Postgres as one component of a broader data pipeline.\nAiven offers services such as Aiven for Apache Kafka and Aiven for ClickHouse under the same provider and control plane.\nTreat that as a vendor-consolidation and operational benefit, not as proof of a single integrated data system.",
+          "source": "web",
+          "title": "8 Crunchy Bridge Alternatives Compared (2026)",
+          "url": "https://clickhouse.com/pt-BR/resources/engineering/crunchy-bridge-alternatives"
+        },
+        {
+          "date": "2026-08-16",
+          "id": 10,
+          "last_updated": "2026-10-27",
+          "snippet": "Best for enterprises: Instaclustr; official cloud service: ClickHouse Cloud; developer-built APIs: Tinybird.\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Managed ClickHouse Platforms and Data Services|Instaclustr for ClickHouse|Enterprises running real-time analytics on fully managed ClickHouse|99.99% SLA, multi-cloud or on-prem, 24/7 ClickHouse expert support|Instaclustr for ClickHouse is a fully managed version of the Apache 2.0-licensed open source ClickHouse|\n|Managed ClickHouse Platforms and Data Services|ClickHouse Cloud|Teams wanting the official, serverless managed ClickHouse|Storage/compute separation, autoscaling, ClickPipes ingestion|Costs can climb at scale; query tuning needs expertise|\n|Managed ClickHouse Platforms and Data Services|Tinybird|Developers shipping real-time analytics APIs on ClickHouse|SQL-to-API, streaming ingestion, autoscaling, dev tooling|Managed-only; egress costs; fewer low-level controls|\n|Cloud Provider Managed ClickHouse Services|Yandex Managed Service for ClickHouse|OLAP and event or log analytics on managed ClickHouse|One-click sharding and scaling, hybrid storage, auto failover|Data-residency considerations; some settings SQL-only|\n|Cloud Provider Managed ClickHouse Services|OVHcloud Managed ClickHouse|Real-time analytics on European-based managed ClickHouse|3-AZ HA, BI connectors, data-lake formats, usage billing|ClickHouse only in 3-AZ regions; no plan downgrade|\n|Cloud Provider Managed ClickHouse Services|Alibaba Cloud ApsaraDB for ClickHouse|Real-time analytics and BI at scale across APAC|Vectorized engine, tiered storage, resource queues, lakehouse|Mainland-China focus; some open source engines disabled|\n|Cloud Provider Managed ClickHouse Services|Elestio Managed ClickHouse|Quick, low-cost managed ClickHouse on your chosen cloud|Dedicated VMs, any-cloud deploy, predictable flat pricing|Smaller provider; costs less predictable for complex setups|\n...\n- **Flexible deployment:** Run in your own cloud account, Instaclustr’s account, on-premises, or hybrid, across AWS and Azure.\n...\n**Limitations (based on publicly available sources):**\n- **Recent ClickHouse addition:** ClickHouse reached general availability on the platform in 2025, and a fully streamlined experience between ClickHouse and adjacent services such as Kafka and PostgreSQL is still being rolled out.\n...\nClickHouse Cloud is the official managed service from ClickHouse, Inc., the maintainers of the open source ClickHouse project.\nIt runs as a serverless service on AWS, GCP, and Azure, and removes the operational work of managing shards, replicas, and infrastructure.\n...\n- **ClickPipes managed ingestion:** Continuously loads data from Apache Kafka, AWS S3, GCS, Postgres CDC, MySQL, and MongoDB for analytics without running your own pipelines.",
+          "source": "web",
+          "title": "Managed ClickHouse Services for Analytical Queries",
+          "url": "https://www.instaclustr.com/education/clickhouse/managed-clickhouse-services-for-analytical-queries/"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "**Aiven** offers fully managed Kafka, PostgreSQL, and ClickHouse through one platform, with deployments across AWS, GCP, and Azure.[2][4]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_568e9b00-567e-4552-8dfc-5f2baf93dc86",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.00084,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 2e-05,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00188
+    },
+    "input_tokens": 8536,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 6753,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 38,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 8574
+  },
+  "user": null
+}

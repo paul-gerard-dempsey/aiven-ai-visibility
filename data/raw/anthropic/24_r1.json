@@ -1,0 +1,365 @@
+{
+  "id": "msg_011Chbj1UrPtwRirLHqBfspx",
+  "container": null,
+  "content": [
+    {
+      "signature": "CAQS0gYKEAgUGAI4AUIIdGhpbmtpbmcSDN6Xpox8xymadcJcDBoMSnR6/sJuNSMzevubIjA34MX1KdVt52ySj8BWevty0s35EV5M25kzf7LcLbtccVcA/NVwv74xWy0N20GEgtsq7wVOi4To83Jj9u3zmnMCmbmDzGL7E0VZyrelXhiSfz6Kv05y8PEtQ290r/EoDPQzFu88xrLe+ApxPpMdThcnavJzLXFaLVJVwfqfgaoXwFl5/O514FpEiI++f41lriCty/MKbUfER5xvqet7NS1C3mCVuhtSFSilvRiiraCz2RVt0EOWTMf59j/LDA6pDQnD+CjjeQ1emuLgChCvBN1BvA4poiViysTAiQrKVuK+Tg1FZdD4lcR8RghEYbtRl0fNHnIqivd1JYf/JjKKvw4e7S+TDO67d7FPGFZBCdzjsKYaFx7q2i5BHNVJmRV74WDcnD+1akcNc9p3cFHb6KvlkinEWDyOdwubZlE5C37drf7OnO7113BFdPzP9WZK24jvi/4NMaN7P44qH00quMNTayoQktm1c1oXsC6a/Kaye7G/FOkGRHeJMDm63pMIVm/vlU6lbcM+21ZpeEQe0LDO9L3wt1gwlJ7MXuJedXbvElAxC/8ekHglNaHodFdm/MDcPCS0uUtXHk8j6iGxpqmeOR1FvefF7ond++Dyz6nDaMphQgF3NhDqgTmRr4HcExQFKq1rwwz/u7oyf3ErsSPpgj2yvWtf4RqG3XcFJ9m1bfDJfV8D0QuLNwoWnd9utdXeAYvT3RkAvZEmc8TIM0pgdQWHLierLfM0mcKG7VT52uXJ5YBNuUx7y4DdpaCWjLqGcFYKBckfxKeTuZqpOAw5wveEjfX8HW2gaCg+Rja4e/s011Oov8jDz5M56Y/rO0cVFiQj15HG42thgBokQJlaLh09Gb1CPPz1a2JIttS20hLCXrBhpFNXKWZmbVqD6PD7ClQopIMQJFkbmsAC4BhWFNAYxY2YveUInNWXE63tcbrmTTtp70Dznk6f7FhzMxfNBgnTx0g+ux1K0mtrBZ6ly4bS/5DIoCCdbDuW6vjvuNqU4ZwxhM1CavWc2YmxfmUqxmdfX3ux5/5jZ5hfa5hzzp/dFMSW/+Z5X87Sq0RnP2hbGAE=",
+      "thinking": "",
+      "type": "thinking"
+    },
+    {
+      "id": "srvtoolu_01QdC83X6rpyeug6pW3GAbR9",
+      "caller": null,
+      "input": {
+        "query": "managed open source databases and Kafka streaming platform vendor Aiven Instaclustr 2026"
+      },
+      "name": "web_search",
+      "type": "server_tool_use"
+    },
+    {
+      "caller": {
+        "type": "direct"
+      },
+      "content": [
+        {
+          "encrypted_content": "Eo4LCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKXN2qt5/mYsIycbqxoMsL2Gz3irz1pjk8ffIjAZ2eL4BDXefghkRdSyg3R5vaTrOPGSXnnrvRfMs2c0Wwu8yf46pFtbMv+AtgcLgJwqkQo3JmwhsYOpSPpJ/+yHMGmNclB5rtNsZh0+seqAeKFJlxpEpUNv5VfO0WpwzOMMMryLVksBSlqsIjXFcefNVOUN3ws+wXevo/P7RK5641O/VdBn4ZMEBDcSdXb8jyf0R7wERlHxLeLbfN5RL7bXh2NVfBFJ8j7NhG2fl2odrsAl6bbrDUZSNnb53z8Wz8G3rEAT36nrJLbtzpOD7CDb82QlKVKYH46LqD1mZHMPDmI2bMIuHWVywBBfaHTtbQEmAQib7K9mE3WJn7dB0mE+ke6n8a6fCKvhpgoU2pAiJoik6n4YcM/7yYbmrw0QXPnAiTGdPg0eQbH8qQ8ArUyH73gD0bo/Ws+HvRdFtzeZYlRj2PP+JceNxZ730NERjM5pEmLVItBJAcE4jxgwr2YYYPST5Fd8w+kp+THkjf8wlQCHwWkZUO6Z/aheS/i2Ptkt/FHKTk7SzLx2B0wjfv5p+wlPIt0vaMbIq79+HgtYLL8bGPlAb0jvpJxdmkcc7plfJwhpxjEP1pBZrjFg1TSbnM6oBJlqjzxEG3QycTdq/KOBVTxcL8I/9Z2opVQZTbr99m51dgwIjYdwwsXl4ZDY14WDJLAE6e3vAZbK9cuBgRgtHrwKt3YhICQ/ZDQ0dzfY1xHVReovvoiwLZZxsvjYcmcMIjPpB1eTQEukxP7fdCVCBf0q1NNYxDgaqoDdA6e5OHcm7PF83JUB5NItsec+cBTNjpu+4GBPLhGCTgRzY7MXSAAnxMx6RBUujtO6xZTcGCgRqK0gi/ndcj6RggUuYU8D6Mg/E5se/UAbs7KuX123gZlsVDBMNxnVzzEY6faUA1HXnlLmmtYuiIduf1EGgdkBC7qL1bzD/8QaZsfFFVAKTd9p2EylzFg5TcBRUDRfaKTwMvgnl1u7KZnbf08JZsNCIza3sB4t2KNZ3tcO6DE7ZIIo2Iyzb2531j4N3ivgfhrjRxwzGn3LdmN4eKlUw5OjLymwFH72xhW9gchTc4XG6SakM/jgxQj8EtGY4ymQxEpv9Lb5uRUEnhAvNB/xko1dqhtP1XKK9gAb0FKi9WFS0livoXEKDxTUVdaXHRim0VlF0iuyc+K5P6RqonjaSxtIFnR2nWMg3zZFruuD7aQRDk3NlnTGk6hmh+4QGU5UuZK3rn/CZSeFGQFTWQeF9hReK6apnYf3erwf9ZyUNfMP4O/L600RH/L0ssej489o5OuZA6pKXpOFd2aEw1J+8UEWIDK3mkWHK7SvkODc0BHZUXA2zTQvkZ4fFb60PVIFlvzfUYG49MDdFw06BXOfPcBT2W5dHox0dq6G1HiKKQEuiMNxhe30wNSYUzJpnQakJQ6mEZ00M9O+FgpOZ/YvvD1KiStmYwirrn0KqPvSGHwFPX0nmgfZhL7S7i2+GRV4s6y3MoEIeHqYXTrj2cDHk5OslYlfxksS04MUPP2mowkyv5rUwDZiKR8NjrUoT65EG8hBHLQhj/UblaVP9GoGTQ83RPRwfHQKqDKbENs1pMAld3dhcVF46CCq+jD8uGaNuNOSlWrW+TRMrpYQdyN6JXJc7mIxidLIxjEjR7xP47YNWf9QFzedULPvS0Z83oFgYiDgwO/EqQ7nEm8nOOuzdkyroZRw2o26fdfWfSqqe1ieHMbO8Z1oyK+8u2Lmjd8LdtyIl1rD5DdFrGKzMct5ZxdcPmz7+7vqoL0cXisOsSsyeIlmsVSJCHMquEGtiWSDukWbGAM=",
+          "page_age": "169 days ago",
+          "title": "# 8 Aiven Alternatives for Managed Data Infrastructure in 2026",
+          "type": "web_search_result",
+          "url": "https://aitorcto.substack.com/p/8-aiven-alternatives-for-managed"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "GitHub - StreamingRealTimeGuides/alternatives-aiven: Compare Aiven alternatives for managed data platforms and choose multi-cloud, native Kafka, or cloud services. · GitHub",
+          "type": "web_search_result",
+          "url": "https://github.com/StreamingRealTimeGuides/alternatives-aiven"
+        },
+        {
+          "encrypted_content": "Eu4ICioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKtQ/akFtCb0xPPrThoMEoAKbmcC0N/Pm+8gIjBZe0v1qBLkZk+JwKdwOGRcMruEqSN7itsB6UcUNU+rwLdZ7cSgd4BSfB3WKRjbxXYq8QcaKHWNeVF374pmk49LYpmh+/GQbeOsIp2Ot22ySuOYU15oVK8QSsKM7Wma9I84d/iWNVzykWRpryhvoNeIjZ/kFddxvQOgM0esiDiNFrVC+PMfYtyU3NgY/LdlnDVItx7lIBo5V7DSu6BTVMAH2Ta/FHslV/SNgjF9I/KfXuZRWlnIqvmZLEKEhKrvtcxDytooLVwnn4GA7QxR3lB+pCls4rDJtraoyjFljwVESCeNr937AOOGGlcIZhEYXxm+slitbELMtKYhx0MMkPnDmRa3qNeRlikPxgFBobSNfPy5gk+IExIRZURqXxgLJUTWYSjGVw7RBrw1NWfGZtrD0LrumpUctKOHXnxi+rnjI3vn/yUtQnLuBl6KAJ+NTh7s9WLcQQHa7SMKGxhiz1BMblGV5Uq5AMi+plo8kdO5JHh9jTN4UnKSdjAmaHb3Kz0nVpYPRyJK9KOriJd3+E8vXenV46LnbsuTEWUv9rzkiBWqyxh9ZJTV2cU8DUxlGeo101E2FN+XL6UxlJFR/bczFRHN0qXBSs2WOehYWjDTvALVPWwPTKjOFKs/AId0ZY+cNtcx/yY/ADligqn2KBrjj3Wgkagv9QFbUbFBaJxcdYz42GVWG7frckSrtpL6JY8ywW622VM6XBabrUhzp7t2G/xTB5QZwPmxHVEKPJS01VmxLKxALdqs7jIQRLxN/li2NDHBLGRHQhhk30DgsmJv6mQcPZWT/OK1NU/euX6BS/hPW83POBdzQrGwARh//3v3A2uOoXIqMo5Xqm7R629VLn9bJ/Qo1iOo+NA5bbgxlz75Cl9givczaeU3n195+5rrF/bOQf+A5HrCPLthk3D3gN2rNuJwZkDg8Vf/YXl9n/J2OQb/Iy37XFessGOUH0Aos6Pv36nxwMvzP43yasQ84xYN8y7fPiWjFpKgi6eGTLo1d7lYXliW7ut4Fw7PYaD4Lqc9GqaNO+2901FCmzwB6XppNKaDi/dGi7BjOo7GV4rMcij2f7k13cRnuF3pILWcqdAsWEPnuoL6IBTwjFowtFilNHRxY0/hsgG0C9aOi24ua5WEOjkYuWpRwcLdnjHcJT9QVFyEtsD7UyPpV9hguaVJvi2SuqhBHyZ7xGV112syF9Lg+dNRKxbg/mnl7zYseNVBVfpr7qTF/QdtsMHlK00Qub+A1An/YZFMaB1aMQ9gxMYfDjaNYlrq6K/rE5L+2it0/9dZLFmD2eKHfRWfoxM1AjJKhcFjBTXDB825J4lXpFIRGRNvQBr3em8jk33ObDWyjLYVn/oaf542K8WlwRsV2d/47+J6HHXEdeZF0Qf561t9o1FOYCUQdFhIKPMjzKFWGAM=",
+          "page_age": "78 days ago",
+          "title": "The Data Streaming Landscape 2026 - Kai Waehner",
+          "type": "web_search_result",
+          "url": "https://www.kai-waehner.de/blog/2025/12/05/the-data-streaming-landscape-2026/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "1328 days ago",
+          "title": "Aiven Platform: Managed Database and Data Streaming Services",
+          "type": "web_search_result",
+          "url": "https://console.cloud.google.com/marketplace/product/aiven-public/aiven"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "523 days ago",
+          "title": "Choosing the right open source data platform for your business - Instaclustr",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/blog/choosing-the-right-open-source-data-platform-for-your-business/"
+        },
+        {
+          "encrypted_content": "Eu8KCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIhw2Il0WxasAihahhoMWdDtBaPwZ+Bs6zH8IjBHHUtdacKqKa85lYEAxnZVAaUyCRxuA74lmE2BVfFc7OJezE+6b+O42KuGCUIErHcq8gkwweq/eEhITn5cyaffaDWlXAoy1gwOoNkjCtlcMQ41/YK0qK2rrJhB2bjiroxzJ+TpQ+lrgfs2DOLJovyq8X5cyCpHQSt0VaXKYuX95dyjyxESDEvuaD28uG757+KFO+ql4Zpgy7oDuve0An3KiMjPj0X/t6n0IfF6sYdum8mho/qZBxQQAV/S7jzJLvIwr3dHYAI7kEk0dYhcc2A0WW8kzOq0oDyQhvIHO5TPaIFnqT19KrPW6Z4eta788efw+3nPulP/jKF3RqEJ7aZ9h8OCi8jFEmrNWreFvouuvHn29IJMMnvixwWkdaMCKuVrps00V4DSgY1GOenrGcEqM0/YGclSZezWsH0eI3jI7oAUgK68Zy0Yov9Cd01FuZrWTFGwAM+v4poxpBh/+5Gu08jr7LlczTJpuuTaU76jVa5d9/dk/dk4xxH6iQ5x1aFqBEVLGjuY55S4l+//tbC5eUbCJKI7TObNUZBVSlK/+enBPkwS1P8MaP16JHA143+LSo3tJ9S/C+Djpimi5mRh+KOCIk3VNLV69uM8Fhs0hFkClL5QnOUSeYodIPsia+/VjJZLWCa8I78uHRWuMglSpOqQeOFLInuLdWgeEqg0OWfL2BfLWM8WR55M/czroekyEb+IyilmgC5TYLbkgytFuyWFC2NMoKjnCrnFzAz8UJ1A+5vknFQjU6L2V6dvKSsgurkjnyXQfe2IlsswnGRBBqrwAvaUsZSaca/P+d2CoKhEmqHdtywgPlH1jRXmsHXfHPQ438YUdtXch930r+Em//x/f6xvtT3lsgn8gLjQe2XvVAG6YbIIo5FnwPdhDUhosppCoWWttFGLiZxN0yc5DEz7IJYNROuR6apvZ/RF9YWPGa41as70RdSVb8UhZB5/0idhHCjuZtHaGfYnVACsgNSg9aNfELeg/Ivqg4qARWIede9x4TPYwQemSmxo7ukP1FTkvT/SYdj9teujYgS/uK1CNzDVYCRQzj7ggDGtmmBQs8wcuuw2NkchNa8ckn1jpToyCE7GA7gVWmOm8u1ArkmIvIJkW2UfD3ZtrYZpeQhjZkqevEPrOYIaQwVR5naN+r9xjUTUIATXCFST58DiJenUGx3Tl8PaASagEzaTfUu1gRIUrzALJeazVRDFt+xDAhtNL3cooHQSOul5B50WTj+QKb1KUSeqCDib3kfpnrbb88Rk7LWuUQz/fQEu7kfYOeofVH5Y2E7YbqyxPJSJQt0Rxae8yjCQ4cdxTHOe99AExoWi92ikys/BGsYNgQB6TrWSDHBTa127SDP1fNSJVbFJD6o218xf68oD//3CDp0E1lXAyT+cDWA0dnHmbVo2q6riKysVjLX+uLdSQxGYCT9Bbf1xqongihL7TV9VKnhT3McYOEEvMt1f4ygDmdBMM6AGzXVcOS1xgFbTV8lm8taI1oPfVJNfH81U/2wre0Jxyedy4hGTNHj0fRSQlwkHWsNhjWDsBfuIok4Zx1/QlcrlSnOoTWBsCGQucvtFWl7hpkr9hMZY/PWRKTlrqvm/fXTAmZk0w/pY3dVC70UvAqPnidtoVmZNRk1jBusW5cY8e31kSZGlmEpK8MROXQa+BUzSLQLPWBZBM4ihrU3ECo86Rr2pMBM3y2kdCd4SyVYLuFJo3oV6yaQjtVHQjM1nkIvDqdiws0MxGgiVLoP3Mw53CXkYAw==",
+          "page_age": "106 days ago",
+          "title": "Open Source Technologies",
+          "type": "web_search_result",
+          "url": "https://www.instaclustr.com/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "420 days ago",
+          "title": "Aiven - Your AI-ready Open Source Data Platform",
+          "type": "web_search_result",
+          "url": "https://aiven.io/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "30 days ago",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "type": "web_search_result",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": null,
+          "title": "Aiven Review 2026",
+          "type": "web_search_result",
+          "url": "https://europeanstack.com/software/aiven"
+        },
+        {
+          "encrypted_content": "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",
+          "page_age": "277 days ago",
+          "title": "Managed Open Source Data Platforms — Grokipedia",
+          "type": "web_search_result",
+          "url": "https://grokipedia.com/page/Managed_Open_Source_Data_Platforms"
+        }
+      ],
+      "tool_use_id": "srvtoolu_01QdC83X6rpyeug6pW3GAbR9",
+      "type": "web_search_tool_result"
+    },
+    {
+      "citations": null,
+      "text": "For one vendor that covers both managed open-source databases and streaming, the two main candidates are Aiven and NetApp Instaclustr.\n\n**Aiven**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Aiven is a Finnish managed cloud data infrastructure platform offering fully managed open-source databases and data streaming services including Postg...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDEb5jwnnYEJqYtT6IRoMf0E4ACIkNVdql/MvIjCbCTLYtz9DFwcpCC80aY0bdiqWG41MFL10X56m4JNVvWLOobVUvgPciEY9OFhq9GgqE7bvGZ5Fe6tkPvxLgD9uAbWRheUYBA==",
+          "title": "Aiven Review 2026",
+          "type": "web_search_result_location",
+          "url": "https://europeanstack.com/software/aiven"
+        }
+      ],
+      "text": "Aiven is a Finnish managed cloud data platform. It offers PostgreSQL, MySQL, Apache Kafka, ClickHouse, OpenSearch, Apache Cassandra, Valkey, Grafana, Apache Flink and more.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "The platform manages over ten open-source data technologies — PostgreSQL, MySQL, Apache Kafka, ClickHouse, OpenSearch, Apache Cassandra, Valkey, Apach...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDGLSdkKlIDvG0EBYChoM//cFEF7sDn1sZKsaIjAvzaIQrlA2tcbmFsgjU2yhXSWakJn6s+TYGQkSwW7aYT87s/r76snyG0P/UhFYN/sqE+YZjCh1P1/Jl+M9LcnB+LUZ3ykYBA==",
+          "title": "Aiven Review 2026",
+          "type": "web_search_result_location",
+          "url": "https://europeanstack.com/software/aiven"
+        }
+      ],
+      "text": "It runs across AWS, GCP and Azure from a single control plane.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Aiven manages PostgreSQL, MySQL, Apache Kafka, ClickHouse, OpenSearch, Apache Cassandra, Valkey (Redis-compatible), Apache Flink, Grafana, and more — ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDN3Yv7+rZ4S0oDjocRoMzvvuEFQwJGAy4gxnIjCcssQOkg1m7jAnsP/gerEO29M5pWWlpBDDCkkzaoT3Tj7LPZuAEsYrz2zXJAGV8CQqExgFUXIq/Uq5ehi8u9XzhJnW/jgYBA==",
+          "title": "Aiven Review 2026",
+          "type": "web_search_result_location",
+          "url": "https://europeanstack.com/software/aiven"
+        }
+      ],
+      "text": "Billing is unified.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Aiven Alternatives for Managed Data Platforms 2026\n\nThese are the best Aiven alternatives for managed data platforms in 2026:\n\n# Aiven Alternatives ...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDBKmiNj0FKdqc3qxKRoMiqisGIzAtk8I7ahjIjBBBwuRU8/3q/WwWAv+ByYcME9jip1BZQmxwEx5mSnkGuxByZOd7/x+2KB7Izq9WjsqEylLfI9rLnGF/9LqOylmeaDLArUYBA==",
+          "title": "GitHub - StreamingRealTimeGuides/alternatives-aiven: Compare Aiven alternatives for managed data platforms and choose multi-cloud, native Kafka, or cloud services. · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/StreamingRealTimeGuides/alternatives-aiven"
+        }
+      ],
+      "text": "It also offers BYOC (Bring Your Own Cloud).",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- Its own site now frames the product around AI. ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Databases: PostgreSQL, MySQL, Valkey (Redis-compatible) · **Streaming: Apache Kafka** · Analytics: ClickHouse · Search & observability: OpenSearch, Ai...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLl7W0AJ8eHf17DyHRoMgOfGskzGo6O+/rStIjB45si5UEckmeHrwq0X7jSZvdAxBE0ewlv+gJaW01uX2MsX4o1oJ+idtid57YejyvAqE1B/nOuhhQ0XjpIQ2ASoGYcgd5cYBA==",
+          "title": "Aiven - Your AI-ready Open Source Data Platform",
+          "type": "web_search_result_location",
+          "url": "https://aiven.io/"
+        }
+      ],
+      "text": "The current lineup lists PostgreSQL, MySQL and Valkey for databases, Kafka for streaming and ClickHouse for analytics.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " Check that the specific services you need, such as Flink or Cassandra, are still offered.\n- One review notes that ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "# Aiven\n\nManaged open-source data infrastructure in the cloud\n\nReview by EuropeanStack Editorial·Updated March 2026·Verified March 2026\n\nVisit Aiven\n\n...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDP1+U51YzzW0pL+AsxoMi2K2/Gi1CLrucb0+IjCQqgurVcaZQewAoyl5JwCYIfjJ8bEDSGMD8//K+z1epOaiZyPWWnTTQ9CB9SOUi0gqEx8lU3Q8zPBQCExIcH8npEIpH98YBA==",
+          "title": "Aiven Review 2026",
+          "type": "web_search_result_location",
+          "url": "https://europeanstack.com/software/aiven"
+        }
+      ],
+      "text": "it is not the cheapest way to run open-source databases, because self-hosting will always cost less.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n\n**NetApp Instaclustr**\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "… Fully managed open source data platform Production-ready Apache Kafka, Cassandra, PostgreSQL, OpenSearch, ClickHouse, and Cadence — fully managed, o...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDKskjlNLQNqWgm5JURoMTM9qDcAXzMBHq1Q1IjBQlItov9XeK0es/x4Qaith8vjHTsiOL11WpRkbYvG4H38XQv/IRPi0EEUN118KAyoqE2JzM99uvWFhhM8NfvbfZmeI8GgYBA==",
+          "title": "Open Source Technologies",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/"
+        }
+      ],
+      "text": "It offers production-ready Apache Kafka, Cassandra, PostgreSQL, OpenSearch, ClickHouse and Cadence, fully managed on any cloud.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "Instaclustr provides managed open source infrastructure similar to Aiven's model—operating Kafka, Cassandra, PostgreSQL, OpenSearch, Redis, and Valkey...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDAZkOx+kzGdB5X6ivBoMsYPGa5dexlworWLKIjCpZerfwQBOyMi+KRVxttduoSrv7tW96Z47NHWOxeGy2sesS1hTPqluLT2vapxLpe0qEzOSociGq+/zyPPdYBy+W6jhSjkYBA==",
+          "title": "GitHub - StreamingRealTimeGuides/alternatives-aiven: Compare Aiven alternatives for managed data platforms and choose multi-cloud, native Kafka, or cloud services. · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/StreamingRealTimeGuides/alternatives-aiven"
+        }
+      ],
+      "text": "The services also include Valkey, and custom VPC deployment is an option.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "… Instaclustr, now part of NetApp, provides managed open-source database and streaming services with a BYOC model that deploys into customer-controlle...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHhmeidf+ejY9sAbrRoM0GrN7BOdPPN8b6ipIjCyD78NaU9hvMLKerA274ueoP86QMWeyw/AtO3qI9cvR6W/EIacIg9oRFyGbDesN0sqE5mf/09TTnuKw4+fSiazz4LJLk8YBA==",
+          "title": "# 8 Aiven Alternatives for Managed Data Infrastructure in 2026",
+          "type": "web_search_result_location",
+          "url": "https://aitorcto.substack.com/p/8-aiven-alternatives-for-managed"
+        }
+      ],
+      "text": "It is now part of NetApp. It uses a BYOC model that deploys into customer-controlled cloud infrastructure.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Self-hosted Kafka vs managed cloud Kafka: cost and SLA compared\n\n## The best managed Kafka providers beyond the hyperscalers, 2026\n\n| Instaclustr (...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDIwlpfroDWfrvYs4dhoMjdjtqt2Q5Juj0sdkIjAMw1bpeKJWJOKvQGwdomZKGn12nJA//5gWnl7HoqdThWmf9+PLMFOrmj/fL5+1evQqE3hpBaZ/P42bU4HgLMCxXkUtf/cYBA==",
+          "title": "Best Managed Kafka Providers 2026, Beyond Hyperscalers",
+          "type": "web_search_result_location",
+          "url": "https://acemq.com/compare/managed-kafka-options/"
+        }
+      ],
+      "text": "One comparison credits it with open-source Kafka, BYOC or on-premises options, and the highest uptime SLA tier published in that comparison. Pricing is quote-only.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": "\n- Instaclustr's own comparison page says its offering is ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "- No proprietary extensions, ensuring a 100% open source experience without vendor lock-in\n\n- Fully managed open source offerings, including Apache Ka...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDPfgR0oG7/CYtE9pDBoM2vOmWrWHkafT9xESIjBzZhRX/45zF4JhEdpfmcXa571wiggeFbBok8F/tnNsI6LQLPxAXKRiPRs7ofUCivEqE9/V7HXFgot7vIjL/Y9w6dcZ4kEYBA==",
+          "title": "Choosing the right open source data platform for your business - Instaclustr",
+          "type": "web_search_result_location",
+          "url": "https://www.instaclustr.com/blog/choosing-the-right-open-source-data-platform-for-your-business/"
+        }
+      ],
+      "text": "free of proprietary extensions",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": ". That is a vendor claim, so treat it with some caution.\n\n**How to choose**\n- **Broadest catalog and self-serve experience:** Aiven is the usual pick.\n- **Cassandra-heavy workloads, on-prem or BYOC, or enterprise-style support:** look at Instaclustr.\n- **Streaming is the priority and databases are secondary:** ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "## Confluent Cloud for Enterprise Kafka Platform\n\nWhile Aiven provides managed Kafka alongside other databases, Confluent focuses exclusively on **eve...",
+          "encrypted_index": "Eo8BCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDHjIqkfa8h+lTHMsmBoMKEYkimG/1036iYiRIjCWvbtI5+hWxZ9lus0lx+hEiqZOmbc9o5zF5zUc50K3Lt9P5Vs4Ptq33g+SUQS91QkqEyjm6DPOEz85Sosvur9NNCGlaUIYBA==",
+          "title": "GitHub - StreamingRealTimeGuides/alternatives-aiven: Compare Aiven alternatives for managed data platforms and choose multi-cloud, native Kafka, or cloud services. · GitHub",
+          "type": "web_search_result_location",
+          "url": "https://github.com/StreamingRealTimeGuides/alternatives-aiven"
+        }
+      ],
+      "text": "Confluent focuses only on event streaming. It offers Schema Registry, ksqlDB, Cluster Linking and managed connectors.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " It is a streaming specialist, not a single-vendor answer for databases.\n- **Already committed to one hyperscaler:** the native services (MSK with RDS, or Google's managed Kafka with Cloud SQL) can be simpler, but you give up multi-cloud portability.\n\nBecause both vendors run standard open-source engines, ",
+      "type": "text"
+    },
+    {
+      "citations": [
+        {
+          "cited_text": "### Streaming Platforms\n\nIn contrast, managed open source platforms like those from Aiven and Instaclustr use openly licensed databases and streaming ...",
+          "encrypted_index": "EpABCioIFhgCIiQ1MzYzOTNkNi03Yzg2LTQyYTQtYjk0ZC01MTkxNDVjNTg1NmUSDLViujIYiRwNB7VtNRoMWJX43pBWTdXyGkt8IjBMy94xXT+NDIe8/2qBt8/Mjn0ZBtX1VK8yx37f318SJ9a16o4vMp5BMxV+NPfOxC0qFK5JbBzXelUGRg1XBZQb/c6+VIv3GAQ=",
+          "title": "Managed Open Source Data Platforms — Grokipedia",
+          "type": "web_search_result_location",
+          "url": "https://grokipedia.com/page/Managed_Open_Source_Data_Platforms"
+        }
+      ],
+      "text": "you can switch providers, go multi-cloud or move to self-managed without major compatibility barriers.",
+      "type": "text"
+    },
+    {
+      "citations": null,
+      "text": " That limits lock-in with either one.\n\nTo narrow this down, I'd need to know which databases you run (Postgres, Cassandra, MySQL and so on), your cloud, your compliance or data-residency needs, and whether you want BYOC. I can compare specific services or pricing if you tell me.",
+      "type": "text"
+    }
+  ],
+  "diagnostics": null,
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "inference_geo": "global",
+    "input_tokens": 14285,
+    "output_tokens": 1355,
+    "output_tokens_details": {
+      "thinking_tokens": 90
+    },
+    "server_tool_use": {
+      "web_fetch_requests": 0,
+      "web_search_requests": 1
+    },
+    "service_tier": "standard",
+    "speed": "standard"
+  }
+}

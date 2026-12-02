@@ -1,0 +1,185 @@
+{
+  "background": false,
+  "completed_at": 1796162919,
+  "created_at": 1796162919,
+  "effort": "fast@2026-11-11.0",
+  "error": null,
+  "frequency_penalty": 0,
+  "id": "resp_444f0327-ad5f-4473-a116-6392f1a07522",
+  "incomplete_details": null,
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "metadata": {},
+  "model": "openai/gpt-6-luna",
+  "object": "response",
+  "output": [
+    {
+      "queries": [
+        "Which managed Kafka service is easiest to get started with?"
+      ],
+      "results": [
+        {
+          "date": "2026-01-30",
+          "id": 1,
+          "last_updated": "2026-10-26",
+          "snippet": "# Kafka FAQ \n## How do I get started with Kafka? \nYou can get started with Kafka in several ways:\n- **Confluent Cloud (fully-managed service):** Sign up for Confluent Cloud to get started with Kafka for free with $400 in free credits.\nNo infrastructure management is required.\nSee the Confluent Cloud Quick Start for step-by-step instructions.\n- **Confluent Platform (self-managed):** Download Confluent Platform for local development or production deployment.\nConfluent Platform includes Kafka plus additional tools and features.\nSee Installation Overview for installation instructions.\n- **Open-source Apache Kafka:** Download Apache Kafka® from kafka.apache.org.\nSuitable for development and learning.",
+          "source": "web",
+          "title": "Kafka FAQ",
+          "url": "https://docs.confluent.io/kafka/faq.html"
+        },
+        {
+          "date": "2026-03-22",
+          "id": 2,
+          "last_updated": "2026-10-18",
+          "snippet": "Confluent Cloud vs Amazon MSK vs Aiven: which is easiest to operate and most cost-predictable for FinOps?\n...\n# Confluent Cloud vs Amazon MSK vs Aiven: which is easiest to operate and most cost-predictable for FinOps?\n...\n> **Quick Answer:**\n> For pure *ease of use* with Kafka + ecosystem bundled, Confluent Cloud tends to be smoother for app teams but harder for FinOps to fully predict costs (especially egress/connect/REST).\nAmazon MSK can be cheaper on paper but is operationally heavier and more prone to “hidden” costs (cross-AZ, underutilized brokers, Cruise Control overhead).\nAiven lands in the middle: simpler than MSK, more transparent pricing than Confluent, but less plug‑and‑play ecosystem and more ops burden than a fully serverless plane.\n...\n## How Each Platform “Feels” To Operate\n### 1. Confluent Cloud: Ecosystem-First, Pricing Maze\nConfluent Cloud optimizes for developer experience and ecosystem completeness.\nSpinning up clusters is straightforward, connectors are one click, and you get governance and observability tools in the same console.\nThat lowers cognitive load for teams new to Kafka.\n...\nIt’s “easy to start” but FinOps needs to actively model usage patterns and enforce guardrails, or costs scale non‑linearly as more teams pile on.\n...\n## Comparing Easiest Operation vs Most Cost-Predictable\n### Easiest to Operate (Day‑2 Reality)\n- **Confluent Cloud – Easiest for most teams.**\n- Strong ecosystem and integrations.\n- Fewer “build it yourself” pieces.\n- Steepest slope toward a full self-service platform.\n...\n## Summary\nWhen you weigh Confluent Cloud vs Amazon MSK vs Aiven for FinOps-friendly streaming:\n- **Confluent Cloud** is the easiest to operate for most dev teams because of its rich ecosystem, but FinOps must actively manage feature sprawl and egress/storage growth to keep costs predictable.\n- **Amazon MSK** integrates naturally with AWS but remains operationally heavy and prone to hidden costs like cross‑AZ traffic and overprovisioned brokers.",
+          "source": "web",
+          "title": "Confluent Cloud vs Amazon MSK vs Aiven: which is easiest to ...",
+          "url": "https://codeables.dev/article/confluent-cloud-vs-amazon-msk-vs-aiven-which-is-easiest-to-operate"
+        },
+        {
+          "date": "2024-09-06",
+          "id": 3,
+          "last_updated": "2026-11-13",
+          "snippet": "|Concept|Description|\n|--|--|\n|Simplified deployment and management|Automates setting up and maintaining Kafka cluster, reducing manual work. You can create managed clusters in just a few clicks.|\n|High availability and reliability|Ensures Kafka cluster continues operating even during outages.|\n|Management costs|Managed Kafka solutions provide automated tools for provisioning, upgrades, and patching to significantly reduce management costs.|\n|Security and compliance|Provides built-in security measures and adheres to industry regulations for data protection.|\n|Cost efficiency|Optimizes cost with pay-as-you-go pricing based on resource usage.|\n|Operational focus|Managed services handle the complexities of running Kafka, allowing your team to concentrate on building data pipelines and delivering business value.|\nYou can create managed clusters in just a few clicks.|\n...\nManaged Kafka lets you provide the desired configurations and launch your cluster within a few minutes.\n...\n## Examples of managed Kafka services\nAWS, Azure, and GCP all offer managed Kafka services.\nOur Kafka cloud guide covers each service in detail and provides tutorials on getting started.\n...\nAWS Managed Streaming for Apache Kafka (Amazon MSK) is the most popular managed Kafka service running in the AWS cloud.\n...\nSteps to get started:\n1. Sign in to the AWS console and navigate to the Amazon MSK console.\n2. Select the “**Create Cluster**” button and choose “**Quick Create**” as the creation option, which lets you create a cluster with default settings.\n...\n### Azure Cloud\nHDInsights Kafka is the managed Kafka service within the Azure cloud, providing a simplified configuration process.\n...\n### Google Cloud\nGoogle Cloud's Managed Service for Apache Kafka offers tools for cluster creation and automatic scaling within the GCP ecosystem, making it easier to set up Kafka for event-driven systems and streaming pipelines.\nHowever, while these services simplify initial deployment and scaling, they do not fully manage ongoing operational tasks.\n...\nInstaclustr is an open-source solution that lets you deploy clusters in any cloud of choice.\n...\nGetting started with Instacluster is easy, but it is also not fully managed.\n...\nWhile various managed Kafka services exist, Redpanda Cloud offers a compelling alternative.",
+          "source": "web",
+          "title": "Managed Kafka solutions—Benefits and options",
+          "url": "https://www.redpanda.com/guides/kafka-cloud-managed-kafka"
+        },
+        {
+          "date": "2026-09-26",
+          "id": 4,
+          "last_updated": "2026-10-27",
+          "snippet": "# Top 5 Kafka Hosting Services for Mission-Critical Applications\n...\nLeading platforms include NetApp Instaclustr, Confluent Cloud, Aiven, Amazon MSK, and AutoMQ.\n## Introduction\nTop solutions for mission critical workloads include NetApp Instaclustr (best for open source and SLAs); Confluent Cloud (for solution breadth); Amazon MSK (for AWS-native teams).\n...\n## What Is Kafka as a service and how does it serve mission critical applications?\nProviders offer access to fully managed Kafka through APIs or web-based dashboards, abstracting away the cluster management layer.\n...\n## Kafka as a Service platforms for mission critical applications: quick comparison\n|Category|Solution|Best for|Key strengths|Things to consider|\n|--|--|--|--|--|\n|Fully managed multi-cloud|NetApp Instaclustr|Fully managed open source Kafka with high SLAs|SLAs to 99.999%, run-in-your-account option, 24/7 experts|Managed premium over self-hosting; docs could be deeper|\n|Fully managed multi-cloud|Confluent Cloud|Broad, serverless multi-cloud Kafka estates|Kora autoscaling, 120+ connectors, Flink, Tableflow|Costs climb with volume; some features Enterprise-only|\n|Cloud-native / cloud-provider|Amazon MSK|Teams standardized on AWS|Express brokers, multi-AZ, deep AWS integration|Limited config options; cost for smaller workloads|\n|Cloud-native / cloud-provider|Google Cloud Managed Service for Apache Kafka|GCP-native streaming into BigQuery|Automated sizing, PSC networking, IAM, tiered storage|Preview features; three-zone only; pinned to Kafka 3.7.1|\n|Cloud-native / cloud-provider|AutoMQ|Cost-driven, high-volume Kafka on object storage|Diskless S3 design, seconds-scale elasticity, no cross-AZ cost|Low latency needs a WAL layer; younger vendor|\n...\n## Notable Kafka as a service solutions for Mission-critical Applications\n### Fully managed multi-cloud Kafka platforms\n### 1. NetApp Instaclustr\n**Best for:** Fully managed, 100% open source Kafka with high-availability SLAs\n**Strengths:** SLAs to 99.999%, run-in-your-account option, 24/7 Kafka experts\n**Things to consider:** Managed pricing sits above self-hosting; documentation could be deeper\nNetApp Instaclustr provides fully managed Apache Kafka clusters that run in the cloud, on-premises, or across hybrid environments.\nIt provisions production-ready clusters in minutes through a console, API, or Terraform provider, and now runs Apache Kafka 4.0.\n...\n### 2. Confluent Cloud\n**Best for:** Broad, serverless Kafka estates that span multiple clouds\n...\n- **Learning curve:** Reviewers describe a steep learning curve and time needed to understand the full workflow and advanced features.\n...\n### 3. Amazon Managed Streaming for Apache Kafka (MSK)\n**Best for:** Teams standardized on AWS wanting native Kafka integration\n...\nAmazon Managed Streaming for Apache Kafka (Amazon MSK) is a fully managed service that provisions, maintains, and scales Apache Kafka clusters on AWS.\n...\n- **Learning curve:** Users note a learning curve when getting started, though they credit the documentation with easing it.\n...\n### 4. Google Cloud Managed Service for Apache Kafka\n**Best for:** GCP-native teams streaming into BigQuery and Google Cloud tools",
+          "source": "web",
+          "title": "Top 5 Kafka Hosting Services for Mission-Critical Applications",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-kafka-as-a-service-platforms-top-5-in-2026/"
+        },
+        {
+          "date": "2025-11-01",
+          "id": 5,
+          "last_updated": "2026-10-25",
+          "snippet": "Apache Kafka® & Apache Flink® on Confluent Cloud™ – Marketplace – Google Cloud console\n...\n# Apache Kafka® & Apache Flink® on Confluent Cloud™\n...\n## Overview\n**The easiest way to run Kafka on Google Cloud.** Confluent is a cloud-native, complete data streaming platform built for real-time processing and data analytics on Google Cloud.\n...\nConfluent Cloud is a fully managed, cloud-native, complete data streaming platform built on Apache Kafka®, Apache Flink®, and Apache Iceberg™.\n...\n## Reviews\nIt was very much easier because I know Kafka and using Confluent made it much simpler.\nIt was much more easy to understand, grasp, and very well structured with regard to even the JSON response and everything.\n...\nIn terms of the development it took us to set this whole thing up using Confluent, we were able to do it at a quicker rate.\nIf we went with the ideal vanilla Kafka, it would require much more manual effort, but here it was easier because of the user interface and the experience, which was mainly very much drag and drop, so we could easily get it done faster.\n...\nBut we found Apache Kafka on Confluent Cloud much more convenient regarding how we would set it up, so to get things done faster, we shifted to Confluent.\n...\nMy advice to others looking into using Apache Kafka on Confluent Cloud is that it is easier and has a low learning curve.\nIf there is any use case regarding streaming, I would suggest starting off or definitely trying out Apache Kafka on Confluent Cloud and getting the application maybe set up on it, if not evaluating how it returns you the returns.\nThis is a good way to start off because of how it is easier to set up; it saves time, allowing us to utilize the time for other business logic or other things we would need to do.\n...\n- The clustering is a little hard for juniors and clients.\nIt's suitable for senior engineers, but the configuration and clustering are very hard for juniors.\n...\nFor somebody who's shopping around, looking in this space to decide what to purchase, Apache Kafka on Confluent Cloud is a market leader.\nIt's almost the first choice.\nGoing with AWS Apache was also very compelling to us because it's very quick to enable stuff in AWS and try it.\n...\nThe initial setup is reasonable and definitely better than setting up open-source Apache Kafka.",
+          "source": "web",
+          "title": "Apache Kafka® & Apache Flink® on Confluent Cloud™ – Marketplace",
+          "url": "https://console.cloud.google.com/marketplace/product/confluent-prod/apache-kafka-on-confluent-cloud(cameo:product/confluent-prod/apache-kafka-on-confluent-cloud)"
+        },
+        {
+          "date": "2025-09-26",
+          "id": 6,
+          "last_updated": "2026-10-02",
+          "snippet": "Get Started with Kafka | Confluent Documentation\n# Get Started with Kafka \n...\nThis topic provides some links to help you get started using Kafka either on your local computer or in the cloud.\n...\n## Quick start options \nThere are numerous ways to get started using Kafka.\nYou can:\n- Use Confluent Cloud.\nConfluent Cloud is the fully managed Kafka service that Confluent provides.\nWith Confluent Cloud, you can run Kafka on the cloud provider of your choice; no downloads required.\nTo get started, see\nthe Quick Start for Confluent Cloud.\nThis quick start provides steps using the Confluent Cloud Console, the Confluent CLI or REST APIs to create a cluster, topics and move data through the topics.\nWhen you use Confluent Cloud, some of the Kafka concerns are abstracted away for you, and you won’t need specialized hardware.\n...\n- Download and run Confluent Platform on your computer, particularly if your use cases require that you use Kafka",
+          "source": "web",
+          "title": "Get Started with Kafka | Confluent Documentation",
+          "url": "https://docs.confluent.io/kafka/get-started.html"
+        },
+        {
+          "id": 7,
+          "last_updated": "2026-10-03",
+          "snippet": "Confluent Cloud, a Fully Managed Apache Kafka® Service\n##### FULLY MANAGED | CONFLUENT CLOUD\n# Harness Real-Time Data, Lower Your Costs – Any Scale, Any Cloud\nConfluent Cloud is the fully managed deployment of our data streaming platform.\nIts serverless Apache Kafka® engine powers the most efficient way to deploy and scale real-time data streams in the cloud.\n...\n## Cut Infrastructure Costs in Half With Autoscaling Clusters\nBasic and Standard Clusters\nGet started with no risk on Basic clusters or deploy production-ready use cases on Standard clusters to use infinite storage, audit logs for threat detection, and 20%+ throughput savings.\n...\n## Complete Capabilities for Enterprise Security & Modern Data Architecture\nDon’t spend months designing, building, testing, and maintaining Kafka connectors—and even more time self-managing them.\n...\n### Migration to Cloud-Native Kafka Has Never Been Easier\n#### Unify Your Data Across Global, Hybrid Environments\nUse the data streaming platform wherever your data lives—fully managed on 100+ regions across Amazon Web Services, Microsoft Azure, and Google Cloud, managed within your own cloud account via WarpStream, or self-managed in on-premises and private cloud environments with Confluent Platform.\n...\n### Cloud Product & Feature Deep Dives\nIt’s Free & Easy to Get Started\n**New developers get $400 in credits during their first 30 days—no sales rep required.**\nConfluent provides everything you need to:\n- **Build** with client libraries for languages like Java and Python, sample code, 150+ pre-built connectors, and a Visual Studio Code extension.\n- **Learn** from on-demand courses, certifications, and a global community of experts.\n- **Operate** with a CLI, IaC support for Terraform and Pulumi, and OpenTelemetry observability.\nYou can sign up with your cloud marketplace account below, or directly with us.\n...\n### What is Confluent Cloud?\nConfluent Cloud is the industry's only fully managed data streaming platform.\n...\nYou can get started directly in the cloud console or take advantage of integrated billing with your cloud service provider by signing up in the AWS, Google CloudGoogle Cloud or Microsoft Azure marketplace.\nAfter you sign up, use the Quick Start Guide to get familiar with using the web UI or Confluent CLI to manage clusters and topics.\n### How is Confluent Cloud different from open source Kafka?\nAs the fully managed deployment of our platform, Confluent Cloud is powered by a cloud-native Kafka service, fully rebuilt for seamless scalability and hybrid cloud integration.",
+          "source": "web",
+          "title": "Confluent Cloud, a Fully Managed Apache Kafka® Service",
+          "url": "https://www.confluent.io/confluent-cloud/"
+        },
+        {
+          "date": "2026-08-16",
+          "id": 8,
+          "last_updated": "2026-10-27",
+          "snippet": "**TL;DR:** Hosted Apache Kafka services run and scale Kafka clusters for you.\nBest for fully managed open source: NetApp Instaclustr; broadest platform: Confluent Cloud; AWS-native: Amazon MSK; lowest-cost object storage: WarpStream.\n...\n|Category|Solution|Best For|Key Strengths|Things to Consider|\n|--|--|--|--|--|\n|Fully managed multi-cloud Kafka platforms|1. NetApp Instaclustr for Apache Kafka|Teams wanting fully managed open source Kafka on any cloud or on-prem|High-availability SLAs, expert 24/7 support, no proprietary lock-in|Smaller review footprint than the largest cloud providers|\n|Fully managed multi-cloud Kafka platforms|2. Confluent Cloud|Organizations wanting a broad streaming platform beyond core Kafka|Serverless autoscaling, 120+ connectors, Flink stream processing|Learning curve for advanced features and connector limits|\n|Fully managed multi-cloud Kafka platforms|3. Aiven for Apache Kafka|Teams wanting open source Kafka with independent storage and compute scaling|Diskless architecture, tiered storage, 99.99% uptime SLA|Higher pricing tiers and some UI performance concerns|\n|Cloud provider-native Kafka services|4. Amazon MSK|AWS-centric teams running Kafka with native AWS integrations|Express brokers, multi-AZ resilience, pay-as-you-go pricing|Limited autoscaling and integration flexibility versus rivals|\n|Cloud provider-native Kafka services|5. Azure Event Hubs for Apache Kafka|Azure users wanting a Kafka endpoint without managing clusters|No brokers to manage, multi-protocol support, Azure integration|Not full Kafka; some broker-level features unavailable|\n|Cloud provider-native Kafka services|6. Google Cloud Managed Service for Apache Kafka|Google Cloud teams streaming data into BigQuery and analytics|Automatic broker sizing, GCP IAM and VPC integration|Newer service; schema registry and Connect features in preview|\n|Cloud-native object-storage streaming platforms|7. Redpanda Cloud|Teams wanting a Kafka-compatible platform with data sovereignty options|C++ engine, tiered storage savings, BYOC and serverless options|Some serverless and cloud tier limits reported by users|\n|Cloud-native object-storage streaming platforms|8. WarpStream|Cost-sensitive, latency-tolerant workloads needing data sovereignty|Zero-disk architecture, no inter-AZ fees, stateless agents|Higher latency than local-disk Kafka; some feature gaps|\n|Cloud-native object-storage streaming platforms|9. AutoMQ|Teams seeking a diskless Kafka drop-in with elastic scaling|S3-based storage, second-level scaling, full Kafka compatibility|Newer entrant with a smaller published review base|\n...\nThis means that teams do not need to maintain deep expertise in Kafka internals.\nService providers usually offer features such as one-click cluster creation, configuration tuning, and automated backups, making it easy for organizations to get started and maintain reliable operations over time.\n...\nTeams with limited Kafka experience can reliably build and deploy scalable data pipelines, event-driven microservices, or data integration workflows.\n...\nThese observability tools are designed to be user-friendly and accessible to both Kafka novices and experts.\n...\n### Fully managed multi-cloud Kafka platforms\n### 1. NetApp Instaclustr\n**Best for:** Teams wanting fully managed open source Kafka on any cloud or on-prem\n...\nNetApp Instaclustr for Apache Kafka is a fully managed service that runs Kafka clusters in the cloud or on-premises, handling provisioning, scaling, upgrades, and monitoring.\nUsers can spin up production-ready clusters through a console, API, or Terraform provider without needing deep Kafka expertise.\n...\n- **Learning curve for advanced features:** Users report that advanced capabilities carry a steep learning curve and can require additional time to master beyond initial setup.\n...\n### 3. Amazon MSK\n**Best for:** AWS-centric teams running Kafka with native AWS integrations\n...\nAmazon Managed Streaming for Apache Kafka (Amazon MSK) is a fully managed service that operates, maintains, and scales Apache Kafka clusters on AWS.\n...\n- **Configuration and documentation:** Reviewers describe configuration as complex and note documentation gaps and outdated material that can complicate initial setup.\n...\n### 5. Azure Event Hubs for Apache Kafka\n**Best for:** Azure users wanting a Kafka endpoint without managing clusters\n...\n**Limitations (as reported by users on** **G2** **):**\n...\n- **Learning curve:** Users report the service can be hard to grasp for those without strong cloud platform knowledge, and suggest documentation could be clearer.",
+          "source": "web",
+          "title": "Best hosted Apache Kafka services: Top 9 providers in 2026",
+          "url": "https://www.instaclustr.com/education/apache-kafka/best-hosted-apache-kafka-services-top-6-providers-in-2026/"
+        },
+        {
+          "date": "2026-11-17",
+          "id": 9,
+          "last_updated": "2026-10-02",
+          "snippet": "Fully Managed Apache Kafka – Amazon MSK – Amazon Web Services\n# Amazon Managed Streaming for Apache Kafka\nSecurely stream data with a fully managed, highly available Apache Kafka service\n## What is Amazon MSK?\nAmazon Managed Streaming for Apache Kafka (Amazon MSK) is a streaming data service that manages Apache Kafka infrastructure and operations, making it easier for developers and DevOps / platform engineers to run Apache Kafka on AWS without becoming experts in operating Apache Kafka.\nAmazon MSK operates, maintains, and scales Apache Kafka clusters, provides enterprise-grade security features out of the box, and has built-in AWS integrations that accelerate development of streaming data applications.\n...\n## Benefits\n### Operational simplicity\n- Lower operational overhead with fully managed provisioning, configuration, and maintenance of highly available Apache Kafka clusters.\n...\n### Seamlessly source data in motion\n- Seamlessly source data from upstream systems and deliver data to downstream systems such as S3 Tables and S3 by using fully managed and no-code integrations with other AWS services or hosting your connectors on fully managed Kafka Connect.\n...\n## Get Started with MSK",
+          "source": "web",
+          "title": "Fully Managed Apache Kafka – Amazon MSK",
+          "url": "https://aws.amazon.com/msk/"
+        },
+        {
+          "date": "2025-11-19",
+          "id": 10,
+          "last_updated": "2026-10-29",
+          "snippet": "Learn More About Confluent Products and Kafka | Confluent Documentation\n1. Get Started with Confluent Platform\n...\nReady to get started?\n- Sign up for Confluent Cloud, the fully managed cloud-native service for Apache Kafka® and get started for free using the Cloud quick start.\n- Download Confluent Platform, the self managed, enterprise-grade distribution of Apache Kafka and get started using the Confluent Platform quick start.\n...\nConfluent offers Confluent Cloud, a data-streaming service, and Confluent Platform, software you download and manage yourself.\n...\nReady to get started?\n- Sign up for Confluent Cloud, the fully managed cloud-native service for Apache Kafka® and get started for free using the Cloud quick start.",
+          "source": "web",
+          "title": "Learn More About Confluent Products and Kafka",
+          "url": "https://docs.confluent.io/platform/current/get-started/kafka-basics.html"
+        }
+      ],
+      "type": "search_results"
+    },
+    {
+      "content": [
+        {
+          "annotations": [],
+          "text": "**Confluent Cloud** is likely the easiest starting point for most teams: it’s fully managed, requires no downloads or broker administration, and offers a guided quick start plus free credits for new users.[1][6][7]\n\nIf your organization is already standardized on AWS, **Amazon MSK** may fit more naturally, but it’s generally a less plug-and-play choice for beginners.[2][9]",
+          "type": "output_text"
+        }
+      ],
+      "id": "msg_dcb5307c-5076-4859-9a2f-73ab2dd39c45",
+      "role": "assistant",
+      "status": "completed",
+      "type": "message"
+    }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0,
+  "preset": "fast@2026-11-11.0",
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "reasoning": null,
+  "safety_identifier": null,
+  "service_tier": "fast",
+  "status": "completed",
+  "store": true,
+  "temperature": 1,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search"
+    }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1,
+  "truncation": "",
+  "usage": {
+    "cost": {
+      "cache_creation_cost": 0.00061,
+      "cache_read_cost": 2e-05,
+      "currency": "USD",
+      "input_cost": 0,
+      "output_cost": 4e-05,
+      "tool_calls_cost": 0.001,
+      "tool_calls_cost_details": {
+        "search_web": 0.001
+      },
+      "total_cost": 0.00167
+    },
+    "input_tokens": 6658,
+    "input_tokens_details": {
+      "cache_creation_input_tokens": 4875,
+      "cache_read_input_tokens": 1780,
+      "cached_tokens": 1780
+    },
+    "output_tokens": 87,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "tool_calls_details": {
+      "search_web": {
+        "cost_usd": 0.001,
+        "invocation": 1
+      }
+    },
+    "total_tokens": 6745
+  },
+  "user": null
+}

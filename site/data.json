@@ -1,0 +1,617 @@
+{
+ "c1": [
+  {
+   "group": "Kafka",
+   "n": 108,
+   "brands": [
+    {
+     "brand": "Amazon MSK",
+     "named": 93.5,
+     "first": 16.7
+    },
+    {
+     "brand": "Confluent",
+     "named": 92.6,
+     "first": 63.9
+    },
+    {
+     "brand": "Aiven",
+     "named": 88.0,
+     "first": 15.7
+    },
+    {
+     "brand": "Redpanda",
+     "named": 65.7,
+     "first": 3.7
+    },
+    {
+     "brand": "Instaclustr",
+     "named": 42.6,
+     "first": 0.0
+    }
+   ]
+  },
+  {
+   "group": "Postgres: developers",
+   "n": 60,
+   "brands": [
+    {
+     "brand": "Neon",
+     "named": 100.0,
+     "first": 78.3
+    },
+    {
+     "brand": "Supabase",
+     "named": 83.3,
+     "first": 8.3
+    },
+    {
+     "brand": "AWS RDS/Aurora",
+     "named": 56.7,
+     "first": 3.3
+    },
+    {
+     "brand": "Aiven",
+     "named": 40.0,
+     "first": 6.7
+    },
+    {
+     "brand": "Crunchy/Snowflake Postgres",
+     "named": 20.0,
+     "first": 3.3
+    }
+   ]
+  },
+  {
+   "group": "Postgres: decision makers",
+   "n": 48,
+   "brands": [
+    {
+     "brand": "Aiven",
+     "named": 93.8,
+     "first": 33.3
+    },
+    {
+     "brand": "AWS RDS/Aurora",
+     "named": 81.2,
+     "first": 41.7
+    },
+    {
+     "brand": "Crunchy/Snowflake Postgres",
+     "named": 81.2,
+     "first": 14.6
+    },
+    {
+     "brand": "Supabase",
+     "named": 66.7,
+     "first": 8.3
+    },
+    {
+     "brand": "Neon",
+     "named": 60.4,
+     "first": 2.1
+    }
+   ]
+  },
+  {
+   "group": "ClickHouse",
+   "n": 48,
+   "brands": [
+    {
+     "brand": "ClickHouse Cloud",
+     "named": 100.0,
+     "first": 91.7
+    },
+    {
+     "brand": "Altinity",
+     "named": 60.4,
+     "first": 2.1
+    },
+    {
+     "brand": "Aiven",
+     "named": 47.9,
+     "first": 0.0
+    },
+    {
+     "brand": "Instaclustr",
+     "named": 33.3,
+     "first": 0.0
+    },
+    {
+     "brand": "Confluent",
+     "named": 6.2,
+     "first": 6.2
+    }
+   ]
+  },
+  {
+   "group": "Platform",
+   "n": 48,
+   "brands": [
+    {
+     "brand": "Aiven",
+     "named": 87.5,
+     "first": 72.9
+    },
+    {
+     "brand": "AWS RDS/Aurora",
+     "named": 31.2,
+     "first": 16.7
+    },
+    {
+     "brand": "Instaclustr",
+     "named": 29.2,
+     "first": 2.1
+    },
+    {
+     "brand": "Amazon MSK",
+     "named": 27.1,
+     "first": 0.0
+    },
+    {
+     "brand": "Confluent",
+     "named": 25.0,
+     "first": 0.0
+    }
+   ]
+  }
+ ],
+ "c2": [
+  {
+   "id": 1,
+   "group": "Kafka",
+   "text": "How do I set up managed Kafka for an event-driven app?",
+   "cells": {
+    "openai": 2,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 2,
+   "group": "Kafka",
+   "text": "What's the cheapest way to run hosted Kafka for a small startup?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 3,
+   "group": "Kafka",
+   "text": "Best managed Kafka with Kafka Connect and a schema registry included",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 4,
+   "group": "Kafka",
+   "text": "I'm building Node.js microservices \u2014 which Kafka-as-a-service should I use?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 5,
+   "group": "Kafka",
+   "text": "Which managed Kafka service is easiest to get started with?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 6,
+   "group": "Kafka",
+   "text": "What are the best enterprise managed Kafka platforms?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 7,
+   "group": "Kafka",
+   "text": "Which managed Kafka providers offer bring-your-own-cloud deployment?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 8,
+   "group": "Kafka",
+   "text": "Managed Kafka that runs on AWS, Azure and GCP for a multi-cloud strategy",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 9,
+   "group": "Kafka",
+   "text": "How can we cut our managed Kafka costs without self-hosting?",
+   "cells": {
+    "openai": 2,
+    "anthropic": 1,
+    "gemini": 3,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 10,
+   "group": "Postgres: developers",
+   "text": "Best managed Postgres for a side project with pgvector",
+   "cells": {
+    "openai": 1,
+    "anthropic": 0,
+    "gemini": 0,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 11,
+   "group": "Postgres: developers",
+   "text": "Where should I host a PostgreSQL database for a new SaaS app?",
+   "cells": {
+    "openai": 0,
+    "anthropic": 3,
+    "gemini": 1,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 12,
+   "group": "Postgres: developers",
+   "text": "Cheapest reliable managed PostgreSQL hosting",
+   "cells": {
+    "openai": 3,
+    "anthropic": 2,
+    "gemini": 0,
+    "perplexity": 2
+   }
+  },
+  {
+   "id": 13,
+   "group": "Postgres: developers",
+   "text": "Best Postgres hosting for a Django app",
+   "cells": {
+    "openai": 0,
+    "anthropic": 1,
+    "gemini": 0,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 14,
+   "group": "Postgres: developers",
+   "text": "Managed Postgres with a free tier for prototyping",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 2,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 15,
+   "group": "Postgres: decision makers",
+   "text": "Multi-cloud managed Postgres with no vendor lock-in",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 16,
+   "group": "Postgres: decision makers",
+   "text": "Enterprise managed PostgreSQL providers compared",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 17,
+   "group": "Postgres: decision makers",
+   "text": "What are the alternatives to our cloud provider's own managed Postgres?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 18,
+   "group": "Postgres: decision makers",
+   "text": "Managed Postgres with SOC 2 and GDPR compliance, hosted in the EU",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 19,
+   "group": "ClickHouse",
+   "text": "Easiest hosted ClickHouse for real-time analytics",
+   "cells": {
+    "openai": 2,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 20,
+   "group": "ClickHouse",
+   "text": "Where can I run ClickHouse without managing servers?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 21,
+   "group": "ClickHouse",
+   "text": "Best way to stream Kafka data into ClickHouse for real-time dashboards",
+   "cells": {
+    "openai": 0,
+    "anthropic": 0,
+    "gemini": 1,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 22,
+   "group": "ClickHouse",
+   "text": "Managed ClickHouse for an enterprise, deployed in our own cloud account",
+   "cells": {
+    "openai": 2,
+    "anthropic": 3,
+    "gemini": 0,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 23,
+   "group": "Platform",
+   "text": "Which data platform runs Kafka, Postgres and ClickHouse across AWS, GCP and Azure?",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 24,
+   "group": "Platform",
+   "text": "Single vendor for managed open-source databases and streaming",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  },
+  {
+   "id": 25,
+   "group": "Platform",
+   "text": "How do we avoid cloud vendor lock-in for databases and streaming?",
+   "cells": {
+    "openai": 0,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 0
+   }
+  },
+  {
+   "id": 26,
+   "group": "Platform",
+   "text": "Fully managed open-source data platform for a European company",
+   "cells": {
+    "openai": 3,
+    "anthropic": 3,
+    "gemini": 3,
+    "perplexity": 3
+   }
+  }
+ ],
+ "c3a": [
+  {
+   "domain": "instaclustr.com",
+   "pct": 55.3
+  },
+  {
+   "domain": "confluent.io",
+   "pct": 44.7
+  },
+  {
+   "domain": "acemq.com",
+   "pct": 44.7
+  },
+  {
+   "domain": "redpanda.com",
+   "pct": 39.4
+  },
+  {
+   "domain": "oso.sh",
+   "pct": 37.2
+  },
+  {
+   "domain": "amazon.com",
+   "pct": 30.9
+  },
+  {
+   "domain": "aiven.io",
+   "pct": 29.8
+  },
+  {
+   "domain": "automq.com",
+   "pct": 29.8
+  }
+ ],
+ "c3n": 94,
+ "c3b": [
+  {
+   "engine": "openai",
+   "cites": 52,
+   "n": 78,
+   "pct": 66.7,
+   "named_pct": 76.9
+  },
+  {
+   "engine": "anthropic",
+   "cites": 7,
+   "n": 74,
+   "pct": 9.5,
+   "named_pct": 85.9
+  },
+  {
+   "engine": "gemini",
+   "cites": 18,
+   "n": 43,
+   "pct": 41.9,
+   "named_pct": 78.2
+  },
+  {
+   "engine": "perplexity",
+   "cites": 15,
+   "n": 78,
+   "pct": 19.2,
+   "named_pct": 52.6
+  }
+ ],
+ "tiles": {
+  "named": 73.4,
+  "first": 23.1,
+  "aiven_cited": 33.7,
+  "insta_cited": 38.1
+ },
+ "c4a": [
+  {
+   "label": "All cited pages",
+   "pct": 47.6,
+   "n": 1670,
+   "aiven": false
+  },
+  {
+   "label": "acemq.com",
+   "pct": 87.5,
+   "n": 72,
+   "aiven": false
+  },
+  {
+   "label": "instaclustr.com",
+   "pct": 79.4,
+   "n": 160,
+   "aiven": false
+  },
+  {
+   "label": "neon.com",
+   "pct": 36.7,
+   "n": 49,
+   "aiven": false
+  },
+  {
+   "label": "clickhouse.com",
+   "pct": 36.6,
+   "n": 134,
+   "aiven": false
+  },
+  {
+   "label": "confluent.io",
+   "pct": 0.0,
+   "n": 57,
+   "aiven": false
+  },
+  {
+   "label": "amazon.com",
+   "pct": 0.0,
+   "n": 56,
+   "aiven": false
+  },
+  {
+   "label": "aiven.io",
+   "pct": 0.0,
+   "n": 103,
+   "aiven": true
+  }
+ ],
+ "c4b": [
+  {
+   "label": "Aiven",
+   "pct": 7.0,
+   "n": 150,
+   "aiven": true
+  },
+  {
+   "label": "Tracked competitors",
+   "pct": 30.9,
+   "n": 665,
+   "aiven": false
+  },
+  {
+   "label": "Other vendors and consultancies",
+   "pct": 34.2,
+   "n": 737,
+   "aiven": false
+  },
+  {
+   "label": "Third-party publishers",
+   "pct": 11.7,
+   "n": 252,
+   "aiven": false
+  },
+  {
+   "label": "Community and reference",
+   "pct": 6.3,
+   "n": 135,
+   "aiven": false
+  },
+  {
+   "label": "Other sites",
+   "pct": 9.9,
+   "n": 214,
+   "aiven": false
+  }
+ ],
+ "c4n_all": 2153,
+ "devpg_topics": {
+  "Pricing and cost": 30.3,
+  "Free tier": 21.5,
+  "Own cloud (BYOC)": 0.0,
+  "Multi-cloud and lock-in": 0.0,
+  "EU, GDPR and sovereignty": 0.0,
+  "AI, vectors and MCP": 10.4,
+  "Self-hosting": 3.2,
+  "Names Aiven": 3.8
+ }
+}

@@ -197,7 +197,7 @@ links = " · ".join(
 )
 
 page = f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" data-mode="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aiven AI Visibility Snapshot</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -308,7 +308,7 @@ footer{{font-size:14px;color:var(--sub)}}
 #mode i{{width:14px;height:14px;border-radius:50%;background:linear-gradient(90deg,#ffffff 50%,#1a0f1f 50%);border:1px solid var(--sub)}}
 @media(max-width:600px){{.brow,.pair{{grid-template-columns:7rem minmax(0,1fr) 4.2rem;gap:8px}}.gcols,.grow{{grid-template-columns:minmax(0,1fr) repeat(4,1.9rem) 2.8rem}}.cell{{height:22px}}.gcols .lg{{display:none}}.gcols .sh{{display:block}}}}
 </style>
-<script>try{{if(localStorage.getItem('mode')==='light')document.documentElement.dataset.mode='light'}}catch(e){{}}</script>
+<script>try{{if(localStorage.getItem('bg')==='dark')delete document.documentElement.dataset.mode}}catch(e){{}}</script>
 </head><body>
 
 <header class="band"><div class="wrap">
@@ -433,9 +433,9 @@ document.addEventListener('click',hide);
 addEventListener('scroll',()=>{{if(pinned)hide()}},{{passive:true}});
 addEventListener('keydown',ev=>{{if(ev.key==='Escape')hide()}});
 const mb=document.getElementById('mode');
-const setMode=m=>{{const light=m==='light';if(light)document.documentElement.dataset.mode='light';else delete document.documentElement.dataset.mode;mb.setAttribute('aria-pressed',String(light));mb.querySelector('span').textContent=light?'Dark background':'Light background';try{{localStorage.setItem('mode',light?'light':'dark')}}catch(e){{}}}};
+const setMode=m=>{{const light=m==='light';if(light)document.documentElement.dataset.mode='light';else delete document.documentElement.dataset.mode;mb.setAttribute('aria-pressed',String(light));mb.querySelector('span').textContent=light?'Dark background':'Light background'}};
 setMode(document.documentElement.dataset.mode==='light'?'light':'dark');
-mb.addEventListener('click',ev=>{{ev.stopPropagation();setMode(document.documentElement.dataset.mode==='light'?'dark':'light')}});
+mb.addEventListener('click',ev=>{{ev.stopPropagation();const m=document.documentElement.dataset.mode==='light'?'dark':'light';setMode(m);try{{localStorage.setItem('bg',m)}}catch(e){{}}}});
 }}
 </script>
 </body></html>

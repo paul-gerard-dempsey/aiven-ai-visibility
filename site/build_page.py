@@ -28,6 +28,74 @@ def pct(v):
     return f"{v:.0f}%"
 
 
+def tipattr(title, mean, do):
+    """Tooltip: a title, what the mark means, and a suggested action."""
+    return f'tabindex="0" data-tip="{e(title)}" data-m="{e(mean)}" data-a="{e(do)}"'
+
+
+# ---------- Tooltip copy: what to do about each mark ----------
+MOVE = {
+    "Kafka": "This is move 3: fair comparison, cost and multi-cloud pages built to be cited.",
+    "Postgres: developers": "This is move 1: developer Postgres pages that lead with the free tier.",
+    "Postgres: decision makers": "Add or refresh a page that answers this decision-maker question directly.",
+    "ClickHouse": "This is move 2: the Kafka-to-ClickHouse story on one platform.",
+    "Platform": "Strengthen the 'one platform, many clouds' page and keep it current.",
+}
+AIVEN_DO = {
+    "Kafka": "Named often but rarely first. Publish fair comparison, cost and multi-cloud Kafka pages built to be cited (move 3).",
+    "Postgres: developers": "The biggest gap. Publish pages for pgvector side projects and framework hosting that lead with the free tier (move 1).",
+    "Postgres: decision makers": "Strong presence, but AWS is named first more often. Keep multi-cloud, compliance and migration pages current, and track first mentions weekly.",
+    "ClickHouse": "Never named first. Publish the Kafka-to-ClickHouse reference architecture so Aiven owns the integrated question (move 2).",
+    "Platform": "Aiven's strongest ground. Protect it with a clear 'one platform, many clouds' page, and watch for competitors entering these answers.",
+}
+COMP_DO = {
+    ("Kafka", "Confluent"): "Confluent is named first in most Kafka answers, multi-cloud ones included. Compare Aiven on the intents where it is stronger: upstream Apache Kafka, cost and bring-your-own-cloud.",
+    ("Kafka", "Amazon MSK"): "MSK is the default for AWS-only teams. Show where Aiven fits for teams on more than one cloud, or who want less to operate.",
+    ("Kafka", "Redpanda"): "Named as the Kafka-compatible alternative. Make the 'real Apache Kafka' difference clear on comparison pages.",
+    ("Kafka", "Instaclustr"): "The closest like-for-like rival, and its 'Top N' lists are the most cited Kafka pages. Check how they describe Aiven and correct errors.",
+    ("Postgres: developers", "Neon"): "Neon is in every developer Postgres answer, and neon.com is cited in 64% of them. Match its free-tier and pgvector content with Aiven's own.",
+    ("Postgres: developers", "Supabase"): "Named for its app-backend features. Position Aiven for teams who want plain managed Postgres without lock-in.",
+    ("Postgres: decision makers", "AWS RDS/Aurora"): "AWS leads first mentions with decision makers. Make the multi-cloud, no-lock-in case with specifics.",
+    ("Postgres: decision makers", "Crunchy/Snowflake Postgres"): "Assistants still recommend Crunchy Bridge after Snowflake bought it. Out-of-date answers are an opening for accurate comparison content.",
+    ("ClickHouse", "ClickHouse Cloud"): "The vendor's own service is the default answer. Lead with what Aiven adds: Kafka and ClickHouse together, on any cloud.",
+    ("Platform", "Instaclustr"): "Aiven's like-for-like platform rival. Watch whether its share of these answers grows.",
+}
+CITE = {
+    "instaclustr.com": ("79% of Instaclustr's cited pages are 'Top N' comparison lists.", "That format earns these citations. Publish fair Aiven comparisons, and check how Instaclustr's lists describe Aiven."),
+    "confluent.io": ("Cited for its docs and product pages, not comparisons.", "Brand strength earns Confluent these citations. Aiven needs comparison content to compete for the same answers."),
+    "acemq.com": ("A Kafka vendor's site; 88% of its cited pages are comparison lists.", "Ask to be included with accurate pricing and features, and check how it describes Aiven."),
+    "redpanda.com": ("Redpanda's own site, cited for product and comparison pages.", "Make the upstream Apache Kafka difference clear where buyers compare the two."),
+    "oso.sh": ("A Kafka consultancy's blog, cited for comparisons and guides.", "Brief independent Kafka experts like this with checkable benchmarks and pricing."),
+    "amazon.com": ("AWS documentation for MSK.", "Answer the 'MSK or managed Kafka on any cloud?' question directly on aiven.io."),
+    "aiven.io": ("Aiven's own site, cited for product pages and docs.", "Add comparison, cost and multi-cloud pages, with each section answering one question (move 3)."),
+    "automq.com": ("Another Kafka vendor publishing comparison lists.", "Check how its lists describe Aiven, and ask for corrections where needed."),
+}
+ENGINE_TIP = {
+    "openai": "ChatGPT reads Aiven's own pages most. Keep pricing, free-tier and docs pages accurate and current.",
+    "anthropic": "Claude learns about Aiven from other sites. Make sure the comparison pages it cites describe Aiven accurately.",
+    "gemini": "Much of Gemini's view of Aiven comes from training data, which shifts slowly. A steady presence in docs and developer communities matters.",
+    "perplexity": "The lowest of the four, and never for ClickHouse. Target the sources Perplexity cites most for Kafka and ClickHouse questions.",
+}
+FORMAT_TIP = {
+    "All cited pages": "Comparison lists are the format assistants cite most. Aiven needs citable comparisons of its own, and a place in other people's.",
+    "acemq.com": "Ask to be included in lists like these, and correct how Aiven is described.",
+    "instaclustr.com": "This is why instaclustr.com is cited more often than aiven.io. Publish fair comparisons that earn the same citations.",
+    "neon.com": "A competitor that also publishes cited comparisons. Cover the same comparisons on aiven.io, with Aiven's strengths.",
+    "clickhouse.com": "A competitor that also publishes cited comparisons, many about managed Postgres. Cover the same comparisons on aiven.io.",
+    "confluent.io": "Established brands are cited without comparisons. Aiven currently isn't, so comparisons are its route in.",
+    "amazon.com": "Established brands are cited without comparisons. Aiven currently isn't, so comparisons are its route in.",
+    "aiven.io": "Publish comparison pages that answer the questions buyers ask (move 3).",
+}
+OWNER_TIP = {
+    "Aiven": "Grow this with citable comparison, tutorial and free-tier pages.",
+    "Tracked competitors": "Competitors' own content shapes nearly a third of citations. Track which pages, and answer the same questions.",
+    "Other vendors and consultancies": "With Communications, shortlist these publishers, ask to be included and correct errors.",
+    "Third-party publishers": "Brief these writers with checkable pricing, benchmarks and free-tier details.",
+    "Community and reference": "Small in citations, but it shapes training data. Keep a steady DevRel presence on GitHub, dev.to and Reddit.",
+    "Other sites": "A long tail of small sites. Monitor; none is worth targeting on its own.",
+}
+
+
 # ---------- Chart 1: small multiples ----------
 panels = []
 table1 = []
@@ -35,9 +103,10 @@ for g in d["c1"]:
     rows = []
     for b in g["brands"]:
         is_a = b["brand"] == "Aiven"
-        tip = f"{b['brand']} · {GROUP_LABEL[g['group']]}: named in {pct(b['named'])} of {g['n']} answers, named first in {pct(b['first'])}"
+        mean = f"Named in {pct(b['named'])} of the {g['n']} answers and named first in {pct(b['first'])}."
+        do = AIVEN_DO[g["group"]] if is_a else COMP_DO.get((g["group"], b["brand"]), f"Find the pages assistants cite when they recommend {b['brand']} here, and answer the same questions on aiven.io.")
         rows.append(
-            f'<div class="brow{" aiven" if is_a else ""}" tabindex="0" data-tip="{e(tip)}">'
+            f'<div class="brow{" aiven" if is_a else ""}" {tipattr(b["brand"] + " · " + GROUP_LABEL[g["group"]], mean, do)}>'
             f'<span class="bname">{e(b["brand"])}</span>'
             f'<span class="track"><i class="named" style="width:{b["named"]}%"></i><i class="first" style="width:{b["first"]}%"></i></span>'
             f'<span class="bval">{pct(b["named"])}<small>{pct(b["first"])} first</small></span></div>'
@@ -57,45 +126,64 @@ for p in d["c2"]:
         grid_rows.append(f'<div class="ghead">{e(GROUP_LABEL[p["group"]])}</div>')
         last_group = p["group"]
     total = sum(p["cells"].values())
-    cells = "".join(
-        f'<span class="cell v{p["cells"][en]}" tabindex="0" data-tip="{e(ENGINE[en])}: Aiven named in {p["cells"][en]} of 3 runs"></span>'
-        for en in engs
-    )
+    def cell_do(en, k):
+        if k == 3:
+            return "Consistent. Keep the pages this assistant cites for this question accurate and current."
+        if k == 2:
+            return "Usually named. Check which provider replaces Aiven in the run that misses it."
+        extra = " Perplexity never named Aiven for any ClickHouse question." if en == "perplexity" and p["group"] == "ClickHouse" else ""
+        lead = "Rarely named." if k == 1 else "Missing."
+        return f"{lead} Look at the pages {ENGINE[en]} cites for this question and publish or pitch one that answers it directly.{extra} {MOVE[p['group']]}"
+    cell_html = []
+    for en in engs:
+        k = p["cells"][en]
+        attrs = tipattr(f"{ENGINE[en]}: {p['text']}", f"Named Aiven in {k} of 3 runs.", cell_do(en, k))
+        cell_html.append(f'<span class="cell v{k}" {attrs}></span>')
+    cells = "".join(cell_html)
     weak = " weak" if total <= 6 else ""
+    tot_do = ("One of the seven weakest questions, so a priority for new content. " + MOVE[p["group"]]) if total <= 6 else "Healthy. Keep monitoring it weekly."
     grid_rows.append(
-        f'<div class="grow{weak}"><span class="ptext">{e(p["text"])}</span>{cells}<span class="tot">{total}<small>/12</small></span></div>'
+        f'<div class="grow{weak}"><span class="ptext">{e(p["text"])}</span>{cells}<span class="tot" {tipattr(p["text"], f"{total} of 12 answers across the four assistants named Aiven.", tot_do)}>{total}<small>/12</small></span></div>'
     )
     table2.append("<tr><td>" + e(p["text"]) + "</td>" + "".join(f"<td>{p['cells'][en]}</td>" for en in engs) + f"<td>{total}/12</td></tr>")
 
 # ---------- Chart 3: citations ----------
-cite_rows = "".join(
-    f'<div class="brow{" aiven" if c["domain"] == "aiven.io" else ""}" tabindex="0" data-tip="{e(c["domain"])}: cited in {pct(c["pct"])} of {d["c3n"]} Kafka answers with sources">'
-    f'<span class="bname">{e(c["domain"])}</span><span class="track"><i class="first" style="width:{c["pct"]}%"></i></span>'
-    f'<span class="bval">{pct(c["pct"])}</span></div>'
-    for c in d["c3a"]
-)
-eng_rows = "".join(
-    f'<div class="pair" tabindex="0" data-tip="{ENGINE[c["engine"]]}: names Aiven in {pct(c["named_pct"])} of answers; cites aiven.io in {c["cites"]} of {c["n"]} answers with sources ({pct(c["pct"])})">'
+cite_html = []
+for c in d["c3a"]:
+    about, todo = CITE.get(c["domain"], ("", "Check how this site describes Aiven, and ask for corrections where needed."))
+    mean = f"Cited in {pct(c['pct'])} of {d['c3n']} Kafka answers with sources. {about}".strip()
+    cls = " aiven" if c["domain"] == "aiven.io" else ""
+    cite_html.append(
+        f'<div class="brow{cls}" {tipattr(c["domain"], mean, todo)}>'
+        f'<span class="bname">{e(c["domain"])}</span><span class="track"><i class="first" style="width:{c["pct"]}%"></i></span>'
+        f'<span class="bval">{pct(c["pct"])}</span></div>'
+    )
+cite_rows = "".join(cite_html)
+eng_html = []
+for c in d["c3b"]:
+    mean = f"Names Aiven in {pct(c['named_pct'])} of answers, and cites aiven.io in {c['cites']} of {c['n']} answers with sources ({pct(c['pct'])})."
+    eng_html.append(
+    f'<div class="pair" {tipattr(ENGINE[c["engine"]], mean, ENGINE_TIP[c["engine"]])}>'
     f'<span class="bname">{ENGINE[c["engine"]]}</span>'
     f'<span class="tracks"><span class="track"><i class="named solo" style="width:{c["named_pct"]}%"></i></span>'
     f'<span class="track"><i class="first" style="width:{c["pct"]}%"></i></span></span>'
     f'<span class="bval">{pct(c["named_pct"])}<small>{pct(c["pct"])} cite</small></span></div>'
-    for c in d["c3b"]
-)
+    )
+eng_rows = "".join(eng_html)
 table3 = "".join(f"<tr><td>{e(c['domain'])}</td><td>{pct(c['pct'])}</td></tr>" for c in d["c3a"])
 table3b = "".join(
     f"<tr><td>{ENGINE[c['engine']]}</td><td>{pct(c['named_pct'])}</td><td>{c['cites']}/{c['n']} ({pct(c['pct'])})</td></tr>" for c in d["c3b"]
 )
 
-def rowlist(items, tipfmt):
+def rowlist(items, tipfmt, dofmt):
     return "".join(
-        f'<div class="brow{" aiven" if c["aiven"] else ""}" tabindex="0" data-tip="{e(tipfmt(c))}">'
+        f'<div class="brow{" aiven" if c["aiven"] else ""}" {tipattr(c["label"], tipfmt(c), dofmt(c))}>'
         f'<span class="bname">{e(c["label"])}</span><span class="track"><i class="first" style="width:{c["pct"]}%"></i></span>'
         f'<span class="bval">{pct(c["pct"])}</span></div>'
         for c in items
     )
-fmt_rows = rowlist(d["c4a"], lambda c: f'{c["label"]}: {pct(c["pct"])} of {c["n"]} cited pages are comparison or best-of lists')
-own_rows = rowlist(sorted(d["c4b"], key=lambda c: -c["pct"]), lambda c: f'{c["label"]}: {c["n"]} of {d["c4n_all"]} citations ({pct(c["pct"])})')
+fmt_rows = rowlist(d["c4a"], lambda c: f'{pct(c["pct"])} of {c["n"]} cited pages are comparison or best-of lists.', lambda c: FORMAT_TIP.get(c["label"], ""))
+own_rows = rowlist(sorted(d["c4b"], key=lambda c: -c["pct"]), lambda c: f'{c["n"]:,} of {d["c4n_all"]:,} citations ({pct(c["pct"])}).', lambda c: OWNER_TIP.get(c["label"], ""))
 table4 = "".join(f"<tr><td>{e(c['label'])}</td><td>{pct(c['pct'])}</td><td>{c['n']}</td></tr>" for c in d["c4a"])
 table4b = "".join(f"<tr><td>{e(c['label'])}</td><td>{pct(c['pct'])}</td><td>{c['n']}</td></tr>" for c in d["c4b"])
 tp = d["devpg_topics"]
@@ -121,12 +209,12 @@ page = f"""<!DOCTYPE html>
    COLOUR plum-black ground, white ink, rose for Aiven, dusk for every competitor
    TYPE Inter Tight 300 for the finding and figures, Inter for everything else
    LAYOUT finding, four figures, then the main chart across the full width; one column on a phone */
-:root{{color-scheme:dark;--bg:#1a0f1f;--ink:#f6eef5;--sub:#bba9c3;--rule:#3a2b41;--panel:#21152a;--a1:#7e3756;--a2:#bd5677;--a3:#f6809c;--c1:#554463;--c2:#9a86b3;--zero:#2c2033}}
-:root[data-theme=light],:root[data-theme=dark]{{color-scheme:dark}}
+:root{{color-scheme:dark;--bg:#1a0f1f;--ink:#f6eef5;--sub:#bba9c3;--rule:#3a2b41;--panel:#241730;--a1:#7e3756;--a2:#bd5677;--a3:#f6809c;--hi:#f6809c;--c1:#554463;--c2:#9a86b3;--zero:#2c2033;--card:#f6809c;--tipbg:#f6eef5;--tipink:#1a0f1f;--tiplabel:#9c2f52;--tiprule:#d9c8d6}}
+:root[data-mode=light]{{color-scheme:light;--bg:#ffffff;--ink:#1a0f1f;--sub:#5c4c66;--rule:#e6dce8;--panel:#f7f1f6;--a1:#ee95ab;--a2:#d4527a;--a3:#a1284e;--hi:#b92f59;--c1:#b7a8c4;--c2:#7a6396;--zero:#efe8f1;--card:#f6809c;--tipbg:#1a0f1f;--tipink:#f6eef5;--tiplabel:#f6809c;--tiprule:#3a2b41}}
 *{{box-sizing:border-box;min-width:0}}
 html{{background:var(--bg)}}
 body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}}
-a{{color:var(--a3)}}
+a{{color:var(--hi)}}
 .band{{padding:clamp(28px,4vw,56px) max(5vw,16px)}}
 .wrap{{max-width:1240px;margin:0 auto}}
 h1{{font:300 clamp(32px,4.6vw,52px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 14px;max-width:22ch;text-wrap:balance}}
@@ -135,9 +223,9 @@ h3{{font-size:16px;font-weight:600;margin:0}}
 p{{margin:0 0 12px;max-width:68ch}}
 .lead{{font-size:17px;color:var(--sub)}}
 .by{{font-size:14px;color:var(--sub);margin-bottom:22px}}
-.figs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin:26px 0 30px}}
-.fig1{{background:var(--bg);padding:14px 16px}}
-.fig1 b{{display:block;font:300 clamp(30px,3.2vw,42px)/1 "Inter Tight",Inter,sans-serif;margin-bottom:6px;white-space:nowrap}}
+.figs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin:26px 0 30px}}
+.fig1{{background:var(--panel);border-radius:16px;padding:18px 20px;cursor:help;outline-offset:3px}}
+.fig1 b{{display:block;font:300 clamp(38px,4vw,54px)/1 "Inter Tight",Inter,sans-serif;margin-bottom:8px;white-space:nowrap;color:var(--hi)}}
 .top{{display:grid;gap:8px 48px;align-items:end;margin-bottom:34px}}
 .top .figs{{margin:0}}
 @media(min-width:980px){{.top{{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}.top .figs{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
@@ -184,6 +272,18 @@ p{{margin:0 0 12px;max-width:68ch}}
 .rec p{{font-size:15px}}
 p.rec{{max-width:none;margin:0}}
 .rec .ev{{color:var(--sub);font-size:14px}}
+.jump{{font-size:14px;color:var(--sub);margin:-6px 0 34px;max-width:none}}
+.moves{{background:var(--bg)}}
+.moves h2{{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}}
+.mlead{{color:var(--sub);margin-bottom:24px}}
+.mgrid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:26px 36px}}
+.move{{background:var(--card);color:#1a0f1f;border-radius:20px;padding:24px 24px 22px}}
+.move .num{{display:block;font:300 64px/1 "Inter Tight",Inter,sans-serif;margin-bottom:10px}}
+.move h3{{font-size:21px;line-height:1.25;margin-bottom:10px}}
+.move p{{font-size:16px}}
+.move .ev{{font-size:14px;color:#4a1f33}}
+.own{{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}}
+.own span{{font-size:13px;font-weight:600;border:1.5px solid #1a0f1f;border-radius:999px;padding:3px 10px}}
 ul,ol{{margin:0 0 12px;padding-left:1.2em;max-width:72ch}}
 li{{margin-bottom:6px}}
 details{{margin-top:12px;font-size:14px;color:var(--sub)}}
@@ -195,22 +295,35 @@ td:not(:first-child),th:not(:first-child){{text-align:right;font-variant-numeric
 .alt{{background:var(--panel);border-block:1px solid var(--rule)}}
 footer{{font-size:14px;color:var(--sub)}}
 [tabindex]:focus-visible{{outline:2px solid var(--a3)}}
-#tip{{position:fixed;pointer-events:none;background:#f6eef5;color:#1a0f1f;font-size:13px;line-height:1.35;padding:7px 9px;border-radius:4px;max-width:260px;opacity:0;transition:opacity .12s}}
+#tip{{position:fixed;z-index:9;pointer-events:none;background:var(--tipbg);color:var(--tipink);font-size:13px;line-height:1.4;padding:10px 12px;border-radius:10px;width:max-content;max-width:300px;opacity:0;transition:opacity .12s;box-shadow:0 6px 24px rgba(0,0,0,.35)}}
+#tip b{{display:block;font-size:13px;margin-bottom:4px}}
+#tip p{{margin:0 0 6px;max-width:none}}
+#tip .do{{margin:0;padding-top:6px;border-top:1px solid var(--tiprule)}}
+#tip .do span{{display:block;font-size:12px;font-weight:600;color:var(--tiplabel);margin-bottom:2px}}
 @media(prefers-reduced-motion:reduce){{#tip{{transition:none}}}}
+.bar{{display:flex;justify-content:flex-end;margin:-8px 0 14px}}
+#mode{{font:500 14px Inter,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}}
+#mode:hover{{border-color:var(--sub)}}
+#mode:focus-visible{{outline:2px solid var(--hi);outline-offset:2px}}
+#mode i{{width:14px;height:14px;border-radius:50%;background:linear-gradient(90deg,#ffffff 50%,#1a0f1f 50%);border:1px solid var(--sub)}}
 @media(max-width:600px){{.brow,.pair{{grid-template-columns:7rem minmax(0,1fr) 4.2rem;gap:8px}}.gcols,.grow{{grid-template-columns:minmax(0,1fr) repeat(4,1.9rem) 2.8rem}}.cell{{height:22px}}.gcols .lg{{display:none}}.gcols .sh{{display:block}}}}
-</style></head><body>
+</style>
+<script>try{{if(localStorage.getItem('mode')==='light')document.documentElement.dataset.mode='light'}}catch(e){{}}</script>
+</head><body>
 
 <header class="band"><div class="wrap">
+<div class="bar"><button id="mode" type="button" aria-pressed="false"><i></i><span>Light background</span></button></div>
 <div class="top"><div>
 <h1>AI assistants name Aiven in {pct(t['named'])} of buying answers, but put it first in only {pct(t['first'])}</h1>
 <p class="lead">I asked ChatGPT, Claude, Gemini and Perplexity 26 questions that developers and engineering leaders ask when choosing managed Kafka, Postgres and ClickHouse, three times each. Aiven is everywhere on multi-cloud and platform questions, and close to invisible when a developer picks Postgres or streams Kafka into ClickHouse.</p>
 <p class="by">An independent snapshot by {e(AUTHOR)}, collected 1 December 2026. Not affiliated with Aiven.</p>
 </div><div class="figs">
-<div class="fig1"><b>{pct(t['named'])}</b><span>of 312 answers name Aiven, more than any other provider</span></div>
-<div class="fig1"><b>{pct(t['first'])}</b><span>name Aiven first, the same share as Confluent</span></div>
-<div class="fig1"><b>1 in 12</b><span>answers name Aiven for pgvector side projects, Django hosting, or Kafka into ClickHouse</span></div>
-<div class="fig1"><b>{pct(t['insta_cited'])}</b><span>of answers with sources cite instaclustr.com, against {pct(t['aiven_cited'])} for aiven.io</span></div>
+<div class="fig1" {tipattr("Named in answers", f"Aiven is named in {pct(t['named'])} of 312 answers to questions that don't mention it, more than any other provider.", "Visibility isn't the problem; being the recommendation is. Focus on first mentions.")}><b>{pct(t['named'])}</b><span>of 312 answers name Aiven, more than any other provider</span></div>
+<div class="fig1" {tipattr("Named first", f"Aiven is named first in {pct(t['first'])} of answers, level with Confluent.", "Win first mentions on the intents where Aiven is strongest: multi-cloud, cost, bring-your-own-cloud and the free tier.")}><b>{pct(t['first'])}</b><span>name Aiven first, the same share as Confluent</span></div>
+<div class="fig1" {tipattr("The weakest questions", "Aiven is named in 1 of 12 answers for pgvector side projects, for Django hosting, and for streaming Kafka into ClickHouse.", "These are the content gaps behind moves 1 and 2.")}><b>1 in 12</b><span>answers name Aiven for pgvector side projects, Django hosting, or Kafka into ClickHouse</span></div>
+<div class="fig1" {tipattr("Who gets cited", f"instaclustr.com is cited in {pct(t['insta_cited'])} of answers with sources, aiven.io in {pct(t['aiven_cited'])}.", "Instaclustr wins with 'Top N' comparison lists. Move 3 closes that gap.")}><b>{pct(t['insta_cited'])}</b><span>of answers with sources cite instaclustr.com, against {pct(t['aiven_cited'])} for aiven.io</span></div>
 </div></div>
+<p class="jump"><a href="#moves">Jump to the three recommended moves</a> · Hover or tap any figure, bar or square for what it means and what to do about it.</p>
 
 <h2>Aiven leads the platform question and trails on developer Postgres and ClickHouse</h2>
 <p>Share of answers that name each provider, and that name it first. Top five providers per question type.</p>
@@ -256,14 +369,18 @@ footer{{font-size:14px;color:var(--sub)}}
 <p style="margin-top:18px">Some cited pages argue against Aiven: 18 citations went to "Aiven alternatives" pages on GitHub, Substack and two competitors' sites.</p>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band moves" id="moves"><div class="wrap">
 <h2>Three moves, in order of payoff</h2>
-<div class="recs">
-<article class="rec"><h3>1. Own the developer Postgres questions</h3><p>Publish self-contained pages for pgvector side projects and framework hosting (Django, Rails, Next.js) that lead with the free tier, which needs no credit card and has no time limit.</p><p class="ev">Evidence: 1 of 12 answers name Aiven for these questions; 11 of 12 do once the free tier is in the question. neon.com is cited in 64% of these answers, and pricing and free tiers are the subject of {pct(tp['Pricing and cost'])} and {pct(tp['Free tier'])} of the pages cited. Owners: Docs, DevRel.</p></article>
-<article class="rec"><h3>2. Tell the Kafka-to-ClickHouse story</h3><p>A reference architecture and tutorial for streaming Kafka into ClickHouse on one platform, written so each section answers one question on its own.</p><p class="ev">Evidence: 1 of 12 answers name Aiven, and ClickHouse Cloud is named first in 92% of ClickHouse answers. Owners: Product Marketing, DevRel.</p></article>
-<article class="rec"><h3>3. Win the Kafka citations back</h3><p>Publish fair, well-sourced comparison pages (best managed Kafka for a use case, cost and multi-cloud comparisons) that assistants can cite, and reach the comparison sites they already cite. Answer the "Aiven alternatives" pages, and retire older pages that still describe a free MySQL plan.</p><p class="ev">Evidence: {pct(d['c4a'][0]['pct'])} of cited pages are comparison lists, including 79% of Instaclustr's and none of aiven.io's. instaclustr.com is cited in 55% of Kafka answers with sources, aiven.io in 30%. Owners: Content, Communications.</p></article>
+<p class="mlead">Each one answers a gap in the data above, and each can be measured in the next run.</p>
+<div class="mgrid">
+<article class="move"><span class="num">1</span><h3>Own the developer Postgres questions</h3><p>Publish self-contained pages for pgvector side projects and framework hosting (Django, Rails, Next.js) that lead with the free tier, which needs no credit card and has no time limit.</p><p class="ev"><b>Why:</b> 1 of 12 answers name Aiven for these questions; 11 of 12 do once the free tier is in the question. neon.com is cited in 64% of these answers, and pricing and free tiers are the subject of {pct(tp['Pricing and cost'])} and {pct(tp['Free tier'])} of the pages cited.</p><p class="own"><span>Docs</span><span>DevRel</span></p></article>
+<article class="move"><span class="num">2</span><h3>Tell the Kafka-to-ClickHouse story</h3><p>A reference architecture and tutorial for streaming Kafka into ClickHouse on one platform, written so each section answers one question on its own.</p><p class="ev"><b>Why:</b> 1 of 12 answers name Aiven for this question, and ClickHouse Cloud is named first in 92% of ClickHouse answers.</p><p class="own"><span>Product Marketing</span><span>DevRel</span></p></article>
+<article class="move"><span class="num">3</span><h3>Win the Kafka citations back</h3><p>Publish fair, well-sourced comparison pages (best managed Kafka for a use case, cost and multi-cloud comparisons) that assistants can cite, and reach the comparison sites they already cite. Answer the "Aiven alternatives" pages, and retire older pages that still describe a free MySQL plan.</p><p class="ev"><b>Why:</b> {pct(d['c4a'][0]['pct'])} of cited pages are comparison lists, including 79% of Instaclustr's and none of aiven.io's. instaclustr.com is cited in 55% of Kafka answers with sources, aiven.io in 30%.</p><p class="own"><span>Content</span><span>Communications</span></p></article>
 </div>
-<h2 style="margin-top:34px">What assistants already get right</h2>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>What assistants already get right</h2>
 <div class="recs"><p class="rec">All 12 answers on creating a Kafka topic with Terraform used the correct <code>aiven_kafka_topic</code> resource from the <code>aiven/aiven</code> provider.</p>
 <p class="rec">All 12 free-tier answers said correctly that it needs no credit card and has no time limit. ChatGPT also reported the MySQL free tier's retirement; one Gemini answer still listed MySQL as free.</p></div>
 </div></section>
@@ -299,14 +416,26 @@ footer{{font-size:14px;color:var(--sub)}}
 <script>
 {{
 const tip=document.getElementById('tip');
-const show=(el,x,y)=>{{tip.textContent=el.dataset.tip;tip.style.opacity=1;const r=tip.getBoundingClientRect();let L=x+14,T=y+14;if(L+r.width>innerWidth-8)L=x-r.width-14;if(T+r.height>innerHeight-8)T=y-r.height-14;tip.style.left=Math.max(8,L)+'px';tip.style.top=Math.max(8,T)+'px'}};
-const hide=()=>{{tip.style.opacity=0}};
+let pinned=null;
+const fill=el=>{{tip.replaceChildren();const t=document.createElement('b');t.textContent=el.dataset.tip;tip.append(t);if(el.dataset.m){{const m=document.createElement('p');m.textContent=el.dataset.m;tip.append(m)}}if(el.dataset.a){{const a=document.createElement('p');a.className='do';const l=document.createElement('span');l.textContent='What to do';a.append(l,document.createTextNode(el.dataset.a));tip.append(a)}}}};
+const place=(x,y)=>{{const r=tip.getBoundingClientRect();let L=x+14,T=y+14;if(L+r.width>innerWidth-8)L=x-r.width-14;if(T+r.height>innerHeight-8)T=y-r.height-14;tip.style.left=Math.max(8,L)+'px';tip.style.top=Math.max(8,T)+'px'}};
+const show=(el,x,y)=>{{fill(el);tip.style.opacity=1;place(x,y)}};
+const hide=()=>{{tip.style.opacity=0;pinned=null}};
+const atEl=el=>{{const r=el.getBoundingClientRect();return [r.left+Math.min(r.width/2,40),r.bottom]}};
 for(const el of document.querySelectorAll('[data-tip]')){{
-el.addEventListener('mousemove',ev=>show(el,ev.clientX,ev.clientY));
-el.addEventListener('mouseleave',hide);
-el.addEventListener('focus',()=>{{const r=el.getBoundingClientRect();show(el,r.left+r.width/2,r.bottom)}});
-el.addEventListener('blur',hide);
+el.addEventListener('mousemove',ev=>{{if(!pinned)show(el,ev.clientX,ev.clientY)}});
+el.addEventListener('mouseleave',()=>{{if(!pinned)hide()}});
+el.addEventListener('focus',()=>show(el,...atEl(el)));
+el.addEventListener('blur',()=>{{if(pinned!==el)hide()}});
+el.addEventListener('click',ev=>{{ev.stopPropagation();if(pinned===el){{hide();return}}pinned=el;show(el,...atEl(el))}});
 }}
+document.addEventListener('click',hide);
+addEventListener('scroll',()=>{{if(pinned)hide()}},{{passive:true}});
+addEventListener('keydown',ev=>{{if(ev.key==='Escape')hide()}});
+const mb=document.getElementById('mode');
+const setMode=m=>{{const light=m==='light';if(light)document.documentElement.dataset.mode='light';else delete document.documentElement.dataset.mode;mb.setAttribute('aria-pressed',String(light));mb.querySelector('span').textContent=light?'Dark background':'Light background';try{{localStorage.setItem('mode',light?'light':'dark')}}catch(e){{}}}};
+setMode(document.documentElement.dataset.mode==='light'?'light':'dark');
+mb.addEventListener('click',ev=>{{ev.stopPropagation();setMode(document.documentElement.dataset.mode==='light'?'dark':'light')}});
 }}
 </script>
 </body></html>
